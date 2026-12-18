@@ -1,0 +1,3636 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: yapfast\n"
+"Language: pl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n==1 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+msgid " (up to 4K)"
+msgstr " (do 4K)"
+
+msgid " added someone to the group."
+msgstr " dodał kogoś do grupy."
+
+msgid " added someone to the thread."
+msgstr " dodał kogoś do wątku."
+
+msgid " added {} to the group."
+msgstr " dodano {} do grupy."
+
+msgid " added {} to the thread."
+msgstr " dodano {} do wątku."
+
+msgid " and works {n} time"
+msgid_plural " and works {n} times"
+msgstr[0] " i działa {n} czas"
+msgstr[1] " i działa {n} razy"
+msgstr[2] " i działa {n} razy"
+
+msgid " changed the channel name: {}"
+msgstr " zmieniona nazwa kanału: {}"
+
+msgid " changed the group icon. [Edit Group](<{}>)"
+msgstr " zmieniono ikonę grupy. Edycja Grupy (< {} >)"
+
+msgid " changed the group name: {}. [Edit Group](<{}>)"
+msgstr " zmieniono nazwę grupy: {}. Edycja Grupy (< {} >)"
+
+msgid " changed the post title: {}"
+msgstr " zmienione stanowisko: {}"
+
+msgid " left the group."
+msgstr " Opuścił grupę."
+
+msgid " left the thread."
+msgstr " zostawił nitkę."
+
+msgid " pinned {} to this channel. See all {}."
+msgstr " {} do tego kanału, zobacz wszystkie {}."
+
+msgid " removed the custom group name. [Edit Group](<{}>)"
+msgstr " usunięto niestandardową nazwę grupy. Edycja Grupy (< {} >)"
+
+msgid " removed {} from the group."
+msgstr " usunięto {} z grupy."
+
+msgid " removed {} from the thread."
+msgstr " usunięto {} z nitki."
+
+msgid " to bypass this confirmation entirely."
+msgstr " by całkowicie obejść to potwierdzenie."
+
+msgid " You may sound robotic if your packet loss rate is over 10%."
+msgstr " Możesz brzmieć robotycznie, jeśli wskaźnik utraty pakietów przekracza 10%."
+
+msgid " You'll join muted."
+msgstr " Dołączysz do muted."
+
+msgid " {n} colour in the file isn't a colour, so it uses the base theme's."
+msgid_plural " {n} colours in the file aren't colours, so it uses the base theme's."
+msgstr[0] " Kolor {n} w pliku nie jest kolorem, więc używa motywu bazowego."
+msgstr[1] " {n} kolory w pliku nie są kolorami, więc używa motywu bazowego."
+msgstr[2] " {n} kolory w pliku nie są kolorami, więc używa motywu bazowego."
+
+msgid "(edited)"
+msgstr "(edytowany)"
+
+msgid "+  Add Connection"
+msgstr "+ Dodaj połączenie"
+
+msgid "+10 sticker slots (15 total)"
+msgstr "+ 10 szczelin naklejkowych (łącznie 15)"
+
+msgid "+100 emoji slots (250 total)"
+msgstr "+ 100 slotów emoji (łącznie 250)"
+
+msgid "+15 sticker slots (30 total)"
+msgstr "+ 15 szczelin naklejkowych (łącznie 30)"
+
+msgid "+30 sticker slots (60 total)"
+msgstr "+ 30 naklejki szczeliny (60 razem)"
+
+msgid "+50 emoji slots (100 total)"
+msgstr "+ 50 slotów emoji (100 razem)"
+
+msgid "+50 emoji slots (150 total)"
+msgstr "+ 50 slotów emoji (150 ogółem)"
+
+msgid "1 Event"
+msgstr "1 Zdarzenie"
+
+msgid "100 MB upload limit for all members"
+msgstr "100 MB limit wysyłania dla wszystkich członków"
+
+msgid "100k+ Messages"
+msgstr "100k + Wiadomości"
+
+msgid "1080p 60 fps streams"
+msgstr "1080p 60 fps strumieni"
+
+msgid "12 hours"
+msgstr "12 godzin"
+
+msgid "128 Kbps audio quality"
+msgstr "128 Kbps jakość dźwięku"
+
+msgid "1m ago"
+msgstr "1 m temu"
+
+msgid "2 hours"
+msgstr "2 godziny"
+
+msgid "2 weeks"
+msgstr "2 tygodnie"
+
+msgid "24 hours"
+msgstr "24 godziny"
+
+msgid "256 Kbps audio quality"
+msgstr "256 Kbps jakość dźwięku"
+
+msgid "3 days"
+msgstr "3 dni"
+
+msgid "384 Kbps audio quality"
+msgstr "Jakość dźwięku 384 Kbps"
+
+msgid "50 MB upload limit for all members"
+msgstr "50 MB limit wysyłania dla wszystkich członków"
+
+msgid "50+ Messages"
+msgstr "50 + Wiadomości"
+
+msgid "6 hours"
+msgstr "6 godzin"
+
+msgid "720p 60 fps streams"
+msgstr "Strumienie 720p 60 fps"
+
+msgid "8 hours"
+msgstr "8 godzin"
+
+msgid "8Bit"
+msgstr "8Bit"
+
+msgid "< 1m left"
+msgstr "< 1 m w lewo"
+
+msgid ">1y ago"
+msgstr "> 1y temu"
+
+msgid ">30d ago"
+msgstr "> 30d przed"
+
+msgid "@ Off"
+msgstr "@ Off"
+
+msgid "@ On"
+msgstr "@ On"
+
+msgid "@you:matrix.org"
+msgstr "@you:matrix.org"
+
+msgid "A call's sound and video don't go through it. Use only a proxy you trust. socks5h:// lets the proxy look up Discord's addresses, where your network's lookups are blocked."
+msgstr "Socks5h: / / pozwala proxy sprawdzić adresy Discord, gdzie przeglądania sieci są zablokowane."
+
+msgid "A card, \"{}\", hidden while link previews are off."
+msgstr "Karta, \" {} \", ukryta, podczas gdy podglądy linków są wyłączone."
+
+msgid "A card, hidden while link previews are off."
+msgstr "Karta, ukryta podczas przeglądów linków są wyłączone."
+
+msgid "A display name can be up to {} characters."
+msgstr "Nazwa wyświetlacza może być do {} znaków."
+
+msgid "A light line along the top and left, and a soft shadow inside the edges, as themes' glass has."
+msgstr "Lekka linia wzdłuż góry i lewej strony, a miękki cień wewnątrz krawędzi, jak szkło tematyczne ma."
+
+msgid "a message"
+msgstr "wiadomość"
+
+msgid "A name, avatar, banner and bio for one server."
+msgstr "Imię, awatar, baner i bio dla jednego serwera."
+
+msgid "A new code is generated when people join or leave this call. Compare it with the others in the call: everyone sees the same numbers."
+msgstr "Nowy kod jest generowany, gdy ludzie dołączają lub odchodzą z tego połączenia. Porównaj go z innymi w telefonie: każdy widzi te same numery."
+
+msgid "A nickname can be up to {} characters."
+msgstr "Pseudonim może być do {} znaków."
+
+msgid "A short delay keeps the end of a word from being cut off."
+msgstr "Krótkie opóźnienie powstrzymuje koniec słowa przed odcięciem."
+
+msgid "A sound that's gone"
+msgstr "Dźwięk, który zniknął"
+
+msgid "A theme's fade or dissolve when you change channel or server, at Full."
+msgstr "Motyw zanika lub rozpuszcza się, gdy zmieniasz kanał lub serwer, w Full."
+
+msgid "ABOUT ME"
+msgstr "O MNIE"
+
+msgid "About me"
+msgstr "O mnie"
+
+msgid "Accent"
+msgstr "Akcent"
+
+msgid "Accept Friend Request"
+msgstr "Zaakceptuj prośbę przyjaciela"
+
+msgid "Accounts linked to your Discord account, such as Steam, Spotify or GitHub."
+msgstr "Konta powiązane z kontem Discord, takie jak Steam, Spotify lub GitHub."
+
+msgid "Acrylic (strong)"
+msgstr "Akryl (silny)"
+
+msgid "ACTIVE INVITE LINKS"
+msgstr "CZYNNE INSTYTUCJE"
+
+msgid "ACTIVE NOW"
+msgstr "CZYNNE TERAZ"
+
+msgid "Activities"
+msgstr "Działania"
+
+msgid "Activity joining"
+msgstr "Łączenie działań"
+
+msgid "Activity — {}"
+msgstr "Aktywność: {}"
+
+msgid "Add a new connection"
+msgstr "Dodaj nowe połączenie"
+
+msgid "Add a theme from a URL"
+msgstr "Dodaj motyw z URL"
+
+msgid "Add an optional message..."
+msgstr "Dodaj opcjonalną wiadomość..."
+
+msgid "Add pronouns"
+msgstr "Dodaj zaimki"
+
+msgid "Add to Group"
+msgstr "Dodaj do grupy"
+
+msgid "Add up to {} games"
+msgstr "Dodaj do gry {}"
+
+msgid "Add your pronouns"
+msgstr "Dodaj zaimki"
+
+msgid "Adding..."
+msgstr "Dodawanie..."
+
+msgid "Adjust the spacing between message groups."
+msgstr "Dostosuj odstępy pomiędzy grupami wiadomości."
+
+msgid "ADMINS"
+msgstr "GOSPODARKA"
+
+msgid "After 10 minutes without using Yapfast, as in Discord."
+msgstr "Po 10 minutach bez użycia FastCord, jak w Discord."
+
+msgid "All Participants Are Popped Out"
+msgstr "Wszyscy uczestnicy są popped out"
+
+msgid "All your friends are here already."
+msgstr "Wszyscy twoi przyjaciele już tu są."
+
+msgid "Allow DMs from other members in this server"
+msgstr "Pozwól DM innym członkom tego serwera"
+
+msgid "Allow users to join your activity in this server."
+msgstr "Pozwól użytkownikom dołączyć do swojej aktywności na tym serwerze."
+
+msgid "and {} more"
+msgstr "i {} więcej"
+
+msgid "Animals & nature"
+msgstr "Zwierzęta i przyroda"
+
+msgid "Animate emoji"
+msgstr "Animate emoji"
+
+msgid "Animate GIFs"
+msgstr "Animować GIF"
+
+msgid "Animate other images"
+msgstr "Animować inne obrazy"
+
+msgid "Animate stickers"
+msgstr "Naklejki animowane"
+
+msgid "Animated server banner"
+msgstr "Zanimowany baner serwera"
+
+msgid "Animated server icon"
+msgstr "Animowana ikona serwera"
+
+msgid "ANSWERS"
+msgstr "ODPOWIEDZI"
+
+msgid "APP"
+msgstr "APP"
+
+msgid "App language"
+msgstr "Język aplikacji"
+
+msgid "AppImages are for Linux."
+msgstr "Aplikacje są dla Linuksa."
+
+msgid "Application icon"
+msgstr "Ikona aplikacji"
+
+msgid "Applied theme"
+msgstr "Temat zastosowany"
+
+msgid "Apply, update or remove the themes you have."
+msgstr "Zastosuj, uaktualnij lub usuń motywy, które posiadasz."
+
+msgid "APPS"
+msgstr "APPS"
+
+msgid "Apps and bots allowed to use your Discord account."
+msgstr "Aplikacje i roboty dozwolone do korzystania z konta Discord."
+
+msgid "Are you sure you want to delete the {} role? This action cannot be undone."
+msgstr "Czy na pewno chcesz usunąć rolę {}? Ta akcja nie może zostać cofnięta."
+
+msgid "Are you sure you want to delete {} permissions? This action cannot be undone."
+msgstr "Czy na pewno chcesz usunąć uprawnienia {}? Ta akcja nie może zostać cofnięta."
+
+msgid "Are you sure?"
+msgstr "Jesteś pewna?"
+
+msgid "As Discord's \"Find or start a conversation\" does."
+msgstr "Tak jak Discord \" Znajdź lub zacznij rozmowę \" robi."
+
+msgid "Ask for a new invite"
+msgstr "Poproś o nowe zaproszenie"
+
+msgid "Authorized apps"
+msgstr "Autoryzowane aplikacje"
+
+msgid "Authorized on {}"
+msgstr "Autoryzowany dnia {}"
+
+msgid "Auto follows your system's time format."
+msgstr "Auto śledzi format czasu Twojego systemu."
+
+msgid "Automatic"
+msgstr "Automatyczne"
+
+msgid "Avatar"
+msgstr "Awatar"
+
+msgid "Avatar & Decoration"
+msgstr "Avatar & Dekoracja"
+
+msgid "Average ping:"
+msgstr "Średnia wartość graniczna:"
+
+msgid "Back and Forward, where you are, the Inbox and Help, as Discord's app shows them."
+msgstr "W tył i w przód, gdzie jesteś, Inbox i Pomoc, jak pokazuje im aplikacja Discord."
+
+msgid "Ban {}"
+msgstr "Ban {}"
+
+msgid "Banner"
+msgstr "Banner"
+
+msgid "Before a call connects, sends a few small packets to the voice server, then waits, as Discord Drover does. Joining a call takes the wait longer."
+msgstr "Przed połączeniem połączenia, wysyła kilka małych pakietów do serwera głosowego, a następnie czeka, jak Discord Drover robi. Połączenie połączenia trwa dłużej czekać."
+
+msgid "Bio"
+msgstr "Bio"
+
+msgid "Bitrate"
+msgstr "Bitrate"
+
+msgid "Blocked"
+msgstr "Zablokowane"
+
+msgid "Blocked — {}"
+msgstr "Zablokowany kod {}"
+
+msgid "Blurred"
+msgstr "Niewyraźne"
+
+msgid "blurred"
+msgstr "niewyraźne"
+
+msgid "BOOSTER"
+msgstr "BOOSTER"
+
+msgid "BOT"
+msgstr "BOT"
+
+msgid "Browse themes people made and install one."
+msgstr "Przeglądaj motywy ludzi wykonane i zainstalować jeden."
+
+msgid "Calling {}..."
+msgstr "Wzywam {}..."
+
+msgid "Camera"
+msgstr "Kamera"
+
+msgid "Camera preview"
+msgstr "Podgląd kamery"
+
+msgid "cancel"
+msgstr "anuluj"
+
+msgid "category"
+msgstr "kategoria"
+
+msgid "Change the appearance of chat messages."
+msgstr "Zmiana wyglądu wiadomości czatu."
+
+msgid "Change your Discord username."
+msgstr "Zmień nazwę użytkownika Discord."
+
+msgid "Change your username"
+msgstr "Zmień nazwę użytkownika"
+
+msgid "Channel"
+msgstr "Kanał"
+
+msgid "channel"
+msgstr "kanał"
+
+msgid "Channel settings"
+msgstr "Ustawienia kanału"
+
+msgid "CHANNELS"
+msgstr "ZAŁĄCZNIKI"
+
+msgid "Chat message display"
+msgstr "Wyświetlacz wiadomości rozmowy"
+
+msgid "Checking the update…"
+msgstr "Sprawdzanie poprawności aktualizacji"
+
+msgid "Choose 1 game"
+msgstr "Gry Wybierz 1 gry"
+
+msgid "Choose a server"
+msgstr "Wybierz serwer"
+
+msgid "Choose a server to change your nickname, avatar, banner and About Me there. What you leave alone stays as your main profile has it."
+msgstr "Wybierz serwer, aby zmienić swój pseudonim, awatar, baner i O mnie tam. Co zostawić sam pozostaje jak główny profil ma go."
+
+msgid "Choose its TTF, OTF, TTC or WOFF files, every weight and italic you have. WOFF2 isn't supported."
+msgstr "Wybierz jego pliki TTF, OTF, TTC lub WOFF, każdy ciężar i kursywę masz. WOFF2 nie jest obsługiwane."
+
+msgid "Chosen device"
+msgstr "Wybrane urządzenie"
+
+msgid "Clear"
+msgstr "Czysto"
+
+msgid "clear"
+msgstr "jasne"
+
+msgid "Clear search"
+msgstr "Wyczyść wyszukiwanie"
+
+msgid "Click a sticker to send it."
+msgstr "Kliknij naklejkę, aby ją wysłać."
+
+msgid "Click to see what's new."
+msgstr "Kliknij, aby zobaczyć co nowego."
+
+msgid "Clicks, hovers, menus and send. Only while Yapfast is in front, never in Do Not Disturb."
+msgstr "Tylko gdy FastCord jest z przodu, nigdy w \" Nie przeszkadzać \"."
+
+msgid "Close post"
+msgstr "Close post"
+
+msgid "Close search"
+msgstr "Zamknij wyszukiwanie"
+
+msgid "Close thread"
+msgstr "Nić zamykająca"
+
+msgid "Close {}"
+msgstr "Zamknięcie {}"
+
+msgid "Closing the window keeps Yapfast running in the system tray, with any call."
+msgstr "Zamknięcie okna utrzymuje FastCord działa w tacce systemowej, z każdym wywołaniem."
+
+msgid "Collapse"
+msgstr "Zwiń"
+
+msgid "Colour"
+msgstr "Kolor"
+
+msgid "Compact"
+msgstr "Kompaktowy"
+
+msgid "Compact puts each message on one line: the time, the name, then the text. A theme that lays messages out its own way keeps its layout."
+msgstr "Compact umieszcza każdą wiadomość na jednej linii: czas, nazwę, a następnie tekst. Motyw, który wyświetla wiadomości na swój własny sposób utrzymuje jego układ."
+
+msgid "Connect your accounts to share your in-game status and activity. You're in control of what you share."
+msgstr "Połącz swoje konta, aby udostępnić swój status - gra i aktywność. Jesteś w kontroli tego, co dzielić."
+
+msgid "Connect your accounts to unlock special Discord integrations"
+msgstr "Połącz konta, aby odblokować specjalne Discord integracje"
+
+msgid "Connected Apps"
+msgstr "Połączone aplikacje"
+
+msgid "Connecting to {}'s stream..."
+msgstr "Połączenie ze strumieniem {}..."
+
+msgid "Connection"
+msgstr "Połączenie"
+
+msgid "Connection lost"
+msgstr "Połączenie utracone"
+
+msgid "Constant bitrate"
+msgstr "Stałe bitrate"
+
+msgid "Context Menu"
+msgstr "Menu kontekstowe"
+
+msgid "Copy diagnostics"
+msgstr "Diagnostyka kopii"
+
+msgid "Copy Image"
+msgstr "Kopiuj obrazek"
+
+msgid "Copy thread ID"
+msgstr "Kopiuj identyfikator wątku"
+
+msgid "Could not clear the log: {}"
+msgstr "Nie można wyczyścić dziennika: {}"
+
+msgid "Could not read the log: {}"
+msgstr "Nie można odczytać dziennika: {}"
+
+msgid "Could not start your camera."
+msgstr "Nie można uruchomić aparatu."
+
+msgid "Couldn't load the board."
+msgstr "Nie mogłem załadować deski."
+
+msgid "Couldn't load the wishlist."
+msgstr "Nie mogłem załadować listy życzeń."
+
+msgid "Couldn’t load available voice regions."
+msgstr "Nie można było załadować dostępnych regionów głosowych."
+
+msgid "Couldn’t load regions"
+msgstr "Nie można było przewidzieć obciążenia regionów"
+
+msgid "Create a Server"
+msgstr "Utwórz serwer"
+
+msgid "Create a theme"
+msgstr "Utwórz motyw"
+
+msgid "Create Group DM"
+msgstr "Utwórz grupę DM"
+
+msgid "Create {}"
+msgstr "Utwórz {}"
+
+msgid "Creating server..."
+msgstr "Tworzenie serwera..."
+
+msgid "Creating..."
+msgstr "Tworzenie..."
+
+msgid "Credentials are stored in the OS credential store."
+msgstr "Kredyty przechowywane są w sklepie kredytowym OS."
+
+msgid "CURRENT PASSWORD"
+msgstr "BIEŻĄCE PASSWORD"
+
+msgid "Current: {}"
+msgstr "Aktualny: {}"
+
+msgid "Custom games"
+msgstr "Gry własne"
+
+msgid "Custom invite link"
+msgstr "Własny link do zaproszeń"
+
+msgid "Custom keybinds"
+msgstr "Własny keybonds"
+
+msgid "Custom role icons"
+msgstr "Niestandardowe ikony rol"
+
+msgid "Custom server invite background"
+msgstr "Własny serwer zaproś tło"
+
+msgid "Custom status"
+msgstr "Status użytkownika"
+
+msgid "Custom themes"
+msgstr "Motywy własne"
+
+msgid "Customize Your Server"
+msgstr "Dostosuj swój serwer"
+
+msgid "Cut"
+msgstr "Cięcie"
+
+msgid "Date and time"
+msgstr "Data i godzina"
+
+msgid "Date format"
+msgstr "Format daty"
+
+msgid "Date Posted"
+msgstr "Data wysłana"
+
+msgid "Deafened"
+msgstr "Ogłuszony"
+
+msgid "Deauthorize"
+msgstr "Deauthorize"
+
+msgid "Deauthorize Application"
+msgstr "Aplikacja deauthorize"
+
+msgid "Deauthorizing..."
+msgstr "Deauthorising..."
+
+msgid "Decline"
+msgstr "Zmniejsz"
+
+msgid "DeepFilterNet"
+msgstr "DeepFilterNet"
+
+msgid "Default ({})"
+msgstr "Domyślne ({})"
+
+msgid "Default keybinds"
+msgstr "Domyślny keybonds"
+
+msgid "Del"
+msgstr "Del"
+
+msgid "Delete it for good"
+msgstr "Usuń go na dobre"
+
+msgid "delete message"
+msgstr "usuń wiadomość"
+
+msgid "Delete post"
+msgstr "Usuń post"
+
+msgid "Delete theme"
+msgstr "Usuń motyw"
+
+msgid "Delete thread"
+msgstr "Usuń wątek"
+
+msgid "Delete {}"
+msgstr "Skreślić {}"
+
+msgid "Desktop notifications"
+msgstr "Powiadomienia pulpitu"
+
+msgid "Desktop notifications are off."
+msgstr "Powiadomienia na pulpicie są wyłączone."
+
+msgid "Developer"
+msgstr "Programista"
+
+msgid "Devices"
+msgstr "Urządzenia"
+
+msgid "Direct message"
+msgstr "Komunikat bezpośredni"
+
+msgid "Direct messages"
+msgstr "Komunikaty bezpośrednie"
+
+msgid "Disable Video"
+msgstr "Wyłącz wideo"
+
+msgid "Discard"
+msgstr "Wyrzucić"
+
+msgid "Discard unsaved changes?"
+msgstr "Wyrzucić niezapisane zmiany?"
+
+msgid "Discord and Matrix show"
+msgstr "Discord i Matrix show"
+
+msgid "Discord keeps it for all your devices."
+msgstr "Discord trzyma go dla wszystkich urządzeń."
+
+msgid "Discord no longer trusts this link. Remove it and link the account again."
+msgstr "Discord nie ufa już temu linkowi. Usuń go i ponownie połączyć konto."
+
+msgid "Discord shows"
+msgstr "Discord pokazów"
+
+msgid "Discord thinks {} may be spam"
+msgstr "Discord myśli, że {} może być spamem"
+
+msgid "Discord's own app sends the channel's bitrate, 64 kbps unless the server changes it, and at most 384 kbps on a server with three boosts, which is as far as this goes."
+msgstr "Sama aplikacja Discord wysyła bitrate kanału, 64 kb / s, chyba że serwer go zmieni, a co najwyżej 384 kb / s na serwerze z trzema wzmocnieniami, czyli do tego stopnia."
+
+msgid "discord:// links from other apps and shortcuts open here instead of Discord."
+msgstr "discord: / / linki z innych aplikacji i skróty otwarte tutaj zamiast Discord."
+
+msgid "Discover"
+msgstr "Odkryj"
+
+msgid "Display name"
+msgstr "Wyświetl nazwę"
+
+msgid "Display Name Style"
+msgstr "Wyświetl styl nazwy"
+
+msgid "Display on profile"
+msgstr "Wyświetlanie na profilu"
+
+msgid "Display {} as your status"
+msgstr "Wyświetl {} jako swój status"
+
+msgid "Don't ask again"
+msgstr "Nie pytaj ponownie"
+
+msgid "Downloading"
+msgstr "Pobieranie"
+
+msgid "Downloading {}%"
+msgstr "Pobieranie {}%"
+
+msgid "Draw all of Yapfast in your own font. Code and emoji keep their fonts."
+msgstr "Narysuj wszystkie FastCord we własnej czcionce. Kod i emoji zachować swoje czcionki."
+
+msgid "Drop-down lists and scroll bars draw dark to match."
+msgstr "Drop - listy w dół i przewijanie paski rysować ciemno, aby dopasować."
+
+msgid "Duplicate Role"
+msgstr "Podwójna rola"
+
+msgid "e.g.: Airhorn"
+msgstr "e. g.: Airhorn"
+
+msgid "e.g.: cat hug"
+msgstr "e. g.: koci uścisk"
+
+msgid "Each Discord server's notification settings and your Matrix notification rules decide"
+msgstr "Każde ustawienie powiadomień serwera Discord oraz zasady powiadamiania Matrix decydują"
+
+msgid "Each Discord server's notification settings decide"
+msgstr "Każde ustawienie powiadomień serwera Discord decyduje"
+
+msgid "Each is numbered in its corner."
+msgstr "Każdy z nich jest ponumerowany w swoim narożniku."
+
+msgid "Each sound"
+msgstr "Każdy dźwięk"
+
+msgid "Edit Group"
+msgstr "Edytuj grupę"
+
+msgid "Edit group"
+msgstr "Edytuj grupę"
+
+msgid "Edit Group Icon"
+msgstr "Edytuj ikonę grupy"
+
+msgid "Edit keybind"
+msgstr "Edytuj połączenie klawiszy"
+
+msgid "Edit post"
+msgstr "Edytuj post"
+
+msgid "Edit Sticker"
+msgstr "Edytuj przycisk"
+
+msgid "Edit tags"
+msgstr "Edytuj znaczniki"
+
+msgid "Edit thread"
+msgstr "Edytuj wątek"
+
+msgid "Edit {}"
+msgstr "Edycja {}"
+
+msgid "Education"
+msgstr "Edukacja"
+
+msgid "Effect"
+msgstr "Efekt"
+
+msgid "Either way, your phone gets notifications while you're away."
+msgstr "Tak czy siak, twój telefon dostaje powiadomienia, kiedy cię nie ma."
+
+msgid "EMOJI MATCHING :{}"
+msgstr "EMOJI MATCHING: {}"
+
+msgid "Enable Invites"
+msgstr "Włącz zaproszenia"
+
+msgid "End-to-end encrypted"
+msgstr "End - to - end zaszyfrowane"
+
+msgid "Engaged in suspected spam activity"
+msgstr "Zaangażowany w podejrzaną aktywność spamu"
+
+msgid "Enter a message to start the conversation!"
+msgstr "Wprowadź wiadomość, aby rozpocząć rozmowę!"
+
+msgid "Enter a message..."
+msgstr "Wprowadź wiadomość..."
+
+msgid "Enter a new username and your existing password."
+msgstr "Wprowadź nową nazwę użytkownika i istniejące hasło."
+
+msgid "Entertainment"
+msgstr "Rozrywka"
+
+msgid "Entrance sound"
+msgstr "Dźwięk wejścia"
+
+msgid "ESC"
+msgstr "ESC"
+
+msgid "escape to"
+msgstr "ucieczka do"
+
+msgid "Est. {}"
+msgstr "{}"
+
+msgid "Events"
+msgstr "Wydarzenia"
+
+msgid "Everyone in this channel"
+msgstr "Wszyscy w tym kanale"
+
+msgid "Everyone online here"
+msgstr "Wszyscy online tutaj"
+
+msgid "Exit full screen"
+msgstr "Wyjście na pełnym ekranie"
+
+msgid "Expand"
+msgstr "Rozszerz"
+
+msgid "EXPIRES"
+msgstr "OŚWIADCZENIA"
+
+msgid "expires in {n} day"
+msgid_plural "expires in {n} days"
+msgstr[0] "wygasa w {n} dzień"
+msgstr[1] "wygasa w {n} dni"
+msgstr[2] "wygasa w {n} dni"
+
+msgid "expires in {n} hour"
+msgid_plural "expires in {n} hours"
+msgstr[0] "wygasa za {n} godziny"
+msgstr[1] "wygasa w {n} godzin"
+msgstr[2] "wygasa w {n} godzin"
+
+msgid "Explore communities"
+msgstr "Badaj społeczności"
+
+msgid "Favorites"
+msgstr "Ulubione"
+
+msgid "Felt piano"
+msgstr "Fortepian filcowy"
+
+msgid "File should be APNG, JPG, PNG or GIF (512 KB max)"
+msgstr "Plik powinien być APNG, JPG, PNG lub GIF (512 KB max)"
+
+msgid "Filter messages from server members you may not know."
+msgstr "Filtruj wiadomości od członków serwera, których możesz nie znać."
+
+msgid "Find a friend"
+msgstr "Znajdź przyjaciela"
+
+msgid "Find a friend, or type a Matrix id"
+msgstr "Znajdź przyjaciela lub wpisz kod Matrix"
+
+msgid "Find an emoji"
+msgstr "Znajdź emoji"
+
+msgid "Find the perfect sticker"
+msgstr "Znajdź idealną naklejkę"
+
+msgid "Fine noise in the frost, as on frosted glass."
+msgstr "Fajny szum w mrozie, jak na marzonym szkle."
+
+msgid "Finish linking {} in your browser, signed in to Discord there. It shows here once Discord has it."
+msgstr "Zakończ łączenie {} w przeglądarce, wpisany do Discord tam. Pokazuje tu raz Discord go ma."
+
+msgid "Flags"
+msgstr "Flagi"
+
+msgid "Flute"
+msgstr "Flet"
+
+msgid "Fold down"
+msgstr "Złóż w dół"
+
+msgid "Follow"
+msgstr "Śledź"
+
+msgid "Follow post"
+msgstr "Podążaj za punktem"
+
+msgid "Follow the theme"
+msgstr "Podążaj za tematem"
+
+msgid "Following"
+msgstr "Po"
+
+msgid "Font"
+msgstr "Czcionka"
+
+msgid "Font smoothing"
+msgstr "Wygładzanie czcionki"
+
+msgid "Font smoothing changes when Yapfast restarts. Restarting leaves any call."
+msgstr "Wygładzanie czcionki zmienia się po ponownym uruchomieniu FastCord. Przywracanie pozostawia jakiekolwiek połączenie."
+
+msgid "Food & drink"
+msgstr "Żywność i napoje"
+
+msgid "For a bare or echoey room that makes your voice sound far away."
+msgstr "Jak na pokój z gołym lub echem, który sprawia, że twój głos brzmi daleko."
+
+msgid "For a mic you process with EasyEffects and the like. Turns off echo cancellation, noise suppression, automatic gain, evening out your voice and the voice gate, so voice activity sends all the time. Push to talk still works."
+msgstr "Dla mikrofonu można przetwarzać z EasyEffects i tym podobne. Wyłącza się echo anulowania, tłumienia hałasu, automatyczny przyrost, wieczór out swój głos i brama głosu, więc aktywność głosu wysyła cały czas. Pchaj mówić nadal działa."
+
+msgid "For a mic you process with Equalizer APO and the like. Turns off echo cancellation, noise suppression, automatic gain, evening out your voice and the voice gate, so voice activity sends all the time. Push to talk still works. Turning it on also lets Windows' effects run, which Equalizer APO needs."
+msgstr "Dla mikrofonu można przetwarzać z Equalizer APO i tym podobne. Wyłącza anulowanie echo, tłumienie szumów, automatyczny przyrost, wieczór out swój głos i brama głosu, więc aktywność głosu wysyła cały czas. Naciskaj, aby mówić nadal działa. Włączenie go również pozwala działać efekty systemu Windows, które Equalizer APO potrzebuje."
+
+msgid "For Discord's messages, pictures, captchas and the connections calls start with."
+msgstr "Dla wiadomości Discord, zdjęć, captchas i połączeń połączenia zaczynają się od."
+
+msgid "For new messages while Yapfast isn't in front. Clicking one opens the conversation."
+msgstr "Dla nowych wiadomości, podczas gdy FastCord nie jest z przodu. Kliknięcie jeden otwiera rozmowę."
+
+msgid "for {} d"
+msgstr "dla {} d"
+
+msgid "For {} hours"
+msgstr "Na {} godzin"
+
+msgid "for {} hr"
+msgstr "na {} godzin"
+
+msgid "for {} min"
+msgstr "na {} min"
+
+msgid "For {} minutes"
+msgstr "Na {} minut"
+
+msgid "Frame rate"
+msgstr "Wskaźnik frame rate"
+
+msgid "Frequently Used"
+msgstr "Często używane"
+
+msgid "Frost"
+msgstr "Mróz"
+
+msgid "Frost each pane"
+msgstr "Mróz każdej tafli"
+
+msgid "Frosted glass"
+msgstr "Szkło mrożone"
+
+msgid "frosted glass"
+msgstr "szkło matowe"
+
+msgid "Full screen"
+msgstr "Pełny ekran"
+
+msgid "Gallery View"
+msgstr "Widok galerii"
+
+msgid "Gaming"
+msgstr "Gry"
+
+msgid "Gg"
+msgstr "Gg"
+
+msgid "GIFs"
+msgstr "GIFs"
+
+msgid "Give your new server a personality with a name and an icon. You can always change it later."
+msgstr "Daj swojemu nowemu serwerowi osobowość z nazwą i ikoną. Zawsze możesz ją zmienić później."
+
+msgid "Glass edges"
+msgstr "Szklane krawędzie"
+
+msgid "Glow"
+msgstr "Blask"
+
+msgid "Go back to vote"
+msgstr "Wracaj do głosowania"
+
+msgid "Go Live"
+msgstr "Go Live"
+
+msgid "GPU encoding is unavailable for this stream. Using H.264 on the CPU."
+msgstr "Kodowanie GPU jest niedostępne dla tego strumienia.264 na CPU."
+
+msgid "GPU rendering failed to start, so Yapfast is using software rendering."
+msgstr "Nie udało się uruchomić renderowania GPU, więc FastCord używa renderowania oprogramowania."
+
+msgid "Gradient"
+msgstr "Gradient"
+
+msgid "Grain"
+msgstr "Ziarno"
+
+msgid "Grayscale"
+msgstr "Skala szarości"
+
+msgid "Grayscale smooths letter edges with shades of gray. Subpixel uses the display's color channels for sharper edges. None turns smoothing off."
+msgstr "Grabara wygładza krawędzie liter z odcieniami szarości. Subpixel używa kolorowych kanałów wyświetlacza do ostrzejszych krawędzi."
+
+msgid "Grid View"
+msgstr "Widok siatki"
+
+msgid "group"
+msgstr "grupa"
+
+msgid "Gummy"
+msgstr "Gummy"
+
+msgid "Happening now"
+msgstr "To się dzieje teraz"
+
+msgid "Headbang"
+msgstr "Headbang"
+
+msgid "Hide Activity Cards"
+msgstr "Ukryj karty aktywności"
+
+msgid "Hide cursor when sharing"
+msgstr "Ukryj kursor podczas udostępniania"
+
+msgid "Hide Members"
+msgstr "Ukryj członków"
+
+msgid "Hide post guidelines"
+msgstr "Ukryj wytyczne pocztowe"
+
+msgid "Hide preview"
+msgstr "Ukryj podgląd"
+
+msgid "Hide Styles"
+msgstr "Ukryj style"
+
+msgid "Hide Voice Channels"
+msgstr "Ukryj kanały głosowe"
+
+msgid "Higher quality"
+msgstr "Wyższa jakość"
+
+msgid "Hints to your router that voice packets are high priority."
+msgstr "Wskazówki do twojego routera, że pakiety głosowe są priorytetem."
+
+msgid "Hold Alt over a channel or DM to see its newest messages without opening it."
+msgstr "Przytrzymaj Alta nad kanałem lub DM, aby zobaczyć jego najnowsze wiadomości bez otwierania go."
+
+msgid "Hold shift when clearing embeds to skip this modal."
+msgstr "Wstrzymać zmianę podczas czyszczenia zabudowań, aby pominąć ten modal."
+
+msgid "How far the mouse wheel or touchpad moves lists and message fields."
+msgstr "Jak daleko koło myszy lub touchpad porusza listy i pola wiadomości."
+
+msgid "How letter edges are smoothed. Changes take effect after restarting Yapfast."
+msgstr "Jak krawędzie litery są wygładzone. Zmiany stają się skuteczne po ponownym uruchomieniu FastCord."
+
+msgid "How long your microphone keeps sending after you let go of the key."
+msgstr "Jak długo twój mikrofon wysyła po tym, jak puściłeś klucz."
+
+msgid "How loud calls play."
+msgstr "Jak głośne są rozmowy."
+
+msgid "How loud calls send your microphone."
+msgstr "Jak głośne telefony wysyłają twój mikrofon."
+
+msgid "How loud soundboard sounds play in calls, yours and everyone else's."
+msgstr "Jak głośne dźwięki dźwiękowe grają w telefonach, twoich i wszystkich innych."
+
+msgid "How loud sounds for messages, voice and streams play."
+msgstr "Jak głośne dźwięki dla wiadomości, głosu i strumieni grać."
+
+msgid "How loud the theme's interface sounds play."
+msgstr "Jak głośny jest interfejs motywu."
+
+msgid "How much data your voice takes. Yapfast sends 128 kbps unless changed."
+msgstr "Ile danych potrzebuje twój głos. FastCord wysyła 128 kbps, chyba że się zmieni."
+
+msgid "How much of an installed theme runs: every animation, the light ones, or none."
+msgstr "Jak wiele z zainstalowanego motywu działa: każda animacja, światła, lub żaden."
+
+msgid "How much of the noise it takes out."
+msgstr "Ile hałasu wyciąga."
+
+msgid "How much of your desktop shows through the window's background."
+msgstr "Ile pulpitu pokazuje w tle okna."
+
+msgid "How much of your desktop shows through the window's background. Text, menus and popouts stay solid. 0% is the solid window."
+msgstr "Ile pulpitu pokazuje w tle okna. Tekst, menu i popouts pozostają stałe. 0% jest stałym oknem."
+
+msgid "How much Yapfast writes to its log."
+msgstr "Ile FastCord pisze do swojego dziennika."
+
+msgid "I acknowledge that by transferring ownership of this server to {}, it officially belongs to them."
+msgstr "Przyznaję, że przenosząc własność tego serwera do {}, oficjalnie należy do nich."
+
+msgid "Icons"
+msgstr "Ikony"
+
+msgid "Ignored accounts"
+msgstr "Ignorowane rachunki"
+
+msgid "Imported {}."
+msgstr "Przywieziony {}."
+
+msgid "In voice"
+msgstr "Głos"
+
+msgid "In voice for {}"
+msgstr "Głos za {}"
+
+msgid "Include seconds in message timestamps."
+msgstr "Dołącz sekundy do znaczników czasu wiadomości."
+
+msgid "Incoming call."
+msgstr "Połączenie przychodzące."
+
+msgid "Input"
+msgstr "Wejście"
+
+msgid "Input mode"
+msgstr "Tryb wprowadzania"
+
+msgid "Install a theme from its GitHub repository."
+msgstr "Zainstaluj motyw z jego repozytorium GitHub."
+
+msgid "Installed themes"
+msgstr "Zainstalowane motywy"
+
+msgid "Installers are for Windows."
+msgstr "Instalatorzy są dla Windows."
+
+msgid "INTEGRATION"
+msgstr "INTEGRACJA"
+
+msgid "Integrations"
+msgstr "Integracje"
+
+msgid "Interface sound volume"
+msgstr "Głośność dźwięku interfejsu"
+
+msgid "Interface sounds"
+msgstr "Dźwięki interfejsu"
+
+msgid "Invalid Invite"
+msgstr "Nieprawidłowe zaproszenie"
+
+msgid "INVITE CODE"
+msgstr "KOD INWIZYJNY"
+
+msgid "Invite to Voice"
+msgstr "Zaproś do głosu"
+
+msgid "INVITER"
+msgstr "INVITER"
+
+msgid "It holds whatever Performance is set to."
+msgstr "Posiada wszystko, co jest ustawione."
+
+msgid "It takes almost no processor time and looks better at low bitrates. Off, or without one, Yapfast encodes on the processor."
+msgstr "Nie zajmuje to prawie żadnego czasu procesora i wygląda lepiej na niskich bitrates. Off, lub bez jednego, FastCord kodowania na procesorze."
+
+msgid "Its unread messages aren't here anymore."
+msgstr "Jego nieprzeczytanych wiadomości już tu nie ma."
+
+msgid "Jellybean"
+msgstr "Jellybean"
+
+msgid "Join"
+msgstr "Dołącz"
+
+msgid "Join and hang out."
+msgstr "Przyłącz się i posiedź ze mną."
+
+msgid "Join muted and hang out."
+msgstr "Dołącz do muted i posiedź."
+
+msgid "Join the call"
+msgstr "Dołącz do rozmowy"
+
+msgid "Join Voice"
+msgstr "Dołącz do głosu"
+
+msgid "Join {0} to watch {1}'s stream?"
+msgstr "Dołączysz do {0}, by obejrzeć strumień {1}?"
+
+msgid "Joined"
+msgstr "Połączone"
+
+msgid "Journal"
+msgstr "Dziennik"
+
+msgid "just started"
+msgstr "Właśnie się zaczęło"
+
+msgid "Keep Editing"
+msgstr "Edytuj dalej"
+
+msgid "Keep it in a file"
+msgstr "Trzymaj to w pliku"
+
+msgid "Keeps your mouse pointer out of shared screens and windows. Applies to your next stream."
+msgstr "Utrzymuje wskaźnik myszy ze współdzielonych ekranów i okien. Dotyczy następnego strumienia."
+
+msgid "Keeps your voice steady as you lean towards the microphone or away from it."
+msgstr "Utrzymuje twój głos na stałym poziomie, gdy pochylasz się do mikrofonu lub z dala od niego."
+
+msgid "Kick Members"
+msgstr "Kopnij członków"
+
+msgid "Kick {}"
+msgstr "Kop {}"
+
+msgid "Language"
+msgstr "Język"
+
+msgid "Last active {}"
+msgstr "Ostatnio aktywny {}"
+
+msgid "Last ping:"
+msgstr "Ostatni ping:"
+
+msgid "Leave this account on this device."
+msgstr "Zostaw to konto na tym urządzeniu."
+
+msgid "Leave {}"
+msgstr "Opuść {}"
+
+msgid "Less"
+msgstr "Mniej"
+
+msgid "less than a minute"
+msgstr "mniej niż minutę"
+
+msgid "Let the theme style people's profiles and media"
+msgstr "Niech styl tematyczny profile i media ludzi"
+
+msgid "Let Windows process your microphone"
+msgstr "Pozwól Windows przetwarzać swój mikrofon"
+
+msgid "Level 1"
+msgstr "Poziom 1"
+
+msgid "Level 2"
+msgstr "Poziom 2"
+
+msgid "Level 3"
+msgstr "Poziom 3"
+
+msgid "Level {0} - {1} of {2} available"
+msgstr "Poziom {0} - {1} z {2} dostępnych"
+
+msgid "Link a Discord account first."
+msgstr "Połącz najpierw konto Discord."
+
+msgid "Link again"
+msgstr "Połącz ponownie"
+
+msgid "Link your Discord account to see its servers and DMs in Yapfast, and join its calls. The login stays on this computer."
+msgstr "Połącz swoje konto Discord, aby zobaczyć jego serwery i DM w FastCord, i dołącz do jego połączeń. Logowanie pozostaje na tym komputerze."
+
+msgid "Links"
+msgstr "Linki"
+
+msgid "List View"
+msgstr "Widok listy"
+
+msgid "Listening"
+msgstr "Słuchanie"
+
+msgid "Lists the first eight people in your call at the sidebar's foot."
+msgstr "Wymienia osiem pierwszych osób w twoim telefonie na ławce bocznej."
+
+msgid "LIVE"
+msgstr "LIVE"
+
+msgid "Load More"
+msgstr "Wczytaj więcej"
+
+msgid "Load more servers"
+msgstr "Wczytaj więcej serwerów"
+
+msgid "Loading discoverable servers..."
+msgstr "Wczytywanie dyskotekowych serwerów..."
+
+msgid "Loading members..."
+msgstr "Wczytywanie członków..."
+
+msgid "Loading more unreads..."
+msgstr "Wczytywanie więcej nieodczytów..."
+
+msgid "Loading pinned messages..."
+msgstr "Wczytywanie wiadomości..."
+
+msgid "Loading posts..."
+msgstr "Wczytywanie postów..."
+
+msgid "Loading public servers..."
+msgstr "Wczytywanie serwerów publicznych..."
+
+msgid "Loading the board..."
+msgstr "Wczytywanie deski..."
+
+msgid "Loading the full image..."
+msgstr "Wczytywanie pełnego obrazu..."
+
+msgid "Loading the profile..."
+msgstr "Wczytywanie profilu..."
+
+msgid "Loading the wishlist..."
+msgstr "Wczytywanie listy życzeń..."
+
+msgid "Loading threads..."
+msgstr "Wczytywanie wątków..."
+
+msgid "Loading your profile in this server..."
+msgstr "Wczytywanie profilu na tym serwerze..."
+
+msgid "Loading your profile..."
+msgstr "Wczytywanie profilu..."
+
+msgid "Local only"
+msgstr "Wyłącznie lokalne"
+
+msgid "Log"
+msgstr "Zaloguj"
+
+msgid "Log level"
+msgstr "Poziom dziennika"
+
+msgid "Login"
+msgstr "Zaloguj"
+
+msgid "Longer slowmode"
+msgstr "Dłuższy tryb spowolnienia"
+
+msgid "Look and feel"
+msgstr "Look and feel"
+
+msgid "Looks like this profile is still a work in progress - send them a message to say hi!"
+msgstr "Wygląda na to, że ten profil jest nadal w toku - wyślij im wiadomość, aby się przywitać!"
+
+msgid "Main profile"
+msgstr "Profil główny"
+
+msgid "Mainframe"
+msgstr "Mainframe"
+
+msgid "Make a selection"
+msgstr "Dokonaj wyboru"
+
+msgid "Make a theme of your own from a colour or a picture."
+msgstr "Wykonaj własny motyw z koloru lub obrazu."
+
+msgid "Make Group Owner"
+msgstr "Zrobić właściciela grupy"
+
+msgid "Manage Privacy"
+msgstr "Zarządzanie prywatnością"
+
+msgid "Mark all as read?"
+msgstr "Zaznaczysz wszystko jako przeczytane?"
+
+msgid "Mark As Read"
+msgstr "Zaznacz jako przeczytany"
+
+msgid "Mark {} as a spoiler"
+msgstr "Mark {} jako spoiler"
+
+msgid "Matrix shows"
+msgstr "Matrix pokazów"
+
+msgid "Maximum {} places at once."
+msgstr "Maksymalnie {} miejsc naraz."
+
+msgid "Medieval"
+msgstr "Średniowieczne"
+
+msgid "Mellow Rhodes"
+msgstr "Mellow Rhodes"
+
+msgid "Member"
+msgstr "Członek"
+
+msgid "Member Since"
+msgstr "Członek"
+
+msgid "Member since {}"
+msgstr "Członek od {} r"
+
+msgid "Members cannot be manually added or removed from this role"
+msgstr "Członków nie można ręcznie dodawać ani usuwać z tej roli"
+
+msgid "members of {}"
+msgstr "członkowie {}"
+
+msgid "Menus"
+msgstr "Menu"
+
+msgid "Menus offer Copy ID for servers, channels and people."
+msgstr "Menu oferuje Kopiuj ID dla serwerów, kanałów i ludzi."
+
+msgid "Message requests"
+msgstr "Żądania wiadomości"
+
+msgid "Messages, names, channels and what you type use Yapfast's own font in every theme."
+msgstr "Wiadomości, nazwy, kanały i to, co wpisujesz używa własnej czcionki FastCord w każdym temacie."
+
+msgid "Mic test"
+msgstr "Badanie mikroskopowe"
+
+msgid "Mica (light)"
+msgstr "Mika (światło)"
+
+msgid "Mica Alt"
+msgstr "Mica Alt"
+
+msgid "Microphone"
+msgstr "Mikrofon"
+
+msgid "Microphone boost"
+msgstr "Przyspieszenie mikrofonu"
+
+msgid "MODERATORS"
+msgstr "MODERATORY"
+
+msgid "Modern"
+msgstr "Nowoczesne"
+
+msgid "Monkey Bars"
+msgstr "Sztaby małpy"
+
+msgid "More actions"
+msgstr "Więcej działań"
+
+msgid "More Options"
+msgstr "Więcej opcji"
+
+msgid "Most played: {}h"
+msgstr "Najczęściej grane: {} h"
+
+msgid "Motion"
+msgstr "Wniosek"
+
+msgid "Move Down"
+msgstr "Przesuń w dół"
+
+msgid "Move Up"
+msgstr "Przesuń w górę"
+
+msgid "Moving pictures"
+msgstr "Obrazki ruchome"
+
+msgid "Music"
+msgstr "Muzyka"
+
+msgid "Mute post"
+msgstr "Posterunek mutacji"
+
+msgid "Mute Stream"
+msgstr "Strumień muty"
+
+msgid "Mute thread"
+msgstr "Nici do mutowania"
+
+msgid "Mute, deafen or talk from any app."
+msgstr "Mute, deafen lub mówić z dowolnej aplikacji."
+
+msgid "Muted. Nothing you say is sent."
+msgstr "Nic, co powiesz, nie zostało wysłane."
+
+msgid "My own"
+msgstr "Moje własne"
+
+msgid "My theme"
+msgstr "Mój temat"
+
+msgid "Name a game by its executable, a file name or a full path (Browse finds one), and what to show after Playing. These come before the games Yapfast knows, but a game's Rich Presence comes first."
+msgstr "Nazwa gry przez jej wykonywalny, nazwa pliku lub pełna ścieżka (Przeglądaj znajduje jeden), i co pokazać po odtwarzaniu. Te pochodzą przed grami FastCord wie, ale gra bogata obecność jest na pierwszym miejscu."
+
+msgid "Nameplate"
+msgstr "Nazwa tablica"
+
+msgid "Neon"
+msgstr "Neon"
+
+msgid "Network"
+msgstr "Sieć"
+
+msgid "Never show as a game"
+msgstr "Nigdy nie pokazuj się jako gra"
+
+msgid "New Kalimba"
+msgstr "Nowy Kalimba"
+
+msgid "New Thread"
+msgstr "Nowy gwint"
+
+msgid "Nightly"
+msgstr "Dobranoc"
+
+msgid "NO ACTIVE INVITE LINKS"
+msgstr "BRAK CZYNNYCH INNYCH LINKÓW"
+
+msgid "No apps match your search."
+msgstr "Brak aplikacji pasuje do wyszukiwania."
+
+msgid "No Bans"
+msgstr "Brak zakazu"
+
+msgid "No blocked account matches that."
+msgstr "Żadne zablokowane konto nie pasuje do tego."
+
+msgid "No camera found. Connect one and try again."
+msgstr "Połącz jedną i spróbuj ponownie."
+
+msgid "No channel's name matches that."
+msgstr "Nie pasuje do tego nazwa kanału."
+
+msgid "No Connections"
+msgstr "Brak połączeń"
+
+msgid "No conversations match."
+msgstr "Żadnych rozmów."
+
+msgid "No favorite GIFs match your search."
+msgstr "Żadne ulubione GIF nie pasują do twojego wyszukiwania."
+
+msgid "No friends match."
+msgstr "Przyjaciele nie pasują."
+
+msgid "No GIFs match your search."
+msgstr "Nie ma GIF pasujących do twoich poszukiwań."
+
+msgid "No Keybind Set"
+msgstr "Brak zestawu klawiszy"
+
+msgid "No keybind set"
+msgstr "Brak zestawu klawiszy"
+
+msgid "No keyring is running"
+msgstr "Nie działa żaden keyring"
+
+msgid "No Logs Yet"
+msgstr "Nie ma jeszcze dzienników"
+
+msgid "No microphone found. Connect one, then refresh."
+msgstr "Nie znaleziono mikrofonu, podłącz jeden, a potem odśwież."
+
+msgid "No microphones found. Connect one, then reopen this menu."
+msgstr "Nie znaleziono mikrofonów, podłącz jeden, a następnie ponownie otwórz to menu."
+
+msgid "No mutual friends yet - perfect time to make a new connection"
+msgstr "Brak wspólnych przyjaciół jeszcze - idealny czas na nowe połączenie"
+
+msgid "No one else has joined yet."
+msgstr "Nikt jeszcze się nie przyłączył."
+
+msgid "No one found."
+msgstr "Nikt nie znalazł."
+
+msgid "No one found. For Matrix, type a full id such as @name:example.org."
+msgstr "Nikt nie znalazł. Dla Matrix wpisz pełny identyfikator, taki jak @ name: example. org."
+
+msgid "No posts match the selected tags."
+msgstr "Brak postów pasuje do wybranych znaczników."
+
+msgid "No reason provided"
+msgstr "Nie podano żadnego powodu"
+
+msgid "No recent messages"
+msgstr "Brak ostatnich wiadomości"
+
+msgid "No regions available"
+msgstr "Brak dostępnych regionów"
+
+msgid "No results found"
+msgstr "Brak wyników"
+
+msgid "No Server Tag"
+msgstr "Brak znacznika serwera"
+
+msgid "No servers in common"
+msgstr "Brak wspólnych serwerów"
+
+msgid "No servers matched your search."
+msgstr "Żadne serwery nie pasowały do twoich poszukiwań."
+
+msgid "No settings match \"{}\"."
+msgstr "Brak ustawień \" {} \"."
+
+msgid "No speakers found. Connect one, then reopen this menu."
+msgstr "Nie znaleziono głośników. Połącz jeden, a następnie ponownie otworzyć to menu."
+
+msgid "No speakers found. Connect some, then refresh."
+msgstr "Nie znaleziono głośników, podłącz trochę i odśwież."
+
+msgid "No stickers match your search."
+msgstr "Żadne naklejki nie pasują do twoich poszukiwań."
+
+msgid "Nobody else is in the call yet."
+msgstr "Nikt inny nie jest jeszcze na wezwaniu."
+
+msgid "Noise suppression"
+msgstr "Tłumienie hałasu"
+
+msgid "Noise suppression is off."
+msgstr "Tłumienie hałasu jest wyłączone."
+
+msgid "Noise suppression strength"
+msgstr "Wytrzymałość na tłumienie hałasu"
+
+msgid "None found"
+msgstr "Brak"
+
+msgid "Not in stage channels. A server's own sound comes before the one for all servers. Choosing one needs Nitro."
+msgstr "Nie w kanałach scenicznych. Dźwięk serwera jest przed jednym dla wszystkich serwerów. Wybranie jednego wymaga Nitro."
+
+msgid "Not sending"
+msgstr "Nie wysyłaj"
+
+msgid "Not set"
+msgstr "Nieustawione"
+
+msgid "Note: Members with the \"Mention @everyone, @here, and All Roles\" permission will always be able to ping this role."
+msgstr "Uwaga: Członkowie z pozwoleniem \" Mention @ everyone, @ here i All Roles \" zawsze będą mogli wskazać tę rolę."
+
+msgid "Nothing going on right now."
+msgstr "Nic się teraz nie dzieje."
+
+msgid "Nothing on the board yet."
+msgstr "Na tablicy jeszcze nic nie ma."
+
+msgid "Nothing on their wishlist."
+msgstr "Nic na ich liście życzeń."
+
+msgid "Nothing on your board yet."
+msgstr "Na tablicy jeszcze nic nie ma."
+
+msgid "Nothing on your wishlist yet."
+msgstr "Jeszcze nic na twojej liście życzeń."
+
+msgid "Notification Settings"
+msgstr "Ustawienia powiadomień"
+
+msgid "Notification sounds"
+msgstr "Dźwięki powiadamiania"
+
+msgid "Notifications disabled"
+msgstr "Powiadomienia wyłączone"
+
+msgid "Objects"
+msgstr "Obiekty"
+
+msgid "Off while your microphone goes out raw or in stereo. See Advanced, below."
+msgstr "Wyłączcie mikrofon, gdy wyłączycie go na surowo lub w stereo."
+
+msgid "Off while your microphone goes out raw or in stereo: voice activity sends all the time."
+msgstr "Wyłączcie mikrofon, gdy wyłączycie go na surowo lub w stereo: aktywność głosu wysyła cały czas."
+
+msgid "Off, a channel shows at once."
+msgstr "Wyłączam, kanał pokazuje na raz."
+
+msgid "Off, a menu's lists open and fold at once."
+msgstr "Wyłączcie, listy menu otwierają się i składają na raz."
+
+msgid "Off, everyone's pictures, colours and profiles show as they made them."
+msgstr "Wszystkie zdjęcia, kolory i profile pokazują, jak je produkują."
+
+msgid "Off, it brings the open window forward."
+msgstr "Wyłączony, to przynosi otwarte okno do przodu."
+
+msgid "Off, neither their pictures nor their levels are asked for."
+msgstr "Nie, ani ich zdjęcia, ani poziomy nie są wymagane."
+
+msgid "Off, only the Activity heading stays, and its eye shows them again."
+msgstr "Wyłączam, tylko kierunek aktywności zostaje, a jego oko pokazuje je ponownie."
+
+msgid "Off, text keeps its shadow and outline and takes less drawing."
+msgstr "Wyłączony tekst zachowuje swój cień i zarys i wymaga mniej rysowania."
+
+msgid "Off, the Inbox and Help go to the channel's header."
+msgstr "Wyłącz, skrzynka odbiorcza i Pomoc przejść do nagłówka kanału."
+
+msgid "Off, the name keeps the role's first colour."
+msgstr "Wyłączony, nazwa zachowuje pierwszy kolor roli."
+
+msgid "Off, the top keeps the card's own colour and no banner is asked for."
+msgstr "Wyłączony, wierzchołek zachowuje własny kolor karty i żaden baner nie jest proszony o."
+
+msgid "Off, the tray icon has its own choice."
+msgstr "Off, ikona tacki ma swój wybór."
+
+msgid "Off, you join muted and unmute when you're ready."
+msgstr "Wyłączcie, dołączycie do muted i niemilczący, kiedy będziecie gotowi."
+
+msgid "Offline, sync paused"
+msgstr "Offline, sync paused"
+
+msgid "OLDER POSTS"
+msgstr "POSTY OLDER"
+
+msgid "OLDER THREADS"
+msgstr "ZAMÓWIENIA OLDER"
+
+msgid "on @{}"
+msgstr "@ {}"
+
+msgid "On hover"
+msgstr "On hover"
+
+msgid "Once moderators begin moderating, you can moderate the moderation here."
+msgstr "Kiedy moderatorzy zaczną moderować, można umiarkować moderowanie tutaj."
+
+msgid "Only people you invite and moderators can see"
+msgstr "Tylko ludzie, których zapraszasz i moderatorzy mogą zobaczyć"
+
+msgid "Only people you invite and moderators can see. You can invite new people by @mentioning them."
+msgstr "Tylko osoby, które zapraszasz i moderatorzy mogą je zobaczyć. Możesz zaprosić nowych ludzi na adres @ revinging them."
+
+msgid "Only visible to you"
+msgstr "Tylko widoczna dla ciebie"
+
+msgid "Only you and the others in this call can hear you. Nobody else, not even Discord, can listen in."
+msgstr "Nikt inny, nawet Discord, nie może słuchać."
+
+msgid "OP"
+msgstr "OP"
+
+msgid "Open"
+msgstr "Otwórz"
+
+msgid "Open beside"
+msgstr "Otwórz obok"
+
+msgid "Open in Discord"
+msgstr "Otwarcie w Discord"
+
+msgid "Open in full view"
+msgstr "Otwórz w pełnym widoku"
+
+msgid "Open the Inbox by pressing CMD+I, and mark your top message as read with CMD+Shift+E."
+msgstr "Otwórz skrzynkę odbiorczą naciskając CMD + I i zaznacz górną wiadomość jako odczytaną za pomocą CMD + Shift + E."
+
+msgid "Open the Inbox by pressing CTRL+I, and mark your top message as read with CTRL+Shift+E."
+msgstr "Otwórz skrzynkę odbiorczą naciskając CTRL + I i zaznacz górną wiadomość jako odczytaną za pomocą CTRL + Shift + E."
+
+msgid "Open Voice"
+msgstr "Otwórz głos"
+
+msgid "Open Yapfast"
+msgstr "Otwórz FastCord"
+
+msgid "Original message was deleted"
+msgstr "Oryginalna wiadomość została usunięta"
+
+msgid "Other people's profiles"
+msgstr "Profile innych osób"
+
+msgid "Other sounds are sent when they're 18 dB louder still. The bar is your microphone after noise suppression and at its volume, as Yapfast hears it to decide."
+msgstr "Inne dźwięki są wysyłane, gdy są one 18 dB głośniej jeszcze. Bar jest mikrofon po tłumieniu hałasu i na jego objętość, jak FastCord słyszy, aby zdecydować."
+
+msgid "Others still show here when they type."
+msgstr "Inni wciąż się tu pojawiają, kiedy piszą."
+
+msgid "Outbound packet loss rate:"
+msgstr "Odsetek strat w pakietach wychodzących:"
+
+msgid "Output"
+msgstr "Wyjście"
+
+msgid "Past what your microphone can reach, so loud sounds clip."
+msgstr "Za tym, do czego może sięgnąć twój mikrofon, tak głośny klip dźwiękowy."
+
+msgid "Pause"
+msgstr "Pauza"
+
+msgid "Peeking doesn't mark it read."
+msgstr "Psikanie nie oznacza, że jest czytane."
+
+msgid "People & body"
+msgstr "Ludzie i ciało"
+
+msgid "Per-server Profiles"
+msgstr "Per - profile serwerów"
+
+msgid "Per-server profiles"
+msgstr "Per - profile serwerów"
+
+msgid "Performance"
+msgstr "Wydajność"
+
+msgid "Performance and motion"
+msgstr "Wykonanie i ruch"
+
+msgid "Permissions not synced with category: "
+msgstr "Uprawnienia niezsynchronizowane z kategorią: "
+
+msgid "Permissions synced with category: "
+msgstr "Uprawnienia synchronizowane z kategorią: "
+
+msgid "Permissions: {n} permission enabled"
+msgid_plural "Permissions: {n} permissions enabled"
+msgstr[0] "Zezwolenia: {n} zezwolenie włączone"
+msgstr[1] "Uprawnienia: {n} uprawnienia włączone"
+msgstr[2] "Uprawnienia: {n} uprawnienia włączone"
+
+msgid "Pick an emoji for your message."
+msgstr "Wybierz emotikonkę do wiadomości."
+
+msgid "Pick an emoji for your status."
+msgstr "Wybierz emotikonkę dla swojego statusu."
+
+msgid "Pick an emoji to react with."
+msgstr "Wybierz emotikonkę do reakcji."
+
+msgid "Picked in the system's dialog"
+msgstr "Wybrane w oknie dialogowym systemu"
+
+msgid "pinned messages"
+msgstr "wiadomości przymocowane"
+
+msgid "Pins"
+msgstr "Szpilki"
+
+msgid "Play animations"
+msgstr "Zagraj animacje"
+
+msgid "Plays to everyone in a voice channel or DM call as you join it."
+msgstr "Gra dla wszystkich w kanale głosowym lub DM połączenia, jak dołączyć do niego."
+
+msgid "Plays your voice back to you, with your noise suppression and volumes."
+msgstr "Oddaje głos, tłumienie hałasu i głośności."
+
+msgid "Please only use numbers, letters, underscores _ , or periods."
+msgstr "Proszę używać tylko liczb, liter, podkreśleń _, lub okresów."
+
+msgid "Poll closed"
+msgstr "Sondaż zamknięty"
+
+msgid "Pop"
+msgstr "Pop"
+
+msgid "Pop Out Stream"
+msgstr "Pop Out Stream"
+
+msgid "Pop Out User"
+msgstr "Wyskakuj z użytkownika"
+
+msgid "Pop Out Video"
+msgstr "Wyskakuj wideo"
+
+msgid "Post"
+msgstr "Poczta"
+
+msgid "post"
+msgstr "post"
+
+msgid "Posting..."
+msgstr "Wysyłanie..."
+
+msgid "Pre-release"
+msgstr "Przed uwolnieniem"
+
+msgid "Preparing…"
+msgstr "Przygotowanie zaleceń"
+
+msgid "Press a key..."
+msgstr "Naciśnij klawisz..."
+
+msgid "Press Enter to choose a file for {}"
+msgstr "Naciśnij Enter, aby wybrać plik dla {}"
+
+msgid "Press Enter to run /{}"
+msgstr "Naciśnij Enter, aby uruchomić / {}"
+
+msgid "Preview formatting"
+msgstr "Podgląd formatowania"
+
+msgid "Preview unavailable"
+msgstr "Podgląd niedostępny"
+
+msgid "Preview {}"
+msgstr "Podgląd {}"
+
+msgid "Primary"
+msgstr "Pierwotne"
+
+msgid "Prism"
+msgstr "Pryzmat"
+
+msgid "Privacy"
+msgstr "Prywatność"
+
+msgid "Privacy and sync"
+msgstr "Prywatność i synchronizacja"
+
+msgid "Privacy Policy"
+msgstr "Polityka prywatności"
+
+msgid "Private Server"
+msgstr "Serwer prywatny"
+
+msgid "Processing..."
+msgstr "Przetwarzanie..."
+
+msgid "Profile Effect & Frame"
+msgstr "Efekt profilu i ramka"
+
+msgid "Profile theme"
+msgstr "Motyw profilu"
+
+msgid "Profiles"
+msgstr "Profile"
+
+msgid "Pronouns"
+msgstr "Pronouny"
+
+msgid "Pronouns can be up to {} characters."
+msgstr "Pronouny mogą być do {} znaków."
+
+msgid "Proxy"
+msgstr "Proxy"
+
+msgid "Push to talk activate"
+msgstr "Wciśnij, aby rozmawiać aktywować"
+
+msgid "Push to talk deactivate"
+msgstr "Wciśnij, aby rozmawiać dezaktywować"
+
+msgid "Push to talk keybind"
+msgstr "Naciśnij, aby mówić klawisze bind"
+
+msgid "Quality of Service high packet priority"
+msgstr "Jakość usługi wysoki priorytet pakietu"
+
+msgid "Quality preset for the GPU encoder"
+msgstr "Ustawienia jakości dla kodera GPU"
+
+msgid "QUESTION"
+msgstr "PYTANIE"
+
+msgid "Quit"
+msgstr "Zakończ"
+
+msgid "Quit from the tray icon's menu."
+msgstr "Zakończ z menu ikony tacki."
+
+msgid "Raises a quiet microphone before anything else hears it."
+msgstr "Wychowuje cichy mikrofon, zanim cokolwiek usłyszy."
+
+msgid "Raw microphone"
+msgstr "Mikrofon surowy"
+
+msgid "React to post"
+msgstr "Zarejestruj się na stanowisko"
+
+msgid "Reactions"
+msgstr "Reakcje"
+
+msgid "Reading"
+msgstr "Czytanie"
+
+msgid "Reading picture..."
+msgstr "Czytanie zdjęć..."
+
+msgid "Recently Active"
+msgstr "Ostatnio aktywny"
+
+msgid "Reconnect asks Discord to try again now."
+msgstr "Rekoncepcja prosi Discord, aby spróbować ponownie teraz."
+
+msgid "Record"
+msgstr "Zapis"
+
+msgid "Record keybind"
+msgstr "Zapis klawisza"
+
+msgid "Record voice message"
+msgstr "Zapis wiadomości głosowej"
+
+msgid "Records both channels of your microphone or audio interface and sends them apart."
+msgstr "Zapisuje oba kanały twojego mikrofonu lub interfejsu audio i wysyła je osobno."
+
+msgid "Reduces animations, hover effects and other moving effects."
+msgstr "Redukuje animacje, efekty uniesienia i inne efekty poruszające się."
+
+msgid "REGION OVERRIDE"
+msgstr "REGION OVERRIDE"
+
+msgid "Region:"
+msgstr "Region:"
+
+msgid "Remove All Embeds"
+msgstr "Usuń wszystkie ramki"
+
+msgid "Remove answer"
+msgstr "Usuń odpowiedź"
+
+msgid "Remove Avatar"
+msgstr "Usuń Avatar"
+
+msgid "Remove Banner"
+msgstr "Usuń banner"
+
+msgid "Remove From Group"
+msgstr "Usuń z grupy"
+
+msgid "Remove From Top"
+msgstr "Usuń z góry"
+
+msgid "Remove Keybind"
+msgstr "Usuń klucz"
+
+msgid "Remove member"
+msgstr "Usuń element"
+
+msgid "Remove Vote"
+msgstr "Usuń głosowanie"
+
+msgid "Remove {0} from role {1}?"
+msgstr "Usunąć {0} z roli {1}?"
+
+msgid "Remove {}"
+msgstr "Usuń {}"
+
+msgid "Reopen post"
+msgstr "Ponowne otwarcie stanowiska"
+
+msgid "Reopen thread"
+msgstr "Ponownie otworzyć wątk"
+
+msgid "Reopen {}"
+msgstr "Ponowne otwarcie {}"
+
+msgid "Replace server previews in closed folders with a single coloured icon."
+msgstr "Zastąp podgląd serwera w zamkniętych folderach pojedynczą kolorową ikoną."
+
+msgid "Replying to {0}: {1}"
+msgstr "Odpowiedź na {0}: {1}"
+
+msgid "REQUESTS — {}"
+msgstr "WNIOSKI ZWIĄZANE {}"
+
+msgid "Reset Avatar"
+msgstr "Reset Avatar"
+
+msgid "Reset Banner"
+msgstr "Zresetuj baner"
+
+msgid "Resolution"
+msgstr "Rozdzielczość"
+
+msgid "RESOLVING INVITE"
+msgstr "ZWOLNIENIE WYJAŚNIAJĄCE"
+
+msgid "Restarting…"
+msgstr "Przywracanie wartości"
+
+msgid "Restore"
+msgstr "Przywróć"
+
+msgid "Return to Yapfast"
+msgstr "Powrót do FastCord"
+
+msgid "Revoke Ban"
+msgstr "Zakaz ponownego użycia"
+
+msgid "Revoking..."
+msgstr "Odroczenie..."
+
+msgid "RNNoise"
+msgstr "RNNoise"
+
+msgid "Role/Member"
+msgstr "Rola / członek"
+
+msgid "ROLES – {}"
+msgstr "ROLNICTWO {}"
+
+msgid "Runs the effects Windows and your sound driver add to the microphone."
+msgstr "Prowadzi efekty Windows i sterownika dźwięku dodać do mikrofonu."
+
+msgid "Sakura"
+msgstr "Sakura"
+
+msgid "save"
+msgstr "Zapisz"
+
+msgid "Save game"
+msgstr "Zapisz gry"
+
+msgid "Save Image"
+msgstr "Zapisz obrazek"
+
+msgid "Save or cancel the theme being edited first."
+msgstr "Zapisywanie lub anulowanie motywu, który jest najpierw edytowany."
+
+msgid "Save Video"
+msgstr "Zapisz wideo"
+
+msgid "Save {}"
+msgstr "Zapisz {}"
+
+msgid "Science & Tech"
+msgstr "Nauka i technologia"
+
+msgid "Screen or window"
+msgstr "Ekran lub okno"
+
+msgid "Screen sharing uses the graphics card's video encoder."
+msgstr "Udostępnianie ekranu wykorzystuje koder wideo karty graficznej."
+
+msgid "SCREENS"
+msgstr "ŚWIĘTA"
+
+msgid "Scroll speed"
+msgstr "Przewiń prędkość"
+
+msgid "Search channels"
+msgstr "Kanały wyszukiwania"
+
+msgid "Search Favorites"
+msgstr "Szukaj ulubionych"
+
+msgid "Search for Thread Name"
+msgstr "Szukaj nazwy wątku"
+
+msgid "Search installed apps"
+msgstr "Szukaj zainstalowanych aplikacji"
+
+msgid "Search Klipy"
+msgstr "Szukaj Klipy"
+
+msgid "Search Members"
+msgstr "Członkowie wyszukiwania"
+
+msgid "Search members"
+msgstr "Członkowie wyszukiwania"
+
+msgid "Search mutual friends"
+msgstr "Szukaj wspólnych przyjaciół"
+
+msgid "Search posts"
+msgstr "Posty wyszukiwania"
+
+msgid "Search Results"
+msgstr "Wyniki wyszukiwania"
+
+msgid "Search results"
+msgstr "Wyniki wyszukiwania"
+
+msgid "Search Roles"
+msgstr "Wyszukiwarka roli"
+
+msgid "Secret Service is unavailable. Credentials are in a private file readable by your Linux user."
+msgstr "Secret Service jest niedostępny. Kredyty są w prywatnym pliku do odczytu przez użytkownika Linuksa."
+
+msgid "Secure connection"
+msgstr "Bezpieczne połączenie"
+
+msgid "See Thread"
+msgstr "Patrz: wątek"
+
+msgid "See what your camera shows before a call does."
+msgstr "Zobacz, co pokazuje kamera przed telefonem."
+
+msgid "See {} more"
+msgstr "Zobacz {} więcej"
+
+msgid "See-through"
+msgstr "Patrz - przez"
+
+msgid "See-through window"
+msgstr "Zobacz - przez okno"
+
+msgid "Select All"
+msgstr "Zaznacz wszystko"
+
+msgid "Select one answer"
+msgstr "Wybierz jedną odpowiedź"
+
+msgid "Select one or more answers"
+msgstr "Wybierz jedną lub więcej odpowiedzi"
+
+msgid "Select up to 30 members to add to role {}"
+msgstr "Wybierz do 30 członków, aby dodać do roli {}"
+
+msgid "Select where you want to share this message."
+msgstr "Wybierz, gdzie chcesz podzielić się tą wiadomością."
+
+msgid "Send"
+msgstr "Wyślij"
+
+msgid "Send ({})"
+msgstr "Wyślij ({})"
+
+msgid "Send packets before joining a call"
+msgstr "Wyślij pakiety przed dołączeniem do połączenia"
+
+msgid "Send TTS Messages"
+msgstr "Wyślij wiadomości TTS"
+
+msgid "Sending"
+msgstr "Wysyłanie"
+
+msgid "Sends your microphone as it comes, for a mic you already process yourself."
+msgstr "Wysyła swój mikrofon, jak przychodzi, dla mikrofonu już przetwarza siebie."
+
+msgid "Sent excessive DMs to non-friend server members in last 24 hrs"
+msgstr "Wysyłanie nadmiernych DM do nieznajomych członków serwera w ciągu ostatnich 24 godzin"
+
+msgid "SENT — {}"
+msgstr "WYSTĄPIENIE {}"
+
+msgid "SERVER"
+msgstr "SERVER"
+
+msgid "Server"
+msgstr "Serwer"
+
+msgid "server"
+msgstr "serwer"
+
+msgid "Server avatar"
+msgstr "Awatar serwera"
+
+msgid "Server banner"
+msgstr "Baner serwera"
+
+msgid "Server boosting since {}"
+msgstr "Wzmacnianie serwera od {}"
+
+msgid "Server Boosts"
+msgstr "Wzmacniacze serwera"
+
+msgid "SERVER NAME"
+msgstr "NAZWA SERWERA"
+
+msgid "Server name"
+msgstr "Nazwa serwera"
+
+msgid "Server nickname"
+msgstr "Nazwa serwera"
+
+msgid "Server Template"
+msgstr "Szablon serwera"
+
+msgid "Set how loud each one is, as a share of the event volume. 0% turns a sound off."
+msgstr "Ustaw, jak głośny jest każdy z nich, jako udział wolumenu zdarzeń. 0% wyłącza dźwięk."
+
+msgid "Set up a keyring"
+msgstr "Ustaw pierścień klawiszowy"
+
+msgid "Share my activity"
+msgstr "Podziel się moją działalnością"
+
+msgid "Sharing"
+msgstr "Udostępnianie"
+
+msgid "Sharper, at twice the CPU"
+msgstr "Sharper, dwa razy więcej niż procesor"
+
+msgid "Shortcuts"
+msgstr "Skróty"
+
+msgid "Shorter slowmode"
+msgstr "Krótszy tryb spowalniania"
+
+msgid "Show"
+msgstr "Pokaż"
+
+msgid "Show Activity Cards"
+msgstr "Pokaż karty aktywności"
+
+msgid "Show All"
+msgstr "Pokaż wszystkie"
+
+msgid "Show boost goal"
+msgstr "Pokaż cel"
+
+msgid "Show Discord's bar"
+msgstr "Pokaż bar Discord"
+
+msgid "Show Members"
+msgstr "Pokaż członków"
+
+msgid "Show My Own Camera"
+msgstr "Pokaż moją własną kamerę"
+
+msgid "Show Non-Video Participants"
+msgstr "Pokaż nie - Uczestnicy wideo"
+
+msgid "Show post guidelines"
+msgstr "Pokaż wytyczne pocztowe"
+
+msgid "Show Styles"
+msgstr "Pokaż style"
+
+msgid "Show user avatars"
+msgstr "Pokaż awatary użytkownika"
+
+msgid "Show who's in the call under Voice Connected"
+msgstr "Pokaż, kto jest w telefonie pod Voice Connected"
+
+msgid "Showing {} member"
+msgstr "Pokazuje {} członka"
+
+msgid "Showing {} members"
+msgstr "Pokazuje {} członków"
+
+msgid "Showing {}, an installed theme. Choose one above, or manage it in Themes."
+msgstr "Wyświetlanie {}, zainstalowany motyw. Wybierz jeden powyżej, lub zarządzać nim w Themes."
+
+msgid "Shows your own stream's preview at its resolution and frame rate."
+msgstr "Pokazuje podgląd własnego strumienia w rozdzielczości i szybkości ramki."
+
+msgid "Sidebar and member list"
+msgstr "Pasek boczny i lista członków"
+
+msgid "Sign out of Yapfast"
+msgstr "Wypisz się z FastCord"
+
+msgid "Signs Yapfast out of Discord on this computer."
+msgstr "Znaki FastCord z Discord na tym komputerze."
+
+msgid "Slide submenus open"
+msgstr "Podmenu ślizgowe otwarte"
+
+msgid "Small avatars before names in the Compact message display."
+msgstr "Małe awatary przed nazwami na wyświetlaczu wiadomości Compact."
+
+msgid "Smileys & emotion"
+msgstr "Uśmieszki i emocje"
+
+msgid "So you can see them from anywhere in the app."
+msgstr "Można je zobaczyć z dowolnego miejsca w aplikacji."
+
+msgid "Soft marimba"
+msgstr "Marimba miękka"
+
+msgid "Solid"
+msgstr "Stałe"
+
+msgid "Some networks that block calls let them through after a few small packets."
+msgstr "Niektóre sieci, które blokują połączenia pozwalają im przejść po kilku małych pakietów."
+
+msgid "Some programs Yapfast takes for games aren't. Name one by its executable, a file name or a full path (Browse finds one), or by the name shown after Playing, and it isn't shown as the game you play."
+msgstr "Niektóre programy FastCord bierze dla gier nie są. Nazwa jeden po jego wykonywalny, nazwa pliku lub pełna ścieżka (Przeglądaj znajduje jeden), lub przez nazwę wyświetlaną po odtwarzania, i nie jest to pokazane jako gra grasz."
+
+msgid "Some routers or internet service providers may misbehave when this is set. Takes effect when you rejoin the call."
+msgstr "Niektóre routery lub dostawcy usług internetowych mogą źle zachowywać się, gdy jest to ustawione."
+
+msgid "someone"
+msgstr "ktoś"
+
+msgid "Sort & View"
+msgstr "Sortuj & widok"
+
+msgid "SORT BY"
+msgstr "SORT BY"
+
+msgid "Sound set"
+msgstr "Zestaw dźwiękowy"
+
+msgid "Soundboard disabled when deafened"
+msgstr "Deska dźwiękowa wyłączona po ogłuszeniu"
+
+msgid "Soundboard disabled when server muted"
+msgstr "Deska dźwiękowa wyłączona, gdy serwer został zablokowany"
+
+msgid "Soundboard disabled when suppressed"
+msgstr "Deska dźwiękowa wyłączona po stłumieniu"
+
+msgid "Source"
+msgstr "Źródło"
+
+msgid "Space between message groups"
+msgstr "Przestrzeń pomiędzy grupami wiadomości"
+
+msgid "SPAM — {}"
+msgstr "SPAM AIR {}"
+
+msgid "Speakers"
+msgstr "Głośniki"
+
+msgid "Speaking"
+msgstr "Przy telefonie"
+
+msgid "Speaking restricted"
+msgstr "Przemawianie ograniczone"
+
+msgid "Spends the whole bitrate on every moment, quiet ones too, rather than on average."
+msgstr "Wydaje całą bitrate na każdą chwilę, ciche też, a nie średnio."
+
+msgid "Stable"
+msgstr "Stabilny"
+
+msgid "Start watching multiple streams"
+msgstr "Zacznij oglądać wiele strumieni"
+
+msgid "Started by "
+msgstr "Rozpoczęty "
+
+msgid "Starting and closing"
+msgstr "Rozpoczęcie i zamknięcie"
+
+msgid "Starting the conversation..."
+msgstr "Rozpoczynam rozmowę..."
+
+msgid "Starting Yapfast while it runs opens another Yapfast, with its own window and tray icon."
+msgstr "Począwszy od FastCord w czasie jego trwania otwiera się kolejny FastCord, z własnym oknem i ikoną tacki."
+
+msgid "Stay On Top"
+msgstr "Stay On Top"
+
+msgid "Stereo microphone"
+msgstr "Mikrofon stereo"
+
+msgid "Sticker: {}"
+msgstr "Naklejka: {}"
+
+msgid "Stills themes' animations and effects, and GIFs, emoji and stickers. Accessibility has it too."
+msgstr "Stills animacje tematyczne i efekty, i GIF, emoji i naklejki. Dostępność ma to również."
+
+msgid "Stop"
+msgstr "Stop"
+
+msgid "Stop covering {}"
+msgstr "Przestać pokrywać {}"
+
+msgid "Stop recording"
+msgstr "Zatrzymaj nagrywanie"
+
+msgid "Stop watching"
+msgstr "Przestań patrzeć"
+
+msgid "Stream"
+msgstr "Strumień"
+
+msgid "Stream Settings"
+msgstr "Ustawienia strumienia"
+
+msgid "Stream volume"
+msgstr "Objętość strumienia"
+
+msgid "Submenus"
+msgstr "Podmenu"
+
+msgid "Subpixel"
+msgstr "Podpiksel"
+
+msgid "Such as avatars and profile banners."
+msgstr "Takie jak awatary i banery profilowe."
+
+msgid "Such as their own noise suppression. Off, Yapfast skips them, as they can muffle your voice on top of Yapfast's. Turn it on if your microphone sounds worse without them, as some laptop microphones can."
+msgstr "Tak jak ich własne tłumienie hałasu. Wyłącz, FastCord pomija je, jak mogą tłumić swój głos na szczycie FastCord ' s. Włącz go, jeśli mikrofon brzmi gorzej bez nich, jak niektóre mikrofony laptop może."
+
+msgid "Switch channel"
+msgstr "Kanał przełącznikowy"
+
+msgid "Switch voice channel"
+msgstr "Przełącz kanał głosowy"
+
+msgid "Switch voice channel?"
+msgstr "Zmienić kanał głosowy?"
+
+msgid "Symbols"
+msgstr "Symbole"
+
+msgid "System"
+msgstr "System"
+
+msgid "System default"
+msgstr "Domyślny system"
+
+msgid "TAGS"
+msgstr "TAGS"
+
+msgid "TAGS (REQUIRED)"
+msgstr "TAGI (WYMAGANE)"
+
+msgid "Take out your room's echo"
+msgstr "Wyjmij echo swojego pokoju"
+
+msgid "Takes background noise out of your microphone."
+msgstr "Wyciąga dźwięk tła z mikrofonu."
+
+msgid "Takes out tags like utm_source and fbclid, and share ids from YouTube, Spotify and X."
+msgstr "Wyciąga znaczniki, takie jak źródło utmhabitation i fbclid, i udostępniają identyfikatory z YouTube, Spotify i X."
+
+msgid "Tell everyone a bit about yourself"
+msgstr "Opowiedz wszystkim trochę o sobie"
+
+msgid "Tell this server a bit about yourself"
+msgstr "Powiedz temu serwerowi trochę o sobie"
+
+msgid "Tempo"
+msgstr "Tempo"
+
+msgid "Temporarily stop new direct messages from being sent between members in your server. Friends can still DM each other, moderators can still DM members, and your Apps can still DM members."
+msgstr "Tymczasowo zatrzymać nowe wiadomości bezpośrednie od wysyłania między członkami na serwerze. Przyjaciele mogą nadal DM siebie, moderatorzy mogą nadal DM członków, a aplikacje mogą jeszcze DM członków."
+
+msgid "Temporarily stop new members from joining this server via invite or vanity links."
+msgstr "Tymczasowo powstrzymać nowych członków przed dołączeniem do tego serwera za pomocą linków zaproszeń lub próżności."
+
+msgid "Terms of Service"
+msgstr "Warunki świadczenia usług"
+
+msgid "TEXT CHANNELS"
+msgstr "KONTROLA TEKSTU"
+
+msgid "Text, menus and popouts stay solid."
+msgstr "Tekst, menu i Popouts pozostają stałe."
+
+msgid "The AppImage has no folder."
+msgstr "Aplikacja AppImage nie ma folderu."
+
+msgid "The AppImage's own path isn't known."
+msgstr "Sama ścieżka AppImage nie jest znana."
+
+msgid "The badges Discord lists on a profile, and the levels its tooltips show."
+msgstr "Odznaki Discord listy na profilu, a poziomy jego podpowiedzi pokazują."
+
+msgid "The banner picture at the top of a profile card, and its colour."
+msgstr "Obraz banera na górze karty profilowej i jego kolor."
+
+msgid "The bio can be up to {} characters."
+msgstr "Bio może mieć nawet {} znaki."
+
+msgid "The bitrate follows what Discord estimates your connection carries. Fast motion at a low bitrate looks blocky to viewers."
+msgstr "Bitrate następuje co Discord Szybki ruch przy niskim bitrate wygląda blokowanie dla widzów."
+
+msgid "The box over the DM list opens the quick switcher instead of filtering the list."
+msgstr "Pudełko na liście DM otwiera szybki przełącznik zamiast filtrowania listy."
+
+msgid "The call stays connected while you browse other conversations."
+msgstr "Połączenie pozostaje połączone podczas przeglądania innych rozmów."
+
+msgid "The colours that run across a name with a gradient or holographic role colour."
+msgstr "Kolory, które biegną po nazwie z gradientem lub holograficznym kolorem ról."
+
+msgid "The Discord token is stored in a file on this computer that only your user can read."
+msgstr "Token Discord jest przechowywany w pliku na tym komputerze, który tylko użytkownik może odczytać."
+
+msgid "The download of {} couldn't be verified, so it wasn't installed."
+msgstr "Pobieranie {} nie mogło być zweryfikowane, więc nie było zainstalowane."
+
+msgid "The frost's light wash over the blur."
+msgstr "Mróz myje się na rozmyciu."
+
+msgid "The instrument Yapfast's sounds play on."
+msgstr "Dźwięki z FastCord roku są włączone."
+
+msgid "The keys you hold while you talk."
+msgstr "Kluczyki, które trzymasz podczas rozmowy."
+
+msgid "The level meter isn't available on this system yet."
+msgstr "Miernik poziomu nie jest jeszcze dostępny w tym systemie."
+
+msgid "The line and emoji under your name."
+msgstr "Linia i emotikonka pod twoim nazwiskiem."
+
+msgid "The links still go to the same page."
+msgstr "Linki nadal idą na tę samą stronę."
+
+msgid "The log is empty."
+msgstr "Dziennik jest pusty."
+
+msgid "The message you added will not be sent to slowmode channel: {}."
+msgstr "Wiadomość, którą dodałeś nie zostanie wysłana do kanału slowmode: {}."
+
+msgid "The message you added will not be sent to slowmode channels: {}."
+msgstr "Wiadomość, którą dodałeś, nie zostanie wysłana do kanałów w trybie wolnym: {}."
+
+msgid "the Microsoft Store"
+msgstr "Microsoft Store"
+
+msgid "The new version didn't pass its start-up check."
+msgstr "Nowa wersja nie przeminęła jego początku - czek na górę."
+
+msgid "The new version wouldn't start: {}."
+msgstr "Nowa wersja nie chciała się rozpocząć: {}."
+
+msgid "The new version's start-up check took too long."
+msgstr "Nowy początek wersji - czeki z góry zajęły zbyt długo."
+
+msgid "The order of the day, month and year."
+msgstr "Porządek dnia, miesiąca i roku."
+
+msgid "the other channel"
+msgstr "drugi kanał"
+
+msgid "The pictures behind people's rows in the member list and on your account card."
+msgstr "Zdjęcia za wierszami ludzi na liście członków i na karcie konta."
+
+msgid "The release's signature doesn't check out, so nothing was installed."
+msgstr "Podpis wydania się nie zgadza, więc nic nie zostało zainstalowane."
+
+msgid "The release's signature is for another release, so nothing was installed."
+msgstr "Podpis wydania jest do innego wydania, więc nic nie zostało zainstalowane."
+
+msgid "The release's sums are too large to be right."
+msgstr "Sumy wydawnictwa są zbyt duże, by się zgadzały."
+
+msgid "The release's sums aren't text."
+msgstr "Sumy wydawnictwa nie są SMS-em."
+
+msgid "The server has limited who can see this profile."
+msgstr "Serwer ma ograniczoną ilość osób, które mogą zobaczyć ten profil."
+
+msgid "The server list and channels, and the conversation, are each their own sheet of glass. Off, the whole window is one."
+msgstr "Lista serwerów i kanały, a rozmowa, każdy z nich jest ich własnym arkuszem szkła."
+
+msgid "The server's boost progress bar over its channels."
+msgstr "Serwer wzmacnia pasek postępu nad jego kanałami."
+
+msgid "The soft edge a theme puts round text."
+msgstr "Miękka krawędź motywu stawia okrągły tekst."
+
+msgid "The theme's art, colours and layout stay."
+msgstr "Tematem jest sztuka, kolory i układ pobytu."
+
+msgid "The theme's sounds for messages, mentions and calls, in place of Yapfast's."
+msgstr "Dźwięki motywu dla wiadomości, wzmianek i połączeń, zamiast FastCord."
+
+msgid "The update stopped partway."
+msgstr "Aktualizacja zatrzymała się po części."
+
+msgid "The update's path has a character the installer can't be started with."
+msgstr "Ścieżka aktualizacji ma znak, z którym nie można rozpocząć instalacji."
+
+msgid "The window can be see-through only while the GPU draws it. Turn on GPU rendering in Advanced."
+msgstr "Okno można zobaczyć - tylko przez czas rysowania GPU. Włącz renderowanie GPU w Zaawansowanym."
+
+msgid "The window can't be see-through on Windows yet."
+msgstr "Okno nie może być jeszcze widoczne - przez system Windows."
+
+msgid "The window's title counts mentions and DMs waiting either way."
+msgstr "Tytuł okna liczy się wzmianki i DM czeka w obie strony."
+
+msgid "Theme"
+msgstr "Motyw"
+
+msgid "Theme & Banner"
+msgstr "Motyw i baner"
+
+msgid "Theme marketplace"
+msgstr "Targi tematyczne"
+
+msgid "Theme options"
+msgstr "Opcje motywu"
+
+msgid "Themes' animations stay still, and animated images stop playing."
+msgstr "Animacje Themes pozostają nieruchome, a animowane obrazy przestają grać."
+
+msgid "There are no channels to browse."
+msgstr "Nie ma kanałów do przeglądania."
+
+msgid "There are no messages in this thread yet."
+msgstr "Nie ma jeszcze wiadomości w tym wątku."
+
+msgid "There are no posts yet."
+msgstr "Nie ma jeszcze postów."
+
+msgid "There are no recent messages in this thread."
+msgstr "W tym wątku nie ma żadnych ostatnich wiadomości."
+
+msgid "There's no AppImage for this version yet."
+msgstr "Nie ma jeszcze AppImage dla tej wersji."
+
+msgid "There's no download for your system yet."
+msgstr "Nie ma jeszcze pobierania do twojego systemu."
+
+msgid "There's no Windows installer for this version yet."
+msgstr "Nie ma jeszcze instalatora systemu Windows dla tej wersji."
+
+msgid "These are accounts from other platforms. Connecting them here can unlock new features on Discord, like the ability to share what you're currently listening to, get paid safely and securely, and more."
+msgstr "Są to konta z innych platform. Podłączanie ich tutaj może odblokować nowe funkcje na Discord, jak zdolność do dzielenia się tym, co obecnie słuchasz, otrzymywać zapłatę bezpiecznie i bezpiecznie, i więcej."
+
+msgid "These include third-party services you've given permission to access your Discord account. You can review what each app can do and revoke access anytime."
+msgstr "Obejmują one usługi firm trzecich, które udzieliłeś pozwolenia na dostęp do konta Discord. Możesz sprawdzić, co każda aplikacja może zrobić i cofnąć dostęp w każdej chwili."
+
+msgid "This action will remove the link between your Discord account and {}"
+msgstr "Ta akcja usunie połączenie pomiędzy Twoim kontem Discord i {}"
+
+msgid "This channel doesn't have any pinned messages yet."
+msgstr "Ten kanał nie ma jeszcze żadnych wiadomości."
+
+msgid "This conversation doesn't have any pinned messages yet."
+msgstr "Ta rozmowa nie ma jeszcze żadnych wiadomości."
+
+msgid "This copy can't update itself. Get the new version from the release page."
+msgstr "Ta kopia nie może się aktualizować. Pobierz nową wersję ze strony wydania."
+
+msgid "This device"
+msgstr "To urządzenie"
+
+msgid "This form has a part Yapfast can't fill yet. Use it in Discord."
+msgstr "Ten formularz ma część FastCord nie może jeszcze wypełnić. Użyj go w Discord."
+
+msgid "This is Awkward"
+msgstr "To jest niezręczne"
+
+msgid "This release doesn't publish SHA256SUMS.txt."
+msgstr "To wydanie nie publikuje SHA256SUMS. txt."
+
+msgid "This release isn't signed, so it can't be installed from here."
+msgstr "To wydanie nie jest podpisane, więc stąd nie można go zainstalować."
+
+msgid "This server has every boost perk."
+msgstr "Ten serwer ma wszystkie zalety."
+
+msgid "This theme doesn't set a window look, so yours shows."
+msgstr "Ten temat nie nastawia okna, więc twój się pokazuje."
+
+msgid "This theme keeps the window solid. Choose My own to set your own."
+msgstr "Ten motyw utrzymuje stałe okno. Wybierz mój własny ustawić własne."
+
+msgid "This theme makes the window {0}% see-through, {1}. Choose My own to set your own."
+msgstr "Ten motyw sprawia, że okno {0}% zobaczyć - przez, {1}. Wybierz mój własny ustawić własne."
+
+msgid "This will mark all your unmuted channels as read. Are you sure you want to continue?"
+msgstr "To zaznaczy wszystkie niemutowane kanały jako przeczytane. Czy na pewno chcesz kontynuować?"
+
+msgid "This will remove all embeds on this message for everyone."
+msgstr "To usunie wszystkie zalążki na tej wiadomości dla każdego."
+
+msgid "This will transfer ownership of {0} to {1}. This cannot be undone!"
+msgstr "To przeniesie własność {0} do {1}. Tego nie można cofnąć!"
+
+msgid "This wishlist is private."
+msgstr "Ta lista życzeń jest prywatna."
+
+msgid "thread"
+msgstr "wątek"
+
+msgid "THREAD NAME"
+msgstr "NAZWA TRZECIA"
+
+msgid "THREAD NAME (OPTIONAL)"
+msgstr "NAZWA TRZECIA (OKREŚLONA)"
+
+msgid "Time format"
+msgstr "Format czasu"
+
+msgid "Time to impress them with your taste...drop an invite link to your favorite server"
+msgstr "Czas, aby zaimponować im swoim smakiem...drop zaproszenie link do swojego ulubionego serwera"
+
+msgid "Timed out for {}"
+msgstr "Wyeliminowany na {}"
+
+msgid "TITLE"
+msgstr "TYTUŁ"
+
+msgid "Title"
+msgstr "Tytuł"
+
+msgid "Title bar"
+msgstr "Pasek tytułów"
+
+msgid "To hide avatars, go to Accessibility and select Compact under Chat Message Display."
+msgstr "Aby ukryć awatary, przejdź do dostępności i wybierz Compact pod wyświetlaczem wiadomości czatu."
+
+msgid "Too long by {}"
+msgstr "Zbyt długo przez {}"
+
+msgid "Toon"
+msgstr "Toon"
+
+msgid "Transfer Group Ownership"
+msgstr "Własność Grupy Transferowej"
+
+msgid "Transfer ownership of this group to {}?"
+msgstr "Przeniesienie własności tej grupy do {}?"
+
+msgid "Transparency"
+msgstr "Przejrzystość"
+
+msgid "Travel & places"
+msgstr "Podróże i miejsca"
+
+msgid "Tray icon"
+msgstr "Ikona tacki"
+
+msgid "Try sending a new invite"
+msgstr "Spróbuj wysłać nowe zaproszenie"
+
+msgid "Turning it off gives them back to the app that had them."
+msgstr "Wyłączając go, wracają do aplikacji, która je miała."
+
+msgid "Type a name to find people you know on Discord, or a full Matrix id such as @name:example.org."
+msgstr "Wpisz nazwę, aby znaleźć ludzi, których znasz na Discord, lub pełny Matrix id, takich jak @ name: example. org."
+
+msgid "Type a name to find people you know on Discord."
+msgstr "Wpisz nazwę, aby znaleźć ludzi, których znasz na Discord."
+
+msgid "Type or paste an emoji"
+msgstr "Wpisz lub wklej emoji"
+
+msgid "Type your answer"
+msgstr "Wpisz swoją odpowiedź"
+
+msgid "Unable to load server profile"
+msgstr "Nie można wczytać profilu serwera"
+
+msgid "Unfollow post"
+msgstr "Nieśledzenie post"
+
+msgid "Unignore"
+msgstr "Zignoruj"
+
+msgid "Unknown key"
+msgstr "Nieznany klucz"
+
+msgid "Unknown Server"
+msgstr "Nieznany serwer"
+
+msgid "Unlink"
+msgstr "Odłącz"
+
+msgid "Unlink {}"
+msgstr "Odłącz {}"
+
+msgid "Unlock with Nitro"
+msgstr "Odblokuj z Nitro"
+
+msgid "Unlocked"
+msgstr "Odblokowane"
+
+msgid "Unmute post"
+msgstr "Niewyciszane post"
+
+msgid "Unmute thread"
+msgstr "Nitka niewyciszająca"
+
+msgid "Unread messages"
+msgstr "Nieprzeczytane wiadomości"
+
+msgid "Up to {}"
+msgstr "Do {}"
+
+msgid "Update available · {}"
+msgstr "Aktualizacja dostępna · {}"
+
+msgid "Updates"
+msgstr "Aktualizacje"
+
+msgid "Upgrade Nitro"
+msgstr "Uaktualnienie Nitro"
+
+msgid "Upload Icon"
+msgstr "Wyślij ikonę"
+
+msgid "Upload Server Icon"
+msgstr "Wyślij ikonę serwera"
+
+msgid "Uploading... {}%"
+msgstr "Wysyłanie... {}%"
+
+msgid "Use channel default"
+msgstr "Użyj domyślnego kanału"
+
+msgid "Use plain folder icons"
+msgstr "Użyj ikon zwykłego folderu"
+
+msgid "User can't talk in server until they change their member name"
+msgstr "Użytkownik nie może rozmawiać na serwerze, dopóki nie zmieni nazwy członka"
+
+msgid "User volume"
+msgstr "Objętość użytkownika"
+
+msgid "USERNAME"
+msgstr "NAZWA UŻYTKOWNIKA"
+
+msgid "USES"
+msgstr "USŁUGI"
+
+msgid "Uses a little more processing, and your voice goes out 10 ms later."
+msgstr "Używa trochę więcej przetwarzania, a twój głos wychodzi 10 ms później."
+
+msgid "Uses about {} KB of upload a second, and a weak connection may drop more of it."
+msgstr "Używa około {} KB wysyłania na sekundę, a słabe połączenie może upuścić więcej."
+
+msgid "Uses more resources and applies to the next stream."
+msgstr "Wykorzystuje więcej zasobów i odnosi się do następnego strumienia."
+
+msgid "Vampyre"
+msgstr "Vampyre"
+
+msgid "Video and streams"
+msgstr "Wideo i strumienie"
+
+msgid "View"
+msgstr "Widok"
+
+msgid "View All Activity"
+msgstr "Wyświetl całą aktywność"
+
+msgid "View all unreads ›"
+msgstr "Wyświetl wszystkie nieprzeczytane ›"
+
+msgid "VIEW AS"
+msgstr "STANOWISKO"
+
+msgid "View Server Icon"
+msgstr "Wyświetl ikonę serwera"
+
+msgid "View Server Subscription Insights"
+msgstr "Wyświetl informacje o subskrypcji serwera"
+
+msgid "Visual density"
+msgstr "Gęstość widzenia"
+
+msgid "Voice & Video Settings"
+msgstr "Ustawienia głosu i wideo"
+
+msgid "Voice activity sends when you speak. Push to talk sends while you hold a key."
+msgstr "Aktywność głosowa wysyła, gdy mówisz."
+
+msgid "VOICE CHANNELS"
+msgstr "KOŃCOWE KONTROLE GŁOSOWE"
+
+msgid "Voice processing"
+msgstr "Przetwarzanie głosu"
+
+msgid "Voice Settings"
+msgstr "Ustawienia głosu"
+
+msgid "Voice stays connected while you browse other conversations."
+msgstr "Głos pozostaje połączony podczas przeglądania innych rozmów."
+
+msgid "Vote"
+msgstr "Głosowanie"
+
+msgid "Votes"
+msgstr "Głosy"
+
+msgid "Waiting for {}'s picture..."
+msgstr "Czekam na zdjęcie {}..."
+
+msgid "Watch"
+msgstr "Oglądaj"
+
+msgid "Watch Stream"
+msgstr "Oglądaj strumień"
+
+msgid "Watch stream"
+msgstr "Strumień zegarka"
+
+msgid "Watch stream?"
+msgstr "Oglądać strumień?"
+
+msgid "Watching: {}"
+msgstr "Oglądanie: {}"
+
+msgid "We broke something. Come back later."
+msgstr "Złamaliśmy coś, wróć później."
+
+msgid "We searched far and wide. Unfortunately, no results were found."
+msgstr "Szukaliśmy daleko i szeroko, niestety nie znaleziono żadnych wyników."
+
+msgid "Wear headphones, or it echoes."
+msgstr "Noś słuchawki, albo echo."
+
+msgid "What people in the server are playing, above its member list."
+msgstr "To, na czym grają ludzie z serwera, powyżej listy członków."
+
+msgid "What question do you want to ask?"
+msgstr "O co chcesz zapytać?"
+
+msgid "When GIFs, stickers, emoji and other moving pictures play."
+msgstr "Kiedy GIF, naklejki, emoji i inne ruchome zdjęcia grać."
+
+msgid "Where would you like to go?"
+msgstr "Gdzie chciałabyś pójść?"
+
+msgid "Where your login is kept"
+msgstr "Gdzie jest przechowywane logowanie"
+
+msgid "Whether a row's submenu opens beside the menu or folds down inside it."
+msgstr "Czy podmenu wiersza otwiera się obok menu lub składa się wewnątrz niego."
+
+msgid "Which helps when you write apps that use the Discord API."
+msgstr "Co pomaga przy pisaniu aplikacji, które używają API Discord."
+
+msgid "Whispers and shouts still come through as they are."
+msgstr "Szepty i krzyki wciąż przechodzą tak, jak są."
+
+msgid "Window"
+msgstr "Okno"
+
+msgid "WINDOWS"
+msgstr "WINDOWS"
+
+msgid "With a message's menu open, 1 to 4 add the four reactions at its top."
+msgstr "Z otwartym menu wiadomości, 1 do 4 dodać cztery reakcje na górze."
+
+msgid "With a notification, until you come back to Yapfast."
+msgstr "Z powiadomieniem, dopóki nie wrócisz do FastCord."
+
+msgid "Yapfast can't watch keys in other apps on this system yet"
+msgstr "FastCord nie może jeszcze oglądać kluczy w innych aplikacjach w tym systemie"
+
+msgid "Yapfast can't write to its own folder."
+msgstr "FastCord nie może pisać do własnego folderu."
+
+msgid "Yapfast can't write to the AppImage's folder."
+msgstr "FastCord nie może pisać do folderu AppImage."
+
+msgid "Yapfast couldn't watch keys in other apps"
+msgstr "FastCord nie mógł oglądać kluczy w innych aplikacjach"
+
+msgid "Yapfast doesn't open when your computer starts."
+msgstr "FastCord nie otwiera się, gdy komputer zaczyna działać."
+
+msgid "Yapfast has no folder."
+msgstr "FastCord nie ma folderu."
+
+msgid "Yapfast hasn't seen anyone with this role yet."
+msgstr "FastCord nie widział jeszcze nikogo z tą rolą."
+
+msgid "Yapfast is offline"
+msgstr "FastCord jest wyłączony"
+
+msgid "Yapfast keeps your login in the system keyring, and none is running. It can keep it in a file that only your user can read instead."
+msgstr "FastCord utrzymuje logowanie w kluczyku systemowym i żaden nie jest uruchomiony. Może on przechowywać go w pliku, który tylko użytkownik może odczytać zamiast niego."
+
+msgid "Yapfast looks for games among the programs running, and on Linux takes the Rich Presence games send."
+msgstr "FastCord szuka gier wśród uruchomionych programów, a na Linuksie pobiera gry Rich Presence wysłać."
+
+msgid "Yapfast lost the X server's keys"
+msgstr "FastCord stracił klucze serwera X"
+
+msgid "Yapfast sends your voice when it's louder than the handle."
+msgstr "FastCord wysyła twój głos, gdy jest głośniejszy niż uchwyt."
+
+msgid "Yapfast {} is available"
+msgstr "FastCord {} jest dostępny"
+
+msgid "Yapfast's voice processing hears one channel, so stereo goes out raw. Others hear stereo in Discord's desktop app and Yapfast. The browser and phones may play it as mono."
+msgstr "FastCord ' s voice processing słyszy jeden kanał, więc stereo wychodzi surowe. Inni słyszą stereo w aplikacji Discord na pulpicie i FastCord. Przeglądarka i telefony mogą odtwarzać go jako mono."
+
+msgid "You can add {n} more friend."
+msgid_plural "You can add {n} more friends."
+msgstr[0] "Możesz dodać {n} więcej przyjaciół."
+msgstr[1] "Możesz dodać {n} więcej przyjaciół."
+msgstr[2] "Możesz dodać {n} więcej przyjaciół."
+
+msgid "You can hold down shift when clicking "
+msgstr "Możesz przytrzymać przesunięcie po kliknięciu "
+
+msgid "You can't change your nickname in this server."
+msgstr "Nie możesz zmienić swojego przezwiska na tym serwerze."
+
+msgid "You cannot deny this permission to {} because it will deny it to you as well. Allow another role or yourself before trying again."
+msgstr "Nie można zaprzeczyć temu zezwoleniu na {}, ponieważ będzie to zaprzeczać również tobie. Pozwól innej roli lub siebie przed spróbować ponownie."
+
+msgid "You don't have any activity here"
+msgstr "Nie masz tu żadnej aktywności"
+
+msgid "You don't have any friends in common"
+msgstr "Nie masz wspólnych przyjaciół"
+
+msgid "You don't have any servers in common"
+msgstr "Nie masz wspólnych serwerów"
+
+msgid "You have unsaved changes. Are you sure you want to discard them?"
+msgstr "Masz niezapisane zmiany, na pewno chcesz je wyrzucić?"
+
+msgid "You haven't authorized any apps."
+msgstr "Nie zatwierdziłeś żadnych aplikacji."
+
+msgid "You haven't banned anybody...\nbut if and when you must, do not hesitate!"
+msgstr "Nie zakazałeś nikomu... ale jeśli i kiedy musisz, nie wahaj się!"
+
+msgid "You haven't blocked anyone."
+msgstr "Nikogo nie zablokowałeś."
+
+msgid "You may notice delayed audio at 250 ms or higher. If the problem persists, disconnect and try again.{}"
+msgstr "Możesz zauważyć opóźniony dźwięk na 250 ms lub więcej. Jeśli problem utrzymuje się, odłącz i spróbuj ponownie. {}"
+
+msgid "You must unfollow this category to add or remove specific channels."
+msgstr "Należy odstąpić od tej kategorii, aby dodać lub usunąć określone kanały."
+
+msgid "YOU SENT AN INVITE TO JOIN A SERVER"
+msgstr "WYSŁAŁEŚ ZAPROSZENIE DO SERWERA"
+
+msgid "YOU SENT AN INVITE, BUT"
+msgstr "WYSŁAŁEŚ ZAPROSZENIE, ALE..."
+
+msgid "You will no longer be able to access features of the \"{}\" connection on your Discord account. You will also be removed from servers that require it."
+msgstr "Nie będziesz już mógł uzyskać dostępu do funkcji połączenia \" {} \" na swoim koncie Discord. Będziesz również usunięty z serwerów, które tego wymagają."
+
+msgid "You're all caught up!"
+msgstr "Wszyscy jesteście złapani!"
+
+msgid "You're already in {0}. Leave it and join {1} to watch {2}'s stream?{3}"
+msgstr "Już w to wszedłeś {0}* Leave it and join * {1} oglądać {2}Strumień?{3}"
+
+msgid "You're already in {0}. Leave it and join {1}?{2}"
+msgstr "Już w to wszedłeś {0}* Leave it and join * {1}?{2}"
+
+msgid "You're here alone. Stay as long as you like; others can join later."
+msgstr "Zostańcie tak długo, jak chcecie, inni mogą dołączyć później."
+
+msgid "You're in the preview"
+msgstr "Jesteś w podglądzie"
+
+msgid "You're timed out in this server until {}."
+msgstr "Jesteś na tym serwerze do {}."
+
+msgid "YOU'VE BEEN INVITED TO JOIN A SERVER"
+msgstr "ZOSTAŁEŚ ZAPROSZONY DO PRZYSTĄPIENIA DO SERVERA"
+
+msgid "YOU'VE BEEN INVITED, BUT"
+msgstr "ZOSTAŁEŚ ZAPROSZONY, ALE"
+
+msgid "Your desktop doesn't offer Yapfast global shortcuts"
+msgstr "Twój pulpit nie oferuje FastCord globalnych skrótów"
+
+msgid "Your desktop draws the window's title bar and buttons. Off, Yapfast draws its own."
+msgstr "Twój pulpit rysuje pasek tytułowy i przyciski okna. Wyłączony, FastCord rysuje własne."
+
+msgid "Your Discord account keeps this setting, so it's the same in Discord's apps."
+msgstr "Twoje konto Discord utrzymuje to ustawienie, więc jest takie samo w aplikacjach Discord."
+
+msgid "Your display name style, server tag, profile effect and avatar decoration are on your profile card, under Edit Profile."
+msgstr "Twój styl wyświetlania nazwy, znacznik serwera, efekt profilu i dekoracji avatar są na swojej karcie profilu, w Edit Profil."
+
+msgid "Your display name, pronouns, avatar, banner and bio."
+msgstr "Twoje imię, zaimki, awatar, baner i bio."
+
+msgid "Your Matrix notification rules decide"
+msgstr "Twoje zasady zgłoszenia Matrix decydują"
+
+msgid "Your microphone's volume still applies after. A boost goes past what the microphone can reach, so loud sounds clip."
+msgstr "Głośność twojego mikrofonu nadal obowiązuje po tym, jak przyspiesza to, co mikrofon może osiągnąć, tak głośny klip dźwiękowy."
+
+msgid "Your own font"
+msgstr "Twoja własna czcionka"
+
+msgid "your package manager"
+msgstr "Twój menedżer pakietu"
+
+msgid "Your roles on this Discord server don't let you join this channel."
+msgstr "Twoje role na serwerze Discord nie pozwalają ci dołączyć do tego kanału."
+
+msgid "Your sound volumes and Do Not Disturb still apply."
+msgstr "Twoje głośności dźwiękowe i Do not Disturb nadal obowiązują."
+
+msgid "Your system blurs what's behind the window, as strongly as it blurs its own."
+msgstr "Twój system zaciera to, co jest za oknem, tak mocno, jak zaciera swoje własne."
+
+msgid "Your system doesn't support blur behind windows, so this is tint only."
+msgstr "Twój system nie obsługuje rozmycia za oknami, więc to tylko odcienie."
+
+msgid "Your theme lays messages out its own way, so they keep its layout."
+msgstr "Twój temat przedstawia wiadomości na swój sposób, więc zachowują jego układ."
+
+msgid "Your wishlist is private: only you can see it."
+msgstr "Twoja lista życzeń jest prywatna: tylko ty możesz ją zobaczyć."
+
+msgid "Zoom in"
+msgstr "Powiększ"
+
+msgid "Zoom out"
+msgstr "Powiększ"
+
+msgid "{0} and {1} are"
+msgstr "{0} i {1} są"
+
+msgid "{0} here. {1}"
+msgstr "{0} tutaj. {1}"
+
+msgid "{0} hr {1} min"
+msgstr "{0} h {1} min"
+
+msgid "{0} of {1} available"
+msgstr "{0} z {1} dostępnych"
+
+msgid "{0} reacted by {1}"
+msgstr "{0} Reakcja {1}"
+
+msgid "{0} since {1}"
+msgstr "{0} od {1}"
+
+msgid "{0} since {1} on {2}"
+msgstr "{0} od {1} do {2}"
+
+msgid "{0}, {1} and {2} are"
+msgstr "{0}, {1} i {2} są"
+
+msgid "{0}, {1} and {2} others are"
+msgstr "{0}, {1} i {2} inne są"
+
+msgid "{0}, {1}, and {2}"
+msgstr "{0}, {1} i {2}"
+
+msgid "{0}, {1}, {2}, and {3}"
+msgstr "{0}, {1}, {2} i {3}"
+
+msgid "{0}/{1} Boosts"
+msgstr "{0} / {1} Zwiększenie"
+
+msgid "{0}:{1}:{2} elapsed"
+msgstr "{0}: {1}: {2}"
+
+msgid "{n} account"
+msgid_plural "{n} accounts"
+msgstr[0] "Konto {n}"
+msgstr[1] "{n} Rachunki"
+msgstr[2] "{n} Rachunki"
+
+msgid "{n} Boost"
+msgid_plural "{n} Boosts"
+msgstr[0] "{n} Zwiększenie"
+msgstr[1] "{n} Zwiększenie"
+msgstr[2] "{n} Zwiększenie"
+
+msgid "{n} channel"
+msgid_plural "{n} channels"
+msgstr[0] "{n} kanał"
+msgstr[1] "{n} kanały"
+msgstr[2] "{n} kanały"
+
+msgid "{n} day"
+msgid_plural "{n} days"
+msgstr[0] "{n} dzień"
+msgstr[1] "{n} dni"
+msgstr[2] "{n} dni"
+
+msgid "{n} day ago"
+msgid_plural "{n} days ago"
+msgstr[0] "{n} dni temu"
+msgstr[1] "{n} dni temu"
+msgstr[2] "{n} dni temu"
+
+msgid "{n} hour"
+msgid_plural "{n} hours"
+msgstr[0] "{n} godzin"
+msgstr[1] "{n} godzin"
+msgstr[2] "{n} godzin"
+
+msgid "{n} hr ago"
+msgid_plural "{n} hrs ago"
+msgstr[0] "{n} godzin temu"
+msgstr[1] "{n} godz. temu"
+msgstr[2] "{n} godz. temu"
+
+msgid "{n} Item"
+msgid_plural "{n} Items"
+msgstr[0] "{n} Pozycja"
+msgstr[1] "{n} Pozycje"
+msgstr[2] "{n} Pozycje"
+
+msgid "{n} joined thread"
+msgid_plural "{n} joined threads"
+msgstr[0] "{n} łączony nitek"
+msgstr[1] "{n} połączone wątki"
+msgstr[2] "{n} połączone wątki"
+
+msgid "{n} Member"
+msgid_plural "{n} Members"
+msgstr[0] "{n} Członek"
+msgstr[1] "{n} Członkowie"
+msgstr[2] "{n} Członkowie"
+
+msgid "{n} member"
+msgid_plural "{n} members"
+msgstr[0] "{n} członek"
+msgstr[1] "{n} członków"
+msgstr[2] "{n} członków"
+
+msgid "{n} Message"
+msgid_plural "{n} Messages"
+msgstr[0] "{n} Wiadomość"
+msgstr[1] "{n} Wiadomości"
+msgstr[2] "{n} Wiadomości"
+
+msgid "{n} min ago"
+msgid_plural "{n} mins ago"
+msgstr[0] "{n} min temu"
+msgstr[1] "{n} min temu"
+msgstr[2] "{n} min temu"
+
+msgid "{n} minute"
+msgid_plural "{n} minutes"
+msgstr[0] "{n} minut"
+msgstr[1] "{n} minut"
+msgstr[2] "{n} minut"
+
+msgid "{n} month ago"
+msgid_plural "{n} months ago"
+msgstr[0] "{n} miesięcy temu"
+msgstr[1] "{n} miesięcy temu"
+msgstr[2] "{n} miesięcy temu"
+
+msgid "{n} more Boost to reach {0}."
+msgid_plural "{n} more Boosts to reach {0}."
+msgstr[0] "{n} więcej Boost dotrzeć do {0}."
+msgstr[1] "{n} więcej Zwiększenia do {0}."
+msgstr[2] "{n} więcej Zwiększenia do {0}."
+
+msgid "{n} Mutual Friend"
+msgid_plural "{n} Mutual Friends"
+msgstr[0] "{n} Wzajemny Przyjaciel"
+msgstr[1] "{n} Wzajemni Przyjaciele"
+msgstr[2] "{n} Wzajemni Przyjaciele"
+
+msgid "{n} Mutual Server"
+msgid_plural "{n} Mutual Servers"
+msgstr[0] "{n} Wzajemny Serwer"
+msgstr[1] "{n} Wzajemne Serwery"
+msgstr[2] "{n} Wzajemne Serwery"
+
+msgid "{n} other"
+msgid_plural "{n} others"
+msgstr[0] "{n} pozostałe"
+msgstr[1] "{n} Inne"
+msgstr[2] "{n} Inne"
+
+msgid "{n} other active thread"
+msgid_plural "{n} other active threads"
+msgstr[0] "{n} Pozostałe wątki aktywne"
+msgstr[1] "{n} Pozostałe aktywne wątki"
+msgstr[2] "{n} Pozostałe aktywne wątki"
+
+msgid "{n} Result"
+msgid_plural "{n} Results"
+msgstr[0] "{n} Wynik"
+msgstr[1] "{n} Wyniki"
+msgstr[2] "{n} Wyniki"
+
+msgid "{n} second"
+msgid_plural "{n} seconds"
+msgstr[0] "{n} sekund"
+msgstr[1] "{n} sekund"
+msgstr[2] "{n} sekund"
+
+msgid "{n} Slot"
+msgid_plural "{n} Slots"
+msgstr[0] "{n} Slot"
+msgstr[1] "{n} szczeliny"
+msgstr[2] "{n} szczeliny"
+
+msgid "{n} slot available"
+msgid_plural "{n} slots available"
+msgstr[0] "{n} dostępnych szczeliny"
+msgstr[1] "{n} sloty dostępne"
+msgstr[2] "{n} sloty dostępne"
+
+msgid "{n} vote"
+msgid_plural "{n} votes"
+msgstr[0] "{n} głosów"
+msgstr[1] "{n} głosów"
+msgstr[2] "{n} głosów"
+
+msgid "{n} week"
+msgid_plural "{n} weeks"
+msgstr[0] "{n} tydzień"
+msgstr[1] "{n} tygodni"
+msgstr[2] "{n} tygodni"
+
+msgid "{n} year ago"
+msgid_plural "{n} years ago"
+msgstr[0] "{n} rok temu"
+msgstr[1] "{n} lat temu"
+msgstr[2] "{n} lat temu"
+
+msgid "{} \"typing...\" while you write. Others still show here when they type."
+msgstr "{} \" pisanie na maszynie \"... podczas gdy ty piszesz."
+
+msgid "{} (not connected)"
+msgstr "{} (niepołączone)"
+
+msgid "{} (unavailable in a Discord outage)"
+msgstr "{} (niedostępny w Discord)"
+
+msgid "{} calling"
+msgstr "{} wzywanie"
+
+msgid "{} calling you."
+msgstr "{} do ciebie."
+
+msgid "{} copy"
+msgstr "{} kopia"
+
+msgid "{} Device"
+msgstr "{} Urządzenie"
+
+msgid "{} doesn't have any activity to share here"
+msgstr "{} nie ma żadnej aktywności do dzielenia się tutaj"
+
+msgid "{} doesn't match the sum the release published."
+msgstr "{} nie zgadza się z opublikowaną sumą."
+
+msgid "{} Events"
+msgstr "{} Wydarzenia"
+
+msgid "{} fps"
+msgstr "{} fps"
+
+msgid "{} hr"
+msgstr "{} h"
+
+msgid "{} in the call."
+msgstr "{} w wezwaniu."
+
+msgid "{} is"
+msgstr "{}"
+
+msgid "{} is thinking…"
+msgstr "{} myśli, że to prawda"
+
+msgid "{} left"
+msgstr "Pozostało {}"
+
+msgid "{} MB. Yapfast restarts when it's done."
+msgstr "{} MB. FastCord ponownie uruchamia się po zakończeniu."
+
+msgid "{} Member"
+msgstr "{} Członek"
+
+msgid "{} Members"
+msgstr "{} Członkowie"
+
+msgid "{} members"
+msgstr "{} członków"
+
+msgid "{} min"
+msgstr "{} min"
+
+msgid "{} new message"
+msgstr "{} nowa wiadomość"
+
+msgid "{} Online"
+msgstr "{} Online"
+
+msgid "{} Only the server owner can change this setting if they have 2FA enabled."
+msgstr "{} Tylko właściciel serwera może zmienić to ustawienie, jeśli ma włączone 2FA."
+
+msgid "{} people"
+msgstr "{} osób"
+
+msgid "{} The channel stays here when empty."
+msgstr "{} Kanał zostaje tutaj, gdy jest pusty."
+
+msgid "{} To change this setting, first enable 2FA on your account."
+msgstr "{} Aby zmienić to ustawienie, najpierw włącz 2FA na swoim koncie."
+
+msgid "{} tracks this week"
+msgstr "{} utwory w tym tygodniu"
+
+msgid "{} updates this copy."
+msgstr "{} aktualizuje tę kopię."
+
+msgid "{} Volume"
+msgstr "{} Tom"
+
+msgid "{} wants to message you"
+msgstr "{} chce ci przekazać wiadomość"
+
+msgid "{} which messages notify: usually DMs and mentions."
+msgstr "{} które komunikaty powiadamiają: zazwyczaj DM i wspomina."
+
+msgid "{} · End-to-end encrypted"
+msgstr "{} · End - to - end zaszyfrowane"
+
+msgid "{} · Preview unavailable"
+msgstr "{} · Podgląd niedostępny"
+
+msgid "{} · Sample"
+msgstr "{} · Próbka"
+
+msgid "{} · Secure connection"
+msgstr "{} · Bezpieczne połączenie"
+
+msgid "{} • applies to all server members"
+msgstr "{} • dotyczy wszystkich członków serwera"
+
+msgid "{}'s screen"
+msgstr "Ekran {}"
+
+msgid "{}'s Stream"
+msgstr "Strumień {}"
+
+msgid "{}d left"
+msgstr "{} d w lewo"
+
+msgid "{}h left"
+msgstr "Pozostała {} h"
+
+msgid "{}m left"
+msgstr "Pozostało {} m"
+
+msgid "{}mo ago"
+msgstr "{} mo temu"
+
+msgid "{}s ago"
+msgstr "{} s temu"
+
+msgid "{}w ago"
+msgstr "{} w temu"
+
+msgid "·  Poll closed"
+msgstr "· Badanie zamknięte"
+
+msgid "• enter to"
+msgstr "• wprowadzić do"
+
+msgctxt "12-hour time"
+msgid "{time} {period}"
+msgstr "{time} {period}"
+
+msgctxt "long date"
+msgid "{day} {month} {year}"
+msgstr "{day} {month} {year}"
+
+msgctxt "long date"
+msgid "{month} {day}, {year}"
+msgstr "{month} {day}, {year}"
+
+msgctxt "long date"
+msgid "{year}-{month}-{day}"
+msgstr "{year}-{month}-{day}"
+
+msgctxt "month"
+msgid "April"
+msgstr "Kwiecień"
+
+msgctxt "month"
+msgid "August"
+msgstr "Sierpień"
+
+msgctxt "month"
+msgid "December"
+msgstr "Grudzień"
+
+msgctxt "month"
+msgid "February"
+msgstr "Luty"
+
+msgctxt "month"
+msgid "January"
+msgstr "Styczeń"
+
+msgctxt "month"
+msgid "July"
+msgstr "Lipiec"
+
+msgctxt "month"
+msgid "June"
+msgstr "Czerwiec"
+
+msgctxt "month"
+msgid "March"
+msgstr "Marzec"
+
+msgctxt "month"
+msgid "May"
+msgstr "Maj"
+
+msgctxt "month"
+msgid "November"
+msgstr "Listopad"
+
+msgctxt "month"
+msgid "October"
+msgstr "Październik"
+
+msgctxt "month"
+msgid "September"
+msgstr "Wrzesień"
+
+msgctxt "period"
+msgid "AM"
+msgstr "AM"
+
+msgctxt "period"
+msgid "PM"
+msgstr "PM"
+
+msgctxt "short date"
+msgid "{day}/{month}/{year}"
+msgstr "{day}/{month}/{year}"
+
+msgctxt "short date"
+msgid "{month}/{day}/{year}"
+msgstr "{month}/{day}/{year}"
+
+msgctxt "short date"
+msgid "{year}-{month}-{day}"
+msgstr "{year}-{month}-{day}"
+
+msgctxt "window look"
+msgid "Clear"
+msgstr "Czysto"

@@ -1,18 +1,17 @@
 # FastCord ⚡
 
-A lightweight, enhanced unofficial Discord client built for performance and designed for gamers.
+Cliente no oficial de Discord para Windows x64 basado en [Yapfast](https://github.com/yapfast/yapfast).
 
-## Features
+[Descargas](https://github.com/Dannfdezz/fastcord/releases) · [Compilación de Windows](https://github.com/Dannfdezz/fastcord/actions/workflows/fastcord.yml) · [Versiones anteriores](https://github.com/Dannfdezz/extended-screen/releases)
 
-- Advanced screen sharing and stream stretching
-- Real-time stream previews
-- Custom settings and quality controls
-- Automatic application updates
+## Durante una llamada
 
-## Download
+- Haz clic derecho en tu transmisión y marca **Vista en segundo plano** para mantener la vista previa al cambiar de canal de texto. Puedes desmarcarla en la miniatura.
+- Amplía una transmisión y pulsa el botón de pantalla completa de la esquina inferior derecha. Pulsa **Esc** para volver.
+- En los ajustes de vídeo puedes elegir el perfil de transmisión y ajustar la vista previa.
 
-[Download FastCord for Windows](https://github.com/Dannfdezz/extended-screen/releases/latest)
+## Código y actualizaciones
 
-Existing releases and the automatic update channel remain hosted in [extended-screen](https://github.com/Dannfdezz/extended-screen) during the migration.
+Este repositorio contiene las modificaciones de FastCord, las traducciones y el flujo de compilación. El flujo descarga una revisión fija de Yapfast, aplica los cambios y comprueba el instalador en Windows antes de publicar. Las versiones anteriores a la migración consultan todavía el canal de extended-screen.
 
-FastCord is an independent project and is not affiliated with Discord.
+FastCord es un proyecto independiente de CUELLO sin afiliación con Discord.

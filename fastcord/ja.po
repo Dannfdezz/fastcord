@@ -1,0 +1,7753 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: yapfast\n"
+"Language: ja\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid " (up to 4K)"
+msgstr " (最大4Kまで)"
+
+msgid " added someone to the group."
+msgstr " グループに誰かを追加."
+
+msgid " added someone to the thread."
+msgstr " スレッドに誰かを追加。"
+
+msgid " added {} to the group."
+msgstr " {} をグループに追加しました。"
+
+msgid " added {} to the thread."
+msgstr " {} をスレッドに追加しました。"
+
+msgid " and works once"
+msgstr " 一度に作品を作る"
+
+msgid " and works {n} time"
+msgid_plural " and works {n} times"
+msgstr[0] " と作品 {n} 時間"
+
+msgid " changed the channel name: {}"
+msgstr " チャンネル名を変更: {}"
+
+msgid " changed the group icon. [Edit Group](<{}>)"
+msgstr " グループアイコンを変更しました。 [編集グループ](< {} >)"
+
+msgid " changed the group name: {}. [Edit Group](<{}>)"
+msgstr " グループ名を変更: {}. [編集グループ](< {} >)"
+
+msgid " changed the post title: {}"
+msgstr " 投稿タイトルを変更: {}"
+
+msgid " left the group."
+msgstr " グループを左折します。"
+
+msgid " left the thread."
+msgstr " スレッドを左にします。"
+
+msgid " pinned {} to this channel. See all {}."
+msgstr " pinned {} へ この チャンネル. 見る すべて {}."
+
+msgid " removed the custom group name. [Edit Group](<{}>)"
+msgstr " カスタムグループ名を削除します。 [グループ編集](< {} >)"
+
+msgid " removed {} from the group."
+msgstr " グループから {} を削除しました。"
+
+msgid " removed {} from the thread."
+msgstr " スレッドから {} を削除しました。"
+
+msgid " to bypass this confirmation entirely."
+msgstr " この確認を完全にバイパスします。"
+
+msgid " You may sound robotic if your packet loss rate is over 10%."
+msgstr " パケットロス率が10%を超えた場合は、ロボットを鳴らすことができます。"
+
+msgid " You'll join muted."
+msgstr " ミュートする。"
+
+msgid " {n} colour in the file isn't a colour, so it uses the base theme's."
+msgid_plural " {n} colours in the file aren't colours, so it uses the base theme's."
+msgstr[0] " {n} ファイルの色の色は色ではなく、ベーステーマを使っています。"
+
+msgid "(edited)"
+msgstr "(編集済み)"
+
+msgid "+  Add Connection"
+msgstr "+ 接続を追加"
+
+msgid "+10 sticker slots (15 total)"
+msgstr "+10 ステッカースロット(15 合計)"
+
+msgid "+100 emoji slots (250 total)"
+msgstr "+100 emoji スロット (250 合計)"
+
+msgid "+15 sticker slots (30 total)"
+msgstr "+15 ステッカースロット(合計30)"
+
+msgid "+30 sticker slots (60 total)"
+msgstr "+30 ステッカースロット(60 合計)"
+
+msgid "+50 emoji slots (100 total)"
+msgstr "+50 emoji スロット (100 合計)"
+
+msgid "+50 emoji slots (150 total)"
+msgstr "+50 emoji スロット (150 合計)"
+
+msgid "1 day"
+msgstr "1 日"
+
+msgid "1 Event"
+msgstr "1 イベント"
+
+msgid "1 hour"
+msgstr "1時間"
+
+msgid "1 hr"
+msgstr "1時間"
+
+msgid "1 minute"
+msgstr "1 分"
+
+msgid "1 week"
+msgstr "1週間"
+
+msgid "100 MB upload limit for all members"
+msgstr "全メンバーのアップロード上限が100MB"
+
+msgid "100k+ Messages"
+msgstr "100k+ メッセージ"
+
+msgid "1080p 60 fps streams"
+msgstr "1080p 60 fps ストリーム"
+
+msgid "12 hours"
+msgstr "12時間"
+
+msgid "12 hr"
+msgstr "12 時間"
+
+msgid "12-hour"
+msgstr "12時間"
+
+msgid "128 Kbps audio quality"
+msgstr "128 Kbpsの可聴周波質"
+
+msgid "15 minutes"
+msgstr "所要時間:約15分"
+
+msgid "1m ago"
+msgstr "1m 前に"
+
+msgid "2 hours"
+msgstr "2時間コース"
+
+msgid "2 weeks"
+msgstr "2 週間"
+
+msgid "24 hours"
+msgstr "24時間365日"
+
+msgid "24-hour"
+msgstr "24時間365日"
+
+msgid "256 Kbps audio quality"
+msgstr "256 Kbpsの可聴周波質"
+
+msgid "3 days"
+msgstr "3 日"
+
+msgid "30 min"
+msgstr "30分"
+
+msgid "30 minutes"
+msgstr "30分"
+
+msgid "384 Kbps audio quality"
+msgstr "384 Kbpsの可聴周波質"
+
+msgid "4 hours"
+msgstr "4 日"
+
+msgid "5 minutes"
+msgstr "徒歩5分"
+
+msgid "50 MB upload limit for all members"
+msgstr "全会員50MBのアップロード制限"
+
+msgid "50+ Messages"
+msgstr "50+ メッセージ"
+
+msgid "6 hours"
+msgstr "6時間半"
+
+msgid "6 hr"
+msgstr "6 時間"
+
+msgid "6-digit code"
+msgstr "6桁コード"
+
+msgid "7 days"
+msgstr "7 日"
+
+msgid "720p 60 fps streams"
+msgstr "720p 60 fps ストリーム"
+
+msgid "8 hours"
+msgstr "8 日"
+
+msgid "8Bit"
+msgstr "8Bit"
+
+msgid "< 1m left"
+msgstr "< 1m 左"
+
+msgid "<1 day ago"
+msgstr "<1 日前"
+
+msgid ">1y ago"
+msgstr ">1yヶ月前"
+
+msgid ">30d ago"
+msgstr ">30d 前に"
+
+msgid "@ Off"
+msgstr "@ オフ"
+
+msgid "@ On"
+msgstr "@ オン"
+
+msgid "@you:matrix.org"
+msgstr "@you:matrix.org"
+
+msgid "A call's sound and video don't go through it. Use only a proxy you trust. socks5h:// lets the proxy look up Discord's addresses, where your network's lookups are blocked."
+msgstr "コールの音とビデオはそれを通過しません。 あなたが信頼するプロキシだけを使用してください。ソックス5h://は、ネットワークのルックアップがブロックされている Discord のアドレスをプロキシが見えるようにします。"
+
+msgid "A card, \"{}\", hidden while link previews are off."
+msgstr "カード「 {} 」は、リンクプレビューがオフ中に隠されています。"
+
+msgid "A card, hidden while link previews are off."
+msgstr "リンクプレビュー中に隠されているカードはオフです。"
+
+msgid "A copy of {}, with its settings and permissions, in the same category."
+msgstr "コピー {} 、その設定と権限で、同じカテゴリ。"
+
+msgid "A display name can be up to {} characters."
+msgstr "表示名は {} 文字までです。"
+
+msgid "A gem by the name of each member boosting their Discord server, in the member list."
+msgstr "会員リストの Discord サーバをブーストする各メンバーの名前による宝石。"
+
+msgid "A light line along the top and left, and a soft shadow inside the edges, as themes' glass has."
+msgstr "上下左右のライトラインと、テーマのガラスが持つエッジの柔らかなシャドウ。"
+
+msgid "A mention"
+msgstr "説明"
+
+msgid "A message"
+msgstr "メッセージ"
+
+msgid "a message"
+msgstr "メッセージ"
+
+msgid "A name, avatar, banner and bio for one server."
+msgstr "1つのサーバーのための名前、アバター、旗および生物。"
+
+msgid "A new code is generated when people join or leave this call. Compare it with the others in the call: everyone sees the same numbers."
+msgstr "人々がこの呼び出しに参加したり、この呼び出しを離れるときに新しいコードが生成されます。 呼び出しの他の人とそれを比較します: 誰もが同じ数字を見ます。"
+
+msgid "A nickname can be up to {} characters."
+msgstr "ニックネームは {} 文字まで可能です。"
+
+msgid "A role icon can't be animated."
+msgstr "ロールアイコンはアニメ化できません。"
+
+msgid "A short delay keeps the end of a word from being cut off."
+msgstr "短い遅延は、単語の終端を切断しないようにします。"
+
+msgid "A sound that's gone"
+msgstr "なくなってしまった音"
+
+msgid "A theme's fade or dissolve when you change channel or server, at Full."
+msgstr "チャンネルやサーバーをフルで変更するときにテーマのフェードまたは溶解します。"
+
+msgid "About"
+msgstr "新着情報"
+
+msgid "ABOUT ME"
+msgstr "私について"
+
+msgid "About me"
+msgstr "私について"
+
+msgid "Accent"
+msgstr "アセント"
+
+msgid "Accept"
+msgstr "参加申し込み"
+
+msgid "Accept Friend Request"
+msgstr "友人の要求を受け入れて下さい"
+
+msgid "Accept friend request"
+msgstr "友人の要求を受け入れて下さい"
+
+msgid "Accept Request"
+msgstr "リクエストを受け付けます"
+
+msgid "Accept to reply. Ignoring removes it without telling them."
+msgstr "返信を受け付けます。 無視すると、それらを伝えずに削除します。"
+
+msgid "Accessibility"
+msgstr "アクセス可能"
+
+msgid "Account"
+msgstr "会員アカウント"
+
+msgid "Accounts linked to your Discord account, such as Steam, Spotify or GitHub."
+msgstr "スチーム、 Spotify 、またはGitHubなどの Discord アカウントにリンクされたアカウント。"
+
+msgid "Acrylic (strong)"
+msgstr "アクリル(強い)"
+
+msgid "Active account"
+msgstr "アクティブアカウント"
+
+msgid "ACTIVE INVITE LINKS"
+msgstr "アクティブ・インフィット・リンク"
+
+msgid "ACTIVE NOW"
+msgstr "アクティブ・ノーブ"
+
+msgid "Active Now"
+msgstr "今すぐアクティブに"
+
+msgid "Activities"
+msgstr "活動内容"
+
+msgid "Activity"
+msgstr "活動内容"
+
+msgid "Activity joining"
+msgstr "参加する活動"
+
+msgid "Activity — {}"
+msgstr "アクティビティ — {}"
+
+msgid "Add"
+msgstr "追加"
+
+msgid "Add a friend"
+msgstr "友達を追加"
+
+msgid "Add a Keybind"
+msgstr "キーバインドを追加"
+
+msgid "Add a new connection"
+msgstr "新しい接続を追加します。"
+
+msgid "Add a role or member"
+msgstr "役割やメンバーを追加する"
+
+msgid "Add a theme from a URL"
+msgstr "URLからテーマを追加します。"
+
+msgid "Add an account"
+msgstr "アカウントを追加"
+
+msgid "Add an emoji"
+msgstr "Emoji を追加"
+
+msgid "Add an optional message..."
+msgstr "オプションのメッセージを追加します。..."
+
+msgid "Add another answer"
+msgstr "別の回答を追加"
+
+msgid "Add Bot"
+msgstr "Bot を追加"
+
+msgid "Add date"
+msgstr "投稿日"
+
+msgid "Add Friend"
+msgstr "フレンドを追加"
+
+msgid "Add friend"
+msgstr "フレンドを追加"
+
+msgid "Add friend nickname"
+msgstr "友人のニックネームを追加"
+
+msgid "Add friends to DM"
+msgstr "DMに友達を追加"
+
+msgid "Add friends to the group"
+msgstr "グループに友達を追加"
+
+msgid "Add from URL"
+msgstr "URLから追加"
+
+msgid "Add game"
+msgstr "ゲームを追加"
+
+msgid "Add Members"
+msgstr "メンバーの追加"
+
+msgid "Add members"
+msgstr "メンバーの追加"
+
+msgid "Add note"
+msgstr "メモを追加"
+
+msgid "Add pronouns"
+msgstr "Pronouns を追加"
+
+msgid "Add reaction"
+msgstr "反応を追加"
+
+msgid "Add Reactions"
+msgstr "Reaction を追加"
+
+msgid "Add someone with their Discord username."
+msgstr "Discord のユーザー名で誰かを追加します。"
+
+msgid "Add tags"
+msgstr "タグを追加"
+
+msgid "Add to channel list"
+msgstr "チャンネルリストに追加"
+
+msgid "Add to Favorites"
+msgstr "お気に入りに追加"
+
+msgid "Add to Group"
+msgstr "グループに追加"
+
+msgid "ADD TO SERVER"
+msgstr "SERVERへの追加"
+
+msgid "Add up to {} custom emojis that anyone can use in this server. Animated GIF emojis may be used by members with Discord Nitro. Emoji names must be at least 2 characters long and can only contain alphanumeric characters and underscores. Emoji must be under 256 KB in size."
+msgstr "このサーバーで誰もが使用できる {} カスタム絵文字を追加してください。アニメーションGIF絵文字は、 Discord Nitro のメンバーによって使用できます。 絵文字の名前は少なくとも2文字の長さでなければなりません。英数字とアンダースコアのみを含むことができます。 絵文字は256 KB以下でなければなりません。"
+
+msgid "Add up to {} games"
+msgstr "まで追加 {} ゲーム"
+
+msgid "Add your pronouns"
+msgstr "あなたの名声を追加する"
+
+msgid "Add:"
+msgstr "追加:"
+
+msgid "Adding more from Yapfast is coming soon."
+msgstr "FastCord より追加予定が近日です。"
+
+msgid "Adding..."
+msgstr "追加する..."
+
+msgid "Adjust each sound"
+msgstr "各音を調節する"
+
+msgid "Adjust the size of the chat font."
+msgstr "チャットフォントのサイズを調整します。"
+
+msgid "Adjust the spacing between message groups."
+msgstr "メッセージグループ間の間隔を調整します。"
+
+msgid "Administrator"
+msgstr "管理者権限"
+
+msgid "ADMINS"
+msgstr "ADMINS(アドミン)"
+
+msgid "Advanced"
+msgstr "詳細設定"
+
+msgid "ADVANCED PERMISSIONS"
+msgstr "アドバンスト・パーミッション"
+
+msgid "Advanced Permissions"
+msgstr "高度な権限"
+
+msgid "After 10 minutes without using Yapfast, as in Discord."
+msgstr "FastCord を使用しないで 10 分後、 Discord のように。"
+
+msgid "Age-Restricted Channel"
+msgstr "年齢制限チャンネル"
+
+msgid "All"
+msgstr "すべて"
+
+msgid "All Actions"
+msgstr "すべてのアクション"
+
+msgid "All Friends"
+msgstr "みんなの友達"
+
+msgid "All Messages"
+msgstr "すべてのメッセージ"
+
+msgid "All messages"
+msgstr "すべてのメッセージ"
+
+msgid "All messages will be filtered for sensitive image-based media."
+msgstr "すべてのメッセージは、機密性の高い画像ベースのメディアにフィルタリングされます。"
+
+msgid "All Participants Are Popped Out"
+msgstr "参加者全員がポップアップアウト"
+
+msgid "All servers"
+msgstr "すべてのサーバー"
+
+msgid "All Users"
+msgstr "すべてのユーザー"
+
+msgid "All your friends are here already."
+msgstr "友達もいます。"
+
+msgid "Allow anyone to @mention this role"
+msgstr "誰でも @mention このロールを許可する"
+
+msgid "Allow DMs from other members in this server"
+msgstr "このサーバーの他のメンバーからDMを許可する"
+
+msgid "Allow members to change this server's name, switch regions, view all invites, add apps to this server and create and update AutoMod rules."
+msgstr "このサーバーの名前を変更したり、地域を切り替えたり、すべての招待を表示したり、このサーバーにアプリを追加したり、 AutoMod のルールを作成したり更新したりすることができます。"
+
+msgid "Allow members to create invite-only threads in these channels."
+msgstr "会員は、これらのチャネルで招待のみのスレッドを作成することを可能にします。"
+
+msgid "Allow members to create invite-only threads in this channel."
+msgstr "会員がこのチャネルで招待のみのスレッドを作成できるようにします。"
+
+msgid "Allow members to create invite-only threads."
+msgstr "会員様は招待のみのスレッドを作成できるようにします。"
+
+msgid "Allow members to create threads that everyone in a channel can view."
+msgstr "全員がチャンネルで閲覧できるスレッドを作成できるようにします。"
+
+msgid "Allow members to create threads that everyone in these channels can view."
+msgstr "これらのチャネルの誰もが見ることができるスレッドを作成できるようにします。"
+
+msgid "Allow members to create threads that everyone in this channel can view."
+msgstr "このチャネルの誰もが見ることができるスレッドを作成できるようにします。"
+
+msgid "Allow members to send messages and create posts in these channels."
+msgstr "会員がメッセージを送信し、これらのチャンネルで投稿を作成できるようにします。"
+
+msgid "Allow members to send messages in text channels and create posts in forum channels."
+msgstr "会員がテキストチャネルにメッセージを送信し、フォーラムチャンネルで投稿を作成できるようにします。"
+
+msgid "Allow members to send messages in threads and in posts on forum channels."
+msgstr "会員は、スレッドやフォーラムチャンネルの投稿でメッセージを送信できるようにします。"
+
+msgid "Allow members to send messages in threads and posts under these channels."
+msgstr "会員がこれらのチャネルでスレッドや投稿にメッセージを送信できるようにします。"
+
+msgid "Allow members to send messages in threads under this channel."
+msgstr "会員がこのチャネルでスレッドにメッセージを送信できるようにします。"
+
+msgid "Allow Multiple Answers"
+msgstr "複数の回答を許可する"
+
+msgid "Allow multiple windows"
+msgstr "複数のウィンドウを許可する"
+
+msgid "Allow requests to speak in Stage channels. Stage moderators manually approve or deny each request."
+msgstr "ステージチャンネルでリクエストを話すことができます。ステージモデレータは、各リクエストを手動で承認または拒否します。"
+
+msgid "Allow users to join your activity in this server."
+msgstr "ユーザーがこのサーバーで活動に参加できるようにします。"
+
+msgid "Allows apps that members have added to their account to post messages in these channels. When disabled, the messages will be private."
+msgstr "メンバーがこれらのチャネルでメッセージを投稿するためにアカウントに追加したアプリを許可します。無効にすると、メッセージはプライベートになります。"
+
+msgid "Allows apps that members have added to their account to post messages in this channel. When disabled, the messages will be private."
+msgstr "メンバーがこのチャネルでメッセージを投稿するためにアカウントに追加したアプリを許可します。無効にすると、メッセージはプライベートになります。"
+
+msgid "Allows apps that members have added to their account to post messages. When disabled, the messages will be private."
+msgstr "メンバーが自分のアカウントに追加したアプリをメッセージ投稿できるようにします。無効にすると、メッセージはプライベートになります。"
+
+msgid "Allows links that members share to show embedded content in text channels."
+msgstr "会員が共有するリンクでテキストチャネルに埋め込まれたコンテンツを表示することができます。"
+
+msgid "Allows links that members share to show embedded content in these channels."
+msgstr "会員が共有するリンクで、埋め込まれたコンテンツをチャネルに表示することができます。"
+
+msgid "Allows links that members share to show embedded content in this channel."
+msgstr "会員が共有するリンクで埋め込まれたコンテンツをこのチャネルで表示することができます。"
+
+msgid "Allows members to add custom emoji, stickers, and sounds in this server."
+msgstr "このサーバーにカスタム emoji、ステッカー、および音を追加することができます。"
+
+msgid "Allows members to add new emoji reactions to a message in these channels. If this permission is disabled, members can still react using any existing reactions on a message."
+msgstr "メンバーは、これらのチャネルでメッセージに新しい emoji 反応を追加することができます。この権限が無効な場合、メンバーはメッセージの既存の反応を使用してまだ反応できます。"
+
+msgid "Allows members to add new emoji reactions to a message in this channel and send reactions in voice channels. If this permission is disabled, members can still react using any existing reactions on a message."
+msgstr "会員がこのチャネルでメッセージに新しい emoji 反応を追加し、音声チャンネルで反応を送信できるようにします。 この権限を無効にすると、メンバーはメッセージの既存の反応を使用してまだ反応できます。"
+
+msgid "Allows members to add new emoji reactions to a message in this channel. If this permission is disabled, members can still react using any existing reactions on a message."
+msgstr "会員がこのチャンネルでメッセージに新しい emoji 反応を追加できるようにします。 この権限を無効にしている場合は、メンバーはメッセージの既存の反応を使用してまだ反応できます。"
+
+msgid "Allows members to add new emoji reactions to a message. If this permission is disabled, members can still react using any existing reactions on a message."
+msgstr "メンバーがメッセージに新しい emoji 反応を追加できるようにします。この権限を無効にしている場合は、メンバーは既存の反応をメッセージに使用しても反応できます。"
+
+msgid "Allows members to be more easily heard in these voice channels. When activated, the volume of others without this permission will be automatically lowered. Priority Speaker is activated by using the Push to Talk (Priority) keybind."
+msgstr "これらの音声チャンネルでより簡単に聴くことができます。 アクティブにすると、この権限のない他の人の音量が自動的に低下します。 優先スピーカーは、Push to Talk(Priority)キーバインドを使用して活性化されます。"
+
+msgid "Allows members to be more easily heard in this voice channel. When activated, the volume of others without this permission will be automatically lowered. Priority Speaker is activated by using the Push to Talk (Priority) keybind."
+msgstr "この音声チャンネルでより簡単に聴くことができます。 アクティブにすると、この権限のない他の人の音量が自動的に低下します。 優先スピーカーは、Push to Talk(Priority)キーバインドを使用して活性化されます。"
+
+msgid "Allows members to be more easily heard in voice channels. When activated, the volume of others without this permission will be automatically lowered."
+msgstr "音声チャンネルでより簡単に聴くことができます。 アクティブにすると、この許可なしに他の人の音量が自動的に低下します。"
+
+msgid "Allows members to change the nicknames of other members."
+msgstr "会員が他のメンバーのニックネームを変更できるようにします。"
+
+msgid "Allows members to change their own nickname, a custom name for just this server."
+msgstr "会員が自分のニックネーム、このサーバーのカスタム名を変更できるようにします。"
+
+msgid "Allows members to change these channels’ name, description, and text / voice settings. They can also delete these channels."
+msgstr "これらのチャンネルの名前、説明、テキスト/音声設定を変更することができます。これらのチャンネルを削除することもできます。"
+
+msgid "Allows members to change these channels’ permissions."
+msgstr "会員がこれらのチャンネルの権限を変更できるようにします。"
+
+msgid "Allows members to change this channel’s name, description, and text settings. They can also delete the channel."
+msgstr "ユーザーがこのチャンネルの名前、説明、テキスト設定を変更できるようにします。 また、チャネルを削除することもできます。"
+
+msgid "Allows members to change this channel’s name, description, and voice settings. They can also delete the channel."
+msgstr "ユーザーがこのチャンネルの名前、説明、音声設定を変更できるようにします。 また、チャネルを削除することもできます。"
+
+msgid "Allows members to change this channel’s permissions."
+msgstr "会員がこのチャンネルの許可を変更できるようにします。"
+
+msgid "Allows members to create and edit voice channel status."
+msgstr "メンバーがボイスチャンネルのステータスを作成および編集できるようにします。"
+
+msgid "Allows members to create events in these channels."
+msgstr "会員がこれらのチャネルでイベントを作成できるようにします。"
+
+msgid "Allows members to create events in this channel."
+msgstr "会員がこのチャネルでイベントを作成できるようにします。"
+
+msgid "Allows members to create events."
+msgstr "会員がイベントを作成できるようにします。"
+
+msgid "Allows members to create new roles and edit or delete roles lower than their highest role. Also allows members to change permissions of individual channels that they have access to."
+msgstr "会員は、新規の役割を作成したり、ロールを編集したり、削除したりすることができます。また、メンバーはアクセスした個々のチャネルの許可を変更することができます。"
+
+msgid "Allows members to create polls in these channels."
+msgstr "会員がこれらのチャネルで投票を作成できるようにします。"
+
+msgid "Allows members to create polls in this channel."
+msgstr "会員がこのチャンネルで投票を作成できるようにします。"
+
+msgid "Allows members to create polls."
+msgstr "会員が投票を作成できるようにします。"
+
+msgid "Allows members to create, edit, or delete channels."
+msgstr "メンバーがチャンネルを作成、編集、削除できるようにします。"
+
+msgid "Allows members to create, edit, or delete webhooks in these channels, which can post messages from other apps or sites."
+msgstr "メンバーは、他のアプリやサイトからメッセージを投稿できる、これらのチャンネルでWebhookを作成、編集、または削除することができます。"
+
+msgid "Allows members to create, edit, or delete webhooks in this channel, which can post messages from other apps or sites."
+msgstr "会員がこのチャンネルでWebhookを作成、編集、または削除することができます。これにより、他のアプリやサイトからメッセージを投稿できます。"
+
+msgid "Allows members to create, edit, or delete webhooks, which can post messages from other apps or sites into this server."
+msgstr "他のアプリやサイトからメッセージをこのサーバーに投稿できるWebhookを作成、編集、または削除することができます。"
+
+msgid "Allows members to deafen other members in these voice channels, which means they won’t be able to speak or hear others."
+msgstr "会員がこれらのボイスチャンネルで他のメンバーを退役させることを可能にします。つまり、他の人に話したり聞いたりできないということです。"
+
+msgid "Allows members to deafen other members in this voice channel, which means they won’t be able to speak or hear others."
+msgstr "会員がこのボイスチャンネルで他のメンバーを退役させることを可能にします。つまり、他の人に話したり聞いたりできないということです。"
+
+msgid "Allows members to deafen other members in voice channels, which means they won’t be able to speak or hear others."
+msgstr "メンバーは、他のメンバーをボイスチャンネルで退役させることを可能にします。つまり、他の人に話したり聞いたりすることができません。"
+
+msgid "Allows members to delete or remove embeds from messages by other members in these channels."
+msgstr "会員がこれらのチャンネルの他のメンバーによるメッセージから埋め込みを削除または削除できるようにします。"
+
+msgid "Allows members to delete or remove embeds from messages by other members in this channel."
+msgstr "会員がこのチャンネルの他のメンバーによるメッセージから埋め込みを削除または削除することを可能にします。"
+
+msgid "Allows members to delete or remove embeds from messages by other members."
+msgstr "会員は、他のメンバーによるメッセージから埋め込まれたメッセージを削除または削除することができます。"
+
+msgid "Allows members to disconnect or move other members between voice channels that the member with this permission has access to."
+msgstr "会員がこの権限を持つメンバーがアクセスできるボイスチャネル間で他のメンバーを切断または移動させることを可能にします。"
+
+msgid "Allows members to disconnect other members from these channels. They will also be able to move somebody into other channels that they have this permission in."
+msgstr "会員がこれらのチャンネルから他のメンバーを切断できるようにします。また、この権限を持つ他のチャネルに誰かが移動することができるでしょう。"
+
+msgid "Allows members to disconnect other members from this channel. They will also be able to move somebody into other channels that they have this permission in."
+msgstr "会員がこのチャンネルから他のメンバーを切断できるようにします。また、この権限を持つ他のチャネルに誰かが移動することができるでしょう。"
+
+msgid "Allows members to edit and cancel events in these channels."
+msgstr "会員がこれらのチャネルでイベントを編集およびキャンセルできるようにします。"
+
+msgid "Allows members to edit and cancel events in this channel."
+msgstr "会員がこのチャネルでイベントを編集およびキャンセルできるようにします。"
+
+msgid "Allows members to edit and cancel events."
+msgstr "会員がイベントの編集とキャンセルを許可します。"
+
+msgid "Allows members to edit or remove custom emoji, stickers, and sounds in this server."
+msgstr "会員がこのサーバーでカスタム emoji、ステッカー、および音を編集または削除することを可能にします。"
+
+msgid "Allows members to invite new people to this server via a direct invite link to these channels."
+msgstr "会員がこのサーバーに新しい人々を直接招待して、これらのチャネルへのリンクを招待することができます。"
+
+msgid "Allows members to invite new people to this server via a direct invite link to this channel."
+msgstr "このチャネルへの直接招待リンクを介して、メンバーがこのサーバーに新しい人々を招待することができます。"
+
+msgid "Allows members to invite new people to this server via a direct invite link to this channel. The recipient will automatically join the voice channel if they have permission to connect."
+msgstr "このチャネルへの直接招待リンクを介して、メンバーがこのサーバーに新しい人々を招待することができます。 受信者は、接続する権限を持っている場合は、自動的にボイスチャンネルに参加します。"
+
+msgid "Allows members to invite new people to this server."
+msgstr "会員がこのサーバーに新しい人を招待することを可能にします。"
+
+msgid "Allows members to join these voice channels and hear others."
+msgstr "会員がこれらの音声チャンネルに参加し、他の人に耳を傾けることを許可します。"
+
+msgid "Allows members to join these voice channels and hear others. Disabling this and the View Channel permissions for @everyone will make these channels private."
+msgstr "会員がこれらの音声チャンネルに参加し、他の人に耳を傾けることができます。 @everyone のこのチャンネルとビューチャネルの許可を無効にすると、これらのチャンネルはプライベートになります。"
+
+msgid "Allows members to join this voice channel and hear others."
+msgstr "会員がこの音声チャンネルに参加し、他の人に耳を傾けることができます。"
+
+msgid "Allows members to join this voice channel and hear others. Disabling this and the View Channel permissions for @everyone will make this channel private."
+msgstr "このボイスチャンネルに参加し、他の人に耳を傾けることができます。 @everyone のこのチャンネル権限を無効にすると、このチャンネルがプライベートになります。"
+
+msgid "Allows members to join voice channels and hear others."
+msgstr "メンバーがボイスチャンネルに参加し、他の人に耳を傾けることができます。"
+
+msgid "Allows members to mute other members in these voice channels for everyone."
+msgstr "全員にこれらのボイスチャンネルで他のメンバーをミュートできるようにします。"
+
+msgid "Allows members to mute other members in this voice channel for everyone."
+msgstr "全員がこのボイスチャンネルで他のメンバーをミュートできるようにします。"
+
+msgid "Allows members to mute other members in voice channels for everyone."
+msgstr "全員にボイスチャンネルで他のメンバーをミュートできるようにします。"
+
+msgid "Allows members to permanently ban and delete the message history of other members from this server."
+msgstr "会員は、このサーバーから他のメンバーのメッセージ履歴を永久に禁止し、削除することができます。"
+
+msgid "Allows members to pin or unpin any message in these channels."
+msgstr "会員がこれらのチャンネルでメッセージをピン留めしたり、ピン留めしたりすることができます。"
+
+msgid "Allows members to pin or unpin any message in this channel."
+msgstr "会員がこのチャンネルでメッセージをピン留めしたり、ピン留めしたりすることができます。"
+
+msgid "Allows members to pin or unpin any message."
+msgstr "会員がメッセージのピン留めやピン留めをすることができます。"
+
+msgid "Allows members to read previous messages sent in channels. If this permission is disabled, members only see messages sent when they are online. This does not fully apply to threads and forum posts."
+msgstr "チャンネルで送信された以前のメッセージを読むことができます。この権限が無効になっている場合は、オンラインで送信されたメッセージのみが表示されます。これにより、スレッドやフォーラム投稿には完全に適用されません。"
+
+msgid "Allows members to read previous messages sent in these channels. If this permission is disabled, members only see messages sent when they are online."
+msgstr "これらのチャネルで送信されたメッセージを閲覧できるようにします。この権限が無効な場合は、オンラインで送信されたメッセージのみが表示されます。"
+
+msgid "Allows members to read previous messages sent in this channel. If this permission is disabled, members only see messages sent when they are online."
+msgstr "このチャンネルで送信された以前のメッセージを読むことができます。この権限が無効な場合は、オンラインで送信されたメッセージのみが表示されます。"
+
+msgid "Allows members to rename, delete, close, and turn on slow mode for threads and posts in these channels. They can also view private threads."
+msgstr "メンバーが変更、削除、クローズ、およびこれらのチャネルのスレッドと投稿の遅いモードをオンにします。 また、プライベートスレッドを表示することもできます。"
+
+msgid "Allows members to rename, delete, close, and turn on slow mode for threads and posts. They can also view private threads."
+msgstr "メンバーは、スレッドと投稿の遅いモードの名前を変更、削除、閉じ、および変更することができます。 また、プライベートスレッドを表示することもできます。"
+
+msgid "Allows members to rename, delete, close, and turn on slow mode for threads in this channel. They can also view private threads."
+msgstr "ユーザーが名前を変更したり、削除したり、閉じたりして、このチャンネルでスレッドのスローモードをオンにすることができます。 また、プライベートスレッドを表示することもできます。"
+
+msgid "Allows members to send messages in these channels without being affected by slowmode."
+msgstr "ユーザーがこれらのチャネルでメッセージを送信できるようにします。このチャンネルは、遅くても影響を受けません。"
+
+msgid "Allows members to send messages in this channel without being affected by slowmode."
+msgstr "ユーザーがこのチャネルでメッセージを送信できるようにします。このチャンネルでは、遅いモードの影響を受けずにメッセージを送ることができます。"
+
+msgid "Allows members to send messages in this channel."
+msgstr "会員がこのチャネルでメッセージを送信できるようにします。"
+
+msgid "Allows members to send messages without being affected by slowmode."
+msgstr "会員は、遅いモードの影響を受けずにメッセージを送信できるようにします。"
+
+msgid "Allows members to send sounds from server soundboard in these voice channels."
+msgstr "これらの音声チャンネルでサーバーのサウンドボードから音を送信できます。"
+
+msgid "Allows members to send sounds from server soundboard in this voice channel."
+msgstr "この音声チャンネルでサーバーのサウンドボードから音を送ることができます。"
+
+msgid "Allows members to send sounds from server soundboard."
+msgstr "ユーザーがサーバーのサウンドボードから音を送信できるようにします。"
+
+msgid "Allows members to send text-to-speech messages by starting a message with /tts. These messages can be heard by anyone focused on the channel."
+msgstr "会員が /tts でメッセージを開始することにより、テキスト・ツー・スピーチメッセージを送信できるようにします。 これらのメッセージは、チャネルに焦点を当てた人によって聞こえることができます。"
+
+msgid "Allows members to send text-to-speech messages in these channels by starting a message with /tts. These messages can be heard by anyone focused on that channel."
+msgstr "会員は、/tts でメッセージを開始することにより、これらのチャネルにテキスト・ツー・スピーナ・メッセージを送信できるようにします。 これらのメッセージは、そのチャンネルに焦点を当てた人によって聞こえることができます。"
+
+msgid "Allows members to send text-to-speech messages in this channel by starting a message with /tts. These messages can be heard by anyone focused on this channel."
+msgstr "会員が /tts でメッセージを開始することにより、このチャネルでテキスト・ツー・スピーチメッセージを送信できるようにします。 これらのメッセージは、このチャネルに焦点を当てた誰からも聞こえることができます。"
+
+msgid "Allows members to send voice messages in these channels. Requires the \"Attach Files\" permission as well."
+msgstr "これらのチャネルでボイスメッセージを送信できるようにします。 「Attach Files」の許可も必要です。"
+
+msgid "Allows members to send voice messages in this channel. Requires the \"Attach Files\" permission as well."
+msgstr "会員がこのチャンネルでボイスメッセージを送信できるようにします。 「Attach Files」の許可も必要です。"
+
+msgid "Allows members to send voice messages."
+msgstr "メンバーがボイスメッセージを送信できるようにします。"
+
+msgid "Allows members to share their video, screen share, or stream a game in these voice channels."
+msgstr "ユーザーがビデオを共有したり、画面共有したり、これらの音声チャンネルでゲームをストリーミングしたりすることができます。"
+
+msgid "Allows members to share their video, screen share, or stream a game in this server."
+msgstr "ユーザーがビデオを共有したり、画面共有したり、このサーバーでゲームをストリーミングしたりすることができます。"
+
+msgid "Allows members to share their video, screen share, or stream a game in this voice channel."
+msgstr "ユーザーがビデオを共有したり、画面共有したり、このボイスチャンネルでゲームをストリーミングしたりすることができます。"
+
+msgid "Allows members to speak in these voice channels by simply talking. If this permission is disabled, members are required to use Push-to-talk. Good for controlling background noise or noisy members."
+msgstr "単に話することによって、メンバーはこれらの音声チャンネルで話すことができます。この許可が無効になっている場合は、Push-to-talkを使用する必要があります。バックグラウンドノイズや騒々しいメンバーを制御するために良いです。"
+
+msgid "Allows members to speak in this voice channel by simply talking. If this permission is disabled, members are required to use Push-to-talk. Good for controlling background noise or noisy members."
+msgstr "単に話することによって、メンバーがこのボイスチャンネルで話すことができます。この許可を無効にしている場合は、Push-to-talkを使用する必要があります。バックグラウンドノイズや騒々しいメンバーを制御するために良いです。"
+
+msgid "Allows members to speak in voice channels by simply talking. If this permission is disabled, members are required to use Push-to-talk. Good for controlling background noise or noisy members."
+msgstr "単に話して音声チャンネルで話すことができます。この許可が無効になっている場合は、Push-to-talkを使用する必要があります。バックグラウンドノイズや騒々しいメンバーを制御するために良いです。"
+
+msgid "Allows members to talk in these voice channels. If this permission is disabled, members are default muted until somebody with the “Mute Members” permission un-mutes them."
+msgstr "会員がこれらの音声チャンネルで話せることができます。この権限を無効にしている場合、メンバーは「ミュートメンバー」権限を持つ人までデフォルトでミュートされます。"
+
+msgid "Allows members to talk in this voice channel. If this permission is disabled, members are default muted until somebody with the “Mute Members” permission un-mutes them."
+msgstr "会員がこの音声チャンネルで話せるようにします。この権限を無効にしている場合は、「ミュートメンバー」の許可が無くなるまで、メンバーはデフォルトでミュートされます。"
+
+msgid "Allows members to talk in voice channels. If this permission is disabled, members are default muted until somebody with the “Mute Members” permission un-mutes them."
+msgstr "メンバーが音声チャンネルで話せるようにします。この権限が無効になっている場合、メンバーは「ミュートメンバー」の許可を使わずに誰かまでデフォルトでミュートされます。"
+
+msgid "Allows members to upload files or media in text channels."
+msgstr "ユーザーがテキストチャネルでファイルやメディアをアップロードできるようにします。"
+
+msgid "Allows members to upload files or media in these channels."
+msgstr "ユーザーは、これらのチャネルでファイルやメディアをアップロードすることができます。"
+
+msgid "Allows members to upload files or media in this channel."
+msgstr "ユーザーがこのチャネルでファイルやメディアをアップロードできるようにします。"
+
+msgid "Allows members to use @everyone (everyone in the server) or @here (only online members in that channel). They can also @mention all roles, even if the role’s “Allow anyone to mention this role” permission is disabled."
+msgstr "@everyone(サーバーに複数回)または@here(そのチャネルのオンラインメンバーのみ)を使用できる。 役割の「誰がこの言及の役割を許可する」場合でも、彼らはまた、すべてのロールを @mention することができます。"
+
+msgid "Allows members to use @everyone or @here (only online members) in these channels. They can also @mention all roles in these channels, even if the role’s “Allow anyone to mention this role” permission is disabled."
+msgstr "これらのチャンネルで @everyone または @here (オンラインメンバーのみ) を使うことができます。また、このチャネルの全ての役割を @mention することができます。ロールの「誰がこの役割を言及するのか」権限が無効になっています。"
+
+msgid "Allows members to use @everyone or @here (only online members) in this channel. They can also @mention all roles in this channel, even if the role’s “Allow anyone to mention this role” permission is disabled."
+msgstr "このチャンネルで@everyone または @here (オンラインメンバーのみ) を使うことができます。このチャンネルでは、役割の「誰がこのロールを言及するのか」権限を無効にしても、このチャネルのすべての役割を @mention することができます。"
+
+msgid "Allows members to use Activities in these channels."
+msgstr "会員がこれらのチャネルで活動を利用できるようにします。"
+
+msgid "Allows members to use Activities in this channel."
+msgstr "会員がこのチャネルで活動を利用できるようにします。"
+
+msgid "Allows members to use Activities."
+msgstr "会員が活動を利用できるようにする。"
+
+msgid "Allows members to use commands from applications in these channels, including slash commands and context menu commands."
+msgstr "ユーザーは、スラッシュコマンドやコンテキストメニューコマンドなど、これらのチャネルでアプリケーションからコマンドを使用することを可能にします。"
+
+msgid "Allows members to use commands from applications in this channel, including slash commands and context menu commands."
+msgstr "ユーザーがこのチャネルでアプリケーションからコマンドを使用することを可能にします。 slash コマンドとコンテキスト メニューコマンドを含みます。"
+
+msgid "Allows members to use commands from applications, including slash commands and context menu commands."
+msgstr "ユーザーは、slashコマンドやコンテキストメニューコマンドなど、アプリケーションからコマンドを使用することを可能にします。"
+
+msgid "Allows members to use emoji from other servers in these channels, if they’re a Discord Nitro member."
+msgstr "Discord Nitro メンバーの方は、これらのチャンネルの他のサーバーから emoji を使うことができます。"
+
+msgid "Allows members to use emoji from other servers in this channel, if they’re a Discord Nitro member."
+msgstr "Discord Nitro メンバーの方は、このチャンネルの他のサーバーから emoji を使うことができます。"
+
+msgid "Allows members to use emoji from other servers, if they’re a Discord Nitro member."
+msgstr "Discord Nitro メンバーの方は、他のサーバーから emoji を使うことができます。"
+
+msgid "Allows members to use sounds from other servers, if they're a Discord Nitro member."
+msgstr "Discord Nitro メンバーの方は、他のサーバーから音を使用することを可能にします。"
+
+msgid "Allows members to use stickers from other servers in these channels, if they’re a Discord Nitro member."
+msgstr "Discord Nitro メンバーの方は、これらのチャンネルの他のサーバーからステッカーを使用することを可能にします。"
+
+msgid "Allows members to use stickers from other servers in this channel, if they’re a Discord Nitro member."
+msgstr "Discord Nitro メンバーの方は、このチャンネルの他のサーバーからステッカーを使用することを可能にします。"
+
+msgid "Allows members to use stickers from other servers, if they’re a Discord Nitro member."
+msgstr "Discord Nitro 会員の方は、他のサーバーからステッカーをご使用いただくことができます。"
+
+msgid "Allows members to view a record of who made which changes in this server."
+msgstr "ユーザーがこのサーバーで変更した人の記録を表示できるようにします。"
+
+msgid "Allows members to view channels by default (excluding private channels)."
+msgstr "ユーザーは、デフォルトでチャンネルを表示できるようにします(プライベートチャネルを除く)。"
+
+msgid "Allows members to view Server Insights, which shows data on community growth, engagement, and more. This will allow them to see certain data about channel activity, even for channels they cannot access."
+msgstr "コミュニティの成長、エンゲージメントなどのデータを表示するサーバーインサイトを閲覧できます。これにより、チャネルのアクティビティに関する特定のデータがアクセスできなくなります。"
+
+msgid "Allows members to view these channels by default."
+msgstr "これらのチャンネルをデフォルトで閲覧できるようにします。"
+
+msgid "Allows members to view these channels by default. Disabling this for @everyone will make text channels private. Disabling this and the Connect permission for @everyone will make voice channels private."
+msgstr "これらのチャンネルをデフォルトで閲覧できるようにします。@everyone でこのを無効にすると、テキストチャネルがプライベートになります。これを無効化し、@everyone のコネクト権限はボイスチャンネルをプライベートにします。"
+
+msgid "Allows members to view this channel by default."
+msgstr "デフォルトでこのチャンネルを表示できるようにします。"
+
+msgid "Allows members to view this channel by default. Disabling this and the Connect permission for @everyone will make this channel private."
+msgstr "このチャンネルをデフォルトで閲覧できるようにします。これを無効化し、@everyone のコネクト権限は、このチャネルをプライベートにします。"
+
+msgid "Allows members to view this channel by default. Disabling this for @everyone will make this channel private."
+msgstr "このチャンネルをデフォルトで閲覧できるようにします。@everyone でこのチャンネルを無効にすると、このチャンネルがプライベートに作成されます。"
+
+msgid "Always"
+msgstr "常に"
+
+msgid "An animated icon unlocks at boost level 1."
+msgstr "アニメーションのアイコンは、ブーストレベル1でロック解除します。"
+
+msgid "and {} more"
+msgstr "と {} もっと"
+
+msgid "Animals & nature"
+msgstr "動物と自然"
+
+msgid "Animate decorations and nameplates"
+msgstr "アニメーション装飾と銘板"
+
+msgid "Animate emoji"
+msgstr "Animate emoji(アニメイト・エボロー)"
+
+msgid "Animate GIFs"
+msgstr "GIFをアニメーション化"
+
+msgid "Animate other images"
+msgstr "他の画像をアニメーション化"
+
+msgid "Animate stickers"
+msgstr "アニメーションステッカー"
+
+msgid "Animated Emoji"
+msgstr "アニメーション絵文字"
+
+msgid "Animated server banner"
+msgstr "アニメーションサーバーバナー"
+
+msgid "Animated server icon"
+msgstr "アニメーションサーバーアイコン"
+
+msgid "ANSWERS"
+msgstr "パートナー"
+
+msgid "Any changes you made will be lost if you exit now."
+msgstr "退出すると、変更が失われます。"
+
+msgid "APP"
+msgstr "アプリケーション:"
+
+msgid "App language"
+msgstr "アプリの言語"
+
+msgid "Appearance"
+msgstr "外観"
+
+msgid "AppImages are for Linux."
+msgstr "AppImages は Linux 用のものです。"
+
+msgid "Application icon"
+msgstr "アプリケーションアイコン"
+
+msgid "Applied theme"
+msgstr "応用テーマ"
+
+msgid "Apply"
+msgstr "申し込み"
+
+msgid "Apply Filters"
+msgstr "フィルターを適用します"
+
+msgid "Apply, update or remove the themes you have."
+msgstr "あなたが持っているテーマを適用、更新または削除します。"
+
+msgid "APPS"
+msgstr "アプリケーション"
+
+msgid "Apps"
+msgstr "アプリ"
+
+msgid "Apps and bots allowed to use your Discord account."
+msgstr "Discord アカウントを使用できるアプリとボット。"
+
+msgid "Apps Permissions"
+msgstr "アプリの許可"
+
+msgid "Are you sure you want to delete the {} role? This action cannot be undone."
+msgstr "{} ロールを削除したいですか? このアクションは元に戻すことはできません。"
+
+msgid "Are you sure you want to delete this message?"
+msgstr "このメッセージを削除したいですか?"
+
+msgid "Are you sure you want to delete {} permissions? This action cannot be undone."
+msgstr "{} の許可を削除したいですか? このアクションは元に戻すことはできません。"
+
+msgid "Are you sure you want to delete {}? This action cannot be undone."
+msgstr "{} を削除したいですか? このアクションは元に戻すことはできません。"
+
+msgid "Are you sure you want to delete {}? This cannot be undone."
+msgstr "{} を削除したいですか? これは元に戻すことができません。"
+
+msgid "Are you sure you want to go?"
+msgstr "行きたいことはありますか?"
+
+msgid "Are you sure you want to leave {}? You won't be able to rejoin this group unless you are re-invited."
+msgstr "{} を離れるのは確実ですか?再招待されない限り、このグループに再度参加することはできません。"
+
+msgid "Are you sure you want to leave {}? You won't be able to rejoin this server unless you are re-invited."
+msgstr "{} を離れるのを忘れないでください。再招待されない限り、このサーバーに再度参加することはできません。"
+
+msgid "Are you sure?"
+msgstr "お問い合わせ"
+
+msgid "As Discord's \"Find or start a conversation\" does."
+msgstr "Discord の「会話の修正または開始」は、します。"
+
+msgid "Ask for a new invite"
+msgstr "新規の招待をお願いする"
+
+msgid "Attach Files"
+msgstr "添付ファイル"
+
+msgid "Attach files"
+msgstr "添付ファイル"
+
+msgid "Audio"
+msgstr "オーディオ"
+
+msgid "Audit Log"
+msgstr "監査ログ"
+
+msgid "Authorized apps"
+msgstr "認証アプリ"
+
+msgid "Authorized on {}"
+msgstr "認証: {}"
+
+msgid "Auto"
+msgstr "オートマチック"
+
+msgid "Auto follows your system's time format."
+msgstr "システムのタイムフォーマットを自動で追っていきます。"
+
+msgid "Automatic"
+msgstr "オートマチック"
+
+msgid "Automatically move members to this channel and mute them when they have been idle for longer than the inactive timeout. This does not affect browsers."
+msgstr "自動的にこのチャンネルにメンバーを移動し、非アクティブタイムアウトよりも長いアイドル状態になったときにそれらをミュート. これは、ブラウザに影響を与えません."
+
+msgid "Automatically open Yapfast when your computer starts up"
+msgstr "お使いのコンピュータが起動したときに自動的に FastCord を開く"
+
+msgid "AutoMod Block Message"
+msgstr "AutoMod ブロックメッセージ"
+
+msgid "Avatar"
+msgstr "アバター"
+
+msgid "Avatar & Decoration"
+msgstr "アバター&デコレーション"
+
+msgid "Average ping:"
+msgstr "平均ping:"
+
+msgid "Back"
+msgstr "戻る"
+
+msgid "Back and Forward, where you are, the Inbox and Help, as Discord's app shows them."
+msgstr "Discord のアプリがそれらを示していますので、あなたがいる場所、受信トレイとヘルプ、バックアップとフォワード。"
+
+msgid "Back to editing"
+msgstr "編集に戻る"
+
+msgid "Back to sign in"
+msgstr "サインインに戻る"
+
+msgid "Backup code"
+msgstr "バックアップコード"
+
+msgid "Ban"
+msgstr "バンガン"
+
+msgid "Ban Member"
+msgstr "バンメンバー"
+
+msgid "Ban Members"
+msgstr "バンメンバー"
+
+msgid "Ban Reason"
+msgstr "バン・レイソン"
+
+msgid "Ban {}"
+msgstr "バン {}"
+
+msgid "Ban {}?"
+msgstr "バン {}?"
+
+msgid "Banner"
+msgstr "バナー"
+
+msgid "Banner color"
+msgstr "バナーカラー"
+
+msgid "Bans"
+msgstr "バンズ"
+
+msgid "Bans by default are by account and IP.\nA user can circumvent an IP ban by using a proxy.\nBan circumvention can be made very hard by enabling phone verification in Safety Setup."
+msgstr "デフォルトでは、アカウントとIPで禁止します。ユーザーはプロキシを使用してIP禁止を回避できます。禁止回避策は、安全設定で電話確認を有効にすることによって非常に困難にすることができます。"
+
+msgid "Before a call connects, sends a few small packets to the voice server, then waits, as Discord Drover does. Joining a call takes the wait longer."
+msgstr "コールが接続される前に、一部の小さなパケットをボイスサーバーに送信し、 Discord Drover が実行されます。呼び出しに参加すると、待ち時間が長くなります。"
+
+msgid "Before searching, we need to index this server. Give us a bit."
+msgstr "検索する前に、このサーバーをインデックス化する必要があります。 ビットを付与します。"
+
+msgid "Before you can talk here..."
+msgstr "ここまで話せる前に..."
+
+msgid "Bio"
+msgstr "バイオテクノロジー"
+
+msgid "Bitrate"
+msgstr "ビットレート"
+
+msgid "Block"
+msgstr "ブロック"
+
+msgid "Block {}?"
+msgstr "ブロック {}?"
+
+msgid "Blocked"
+msgstr "ブロック"
+
+msgid "Blocked accounts"
+msgstr "ブロックされたアカウント"
+
+msgid "Blocked message."
+msgstr "ブロックされたメッセージ"
+
+msgid "Blocked user"
+msgstr "ブロックされたユーザー"
+
+msgid "Blocked — {}"
+msgstr "ブロック — {}"
+
+msgid "Blocking {} also removes them as a friend. Their messages show collapsed, and they can't message you."
+msgstr "{} をブロックすると、友達として削除します。メッセージが崩壊し、メッセージを送らないのです。"
+
+msgid "Blurred"
+msgstr "ブルーレイド"
+
+msgid "blurred"
+msgstr "ブルアード"
+
+msgid "Board"
+msgstr "ボード"
+
+msgid "Boost Goal"
+msgstr "ブーストゴール"
+
+msgid "Boost Perks"
+msgstr "ブーストパークス"
+
+msgid "BOOSTER"
+msgstr "ブースター"
+
+msgid "BOT"
+msgstr "BOT"
+
+msgid "Bot Invite"
+msgstr "ボット招待状"
+
+msgid "Browse"
+msgstr "ブラウザ"
+
+msgid "Browse Channels"
+msgstr "チャネルをブラウズする"
+
+msgid "Browse channels"
+msgstr "チャネルをブラウズ"
+
+msgid "Browse the Marketplace"
+msgstr "マーケットプレイスをブラウズ"
+
+msgid "Browse themes"
+msgstr "テーマをブラウズ"
+
+msgid "Browse themes people made and install one."
+msgstr "テーマを作成してインストールする人々をブラウズ."
+
+msgid "Bulk Delete Messages"
+msgstr "メッセージの一括削除"
+
+msgid "By making a category private, only select members and roles will be able to view this category. Linked channels in this category will automatically match to this setting."
+msgstr "カテゴリをプライベートにすることで、メンバーとロールのみがこのカテゴリを表示することができます。 このカテゴリのリンクされたチャンネルは、自動的にこの設定に一致します。"
+
+msgid "By making a channel private, only select members and roles will be able to view this channel."
+msgstr "チャンネルをプライベートにすることで、メンバーとロールのみがこのチャネルを表示できるようになります。"
+
+msgid "By making a channel private, only select members and roles will have access to view or connect to this channel."
+msgstr "チャンネルをプライベートにすることで、メンバーとロールのみがビューにアクセスしたり、このチャネルに接続したりすることができます。"
+
+msgid "Bypass Slowmode"
+msgstr "バイパススローモード"
+
+msgid "Call in progress."
+msgstr "進行中のコール"
+
+msgid "Call tones and sounds for messages, voice and streams play on the speakers chosen for calls."
+msgstr "メッセージ、音声、通話に選択したスピーカーで再生する音と音を呼び出します。"
+
+msgid "Calling {}..."
+msgstr "{} を呼び出します..."
+
+msgid "Calling..."
+msgstr "コール..."
+
+msgid "Camera"
+msgstr "カメラ"
+
+msgid "Camera preview"
+msgstr "カメラプレビュー"
+
+msgid "CAMERAS"
+msgstr "カリフォルニア"
+
+msgid "Cancel"
+msgstr "キャンセル"
+
+msgid "cancel"
+msgstr "キャンセル"
+
+msgid "Cancel AutoMod Rule"
+msgstr "キャンセル AutoMod ルール"
+
+msgid "Cancel Event"
+msgstr "キャンセルイベント"
+
+msgid "Cancel friend request"
+msgstr "友人のリクエストをキャンセルする"
+
+msgid "Cancel reply"
+msgstr "返信をキャンセル"
+
+msgid "Cards for links, videos and bots under messages. Linked pictures still show."
+msgstr "メッセージの下にあるリンク、ビデオ、ボット用のカード。 リンクされた写真はまだ表示されます。"
+
+msgid "Careful — you have unsaved changes!"
+msgstr "気をつけて — あんたが変わっていう!"
+
+msgid "category"
+msgstr "カテゴリー"
+
+msgid "CATEGORY NAME"
+msgstr "お名前(必須)"
+
+msgid "Category Settings"
+msgstr "カテゴリー 設定"
+
+msgid "Change Avatar"
+msgstr "アバターの変更"
+
+msgid "Change Banner"
+msgstr "変更バナー"
+
+msgid "Change custom status"
+msgstr "カスタムステータスの変更"
+
+msgid "Change Display Name Style"
+msgstr "変更の表示名前様式"
+
+msgid "Change friend nickname"
+msgstr "友人のニックネームを変更"
+
+msgid "Change Nickname"
+msgstr "ニックネームの変更"
+
+msgid "Change nickname"
+msgstr "ニックネームの変更"
+
+msgid "Change Server Icon"
+msgstr "サーバーのアイコンの変更"
+
+msgid "Change the appearance of chat messages."
+msgstr "チャットメッセージの出現を変更します。"
+
+msgid "Change your Discord username."
+msgstr "Discord のユーザー名を変更します。"
+
+msgid "Change your nickname"
+msgstr "ニックネームの変更"
+
+msgid "Change your username"
+msgstr "ユーザー名を変更する"
+
+msgid "Change {}'s nickname"
+msgstr "{} のニックネームを変更"
+
+msgid "Changes apply immediately"
+msgstr "変更はすぐに適用します"
+
+msgid "Channel"
+msgstr "チャンネル"
+
+msgid "channel"
+msgstr "チャンネル"
+
+msgid "CHANNEL NAME"
+msgstr "チャンネル名"
+
+msgid "Channel Permissions"
+msgstr "チャネルの許可"
+
+msgid "Channel settings"
+msgstr "チャネルの設定"
+
+msgid "CHANNEL TOPIC"
+msgstr "チャンネルTOPIC"
+
+msgid "CHANNEL TYPE"
+msgstr "チャンネルタイプ"
+
+msgid "CHANNELS"
+msgstr "チャンネル"
+
+msgid "Channels you read in Yapfast show as read in the Discord apps too."
+msgstr "FastCord で読み込まれるチャネルは、 Discord のアプリも読み込みます。"
+
+msgid "Chat message display"
+msgstr "チャットメッセージの表示"
+
+msgid "Check again"
+msgstr "再びチェック"
+
+msgid "Check for updates"
+msgstr "アップデートの確認"
+
+msgid "Check now"
+msgstr "今すぐご予約"
+
+msgid "Check that it's connected, or choose another."
+msgstr "接続されているか、別のものを選択するかを確認します。"
+
+msgid "Check your email: we sent you a verification code. Enter it here to verify you’re really you."
+msgstr "確認メール: 認証コードをお送りしました。 ここに入力して、本当にあなたであることを確認します。"
+
+msgid "Check your speakers, or choose others."
+msgstr "スピーカーのチェック、または他の人を選ぶ。"
+
+msgid "Checking for updates…"
+msgstr "アップデートの確認..."
+
+msgid "Checking the token..."
+msgstr "トークンをチェックする..."
+
+msgid "Checking the update…"
+msgstr "アップデートをチェックする..."
+
+msgid "Checks for new versions every 6 hours."
+msgstr "6時間ごとに新しいバージョンをチェックします。"
+
+msgid "Choose"
+msgstr "詳しくはこちら"
+
+msgid "Choose 1 game"
+msgstr "1つのゲームを選択"
+
+msgid "Choose a custom sound"
+msgstr "カスタムサウンドを選択"
+
+msgid "Choose a DM or server channel to write a message."
+msgstr "DMまたはサーバーチャネルを選択してメッセージを書きます。"
+
+msgid "Choose a file"
+msgstr "ファイルを選択します。"
+
+msgid "Choose a server"
+msgstr "サーバを選択"
+
+msgid "Choose a server to change your nickname, avatar, banner and About Me there. What you leave alone stays as your main profile has it."
+msgstr "ニックネーム、アバター、バナー、およびMeについて変更するサーバーを選択します。 一人で残っているものは、あなたのメインプロファイルがそれを持っているようにとどまります。"
+
+msgid "Choose all that apply."
+msgstr "応募者全員を選択します。"
+
+msgid "Choose an entrance sound"
+msgstr "エントランス音を選ぶ"
+
+msgid "Choose an icon"
+msgstr "アイコンを選択"
+
+msgid "Choose files"
+msgstr "ファイルの選択"
+
+msgid "Choose font files"
+msgstr "フォントファイルの選択"
+
+msgid "Choose from detected games"
+msgstr "検出されたゲームから選ぶ"
+
+msgid "Choose how to confirm it's you."
+msgstr "確認方法を選択してください。"
+
+msgid "Choose if server members can share image-based media detected by Discord's sensitive content filters. This setting will apply to channels that are not age-restricted."
+msgstr "サーバーメンバーが Discord の機密コンテンツフィルタによって検出された画像ベースのメディアを共有できるかどうかを選択します。 この設定は、年齢制限されていないチャンネルに適用されます。"
+
+msgid "Choose Image"
+msgstr "画像を選択"
+
+msgid "Choose its TTF, OTF, TTC or WOFF files, every weight and italic you have. WOFF2 isn't supported."
+msgstr "TTF、OTF、TCT、WOFFファイル、重量、イタリックファイルを選択します。 WOFF2はサポートされていません。"
+
+msgid "Choose one."
+msgstr "1 つを選択します。"
+
+msgid "Choose Role Icon"
+msgstr "役割アイコンを選択"
+
+msgid "Choose what to share"
+msgstr "共有するものを選ぶ"
+
+msgid "Chosen device"
+msgstr "チョークデバイス"
+
+msgid "Clear"
+msgstr "クリア"
+
+msgid "clear"
+msgstr "クリア"
+
+msgid "CLEAR AFTER"
+msgstr "クリアAFTER"
+
+msgid "Clear permissions"
+msgstr "許可をクリアする"
+
+msgid "Clear search"
+msgstr "明確な検索"
+
+msgid "Clear status"
+msgstr "クリアステータス"
+
+msgid "Click a sticker to send it."
+msgstr "ステッカーをクリックして送信します。"
+
+msgid "Click one to show it, or its pencil to edit it."
+msgstr "いずれかをクリックして表示するか、その鉛筆で編集します。"
+
+msgid "Click to add a note"
+msgstr "クリックしてメモを追加する"
+
+msgid "Click to copy"
+msgstr "クリックしてコピーする"
+
+msgid "Click to see what's new."
+msgstr "クリックして、新しいものを確認します。"
+
+msgid "Clicks, hovers, menus and send. Only while Yapfast is in front, never in Do Not Disturb."
+msgstr "クリック、ホバー、メニュー、送信。 FastCord が前面にある間だけ、Do Not Disturbでは絶対にありません。"
+
+msgid "Close"
+msgstr "閉じる"
+
+msgid "Close all folders"
+msgstr "すべてのフォルダを閉じる"
+
+msgid "Close DM"
+msgstr "DMを閉じる"
+
+msgid "Close post"
+msgstr "投稿を閉じる"
+
+msgid "Close search"
+msgstr "検索を閉じる"
+
+msgid "Close Settings"
+msgstr "設定を閉じる"
+
+msgid "Close thread"
+msgstr "スレッドを閉じる"
+
+msgid "Close to tray"
+msgstr "トレイに閉じる"
+
+msgid "Close {}"
+msgstr "クローズ {}"
+
+msgid "Closing the window keeps Yapfast running in the system tray, with any call."
+msgstr "ウィンドウを閉じると、システムトレイで実行されている FastCord は、任意の呼び出しで保持します。"
+
+msgid "Collapse"
+msgstr "クラッシュ"
+
+msgid "Collapse long messages"
+msgstr "長いメッセージの崩壊"
+
+msgid "Colour"
+msgstr "カラー:"
+
+msgid "Colours and effects don't show in servers, and may look different across Discord."
+msgstr "色と効果は、サーバーに表示されず、 Discord を渡って異なって見えるかもしれません。"
+
+msgid "Colours, fonts, shapes and spacing only: no theme animation, effect or motion."
+msgstr "色、フォント、形状、間隔のみ:テーマアニメーション、エフェクト、モーションなし。"
+
+msgid "Compact"
+msgstr "コンパクト"
+
+msgid "Compact puts each message on one line: the time, the name, then the text. A theme that lays messages out its own way keeps its layout."
+msgstr "コンパクトは、各メッセージを1行に置きます:時間、名前、そしてテキスト。メッセージを独自の方法でレイアウトするテーマは、そのレイアウトを維持します。"
+
+msgid "Complete"
+msgstr "エントリーフォーム"
+
+msgid "Confirm"
+msgstr "確認する"
+
+msgid "Confirm on your phone"
+msgstr "お電話にて確認"
+
+msgid "Confirming..."
+msgstr "確認..."
+
+msgid "Connect"
+msgstr "コネクト"
+
+msgid "Connect your accounts to share your in-game status and activity. You're in control of what you share."
+msgstr "アカウントを接続して、ゲーム内のステータスとアクティビティを共有できます。共有するアカウントの制御を行います。"
+
+msgid "Connect your accounts to unlock special Discord integrations"
+msgstr "特別な Discord 統合のロックを解除するためにアカウントを接続します"
+
+msgid "Connected Apps"
+msgstr "接続されたアプリ"
+
+msgid "Connected on another client"
+msgstr "別のクライアントに接続"
+
+msgid "Connecting to {}'s stream..."
+msgstr "{} のストリームに接続する..."
+
+msgid "Connecting..."
+msgstr "コネクティング"
+
+msgid "Connection"
+msgstr "コネクション"
+
+msgid "Connection lost"
+msgstr "関係は失いました"
+
+msgid "Connections"
+msgstr "コネクション"
+
+msgid "Constant bitrate"
+msgstr "定数ビットレート"
+
+msgid "Context Menu"
+msgstr "コンテキストメニュー"
+
+msgid "Copied"
+msgstr "コピッド"
+
+msgid "Copied the theme to the clipboard."
+msgstr "テーマをクリップボードにコピーしました。"
+
+msgid "Copy"
+msgstr "コピー"
+
+msgid "Copy diagnostics"
+msgstr "コピー診断"
+
+msgid "Copy ID"
+msgstr "コピーID"
+
+msgid "Copy Image"
+msgstr "コピーイメージ"
+
+msgid "Copy Link"
+msgstr "コピーリンク"
+
+msgid "Copy link"
+msgstr "コピーリンク"
+
+msgid "Copy Message ID"
+msgstr "メッセージIDのコピー"
+
+msgid "Copy Message Link"
+msgstr "コピーメッセージリンク"
+
+msgid "Copy selection"
+msgstr "コピー選択"
+
+msgid "Copy text"
+msgstr "テキストのコピー"
+
+msgid "Copy thread ID"
+msgstr "コピースレッドID"
+
+msgid "Copy User ID"
+msgstr "ユーザーIDをコピーする"
+
+msgid "Copy version"
+msgstr "コピー版"
+
+msgid "Could not clear the log: {}"
+msgstr "ログをクリアできない: {}"
+
+msgid "Could not read the log: {}"
+msgstr "ログが読まなかった: {}"
+
+msgid "Could not start your camera."
+msgstr "カメラを起動できません。"
+
+msgid "Couldn't check for updates: {}"
+msgstr "更新を確認できませんでした: {}"
+
+msgid "Couldn't load earlier messages. Retry"
+msgstr "以前のメッセージをロードできませんでした。"
+
+msgid "Couldn't load newer messages. Retry"
+msgstr "新しいメッセージをロードできませんでした。 再試行"
+
+msgid "Couldn't load the board."
+msgstr "基板をロードできません。"
+
+msgid "Couldn't load the wishlist."
+msgstr "ウィッシュリストをロードできませんでした。"
+
+msgid "Couldn't play the sound. {}"
+msgstr "音を再生できませんでした。 {}"
+
+msgid "Couldn't read the file: {}"
+msgstr "ファイルをダウンロード: {}"
+
+msgid "Couldn't read the selected file. {}"
+msgstr "選択したファイルを読み込むことができません。 {}"
+
+msgid "Couldn't remove the sound. {}"
+msgstr "音を外すことができませんでした。 {}"
+
+msgid "Couldn't save the sound. {}"
+msgstr "音を保存できませんでした。 {}"
+
+msgid "Couldn't save the theme file: {}"
+msgstr "テーマファイルを保存できません: {}"
+
+msgid "Couldn't update: {}"
+msgstr "更新できませんでした: {}"
+
+msgid "Couldn’t load available voice regions."
+msgstr "利用可能な音声領域をロードできませんでした。"
+
+msgid "Couldn’t load regions"
+msgstr "地域をロードできない"
+
+msgid "Create"
+msgstr "作成する"
+
+msgid "Create a Poll"
+msgstr "ポイルを作成する"
+
+msgid "Create a Server"
+msgstr "サーバを作成する"
+
+msgid "Create a theme"
+msgstr "テーマを作成する"
+
+msgid "Create an invite link anyone can use to join, or invite friends directly."
+msgstr "招待状リンクを作成すると、誰でも参加したり、直接友達を招待したりできます。"
+
+msgid "Create AutoMod Rule"
+msgstr "作成 AutoMod ルール"
+
+msgid "Create category"
+msgstr "カテゴリを作成する"
+
+msgid "Create Channel"
+msgstr "チャネルを作成する"
+
+msgid "Create channel"
+msgstr "チャネルを作成する"
+
+msgid "Create Channel Permissions"
+msgstr "チャネルの権限を作成する"
+
+msgid "Create Customization Question"
+msgstr "カスタム化の質問を作成する"
+
+msgid "Create Emoji"
+msgstr "絵文字の作成"
+
+msgid "Create Event"
+msgstr "イベントの作成"
+
+msgid "Create Events"
+msgstr "イベントの作成"
+
+msgid "Create Expressions"
+msgstr "表現を作成する"
+
+msgid "Create Group DM"
+msgstr "グループDMの作成"
+
+msgid "Create Integration"
+msgstr "インテグレーションの作成"
+
+msgid "Create Invite"
+msgstr "Invite の作成"
+
+msgid "Create invite"
+msgstr "招待状の作成"
+
+msgid "Create Invite Link"
+msgstr "招待状リンクを作成する"
+
+msgid "Create Onboarding"
+msgstr "オンボーディングを作成する"
+
+msgid "Create Poll"
+msgstr "Poll の作成"
+
+msgid "Create Polls"
+msgstr "Polls の作成"
+
+msgid "Create Private Threads"
+msgstr "プライベートスレッドを作成する"
+
+msgid "Create Public Threads"
+msgstr "パブリックスレッドを作成する"
+
+msgid "Create Role"
+msgstr "役割の創造"
+
+msgid "Create Server Guide"
+msgstr "サーバーガイドを作成する"
+
+msgid "Create Soundboard Sound"
+msgstr "サウンドボードのサウンドを作成する"
+
+msgid "Create Sticker"
+msgstr "ステッカーを作成する"
+
+msgid "Create text channel"
+msgstr "テキストチャネルを作成する"
+
+msgid "Create Thread"
+msgstr "スレッドを作成する"
+
+msgid "Create voice channel"
+msgstr "音声チャンネルを作成する"
+
+msgid "Create Voice Channel Status"
+msgstr "音声チャンネルのステータスを作成する"
+
+msgid "Create Webhook"
+msgstr "Webhook の作成"
+
+msgid "Create {}"
+msgstr "作成 {}"
+
+msgid "Creating server..."
+msgstr "サーバの作成"
+
+msgid "Creating..."
+msgstr "作成する..."
+
+msgid "Credentials are stored in the OS credential store."
+msgstr "クレデンシャルは、OSクレデンシャルストアに保存されます。"
+
+msgid "Current activity"
+msgstr "現在の活動"
+
+msgid "CURRENT PASSWORD"
+msgstr "流暢なパスワード"
+
+msgid "Current: {}"
+msgstr "現在の: {}"
+
+msgid "Custom"
+msgstr "カスタマイズ"
+
+msgid "Custom games"
+msgstr "カスタムゲーム"
+
+msgid "Custom invite link"
+msgstr "カスタム招待リンク"
+
+msgid "Custom keybinds"
+msgstr "カスタムキーバインド"
+
+msgid "Custom role icons"
+msgstr "カスタムロールアイコン"
+
+msgid "Custom server invite background"
+msgstr "カスタムサーバーはバックグラウンドを招待します"
+
+msgid "Custom sound set"
+msgstr "カスタムサウンドセット"
+
+msgid "Custom status"
+msgstr "カスタムステータス"
+
+msgid "Custom themes"
+msgstr "カスタムテーマ"
+
+msgid "Customize"
+msgstr "カスタマイズ"
+
+msgid "Customize how your server appears in invite links and, if enabled, in Server Discovery and Announcement Channel messages."
+msgstr "サーバがリンクを招待し、有効にされている場合は、サーバーディスカバリーと通知チャネルメッセージで表示される方法をカスタマイズします。"
+
+msgid "Customize your profile for every server, from avatar decorations to bios. Only with Nitro."
+msgstr "アバターデコレーションからバイオまで、あらゆるサーバーのプロファイルをカスタマイズします。 Nitro のみ。"
+
+msgid "Customize Your Server"
+msgstr "サーバーをカスタマイズする"
+
+msgid "Cut"
+msgstr "カットアウト"
+
+msgid "Dark"
+msgstr "ダーク"
+
+msgid "Date and time"
+msgstr "日付と時刻"
+
+msgid "Date format"
+msgstr "日付形式"
+
+msgid "Date Posted"
+msgstr "投稿日:"
+
+msgid "dates, author type, and more"
+msgstr "日付、著者の種類、およびその他"
+
+msgid "Day/Month/Year"
+msgstr "日/月/年"
+
+msgid "Deafen"
+msgstr "ディーフエン"
+
+msgid "Deafen Members"
+msgstr "会員特典"
+
+msgid "Deafened"
+msgstr "脱泡剤"
+
+msgid "Deafening"
+msgstr "脱泡剤"
+
+msgid "Deauthorize"
+msgstr "不正行為"
+
+msgid "Deauthorize Application"
+msgstr "アプリケーションを承認する"
+
+msgid "Deauthorizing..."
+msgstr "許可解除..."
+
+msgid "Decline"
+msgstr "スケジュール"
+
+msgid "DeepFilterNet"
+msgstr "DeepFilterNet"
+
+msgid "DeepFilterNet also takes out typing and other sudden noise. RNNoise uses less processing. Off sends your microphone as it is, for a quiet room. A call going on switches straight away."
+msgstr "DeepFilterNet はまた、タイピングや他の突然の騒音を取り除きます。 RNNoise はより少ない処理を使用します。 オフは、それが静かな部屋のために、あなたのマイクロフォンを送信します。 すぐにスイッチに乗る呼び出し。"
+
+msgid "Default"
+msgstr "デフォルト"
+
+msgid "Default ({})"
+msgstr "デフォルト({})"
+
+msgid "Default keybinds"
+msgstr "デフォルトキーバインド"
+
+msgid "DEFAULT NOTIFICATION SETTINGS"
+msgstr "DEFAULT 通知設定"
+
+msgid "Default Permissions"
+msgstr "デフォルト権限"
+
+msgid "Del"
+msgstr "デルタ"
+
+msgid "Delete"
+msgstr "削除"
+
+msgid "Delete '{}'"
+msgstr "削除 ' {} '"
+
+msgid "Delete Category"
+msgstr "カテゴリを削除"
+
+msgid "Delete category"
+msgstr "カテゴリを削除"
+
+msgid "Delete Channel"
+msgstr "チャネルの削除"
+
+msgid "Delete channel"
+msgstr "チャネルの削除"
+
+msgid "Delete Channel Permissions"
+msgstr "チャネルの許可を削除します。"
+
+msgid "Delete Customization Question"
+msgstr "カスタム化の質問を削除します。"
+
+msgid "Delete Emoji"
+msgstr "エモジを削除"
+
+msgid "Delete Integration"
+msgstr "インテグレーションを削除"
+
+msgid "Delete Invite"
+msgstr "招待状削除"
+
+msgid "Delete it for good"
+msgstr "良いためにそれを削除する"
+
+msgid "Delete Message"
+msgstr "メッセージの削除"
+
+msgid "Delete message"
+msgstr "メッセージの削除"
+
+msgid "delete message"
+msgstr "メッセージの削除"
+
+msgid "Delete Messages"
+msgstr "メッセージの削除"
+
+msgid "Delete Permission Settings"
+msgstr "パーミッション設定の削除"
+
+msgid "Delete post"
+msgstr "投稿の削除"
+
+msgid "Delete Role"
+msgstr "ロールの削除"
+
+msgid "Delete Server"
+msgstr "サーバーの削除"
+
+msgid "Delete Soundboard Sound"
+msgstr "サウンドボードの音を削除します。"
+
+msgid "Delete Sticker"
+msgstr "ステッカーの削除"
+
+msgid "DELETE THEIR MESSAGES FROM"
+msgstr "自分のメッセージの削除"
+
+msgid "Delete theme"
+msgstr "テーマの削除"
+
+msgid "Delete Thread"
+msgstr "スレッドの削除"
+
+msgid "Delete thread"
+msgstr "スレッドの削除"
+
+msgid "Delete Voice Channel Status"
+msgstr "音声チャンネルのステータスを削除します。"
+
+msgid "Delete Webhook"
+msgstr "Webhookを削除"
+
+msgid "Delete {}"
+msgstr "削除 {}"
+
+msgid "Deleting..."
+msgstr "削除する..."
+
+msgid "DESCRIPTION"
+msgstr "ソリューション"
+
+msgid "Descriptions are optional but must be more than 1 character."
+msgstr "説明は任意ですが、1文字以上でなければなりません。"
+
+msgid "Desktop notifications"
+msgstr "デスクトップ通知"
+
+msgid "Desktop notifications are off."
+msgstr "デスクトップ通知はオフです。"
+
+msgid "Developer"
+msgstr "デベロッパー"
+
+msgid "Developer Mode"
+msgstr "開発者モード"
+
+msgid "Development build"
+msgstr "開発ビルド"
+
+msgid "Devices"
+msgstr "デバイス"
+
+msgid "Didn’t receive a code or it expired? Resend it."
+msgstr "コードを受け取りなかったり、期限が切れてしまったりしないか? それを返済する。"
+
+msgid "Direct message"
+msgstr "ダイレクトメッセージ"
+
+msgid "Direct Messages"
+msgstr "ダイレクトメッセージ"
+
+msgid "Direct messages"
+msgstr "ダイレクトメッセージ"
+
+msgid "Disable Video"
+msgstr "無効なビデオ"
+
+msgid "Discard"
+msgstr "ディスクガード"
+
+msgid "Discard unsaved changes?"
+msgstr "未保存の変更を捨てる?"
+
+msgid "Disconnect"
+msgstr "接続解除"
+
+msgid "Disconnect Member"
+msgstr "会員を切断する"
+
+msgid "Discord and Matrix show"
+msgstr "Discord と Matrix ショー"
+
+msgid "Discord asks for a captcha first. Solve it in your browser."
+msgstr "Discord は、カプチャを最初に依頼します。お使いのブラウザで解決してください。"
+
+msgid "Discord is disconnected. Yapfast is reconnecting."
+msgstr "Discord は切断されます。 FastCord は再接続します。"
+
+msgid "Discord is sending a code to your phone."
+msgstr "Discord は電話にコードを送っています。"
+
+msgid "Discord keeps it for all your devices."
+msgstr "Discord は、すべてのデバイスに保管します。"
+
+msgid "Discord no longer trusts this link. Remove it and link the account again."
+msgstr "Discord は、このリンクを信頼しなくなりました。削除し、再度アカウントをリンクします。"
+
+msgid "Discord shows"
+msgstr "Discord ショー"
+
+msgid "Discord thinks {} may be spam"
+msgstr "Discord 考え {} かもしれない スパム"
+
+msgid "Discord token"
+msgstr "Discord トークン"
+
+msgid "Discord voice and its level aren't available on this system yet."
+msgstr "Discord 声とそのレベルはまだこのシステムでは利用できません。"
+
+msgid "Discord's own app sends the channel's bitrate, 64 kbps unless the server changes it, and at most 384 kbps on a server with three boosts, which is as far as this goes."
+msgstr "Discord 独自のアプリは、サーバーが変更しない限り、チャンネルのビットレート、64 kbps、および3つのブーストを持つサーバー上のほとんどの384 kbpsで、これは行く限りです。"
+
+msgid "discord:// links from other apps and shortcuts open here instead of Discord."
+msgstr "discord:// は、 Discord ではなく、他のアプリとショートカットからリンクします。"
+
+msgid "Discover"
+msgstr "詳しくはこちら"
+
+msgid "Dismiss"
+msgstr "免責事項"
+
+msgid "Dismiss message"
+msgstr "メッセージを送信する"
+
+msgid "Display"
+msgstr "ディスプレイ"
+
+msgid "Display name"
+msgstr "ディスプレイ名"
+
+msgid "Display Name Style"
+msgstr "表示名前 様式"
+
+msgid "Display on profile"
+msgstr "プロフィールの表示"
+
+msgid "Display role members separately from online members"
+msgstr "オンライン会員とは別にロールメンバーを表示"
+
+msgid "Display {} as your status"
+msgstr "{} をステータスとして表示する"
+
+msgid "Do Not Disturb"
+msgstr "取り込み中"
+
+msgid "Do not filter"
+msgstr "フィルターを取らない"
+
+msgid "Don't ask again"
+msgstr "もう一度尋ねないでください"
+
+msgid "Don't delete any"
+msgstr "削除しないでください"
+
+msgid "Don't show again"
+msgstr "再び表示しないでください"
+
+msgid "Done"
+msgstr "完了"
+
+msgid "Downloading"
+msgstr "ダウンロード"
+
+msgid "Downloading {}%"
+msgstr "ダウンロード {}%"
+
+msgid "Draw all of Yapfast in your own font. Code and emoji keep their fonts."
+msgstr "自分のフォントですべての FastCord を描画します。コードと絵文字はフォントを保持します。"
+
+msgid "Draw role colour gradients"
+msgstr "ロールカラーグラデーションを描画する"
+
+msgid "Draw text glow"
+msgstr "テキストを描画する"
+
+msgid "Drop-down lists and scroll bars draw dark to match."
+msgstr "ドロップダウンリストとスクロールバーは、一致するように暗く描画します。"
+
+msgid "Duplicate channel"
+msgstr "重複チャネル"
+
+msgid "Duplicate Role"
+msgstr "重複ロール"
+
+msgid "DURATION"
+msgstr "DURATION(デュレーション)"
+
+msgid "e.g.: Airhorn"
+msgstr "例:エアホーン"
+
+msgid "e.g.: cat hug"
+msgstr "例:猫の抱擁"
+
+msgid "Each as #rgb, #rrggbb or #rrggbbaa, or picked from its swatch. The window shows a change as you make it."
+msgstr "#rgb、#rrggbb または #rrggbbaa としてそれぞれ、またはそのスウォッチから選択します。ウィンドウは変更を表示します。"
+
+msgid "Each Discord server's notification settings and your Matrix notification rules decide"
+msgstr "各 Discord サーバの通知設定と Matrix 通知ルールは決定します"
+
+msgid "Each Discord server's notification settings decide"
+msgstr "各 Discord サーバの通知設定が決定"
+
+msgid "Each is numbered in its corner."
+msgstr "それぞれがその角に数えられます。"
+
+msgid "Each sound"
+msgstr "各音の音"
+
+msgid "Earlier messages"
+msgstr "初期メッセージ"
+
+msgid "Edit"
+msgstr "編集"
+
+msgid "Edit category"
+msgstr "カテゴリを編集する"
+
+msgid "Edit channel"
+msgstr "チャネルの編集"
+
+msgid "Edit Group"
+msgstr "編集グループ"
+
+msgid "Edit group"
+msgstr "グループ編集"
+
+msgid "Edit Group Icon"
+msgstr "グループアイコンの編集"
+
+msgid "Edit keybind"
+msgstr "キーバインドの編集"
+
+msgid "Edit message"
+msgstr "メッセージの編集"
+
+msgid "Edit post"
+msgstr "編集投稿"
+
+msgid "Edit Profile"
+msgstr "編集プロファイル"
+
+msgid "Edit profile"
+msgstr "プロファイルの編集"
+
+msgid "Edit Role — {}"
+msgstr "編集ロール — {}"
+
+msgid "Edit server profile"
+msgstr "サーバプロファイルの編集"
+
+msgid "Edit Sound"
+msgstr "サウンドを編集する"
+
+msgid "Edit Sticker"
+msgstr "ステッカーの編集"
+
+msgid "Edit tags"
+msgstr "タグの編集"
+
+msgid "Edit thread"
+msgstr "スレッドの編集"
+
+msgid "Edit {}"
+msgstr "編集 {}"
+
+msgid "Education"
+msgstr "教育機関"
+
+msgid "Effect"
+msgstr "エフェクト"
+
+msgid "Effect on"
+msgstr "効果について"
+
+msgid "Either way, your phone gets notifications while you're away."
+msgstr "いずれにしても、電話が消えている間に通知されます。"
+
+msgid "Embed Links"
+msgstr "リンクを埋め込む"
+
+msgid "Emoji"
+msgstr "エモジ"
+
+msgid "EMOJI MATCHING :{}"
+msgstr "EMOJI MATCHING: {} _ 株式会社エモージ"
+
+msgid "Enable Invites"
+msgstr "招待状を有効にする"
+
+msgid "Enable Reduced Motion"
+msgstr "減らされた動きを可能にして下さい"
+
+msgid "Encode streams with the GPU"
+msgstr "GPUでストリームをエンコードする"
+
+msgid "End Poll Now"
+msgstr "終了 投票する 今"
+
+msgid "End Stage"
+msgstr "エンドステージ"
+
+msgid "End the poll now? This will close it immediately and reveal the results."
+msgstr "今すぐ投票を終了しますか? これはすぐに閉じ、結果を表示します。"
+
+msgid "End-to-end encrypted"
+msgstr "エンドツーエンド暗号化"
+
+msgid "Engaged in suspected spam activity"
+msgstr "疑わしいスパム活動に関与"
+
+msgid "Engagement"
+msgstr "エンゲージメント"
+
+msgid "Enhanced live preview quality"
+msgstr "ライブプレビュー品質の向上"
+
+msgid "Enjoy this moment. Then jump in when you're ready."
+msgstr "この瞬間をお楽しみください。準備ができたらジャンプします。"
+
+msgid "Enter a message to start the conversation!"
+msgstr "会話を開始するメッセージを入力してください!"
+
+msgid "Enter a message..."
+msgstr "メッセージを入力してください。"
+
+msgid "Enter a new username and your existing password."
+msgstr "新しいユーザー名と既存のパスワードを入力します。"
+
+msgid "Enter a username"
+msgstr "ユーザー名を入力してください。"
+
+msgid "Enter an executable and a name of up to 128 characters, without line breaks."
+msgstr "実行可能文字と最大128文字の名を、行が切れずに入力します。"
+
+msgid "Enter an executable or a name, without line breaks."
+msgstr "改行なしで実行可能か名前を、入れて下さい。"
+
+msgid "Enter one of your 8-digit backup codes. Each works only once."
+msgstr "8桁のバックアップコードを1つ入力します。それぞれが一度だけ動作します。"
+
+msgid "ENTER SERVER NAME"
+msgstr "お名前を入力してください。"
+
+msgid "Enter the 6-digit code Discord sent to {}."
+msgstr "{} に送信された6桁のコード Discord を入力してください。"
+
+msgid "Enter the 6-digit code from your authenticator app."
+msgstr "認証アプリから6桁のコードを入力してください。"
+
+msgid "Enter your password."
+msgstr "パスワードを入力してください。"
+
+msgid "Entertainment"
+msgstr "エンターテイメント"
+
+msgid "Entrance sound"
+msgstr "エントランスサウンド"
+
+msgid "Entrance sounds play to everyone as you join a voice channel. They need Nitro."
+msgstr "声のチャンネルに参加して、全員に音を響かせます。 Nitro が必要です。"
+
+msgid "ESC"
+msgstr "ESC"
+
+msgid "escape to"
+msgstr "エスケープ"
+
+msgid "Est. {}"
+msgstr "Est. {} の特長"
+
+msgid "Even out your voice"
+msgstr "声を出しても"
+
+msgid "Event volume"
+msgstr "イベントのボリューム"
+
+msgid "Events"
+msgstr "イベント"
+
+msgid "Events Permissions"
+msgstr "イベントの許可"
+
+msgid "EVERY COLOUR"
+msgstr "あらゆる色"
+
+msgid "Everyone in this channel"
+msgstr "このチャンネルでみんな"
+
+msgid "Everyone in this server sees it. Leave it empty to go by your name."
+msgstr "このサーバーでは、すべての人が参照しています。名前で行くために空にしてください。"
+
+msgid "Everyone in this server sees it. Leave it empty to reset it to their name."
+msgstr "このサーバーの全ての人が参照します。名前にリセットするために空にします。"
+
+msgid "Everyone online here"
+msgstr "オンラインでのお問い合わせはこちら"
+
+msgid "Everything an installed theme has: every animation, at the rate it asks for."
+msgstr "インストールされたテーマはすべて:すべてのアニメーション、それが要求するレートで。"
+
+msgid "ex. True"
+msgstr "ex. 真の"
+
+msgid "Executable name or full path"
+msgstr "実行可能名またはフルパス"
+
+msgid "Executable, full path or name shown after Playing"
+msgstr "再生後に示されている実行可能、フルパスまたは名前"
+
+msgid "Exit"
+msgstr "エントランス"
+
+msgid "Exit full screen"
+msgstr "全画面を終了"
+
+msgid "Expand"
+msgstr "拡大する"
+
+msgid "Experience"
+msgstr "体験プラン"
+
+msgid "EXPIRE AFTER"
+msgstr "EXPIRE AFTERの特長"
+
+msgid "EXPIRES"
+msgstr "EXPIRES(エクスプロレス)"
+
+msgid "expires in 30 minutes"
+msgstr "有効期限: 30 分"
+
+msgid "expires in a day"
+msgstr "一日中期限切れ"
+
+msgid "expires in an hour"
+msgstr "1時間で期限切れ"
+
+msgid "expires in {n} day"
+msgid_plural "expires in {n} days"
+msgstr[0] "有効期限: {n} 日"
+
+msgid "expires in {n} hour"
+msgid_plural "expires in {n} hours"
+msgstr[0] "有効期限: {n} 時間"
+
+msgid "Explore communities"
+msgstr "コミュニティを探索する"
+
+msgid "Explore local preview"
+msgstr "ローカルプレビューを見る"
+
+msgid "Export"
+msgstr "輸出入"
+
+msgid "Export theme"
+msgstr "輸出テーマ"
+
+msgid "Exported to {}."
+msgstr "{} に輸出される。"
+
+msgid "EXPRESSION"
+msgstr "エクスプレス"
+
+msgid "Favorites"
+msgstr "お気に入り"
+
+msgid "Feature Item on Home"
+msgstr "ホーム上の特徴項目"
+
+msgid "Felt piano"
+msgstr "フェルトピアノ"
+
+msgid "FILE"
+msgstr "フリル"
+
+msgid "File should be APNG, JPG, PNG or GIF (512 KB max)"
+msgstr "ファイルは APNG、JPG、PNG、GIF(最大512 KB)でなければなりません。"
+
+msgid "Filter"
+msgstr "フィルター"
+
+msgid "Filter by Action"
+msgstr "アクションによるフィルタ"
+
+msgid "Filter by User"
+msgstr "ユーザーによるフィルタ"
+
+msgid "Filter messages from all members"
+msgstr "すべてのメンバーからメッセージをフィルタリング"
+
+msgid "Filter messages from server members without roles"
+msgstr "役割のないサーバーメンバーからのメッセージのフィルタリング"
+
+msgid "Filter messages from server members you may not know."
+msgstr "知らないサーバーメンバーからメッセージをフィルタリングできます。"
+
+msgid "Filters"
+msgstr "フィルター"
+
+msgid "Find a conversation"
+msgstr "会話を見つける"
+
+msgid "Find a friend"
+msgstr "友達を探す"
+
+msgid "Find a friend, or type a Matrix id"
+msgstr "友人を見つけるか、または Matrix idを入力します。"
+
+msgid "Find an emoji"
+msgstr "絵文字の検索"
+
+msgid "Find Invite"
+msgstr "招待状検索"
+
+msgid "Find one in the Marketplace, add one from its GitHub repository, or make your own in Create."
+msgstr "Marketplace で 1 つを見つけ、GitHub リポジトリから 1 つを追加したり、 Create で自分を作ったりできます。"
+
+msgid "Find or start a conversation"
+msgstr "会話を見つけるか、または始める"
+
+msgid "Find the perfect sticker"
+msgstr "完璧なステッカーを見つける"
+
+msgid "Fine noise in the frost, as on frosted glass."
+msgstr "曇りガラスのように霜の罰金の騒音。"
+
+msgid "Finish"
+msgstr "フィニッシュ"
+
+msgid "Finish linking {} in your browser, signed in to Discord there. It shows here once Discord has it."
+msgstr "お使いのブラウザで {} リンクを完了, そこに Discord に署名. これは、一度ここに示します Discord それを持っています."
+
+msgid "Finish this server's onboarding questions to customize your channels and roles."
+msgstr "このサーバーのオンボーディングに関する質問を記入して、チャネルとロールをカスタマイズします。"
+
+msgid "Flags"
+msgstr "フラッグス"
+
+msgid "Flash the taskbar"
+msgstr "タスクバーをフラッシュする"
+
+msgid "Flute"
+msgstr "フルート"
+
+msgid "Fold down"
+msgstr "フォールドダウン"
+
+msgid "Follow"
+msgstr "フォローする"
+
+msgid "Follow category"
+msgstr "フォローカテゴリ"
+
+msgid "Follow post"
+msgstr "フォローする"
+
+msgid "Follow the theme"
+msgstr "テーマをフォロー"
+
+msgid "Following"
+msgstr "フォロー"
+
+msgid "Font"
+msgstr "ふるさと"
+
+msgid "Font smoothing"
+msgstr "フォントスムース"
+
+msgid "Font smoothing changes when Yapfast restarts. Restarting leaves any call."
+msgstr "FastCord が再起動すると、フォントのスムーズな変更。 任意の呼び出しを再起動します。"
+
+msgid "Fonts"
+msgstr "フォント"
+
+msgid "Food & drink"
+msgstr "フード&ドリンク"
+
+msgid "For 1 hour"
+msgstr "1時間以上"
+
+msgid "For 15 minutes"
+msgstr "約15分"
+
+msgid "For a bare or echoey room that makes your voice sound far away."
+msgstr "声を遠く離れたところに響くような、お洒落なお部屋です。"
+
+msgid "For a mic you process with EasyEffects and the like. Turns off echo cancellation, noise suppression, automatic gain, evening out your voice and the voice gate, so voice activity sends all the time. Push to talk still works."
+msgstr "EasyEffects などの操作で処理するマイクです。エコーのキャンセル、ノイズ抑制、自動ゲイン、ボイスと音声ゲートを一晩停止するなど、ボイスアクティビティがすべて送信されます。プッシュして話します。"
+
+msgid "For a mic you process with Equalizer APO and the like. Turns off echo cancellation, noise suppression, automatic gain, evening out your voice and the voice gate, so voice activity sends all the time. Push to talk still works. Turning it on also lets Windows' effects run, which Equalizer APO needs."
+msgstr "マイクでは、Equalizer APO などの処理を処理します。エコーのキャンセル、ノイズ抑制、自動ゲインをオフにし、あなたの声と音声ゲートを夕方に、ボイスアクティビティがすべての時間を送信します。話すためにプッシュはまだ機能します。それを有効にすると、Windowsのエフェクトが実行され、Equalizer APOが必要とする。"
+
+msgid "For Discord's messages, pictures, captchas and the connections calls start with."
+msgstr "Discord のメッセージ、写真、カプチャス、接続コールが始まります。"
+
+msgid "For new messages while Yapfast isn't in front. Clicking one opens the conversation."
+msgstr "FastCord のメッセージは前向きではありません。クリックすると会話が開きます。"
+
+msgid "for {} d"
+msgstr "のための {} d"
+
+msgid "For {} hours"
+msgstr "{} 時間用"
+
+msgid "for {} hr"
+msgstr "のための {} 時間"
+
+msgid "for {} min"
+msgstr "{} 分"
+
+msgid "For {} minutes"
+msgstr "{} 分"
+
+msgid "Forward"
+msgstr "フォワード"
+
+msgid "Forward To"
+msgstr "フォワードへ"
+
+msgid "Forwarded"
+msgstr "フォワード"
+
+msgid "Frame rate"
+msgstr "フレームレート"
+
+msgid "Free Slots"
+msgstr "無料スロット"
+
+msgid "Frequently Used"
+msgstr "頻繁に使用される"
+
+msgid "Friend Request Sent"
+msgstr "友人の要求送信者"
+
+msgid "Friend requests and messages from people you don't know show up here."
+msgstr "ここに表示していない人からのリクエストやメッセージを友人に送ってください。"
+
+msgid "Friends"
+msgstr "フレンド"
+
+msgid "Friends Since"
+msgstr "友達から"
+
+msgid "From clipboard"
+msgstr "クリップボードから"
+
+msgid "From file"
+msgstr "ファイルから"
+
+msgid "Frost"
+msgstr "フロスト"
+
+msgid "Frost each pane"
+msgstr "各ペインをフロスト"
+
+msgid "Frosted glass"
+msgstr "フロステッドガラス"
+
+msgid "frosted glass"
+msgstr "曇りガラス"
+
+msgid "Full"
+msgstr "ふりがな"
+
+msgid "Full screen"
+msgstr "全画面"
+
+msgid "Full takes out the most noise, but can cut off giggles and breathy laughs. Medium and Light leave a little of the room's sound in, which can sound more natural, and let a little more noise through."
+msgstr "騒音が最も多いですが、ジグルや息をのむような笑いを切ることができます。ミディアムとライトは、より自然に聞こえる室内の音を少し残し、もう少しノイズを放ちます。"
+
+msgid "Gallery View"
+msgstr "ギャラリービュー"
+
+msgid "Game Activity"
+msgstr "ゲーム活動"
+
+msgid "Gaming"
+msgstr "キャンペーン"
+
+msgid "General Category Permissions"
+msgstr "一般カテゴリー 許可"
+
+msgid "General Channel Permissions"
+msgstr "一般チャネルの許可"
+
+msgid "General Server Permissions"
+msgstr "一般的なサーバー権限"
+
+msgid "Generate a new link"
+msgstr "新しいリンクを生成"
+
+msgid "Get the newest features before release. Expect some bugs."
+msgstr "リリース前に最新の機能を入手してください。いくつかのバグを期待してください。"
+
+msgid "Get the party started by uploading a sound"
+msgstr "音をアップロードしてパーティーを始めよう"
+
+msgid "Get the party started by uploading an emoji"
+msgstr "絵文字をアップロードして、パーティーを始めよう"
+
+msgid "Getting a code..."
+msgstr "コードの取得..."
+
+msgid "Gg"
+msgstr "Gg"
+
+msgid "GIFs"
+msgstr "GIFs"
+
+msgid "Give it a name."
+msgstr "名前をつけて下さい。"
+
+msgid "Give the role a name."
+msgstr "役割を名づけます。"
+
+msgid "Give your new server a personality with a name and an icon. You can always change it later."
+msgstr "新しいサーバーを名前とアイコンで個性を与えます。 後で変更することができます。"
+
+msgid "Glass edges"
+msgstr "ガラスエッジ"
+
+msgid "Glow"
+msgstr "グロウ"
+
+msgid "Go back"
+msgstr "戻る"
+
+msgid "Go back to vote"
+msgstr "投票に戻る"
+
+msgid "Go Live"
+msgstr "ライブを行く"
+
+msgid "Go to Server"
+msgstr "サーバへ"
+
+msgid "Go to server"
+msgstr "サーバへ"
+
+msgid "Go to Settings"
+msgstr "設定に移動"
+
+msgid "Got It"
+msgstr "そこまで行く"
+
+msgid "GPU encoding is unavailable for this stream. Using H.264 on the CPU."
+msgstr "GPUエンコーディングは、このストリームでは使用できません。 CPU で H.264 を使用します。"
+
+msgid "GPU rendering failed to start, so Yapfast is using software rendering."
+msgstr "GPU レンダリングが起動できなかったため、 FastCord はソフトウェアのレンダリングを使っています。"
+
+msgid "Gradient"
+msgstr "グラデーション"
+
+msgid "Grain"
+msgstr "サインイン"
+
+msgid "Grayscale"
+msgstr "グレースケール"
+
+msgid "Grayscale smooths letter edges with shades of gray. Subpixel uses the display's color channels for sharper edges. None turns smoothing off."
+msgstr "グレースケールは、灰色の色合いで文字のエッジを滑らかにします。サブピクセルは、ディスプレイのカラーチャネルを使用して、シャープなエッジ。どれも滑らかにオフになります。"
+
+msgid "Grid View"
+msgstr "グリッドビュー"
+
+msgid "group"
+msgstr "グループ"
+
+msgid "Gummy"
+msgstr "Gummy"
+
+msgid "Happening now"
+msgstr "今のハッペン"
+
+msgid "Hardware acceleration. Off, Yapfast draws on the processor, which uses about half the memory."
+msgstr "ハードウェアアクセラレーション. オフ, FastCord プロセッサ上で描画します。, 約半分のメモリを使用します。."
+
+msgid "Headbang"
+msgstr "Headbang"
+
+msgid "Heavy animations stay still, the rest run at up to 30 frames a second and pause while Yapfast isn't focused."
+msgstr "重いアニメーションはまだ残りは、 FastCord が焦点を合わせていない間、最大30フレーム秒で実行し、一時停止します。"
+
+msgid "Help"
+msgstr "お問い合わせ"
+
+msgid "here's a link "
+msgstr "リンクはこちら "
+
+msgid "Hidden by streamer mode"
+msgstr "ストリームモードによって隠される"
+
+msgid "Hide Activity Cards"
+msgstr "アクティビティカードを隠す"
+
+msgid "Hide cursor when sharing"
+msgstr "共有時にカーソルを隠す"
+
+msgid "Hide member list"
+msgstr "会員リストを隠す"
+
+msgid "Hide Members"
+msgstr "会員を隠す"
+
+msgid "Hide messages from people you blocked"
+msgstr "ブロックされた人々からメッセージを隠す"
+
+msgid "Hide muted channels"
+msgstr "ミュートされたチャネルを隠す"
+
+msgid "Hide post guidelines"
+msgstr "投稿のガイドラインを隠す"
+
+msgid "Hide preview"
+msgstr "プレビューを非表示"
+
+msgid "Hide profile"
+msgstr "プロフィールを隠す"
+
+msgid "Hide Styles"
+msgstr "スタイルを隠す"
+
+msgid "Hide Voice Channels"
+msgstr "ボイスチャネルを隠す"
+
+msgid "High"
+msgstr "高知県 高知市"
+
+msgid "Higher quality"
+msgstr "高品質品質"
+
+msgid "Highest"
+msgstr "最新記事"
+
+msgid "Hints to your router that voice packets are high priority."
+msgstr "音声パケットが優先されるルータにヒントを与えます。"
+
+msgid "Hold Alt over a channel or DM to see its newest messages without opening it."
+msgstr "Alt をチャンネルまたは DM で保持し、開くことなく最新のメッセージが表示されます。"
+
+msgid "Hold shift when clearing embeds to skip this modal."
+msgstr "このモーダルをスキップするために埋め込むときにシフトを保持します。"
+
+msgid "HOMESERVER"
+msgstr "トップページ"
+
+msgid "How far the mouse wheel or touchpad moves lists and message fields."
+msgstr "マウスホイールやタッチパッドがリストやメッセージフィールドを移動する距離。"
+
+msgid "How letter edges are smoothed. Changes take effect after restarting Yapfast."
+msgstr "手紙のエッジが滑らかになる方法。 FastCord を再起動した後、変更は効果を取ります。"
+
+msgid "How long your microphone keeps sending after you let go of the key."
+msgstr "マイクがキーを移動した後に送信し続けるのはどのくらいの時間です。"
+
+msgid "How loud calls play."
+msgstr "ラウドコールの再生方法。"
+
+msgid "How loud calls send your microphone."
+msgstr "マイクを大声で送る方法"
+
+msgid "How loud soundboard sounds play in calls, yours and everyone else's."
+msgstr "大声のサウンドボードは、電話やお客さん、そしてみんなの音を鳴らします。"
+
+msgid "How loud sounds for messages, voice and streams play."
+msgstr "メッセージ、音声、ストリームの再生に大きな音が聞こえる方法。"
+
+msgid "How loud the theme's interface sounds play."
+msgstr "テーマのインターフェイスが再生する音を大声にする方法。"
+
+msgid "How much data your voice takes. Yapfast sends 128 kbps unless changed."
+msgstr "音声がどのくらいのデータがかかります。 FastCord は変更されない限り128kbpsを送信します。"
+
+msgid "How much of an installed theme runs: every animation, the light ones, or none."
+msgstr "インストールされたテーマの実行回数:すべてのアニメーション、ライトワン、またはどれも。"
+
+msgid "How much of the noise it takes out."
+msgstr "ノイズの量はどのくらいかかります。"
+
+msgid "How much of your desktop shows through the window's background."
+msgstr "デスクトップがウィンドウのバックグラウンドで表示する回数。"
+
+msgid "How much of your desktop shows through the window's background. Text, menus and popouts stay solid. 0% is the solid window."
+msgstr "デスクトップがウィンドウのバックグラウンドでどれだけ表示されているか。テキスト、メニュー、ポップアップは固まります。 0% はソリッドウィンドウです。"
+
+msgid "How much Yapfast writes to its log."
+msgstr "FastCord がログに書き込むのはいくらですか?"
+
+msgid "I acknowledge that by transferring ownership of this server to {}, it officially belongs to them."
+msgstr "私は、このサーバーの所有権を {} に譲渡することにより、正式にそれらに属していることを認めます。"
+
+msgid "I have read and agree to the rules"
+msgstr "ルールを読み、同意する"
+
+msgid "ICON"
+msgstr "アイコン"
+
+msgid "Icons"
+msgstr "アイコン"
+
+msgid "Icons from Solar by 480 Design (CC BY 4.0), many of them adapted, and from Lucide (ISC)."
+msgstr "太陽から480のデザイン(CC BY 4.0)、それらの多くは適応し、Lucide(ISC)のアイコン。"
+
+msgid "Idle"
+msgstr "アイドル"
+
+msgid "Ignore"
+msgstr "イグノーレ"
+
+msgid "Ignore Request"
+msgstr "無視リクエスト"
+
+msgid "Ignored accounts"
+msgstr "無視されたアカウント"
+
+msgid "Ignored message."
+msgstr "無視されたメッセージ。"
+
+msgid "Ignored user"
+msgstr "無視されたユーザー"
+
+msgid "IMAGE"
+msgstr "インフォメーション"
+
+msgid "Images"
+msgstr "イメージ"
+
+msgid "Import"
+msgstr "インポート"
+
+msgid "Import theme"
+msgstr "インポートテーマ"
+
+msgid "Imported {}."
+msgstr "輸入された {} 。"
+
+msgid "In a Voice Channel"
+msgstr "音声チャンネルで"
+
+msgid "In order to change this setting, you must have 2FA enabled on your account."
+msgstr "この設定を変更するには、アカウントに2FAを有効にする必要があります。"
+
+msgid "In voice"
+msgstr "声で見る"
+
+msgid "In voice for {}"
+msgstr "{} の音声で"
+
+msgid "In {}"
+msgstr "で {}"
+
+msgid "INACTIVE CHANNEL"
+msgstr "インタラクション・チャンネル"
+
+msgid "Inbox"
+msgstr "インボックス"
+
+msgid "Include nightly builds"
+msgstr "ナイトリービルドを含める"
+
+msgid "Include seconds in message timestamps."
+msgstr "メッセージのタイムスタンプに秒を含める。"
+
+msgid "Incoming call"
+msgstr "着信コール"
+
+msgid "Incoming call."
+msgstr "着信コール。"
+
+msgid "Indexing"
+msgstr "インデックス作成"
+
+msgid "Input"
+msgstr "インフォメーション"
+
+msgid "INPUT LEVEL"
+msgstr "インプット・レヴェル"
+
+msgid "Input mode"
+msgstr "入力モード"
+
+msgid "Input options"
+msgstr "入力オプション"
+
+msgid "Input sensitivity"
+msgstr "入力感度"
+
+msgid "Install a theme from its GitHub repository."
+msgstr "GitHubリポジトリからテーマをインストールします。"
+
+msgid "Install updates automatically"
+msgstr "更新を自動的にインストールする"
+
+msgid "INSTALLED"
+msgstr "インストール"
+
+msgid "Installed"
+msgstr "インストール済み"
+
+msgid "Installed themes"
+msgstr "インストールされたテーマ"
+
+msgid "Installers are for Windows."
+msgstr "インストーラはWindows用です。"
+
+msgid "INTEGRATION"
+msgstr "インテグレーション"
+
+msgid "Integration"
+msgstr "インテグレーション"
+
+msgid "Integrations"
+msgstr "ソリューション"
+
+msgid "Interface sound volume"
+msgstr "インターフェイスの健全な容積"
+
+msgid "Interface sounds"
+msgstr "インターフェイスの音"
+
+msgid "Invalid Invite"
+msgstr "無効な招待状"
+
+msgid "Invisible"
+msgstr "オンライン状態を隠す"
+
+msgid "INVITE CODE"
+msgstr "INVITEのコード"
+
+msgid "Invite friends to {}"
+msgstr "友人を {} に招待する"
+
+msgid "INVITE LINK"
+msgstr "インビトリンク"
+
+msgid "Invite people"
+msgstr "人々を招待"
+
+msgid "Invite to channel"
+msgstr "チャネルへの招待"
+
+msgid "Invite to server"
+msgstr "サーバへの招待"
+
+msgid "Invite to Voice"
+msgstr "音声を招待する"
+
+msgid "INVITER"
+msgstr "インビター"
+
+msgid "Invites"
+msgstr "招待状"
+
+msgid "It holds whatever Performance is set to."
+msgstr "どんなパフォーマンスが設定されているかを保持しています。"
+
+msgid "It takes almost no processor time and looks better at low bitrates. Off, or without one, Yapfast encodes on the processor."
+msgstr "プロセッサの時間がほとんどなく、ビットレートが低い状態に見えます。 オフ、または、プロセッサー上の FastCord エンコードなし。"
+
+msgid "It's quiet for now..."
+msgstr "今は静かに..."
+
+msgid "Its unread messages aren't here anymore."
+msgstr "未読メッセージはもうありません。"
+
+msgid "I’m sure, use a backup code"
+msgstr "私は確かに、バックアップコードを使用する"
+
+msgid "Jellybean"
+msgstr "Jellybean"
+
+msgid "Join"
+msgstr "参加申し込み"
+
+msgid "Join a Server"
+msgstr "サーバーに参加する"
+
+msgid "Join and hang out."
+msgstr "参加して、ハングアウトしてください。"
+
+msgid "Join call"
+msgstr "お電話でのお問い合わせ"
+
+msgid "Join calls deafened"
+msgstr "呼び出しを解除する"
+
+msgid "Join calls muted"
+msgstr "ミュートされた呼び出しに参加"
+
+msgid "Join calls undeafened"
+msgstr "呼び出しを解除する"
+
+msgid "Join calls unmuted"
+msgstr "不変な呼び出しに参加"
+
+msgid "Join in Browser"
+msgstr "ブラウザに参加する"
+
+msgid "JOIN METHOD"
+msgstr "JOIN METHOD(ジョイント・メトド)"
+
+msgid "Join muted and hang out."
+msgstr "ミュートし、ハングアウトします。"
+
+msgid "Join the call"
+msgstr "コールに参加する"
+
+msgid "Join thread"
+msgstr "スレッドに参加する"
+
+msgid "Join Voice"
+msgstr "ボイスチャンネルに参加"
+
+msgid "Join voice"
+msgstr "ボイスチャンネルに参加"
+
+msgid "Join Voice Call"
+msgstr "ボイスコールに参加する"
+
+msgid "Join {0} to watch {1}'s stream?"
+msgstr "{0} に参加して、 {1} のストリームを観よう?"
+
+msgid "Joined"
+msgstr "参加する"
+
+msgid "JOINED DISCORD"
+msgstr "JOINED Discord(ジョイン・ディスコード)"
+
+msgid "Joined Discord (Newest first)"
+msgstr "Discord に入社(第1回)"
+
+msgid "Joined Discord (Oldest first)"
+msgstr "Discord に入社(先着順)"
+
+msgid "Joining voice..."
+msgstr "声をあげる..."
+
+msgid "Joining..."
+msgstr "参加する"
+
+msgid "Journal"
+msgstr "学会発表"
+
+msgid "Jump"
+msgstr "ジャンプ"
+
+msgid "Jump to present"
+msgstr "ジャンプしてプレゼント"
+
+msgid "Just looking?"
+msgstr "ただ探している?"
+
+msgid "Just now"
+msgstr "ここまで"
+
+msgid "just now"
+msgstr "ここまで"
+
+msgid "just started"
+msgstr "はじめる"
+
+msgid "Keep"
+msgstr "保存する"
+
+msgid "Keep Current Permissions"
+msgstr "現在の許可を保って下さい"
+
+msgid "Keep Editing"
+msgstr "編集を続ける"
+
+msgid "Keep it in a file"
+msgstr "ファイルに保存する"
+
+msgid "Keeps your mouse pointer out of shared screens and windows. Applies to your next stream."
+msgstr "共有画面とウィンドウからマウスのポインタを保持します。次のストリームに適用されます。"
+
+msgid "Keeps your voice steady as you lean towards the microphone or away from it."
+msgstr "マイクに傾いたり、それから離れるので、あなたの声を着実に保ちます。"
+
+msgid "Keybinds"
+msgstr "キーバインド"
+
+msgid "Keybinds mute, deafen or talk from any app. Add one, choose what it does, and record its keys."
+msgstr "Keybinds は、任意のアプリからミュート、不正、または話します。 1 つを追加し、何をするかを選択し、そのキーを記録します。"
+
+msgid "Kick"
+msgstr "キック"
+
+msgid "Kick Member"
+msgstr "キック会員"
+
+msgid "Kick Members"
+msgstr "キック会員"
+
+msgid "Kick will remove other members from this server. Kicked members will be able to rejoin if they have another invite. If the server enables Member Requirements, this permission enables the ability to approve or reject members who request to join."
+msgstr "Kickは、このサーバーから他のメンバーを削除します。Kickedのメンバーは、別の招待者を持っているかどうかを再度参加することができます。サーバーがメンバーの要件を有効にすると、この権限は、参加リクエストしたメンバーを承認または拒否する機能を可能にします。"
+
+msgid "Kick {}"
+msgstr "キック {}"
+
+msgid "Kick {}?"
+msgstr "キック {}?"
+
+msgid "Kick, Approve, and Reject Members"
+msgstr "キック、承認、退会メンバー"
+
+msgid "Language"
+msgstr "言語"
+
+msgid "Language & Time"
+msgstr "言語と時刻"
+
+msgid "Last active {}"
+msgstr "最終アクティブ {}"
+
+msgid "Last ping:"
+msgstr "最後のping:"
+
+msgid "Last {weekday} at {time}"
+msgstr "最後 {weekday} に {time}"
+
+msgid "Leave '{}'"
+msgstr "' {} ' を残して下さい"
+
+msgid "Leave group"
+msgstr "グループを離れる"
+
+msgid "Leave server"
+msgstr "サーバを離れる"
+
+msgid "Leave this account on this device."
+msgstr "このデバイスでこのアカウントを残します。"
+
+msgid "Leave thread"
+msgstr "スレッドを離れる"
+
+msgid "Leave voice"
+msgstr "ボイスチャンネルを退出"
+
+msgid "Leave without notifying other members"
+msgstr "他の会員に通知することなく退場"
+
+msgid "Leave {}"
+msgstr "残します。 {}"
+
+msgid "Leaves them out entirely, rather than showing a line you can open."
+msgstr "あなたが開くことができるラインを示すのではなく、それらを完全に残します。"
+
+msgid "Leaving voice..."
+msgstr "声を奪う..."
+
+msgid "Leaving Yapfast"
+msgstr "欲求 FastCord"
+
+msgid "Less"
+msgstr "最小限"
+
+msgid "less than a minute"
+msgstr "1分未満"
+
+msgid "Let everyone know how to use this channel!"
+msgstr "このチャンネルの使い方をみんなで知ろう!"
+
+msgid "Let others see when you're typing"
+msgstr "あなたがタイピングしているとき、他の人に見てみましょう"
+
+msgid "Let the theme style people's profiles and media"
+msgstr "テーマスタイルの人々のプロフィールやメディアを聞かせてください。"
+
+msgid "Let Windows process your microphone"
+msgstr "Windows がマイクを処理できるようにする"
+
+msgid "Let's check"
+msgstr "チェックしてみましょう"
+
+msgid "Level 1"
+msgstr "レベル1"
+
+msgid "Level 2"
+msgstr "レベル2"
+
+msgid "Level 3"
+msgstr "レベル3"
+
+msgid "Level {0} - {1} of {2} available"
+msgstr "レベル {0} - {2} の {1} は利用できます"
+
+msgid "Level {}"
+msgstr "レベル {}"
+
+msgid "Light"
+msgstr "ライトライト"
+
+msgid "Link"
+msgstr "リンク集"
+
+msgid "Link a Discord account first."
+msgstr "Discord アカウントを最初にリンクします。"
+
+msgid "Link again"
+msgstr "再びリンク"
+
+msgid "Link your Discord account to see its servers and DMs in Yapfast, and join its calls. The login stays on this computer."
+msgstr "Discord アカウントをリンクして、サーバーとDMを FastCord で確認し、その呼び出しに参加してください。 ログインはこのコンピュータに滞在します。"
+
+msgid "Link your Discord account with your phone."
+msgstr "Discord アカウントをお使いの携帯電話でリンクします。"
+
+msgid "Linked Channel"
+msgstr "リンクされたチャネル"
+
+msgid "Linking {}. Tap Log in on your phone to finish."
+msgstr "{} をリンクします。電話のログをタップして終了します。"
+
+msgid "Links"
+msgstr "リンク集"
+
+msgid "List View"
+msgstr "リストビュー"
+
+msgid "Listening"
+msgstr "リスニング"
+
+msgid "Lists the first eight people in your call at the sidebar's foot."
+msgstr "サイドバーの足であなたの呼び出しで最初の8人の人々をリストします。"
+
+msgid "LIVE"
+msgstr "ライブ"
+
+msgid "Live"
+msgstr "ライブ"
+
+msgid "Load More"
+msgstr "もっと詳しく"
+
+msgid "Load more servers"
+msgstr "より多くのサーバーをロード"
+
+msgid "Loading conversation..."
+msgstr "会話の読み込み..."
+
+msgid "Loading discoverable servers..."
+msgstr "発見可能なサーバーをロード..."
+
+msgid "Loading earlier messages..."
+msgstr "以前のメッセージを読み込む..."
+
+msgid "Loading members..."
+msgstr "会員の募集"
+
+msgid "Loading more unreads..."
+msgstr "より多くの未読を読み込みます..."
+
+msgid "Loading newer messages..."
+msgstr "新しいメッセージを読み込む..."
+
+msgid "Loading pinned messages..."
+msgstr "ピン留めされたメッセージの読み込み..."
+
+msgid "Loading posts..."
+msgstr "投稿をロードする..."
+
+msgid "Loading public servers..."
+msgstr "パブリックサーバーをロードする..."
+
+msgid "Loading server onboarding..."
+msgstr "サーバのオンボードをロード..."
+
+msgid "Loading sounds..."
+msgstr "音をロードする..."
+
+msgid "Loading the board..."
+msgstr "ボードをロードする..."
+
+msgid "Loading the full image..."
+msgstr "完全なイメージを読み込む..."
+
+msgid "Loading the profile..."
+msgstr "プロフィールを読み込む..."
+
+msgid "Loading the wishlist..."
+msgstr "ウィッシュリストをロードする..."
+
+msgid "Loading threads..."
+msgstr "ロードスレッド..."
+
+msgid "Loading your profile in this server..."
+msgstr "このサーバーでプロファイルをロードする..."
+
+msgid "Loading your profile..."
+msgstr "プロフィールをロードする"
+
+msgid "Loading..."
+msgstr "ローディング..."
+
+msgid "Loading…"
+msgstr "ローディング..."
+
+msgid "Local only"
+msgstr "ローカルのみ"
+
+msgid "Local preview: sample data. Nothing leaves this computer."
+msgstr "ローカルプレビュー: サンプルデータ。 何もこのコンピュータを残しません。"
+
+msgid "Log"
+msgstr "ログイン"
+
+msgid "Log level"
+msgstr "ログレベル"
+
+msgid "Login"
+msgstr "ログイン"
+
+msgid "Long messages and code show their first lines, with Show more to see the rest."
+msgstr "長いメッセージとコードは最初の行を表示し、残りの部分を見るためにもっと表示します。"
+
+msgid "Longer slowmode"
+msgstr "より長いモードの遅い"
+
+msgid "Look and feel"
+msgstr "見て、感じて下さい"
+
+msgid "Looking for accounts you've blocked or ignored?"
+msgstr "ブロックまたは無視したアカウントをお探しですか?"
+
+msgid "Looking up the invite..."
+msgstr "招待状を見る..."
+
+msgid "Looks like this profile is still a work in progress - send them a message to say hi!"
+msgstr "このプロファイルは、まだ進行中の作業であるように見えます - それらをハイと言うためにメッセージを送ってください!"
+
+msgid "Low"
+msgstr "ダウンロー"
+
+msgid "Main Profile"
+msgstr "プロフィール"
+
+msgid "Main profile"
+msgstr "主なプロフィール"
+
+msgid "Mainframe"
+msgstr "Mainframe"
+
+msgid "Make a selection"
+msgstr "選択をする"
+
+msgid "Make a theme of your own"
+msgstr "自分のテーマを作る"
+
+msgid "Make a theme of your own from a colour or a picture."
+msgstr "色や絵から自分だけのテーマを作る。"
+
+msgid "Make Group Owner"
+msgstr "グループ所有者を作る"
+
+msgid "Make unique profiles for each server"
+msgstr "各サーバーに一意のプロファイルを作る"
+
+msgid "Making a link..."
+msgstr "リンクを作る..."
+
+msgid "Manage Accounts"
+msgstr "アカウントの管理"
+
+msgid "Manage Channel"
+msgstr "チャネルの管理"
+
+msgid "Manage Channels"
+msgstr "チャネルの管理"
+
+msgid "Manage Events"
+msgstr "イベントの管理"
+
+msgid "Manage Expressions"
+msgstr "エクスプレスの管理"
+
+msgid "Manage Members ({})"
+msgstr "会員管理 ({})"
+
+msgid "Manage Messages"
+msgstr "メッセージの管理"
+
+msgid "Manage Nicknames"
+msgstr "ニックネームの管理"
+
+msgid "Manage Permissions"
+msgstr "権限の管理"
+
+msgid "Manage Privacy"
+msgstr "プライバシーの管理"
+
+msgid "Manage Roles"
+msgstr "役割の管理"
+
+msgid "Manage Server"
+msgstr "サーバーの管理"
+
+msgid "Manage Threads"
+msgstr "スレッドの管理"
+
+msgid "Manage Threads and Posts"
+msgstr "スレッドと投稿の管理"
+
+msgid "Manage Webhooks"
+msgstr "Webhooksの管理"
+
+msgid "Manual Verification"
+msgstr "マニュアル検証"
+
+msgid "Manual Verification ({})"
+msgstr "マニュアル検証({})"
+
+msgid "Mark All as Read"
+msgstr "マーク すべて として 読む"
+
+msgid "Mark all as read?"
+msgstr "全てを読んでいるか?"
+
+msgid "Mark As Read"
+msgstr "読まれたように印"
+
+msgid "Mark as read"
+msgstr "マークを読んでいる"
+
+msgid "Mark folder as read"
+msgstr "マークフォルダを読み込みます"
+
+msgid "Mark messages read on Discord"
+msgstr "マークメッセージは Discord で読みました"
+
+msgid "Mark Unread"
+msgstr "マーク・アンレッド"
+
+msgid "Mark {} as a spoiler"
+msgstr "マーク {} スポイラーとして"
+
+msgid "Marketplace"
+msgstr "マーケットプレイス"
+
+msgid "MATRIX ID"
+msgstr "MATRIX ID(マトリクスID)"
+
+msgid "Matrix shows"
+msgstr "Matrix ショー"
+
+msgid "MAX NUMBER OF USES"
+msgstr "利用回数の最大数"
+
+msgid "Maximum {} places at once."
+msgstr "最大 {} の場所を一度に。"
+
+msgid "Maybe spam"
+msgstr "多分スパム"
+
+msgid "Medieval"
+msgstr "メディエヴァル"
+
+msgid "Medium"
+msgstr "ミディミディアム"
+
+msgid "Mellow Rhodes"
+msgstr "メイロー・ロードス"
+
+msgid "Member"
+msgstr "会員規約"
+
+msgid "MEMBER SINCE"
+msgstr "MEMBER SINCE(エムベル・シンセ)"
+
+msgid "Member Since"
+msgstr "会員様から"
+
+msgid "Member Since (Newest first)"
+msgstr "会員様より(初回)"
+
+msgid "Member Since (Oldest first)"
+msgstr "会員様から(先着順)"
+
+msgid "Member since {}"
+msgstr "{} 年以来のメンバー"
+
+msgid "MEMBERS"
+msgstr "メンバー紹介"
+
+msgid "Members"
+msgstr "メンバー紹介"
+
+msgid "Members cannot be manually added or removed from this role"
+msgstr "このロールから手動で追加または削除することはできません。"
+
+msgid "Members of the server must meet the following criteria before they can send messages in text channels or initiate a direct message conversation. If a member has an assigned role and server onboarding is not enabled, this does not apply. We recommend setting a verification level for a Community Server."
+msgstr "サーバのメンバーは、テキストチャネルでメッセージを送信したり、直接メッセージの会話を開始したりできる前に、次の条件を満たす必要があります。メンバーが割り当てられたロールとサーバーのオンボーディングが有効になっていない場合、これは適用されません。コミュニティサーバーの検証レベルを設定することをお勧めします。"
+
+msgid "Members of the server must meet the following criteria before they can send messages. If a member has an assigned role and server onboarding is not enabled, this does not apply."
+msgstr "サーバのメンバーは、メッセージを送信する前に、次の条件を満たす必要があります。メンバーに割り当てられたロールとサーバーのオンボーディングが有効になっていない場合、これは適用されません。"
+
+msgid "members of {}"
+msgstr "{} のメンバー"
+
+msgid "Members use the color of the highest role they have on the roles list."
+msgstr "会員は、ロールリスト上にある最高のロールの色を使用します。"
+
+msgid "Members use the color of the highest role they have on this list. Drag roles to reorder them."
+msgstr "会員は、このリストに持っている最高のロールの色を使用します。 それらを並べ替えるロールをドラッグします。"
+
+msgid "Members will be restricted to sending one message and creating one thread per this interval, unless they have Bypass Slowmode, Manage Channel or Manage Messages permissions."
+msgstr "会員は、Slowmodeをバイパスし、チャンネルを管理したり、メッセージの権限を管理しない限り、この間隔で1つのメッセージを送信し、1つのスレッドを作成するために制限されます。"
+
+msgid "Members with this permission will have every permission and will also bypass all channel specific permissions or restrictions (for example, these members would get access to all private channels)."
+msgstr "この権限を持つメンバーは、すべての権限を持ち、全てのチャンネルの特定の権限または制限を迂回します(例えば、これらのメンバーはすべてのプライベートチャネルにアクセスできるようになります)。"
+
+msgid "Membership Permissions"
+msgstr "会員の許可"
+
+msgid "Mention"
+msgstr "メンション"
+
+msgid "Mention @everyone, @here, and All Roles"
+msgstr "メンション@everyone、@here、全てのロール"
+
+msgid "Mention people you reply to"
+msgstr "ご意見・お問い合わせ"
+
+msgid "Mention the person you reply to"
+msgstr "返信する人のメンション"
+
+msgid "MENTIONS"
+msgstr "ソリューション"
+
+msgid "Mentions"
+msgstr "メンション"
+
+msgid "Menus"
+msgstr "メニュー"
+
+msgid "Menus offer Copy ID for servers, channels and people."
+msgstr "メニューは、サーバー、チャネル、人のためのコピーIDを提供します。"
+
+msgid "Message"
+msgstr "新着情報"
+
+msgid "Message #{}"
+msgstr "メッセージ# {}"
+
+msgid "Message @{}"
+msgstr "メッセージ @ {}"
+
+msgid "Message requests"
+msgstr "メッセージのリクエスト"
+
+msgid "Message {}"
+msgstr "メッセージ {}"
+
+msgid "Messages"
+msgstr "メッセージ"
+
+msgid "Messages from server members without a role will be filtered for sensitive image-based media."
+msgstr "機密性の高い画像ベースのメディアでは、ロールなしでサーバーメンバーからのメッセージがフィルタリングされます。"
+
+msgid "Messages will not be filtered for sensitive image-based media."
+msgstr "機密画像ベースのメディアでは、メッセージはフィルタリングされません。"
+
+msgid "Messages, names, channels and what you type use Yapfast's own font in every theme."
+msgstr "メッセージ、名前、チャンネル、およびすべてのテーマで FastCord の独自のフォントを使用するもの。"
+
+msgid "Mic test"
+msgstr "ミックテスト"
+
+msgid "Mica (light)"
+msgstr "ミカ(ライト)"
+
+msgid "Mica Alt"
+msgstr "Mica Alt"
+
+msgid "Microphone"
+msgstr "マイク"
+
+msgid "Microphone boost"
+msgstr "マイクロフォンブースト"
+
+msgid "Microphone volume"
+msgstr "マイクロフォンの容積"
+
+msgid "MODERATION"
+msgstr "ソリューション"
+
+msgid "MODERATORS"
+msgstr "モデレータ"
+
+msgid "Moderators must have two-factor authentication enabled to ban, kick, or timeout members and delete messages."
+msgstr "モデレータには、バンキング、キック、タイムアウトメンバーの認証を有効にしてメッセージを削除します。"
+
+msgid "Modern"
+msgstr "モダン"
+
+msgid "Monkey Bars"
+msgstr "モンキーバー"
+
+msgid "Month/Day/Year"
+msgstr "月/日/年"
+
+msgid "More"
+msgstr "もっと詳しく"
+
+msgid "More actions"
+msgstr "より多くのアクション"
+
+msgid "More channels with mentions"
+msgstr "より多くのチャンネルの言及"
+
+msgid "More Options"
+msgstr "その他のオプション"
+
+msgid "More options"
+msgstr "その他のオプション"
+
+msgid "Most played: {}h"
+msgstr "ほとんどの演奏: {} h"
+
+msgid "Motion"
+msgstr "アクション"
+
+msgid "Move Channel"
+msgstr "チャネルの移動"
+
+msgid "Move Down"
+msgstr "移動ダウン"
+
+msgid "Move Member"
+msgstr "会員の移動"
+
+msgid "Move Members"
+msgstr "メンバーの移動"
+
+msgid "Move Role"
+msgstr "役割を移動"
+
+msgid "Move to"
+msgstr "移動する"
+
+msgid "Move Up"
+msgstr "移動する"
+
+msgid "Moving pictures"
+msgstr "移動写真"
+
+msgid "Multi-Factor Authentication"
+msgstr "マルチファクター認証"
+
+msgid "Music"
+msgstr "ミュージック"
+
+msgid "Must also be a member of this server for longer than 10 minutes."
+msgstr "10分以内にこのサーバーの会員であること"
+
+msgid "Must also be registered on Discord for longer than 5 minutes."
+msgstr "Discord に5分以上登録する必要があります。"
+
+msgid "Must have a verified email on their Discord account."
+msgstr "自分の Discord アカウントで確認されたメールを持っている必要があります。"
+
+msgid "Must have a verified phone on their Discord account."
+msgstr "自分の Discord アカウントで確認された電話を持っている必要があります。"
+
+msgid "Mute"
+msgstr "ミュート"
+
+msgid "Mute category"
+msgstr "ミュートカテゴリ"
+
+msgid "Mute channel"
+msgstr "ミュートチャンネル"
+
+msgid "Mute folder"
+msgstr "ミュートフォルダ"
+
+msgid "Mute Members"
+msgstr "ミュートメンバー"
+
+msgid "Mute post"
+msgstr "ミュートポスト"
+
+msgid "Mute server"
+msgstr "ミュートサーバ"
+
+msgid "Mute Soundboard"
+msgstr "ミュートサウンドボード"
+
+msgid "Mute Stream"
+msgstr "ミュートストリーム"
+
+msgid "Mute thread"
+msgstr "ミュートスレッド"
+
+msgid "Mute, deafen or talk from any app."
+msgstr "任意のアプリからミュート、解読またはトーク。"
+
+msgid "Muted"
+msgstr "ミューテッド"
+
+msgid "Muted until {}"
+msgstr "終了まで {}"
+
+msgid "Muted. Nothing you say is sent."
+msgstr "ミュート。 言うことは何も送信されません。"
+
+msgid "Muting"
+msgstr "ミューティング"
+
+msgid "Mutual Friends"
+msgstr "ミューチュアル・フレンズ"
+
+msgid "Mutual Servers"
+msgstr "相互サーバー"
+
+msgid "My Account"
+msgstr "マイアカウント"
+
+msgid "My own"
+msgstr "私自身"
+
+msgid "My theme"
+msgstr "私のテーマ"
+
+msgid "NAME"
+msgstr "お名前(必須)"
+
+msgid "Name a game by its executable, a file name or a full path (Browse finds one), and what to show after Playing. These come before the games Yapfast knows, but a game's Rich Presence comes first."
+msgstr "実行可能、ファイル名またはフルパス(Browse は 1 つを見つける)によってゲームの名前、および再生後に表示するもの。これらはゲームの前に来ます FastCord 知っているが、ゲームのリッチプレゼンスが最初に来ます。"
+
+msgid "Nameplate"
+msgstr "ネームプレート"
+
+msgid "Neon"
+msgstr "ネオン"
+
+msgid "Network"
+msgstr "ネットワーク"
+
+msgid "Never"
+msgstr "決してない"
+
+msgid "never expires"
+msgstr "決して期限が切れません"
+
+msgid "Never show"
+msgstr "決してショーしません"
+
+msgid "Never show as a game"
+msgstr "決してゲームとして表示しません"
+
+msgid "NEW"
+msgstr "新着情報"
+
+msgid "New"
+msgstr "新着情報"
+
+msgid "New Category"
+msgstr "新カテゴリー"
+
+msgid "New Group DM"
+msgstr "新グループDM"
+
+msgid "New Kalimba"
+msgstr "ニューカリムバ"
+
+msgid "New message"
+msgstr "新しいメッセージ"
+
+msgid "New Post"
+msgstr "新規投稿"
+
+msgid "New theme"
+msgstr "新しいテーマ"
+
+msgid "New Thread"
+msgstr "新しい糸"
+
+msgid "Newer messages"
+msgstr "新しいメッセージ"
+
+msgid "Next"
+msgstr "次へ"
+
+msgid "Nickname"
+msgstr "ニックネーム:"
+
+msgid "Nickname for {}"
+msgstr "ニックネーム: {}"
+
+msgid "Nightly"
+msgstr "ナイトリー"
+
+msgid "NO ACTIVE INVITE LINKS"
+msgstr "アクティブ・インフィット・リンクなし"
+
+msgid "No apps match your search."
+msgstr "アプリが検索にマッチしません。"
+
+msgid "No banner"
+msgstr "バナーなし"
+
+msgid "No Bans"
+msgstr "禁止なし"
+
+msgid "No blocked account matches that."
+msgstr "ブロックされたアカウントがマッチしません。"
+
+msgid "No camera found. Connect one and try again."
+msgstr "カメラが見つかりません。 1つを接続し、もう一度お試しください。"
+
+msgid "No camera found. Connect one, then refresh."
+msgstr "カメラが見つかりません。 1つを接続してから、リフレッシュしてください。"
+
+msgid "No channel's name matches that."
+msgstr "チャンネルの名前はマッチしません。"
+
+msgid "No channels in this server that you can see."
+msgstr "ご覧のサーバーでチャンネルが表示されない。"
+
+msgid "No Connections"
+msgstr "接続なし"
+
+msgid "No conversations match."
+msgstr "会話は一致しません。"
+
+msgid "No direct messages yet. Existing DMs appear here after syncing."
+msgstr "まだダイレクトメッセージはありません。 DMを同期した後にここに表示します。"
+
+msgid "No Emoji"
+msgstr "絵文字なし"
+
+msgid "No emoji match \"{}\"."
+msgstr "絵文字なし \" {} \"."
+
+msgid "No favorite GIFs match your search."
+msgstr "お気に入りのGIFは検索に一致しません。"
+
+msgid "No Favorites yet. Right-click a Discord channel or DM to add one."
+msgstr "まだお気に入りはありません。 Discord チャンネルまたはDMを右クリックして1つを追加してください。"
+
+msgid "No friend's name matches that."
+msgstr "友達の名前が一致しません。"
+
+msgid "No friends match."
+msgstr "友達の試合はありません。"
+
+msgid "No friends yet"
+msgstr "友達がまだない"
+
+msgid "No game detected right now"
+msgstr "今すぐゲームが検出されない"
+
+msgid "No GIFs match your search."
+msgstr "GIFは検索に一致しません。"
+
+msgid "No image"
+msgstr "画像なし"
+
+msgid "No Inactive Channel"
+msgstr "不活性チャネルなし"
+
+msgid "No Keybind Set"
+msgstr "キーバインドセットなし"
+
+msgid "No keybind set"
+msgstr "キーバインドセットなし"
+
+msgid "No keyring is running"
+msgstr "鍵が動かない"
+
+msgid "No Level"
+msgstr "レベルなし"
+
+msgid "No limit"
+msgstr "制限なし"
+
+msgid "No Logs Yet"
+msgstr "ログなし"
+
+msgid "No matching conversations."
+msgstr "一致する会話はありません。"
+
+msgid "No matching options."
+msgstr "マッチングオプションはありません。"
+
+msgid "No members match these search results."
+msgstr "これらの検索結果に一致するメンバーはいません。"
+
+msgid "No members were found."
+msgstr "メンバーが見つかりませんでした。"
+
+msgid "No microphone found. Connect one, then refresh."
+msgstr "マイクが見つかりません。 1つを接続してから、リフレッシュしてください。"
+
+msgid "No microphones found. Connect one, then reopen this menu."
+msgstr "マイクが見つかりません。 1つを接続し、このメニューを再オープンします。"
+
+msgid "No Mutual Friends"
+msgstr "よくある質問"
+
+msgid "No mutual friends yet - perfect time to make a new connection"
+msgstr "友達がいない - 新しい接続を作るための完璧な時間"
+
+msgid "No Mutual Servers"
+msgstr "相互サーバー無し"
+
+msgid "No one else has joined yet."
+msgstr "他には参加していません。"
+
+msgid "No one found."
+msgstr "見つかりませんでした。"
+
+msgid "No one found. For Matrix, type a full id such as @name:example.org."
+msgstr "見つかりませんでした。 Matrix では、@name:example.orgのようなフルIDを入力します。"
+
+msgid "No permissions found"
+msgstr "許可が見つかりません"
+
+msgid "No posts match the selected tags."
+msgstr "選択したタグにマッチする投稿はありません。"
+
+msgid "No reason provided"
+msgstr "理由は提供しません"
+
+msgid "No recent messages"
+msgstr "最近のメッセージはありません。"
+
+msgid "No regions available"
+msgstr "地域なし"
+
+msgid "No requests"
+msgstr "リクエストなし"
+
+msgid "No Results"
+msgstr "結果なし"
+
+msgid "No results"
+msgstr "結果なし"
+
+msgid "No results found"
+msgstr "結果が見つかりません"
+
+msgid "No roles"
+msgstr "役割なし"
+
+msgid "No Server Tag"
+msgstr "サーバータグなし"
+
+msgid "No servers in common"
+msgstr "共通サーバーなし"
+
+msgid "No servers matched your search."
+msgstr "検索に一致するサーバーはありません。"
+
+msgid "No settings match \"{}\"."
+msgstr "設定は「 {} 」と一致しません。"
+
+msgid "no slots available"
+msgstr "利用可能なスロットなし"
+
+msgid "No Sounds"
+msgstr "音なし"
+
+msgid "No speakers found. Connect one, then reopen this menu."
+msgstr "スピーカーが見つかりません。 1つを接続し、このメニューを再オープンします。"
+
+msgid "No speakers found. Connect some, then refresh."
+msgstr "スピーカーが見つかりません。 いくつか接続し、リフレッシュします。"
+
+msgid "No stickers match your search."
+msgstr "ステッカーは検索にマッチしません。"
+
+msgid "No System Messages"
+msgstr "システムメッセージなし"
+
+msgid "No system tray is running, so closing the window quits Yapfast."
+msgstr "システムトレイが実行されていないので、ウィンドウのquits FastCord を閉じます。"
+
+msgid "No themes yet"
+msgstr "テーマはまだありません"
+
+msgid "No upcoming events"
+msgstr "今後のイベントはありません"
+
+msgid "Nobody else is in the call yet."
+msgstr "他の人がまだ呼ばれているわけではありません。"
+
+msgid "NOISE SUPPRESSION"
+msgstr "NOISEの圧縮"
+
+msgid "Noise suppression"
+msgstr "騒音抑制"
+
+msgid "Noise suppression is off."
+msgstr "騒音の抑制は消えます。"
+
+msgid "Noise suppression strength"
+msgstr "騒音抑制の強さ"
+
+msgid "None"
+msgstr "なし"
+
+msgid "None found"
+msgstr "見つかりませんでした"
+
+msgid "None of your friends are around right now."
+msgstr "友達がいるのは今です。"
+
+msgid "Not a colour"
+msgstr "カラーではなく"
+
+msgid "Not all members are shown, use Search to find specific members"
+msgstr "すべてのメンバーが表示されていない限り、特定のメンバーを見つけるために検索を使用する"
+
+msgid "Not available yet."
+msgstr "ご利用いただけません。"
+
+msgid "Not in stage channels. A server's own sound comes before the one for all servers. Choosing one needs Nitro."
+msgstr "ステージチャンネルではありません。サーバーのサウンドは、すべてのサーバーの前のものになります。 1つのニーズを選択する Nitro."
+
+msgid "Not sending"
+msgstr "送信しない"
+
+msgid "Not sent yet. Yapfast sends it when the connection returns."
+msgstr "まだ送信されていません。 FastCord は、接続が返したときにそれを送信します。"
+
+msgid "Not sent."
+msgstr "送信されません。"
+
+msgid "Not sent. The server refused this message."
+msgstr "送信されません。サーバーは、このメッセージを拒否しました。"
+
+msgid "Not set"
+msgstr "設定なし"
+
+msgid "Note"
+msgstr "注意:"
+
+msgid "Note (only visible to you)"
+msgstr "注意(可視のみ)"
+
+msgid "Note on {}"
+msgstr "注意: {}"
+
+msgid "Note: Members with the \"Mention @everyone, @here, and All Roles\" permission will always be able to ping this role."
+msgstr "注意: 「Mention @everyone, @here, and All Roles」権限を持つメンバーは、常にこのロールをpingすることができます。"
+
+msgid "Nothing"
+msgstr "コメントはありません。"
+
+msgid "Nothing goes by that name."
+msgstr "その名の通り、その名の通りです。"
+
+msgid "Nothing going on right now."
+msgstr "今は何も起こらない。"
+
+msgid "Nothing on the board yet."
+msgstr "ボードにはまだありません。"
+
+msgid "Nothing on their wishlist."
+msgstr "ウィッシュリストには何もありません。"
+
+msgid "Nothing on your board yet."
+msgstr "ボードにはまだありません。"
+
+msgid "Nothing on your wishlist yet."
+msgstr "希望リストにはまだありません。"
+
+msgid "Nothing to complete right now."
+msgstr "今は完成しませんか。"
+
+msgid "Notification Settings"
+msgstr "通知設定"
+
+msgid "Notification settings"
+msgstr "通知設定"
+
+msgid "Notification settings, muted"
+msgstr "通知設定、ミュート"
+
+msgid "Notification sounds"
+msgstr "通知音"
+
+msgid "Notifications"
+msgstr "通知"
+
+msgid "Notifications disabled"
+msgstr "無効な通知"
+
+msgid "Number keys for quick reactions"
+msgstr "迅速な反応のための数のキー"
+
+msgid "Objects"
+msgstr "オブジェクト"
+
+msgid "Off"
+msgstr "オフ"
+
+msgid "Off shows only who wrote and where, for a screen others can see."
+msgstr "オフショーは、誰が書いたか、画面の他の人が見ることができる場所だけを示しています。"
+
+msgid "Off while your microphone goes out raw or in stereo. See Advanced, below."
+msgstr "マイクが生かステレオで出ている間オフ。 詳細については、以下を参照してください。"
+
+msgid "Off while your microphone goes out raw or in stereo: voice activity sends all the time."
+msgstr "あなたのマイクが生かステレオで出ている間オフ: 音声アクティビティは、すべての時間を送信します。"
+
+msgid "Off, a channel shows at once."
+msgstr "オフ、チャンネルは一度に表示します。"
+
+msgid "Off, a menu's lists open and fold at once."
+msgstr "オフ、メニューの一覧が開いて、一度に折ります。"
+
+msgid "Off, a slim bar keeps only the window's buttons, and the Inbox and Help go to the channel's header."
+msgstr "オフ, スリムなバーは、ウィンドウのボタンだけを保持します。, そして、受信トレイとチャネルのヘッダーに行くのに役立ちます."
+
+msgid "Off, everyone's pictures, colours and profiles show as they made them."
+msgstr "オフ、みんなの写真、色やプロフィールは、彼らが作ったように表示されます。"
+
+msgid "Off, it brings the open window forward."
+msgstr "オフすると、オープンウィンドウが開きます。"
+
+msgid "Off, neither their pictures nor their levels are asked for."
+msgstr "オフ、自分の写真もレベルも問いません。"
+
+msgid "Off, only the Activity heading stays, and its eye shows them again."
+msgstr "オフ、活動の見出しがとどまり、その目は再びそれらを示します。"
+
+msgid "Off, text keeps its shadow and outline and takes less drawing."
+msgstr "オフ, テキストはシャドウと輪郭を保持し、少ない図面を取る."
+
+msgid "Off, the desktop's title bar alone, and the Inbox and Help in the channel's header."
+msgstr "オフ、デスクトップのタイトルバーだけ、および受信トレイとチャネルのヘッダーのヘルプ。"
+
+msgid "Off, the Inbox and Help go to the channel's header."
+msgstr "オフ、受信トレイとヘルプはチャンネルのヘッダーに移動します。"
+
+msgid "Off, the name keeps the role's first colour."
+msgstr "オフ、名前はロールの最初の色を保持します。"
+
+msgid "Off, the top keeps the card's own colour and no banner is asked for."
+msgstr "オフ、トップはカードの色を保ち、バナーが要求されていません。"
+
+msgid "Off, the tray icon has its own choice."
+msgstr "オフ、トレイアイコンは独自の選択を持っています。"
+
+msgid "Off, you join muted and unmute when you're ready."
+msgstr "あなたが準備ができたら、突然変異し、無数に参加します。"
+
+msgid "OFFICIAL"
+msgstr "開催概要"
+
+msgid "Official Discord Message"
+msgstr "公式 Discord メッセージ"
+
+msgid "Offline"
+msgstr "オフライン"
+
+msgid "Offline, sync paused"
+msgstr "オフライン、パユースを同期"
+
+msgid "Okay"
+msgstr "お問い合わせ"
+
+msgid "OLDER POSTS"
+msgstr "OLDER POSTS(オーダポスト)"
+
+msgid "OLDER THREADS"
+msgstr "OLDERのスレッド"
+
+msgid "on @{}"
+msgstr "@ {} からのツイート"
+
+msgid "On hover"
+msgstr "ホバー"
+
+msgid "Once moderators begin moderating, you can moderate the moderation here."
+msgstr "モデレータがモデレータを起動すると、ここでモデレーションを適度にすることができます。"
+
+msgid "Online"
+msgstr "オンライン"
+
+msgid "Only @mentions"
+msgstr "@mention のみ"
+
+msgid "Only people you invite and moderators can see"
+msgstr "招待者やモデレータだけが見ることができる"
+
+msgid "Only people you invite and moderators can see. You can invite new people by @mentioning them."
+msgstr "招待してモデレータが見える人だけ。@mentioningで新しい人を招待することができます。"
+
+msgid "Only visible to you"
+msgstr "あなただけに見えます"
+
+msgid "Only you and the others in this call can hear you. Nobody else, not even Discord, can listen in."
+msgstr "この呼び出しのあなたと他の人だけがあなたを聞いてすることができます。 誰も、 Discord でさえも、聞き取りすることができます。"
+
+msgid "Only you can see this ·"
+msgstr "見るだけ・・・"
+
+msgid "Only you see the nickname you give a friend. Leave it empty to remove it."
+msgstr "友人に与えるニックネームだけが表示されます。 それを削除するために空にします。"
+
+msgid "Only you see your note, in Discord too."
+msgstr "注意は、 Discord 年も見つかります。"
+
+msgid "OP"
+msgstr "OP"
+
+msgid "Open"
+msgstr "開く"
+
+msgid "Open beside"
+msgstr "そばにオープン"
+
+msgid "Open chat"
+msgstr "チャットを開く"
+
+msgid "Open Discord links in Yapfast"
+msgstr "オープニング Discord リンクについて FastCord"
+
+msgid "Open GIF picker"
+msgstr "GIFピッカーを開く"
+
+msgid "Open in Discord"
+msgstr "で開く Discord"
+
+msgid "Open in full view"
+msgstr "フルビューで開く"
+
+msgid "Open it again"
+msgstr "再び開く"
+
+msgid "Open Link"
+msgstr "オープンリンク"
+
+msgid "Open Server"
+msgstr "開いたサーバー"
+
+msgid "Open Soundboard"
+msgstr "サウンドボードを開く"
+
+msgid "Open sticker picker"
+msgstr "オープンステッカーピッカー"
+
+msgid "Open the captcha again"
+msgstr "再びカプチャを開く"
+
+msgid "Open the Inbox by pressing CMD+I, and mark your top message as read with CMD+Shift+E."
+msgstr "CMD+Iを押すことで受信ボックスを開き、CMD+Shift+Eで読むようにトップメッセージにマークします。"
+
+msgid "Open the Inbox by pressing CTRL+I, and mark your top message as read with CTRL+Shift+E."
+msgstr "CTRL+I を押すと受信ボックスを開き、トップメッセージを CTRL+Shift+E で読み込むようにマークします。"
+
+msgid "Open to read their message"
+msgstr "メッセージを読むために開く"
+
+msgid "Open Voice"
+msgstr "オープンボイス"
+
+msgid "Open Yapfast"
+msgstr "オープン FastCord"
+
+msgid "Optional emoji"
+msgstr "オプションの emoji"
+
+msgid "Original message was deleted"
+msgstr "元のメッセージは削除されました"
+
+msgid "Other people's profiles"
+msgstr "ほかの人のプロフィール"
+
+msgid "Other sounds are sent when they're 18 dB louder still. The bar is your microphone after noise suppression and at its volume, as Yapfast hears it to decide."
+msgstr "18 dB のラウダーがまだ残っていると、他のサウンドが送られます。このバーは、ノイズ抑制後のマイクであり、そのボリュームで、 FastCord は決定するように聞こえます。"
+
+msgid "Others still show here when they type."
+msgstr "その他は、タイプするときにここに表示します。"
+
+msgid "Outbound packet loss rate:"
+msgstr "アウトバウンドパケットの損失率:"
+
+msgid "Outgoing call"
+msgstr "アウトゴットコール"
+
+msgid "Output"
+msgstr "出力:"
+
+msgid "Output options"
+msgstr "出力オプション"
+
+msgid "Overview"
+msgstr "プロフィール"
+
+msgid "Page {0} of {1}"
+msgstr "ページ {0} の {1}"
+
+msgid "Partnered or Verified servers must reach out to the Community team for ownership transfer requests. However, our Partner and Verified Server Programs are currently paused and not able to handle any requests."
+msgstr "パートナーまたは検証されたサーバーは、所有権移転リクエストのコミュニティチームに手を差し伸べなければなりません。ただし、当社のパートナーおよび検証済みサーバープログラムは現在、いかなるリクエストも処理できません。"
+
+msgid "PASSWORD"
+msgstr "パスワード"
+
+msgid "Password"
+msgstr "パスワード"
+
+msgid "Past what your microphone can reach, so loud sounds clip."
+msgstr "マイクが到達できるものの、大声で音を鳴らします。"
+
+msgid "Paste"
+msgstr "ペースト"
+
+msgid "Paste an invite link or code to join a server you were invited to."
+msgstr "招待されたサーバーに招待された招待リンクまたはコードを貼り付けます。"
+
+msgid "Pause"
+msgstr "パデュース"
+
+msgid "Pause DMs"
+msgstr "パユースDM"
+
+msgid "Pause Invites"
+msgstr "パユース・インビッツ"
+
+msgid "Peek at channels"
+msgstr "チャネルのピーク"
+
+msgid "Peeking doesn't mark it read."
+msgstr "Peeking は読み込まれるマークをつけません。"
+
+msgid "Pending"
+msgstr "ペンディング"
+
+msgid "PEOPLE"
+msgstr "フィードバック"
+
+msgid "People & body"
+msgstr "人体・身体"
+
+msgid "Per-server Profiles"
+msgstr "Per-server プロフィール"
+
+msgid "Per-server profiles"
+msgstr "Per-server プロファイル"
+
+msgid "Performance"
+msgstr "パフォーマンス"
+
+msgid "Performance and motion"
+msgstr "パフォーマンスとモーション"
+
+msgid "Permissions"
+msgstr "パーミッション"
+
+msgid "Permissions not synced with category: "
+msgstr "カテゴリと同期しない権限: "
+
+msgid "Permissions synced with category: "
+msgstr "カテゴリと同期されたパーミッション: "
+
+msgid "Permissions: {n} permission enabled"
+msgid_plural "Permissions: {n} permissions enabled"
+msgstr[0] "許可: {n} 許可が有効"
+
+msgid "Pick a colour or a picture and Yapfast works out the rest, keeping text readable. Then shape it: message style, corners, fonts, glass. It's saved with your themes, and Export makes it a package you can share."
+msgstr "色や写真、 FastCord を選ばせると、テキストの読みやすくなります。その後、メッセージスタイル、コーナー、フォント、ガラス。それはあなたのテーマで保存され、エクスポートはあなたが共有できるパッケージになります。"
+
+msgid "Pick an emoji for your message."
+msgstr "あなたのメッセージのために絵文字を選んでください。"
+
+msgid "Pick an emoji for your status."
+msgstr "ステータスの emoji を選択します。"
+
+msgid "Pick an emoji to react with."
+msgstr "Emoji で反応する。"
+
+msgid "Picked in the system's dialog"
+msgstr "システムのダイアログで選択"
+
+msgid "Pictures"
+msgstr "ピクチャー"
+
+msgid "Pin"
+msgstr "ピン"
+
+msgid "Pin channel to top"
+msgstr "ピンチャネルをトップへ"
+
+msgid "Pin Message"
+msgstr "ピンメッセージ"
+
+msgid "Pin message"
+msgstr "ピンメッセージ"
+
+msgid "Pin Messages"
+msgstr "ピンメッセージ"
+
+msgid "PINNED CHANNELS"
+msgstr "PINNEDのチャネル"
+
+msgid "Pinned Messages"
+msgstr "ピン留めメッセージ"
+
+msgid "Pinned messages"
+msgstr "ピン留めされたメッセージ"
+
+msgid "pinned messages"
+msgstr "ピン留めされたメッセージ"
+
+msgid "Pins"
+msgstr "ピン"
+
+msgid "Play"
+msgstr "プレイ"
+
+msgid "Play animations"
+msgstr "アニメーションを再生"
+
+msgid "Play profile effects"
+msgstr "プロファイル効果を再生する"
+
+msgid "Play sound files of your own. Choose Custom in a sound's menu to pick its file."
+msgstr "自分のサウンドファイルを再生します。そのファイルを選択するには、音のメニューでカスタムを選択します。"
+
+msgid "Playing"
+msgstr "プレイング"
+
+msgid "Playing back your beautiful voice"
+msgstr "美しい声を取り戻す"
+
+msgid "Plays to everyone in a voice channel or DM call as you join it."
+msgstr "参加する音声チャンネルやDMコールでみんなに遊びましょう。"
+
+msgid "Plays your voice back to you, with your noise suppression and volumes."
+msgstr "音の抑制と音量で、音声をバックアップします。"
+
+msgid "Please check that you've selected the right input device."
+msgstr "正しい入力デバイスを選択されているかご確認ください。"
+
+msgid "Please only use numbers, letters, underscores _ , or periods."
+msgstr "数字、文字、アンダースコア _ 、または期間のみを使用してください。"
+
+msgid "Plugins"
+msgstr "プラグイン"
+
+msgid "Poll closed"
+msgstr "キャンセル"
+
+msgid "Pop"
+msgstr "ポップス"
+
+msgid "Pop Out Stream"
+msgstr "ポップアップアウトストリーム"
+
+msgid "Pop Out User"
+msgstr "ポップアップユーザー"
+
+msgid "Pop Out Video"
+msgstr "ポップアウトビデオ"
+
+msgid "Post"
+msgstr "スタッフ"
+
+msgid "post"
+msgstr "新着情報"
+
+msgid "Post Guidelines"
+msgstr "投稿ガイドライン"
+
+msgid "POST TITLE"
+msgstr "ポストのタイトル"
+
+msgid "Posting..."
+msgstr "投稿する..."
+
+msgid "Pre-release"
+msgstr "プレリリース"
+
+msgid "Preparing…"
+msgstr "準備..."
+
+msgid "Press a key..."
+msgstr "キーを押します..."
+
+msgid "Press Enter to choose a file for {}"
+msgstr "プレス Enterを押して {} のファイルを選択します"
+
+msgid "Press Enter to run /{}"
+msgstr "プレス Enter を実行します。 / {}"
+
+msgid "Press the keys to hold while you talk, together. Escape stops without changing it."
+msgstr "一緒に話しながらキーを押します。 エスケープはそれを変更することなく停止します。"
+
+msgid "Pretty sure you don't want to do this"
+msgstr "かなりあなたがこれをしたくない"
+
+msgid "PREVIEW"
+msgstr "インタビュー"
+
+msgid "Preview"
+msgstr "プレビュー"
+
+msgid "Preview formatting"
+msgstr "プレビューフォーマット"
+
+msgid "Preview unavailable"
+msgstr "プレビュー不可"
+
+msgid "Preview voice"
+msgstr "プレビューボイス"
+
+msgid "Preview {}"
+msgstr "プレビュー {}"
+
+msgid "Previous"
+msgstr "過去の投稿"
+
+msgid "PREVIOUS CHANNELS"
+msgstr "前のシャネル"
+
+msgid "Primary"
+msgstr "プライマー"
+
+msgid "Priority Speaker"
+msgstr "優先スピーカー"
+
+msgid "Prism"
+msgstr "プリズム"
+
+msgid "Privacy"
+msgstr "スタッフ紹介"
+
+msgid "Privacy and sync"
+msgstr "プライバシーと同期"
+
+msgid "Privacy Policy"
+msgstr "プライバシーポリシー"
+
+msgid "Privacy settings"
+msgstr "プライバシー設定"
+
+msgid "Private Category"
+msgstr "プライベートカテゴリ"
+
+msgid "Private Channel"
+msgstr "プライベートチャネル"
+
+msgid "Private Profile"
+msgstr "プロフィール"
+
+msgid "Private Server"
+msgstr "プライベートサーバー"
+
+msgid "Private Thread"
+msgstr "プライベートスレッド"
+
+msgid "Processing..."
+msgstr "加工..."
+
+msgid "Profile"
+msgstr "プロフィール"
+
+msgid "Profile Effect & Frame"
+msgstr "プロフィール効果及びフレーム"
+
+msgid "Profile theme"
+msgstr "プロフィールテーマ"
+
+msgid "Profiles"
+msgstr "プロフィール"
+
+msgid "Prompt members to reply to welcome messages with a sticker."
+msgstr "スタンプ会員様は、ウェルカムメッセージにステッカーを添えて返信します。"
+
+msgid "Pronouns"
+msgstr "プロノウン"
+
+msgid "Pronouns can be up to {} characters."
+msgstr "Pronouns は {} 文字まで対応可能です。"
+
+msgid "Protip:"
+msgstr "プロシージャ:"
+
+msgid "Protip: "
+msgstr "プロシージャ: "
+
+msgid "Proxy"
+msgstr "プロキシ"
+
+msgid "Prune Members"
+msgstr "プルーンメンバー"
+
+msgid "Push to talk"
+msgstr "話すためにプッシュ"
+
+msgid "Push to talk activate"
+msgstr "話すために押しは活動化させます"
+
+msgid "Push to talk deactivate"
+msgstr "不活性化を語るプッシュ"
+
+msgid "Push to talk is on, but no keybind is set, so your microphone sends nothing."
+msgstr "話にプッシュするが、キーバインドは設定されていないので、マイクは何も送信しません。"
+
+msgid "Push to talk keybind"
+msgstr "キーバインドを話すために押します"
+
+msgid "Push to talk release delay"
+msgstr "トークリリース遅延にプッシュする"
+
+msgid "Quality of Service high packet priority"
+msgstr "サービスの高いパケット優先品質"
+
+msgid "Quality preset for the GPU encoder"
+msgstr "GPUエンコーダの品質プリセット"
+
+msgid "QUESTION"
+msgstr "よくあるご質問"
+
+msgid "Question {0} of {1}"
+msgstr "質問 {1} の {0}"
+
+msgid "Quit"
+msgstr "ツイート"
+
+msgid "Quit from the tray icon's menu."
+msgstr "トレイアイコンのメニューから終了します。"
+
+msgid "Raises a quiet microphone before anything else hears it."
+msgstr "何も聞いても、静かなマイクを上げます。"
+
+msgid "Raw microphone"
+msgstr "未加工マイクロフォン"
+
+msgid "React to post"
+msgstr "投稿への反応"
+
+msgid "Reactions"
+msgstr "リアクション"
+
+msgid "Read Message History"
+msgstr "メッセージ履歴を読む"
+
+msgid "Readable text"
+msgstr "読みやすいテキスト"
+
+msgid "Reading"
+msgstr "読書"
+
+msgid "Reading audio file..."
+msgstr "オーディオファイルを読む..."
+
+msgid "Reading picture..."
+msgstr "読書映像..."
+
+msgid "Reading the picture..."
+msgstr "写真を読む..."
+
+msgid "Reading..."
+msgstr "読書..."
+
+msgid "Ready to start a call?"
+msgstr "コールを開始する準備は?"
+
+msgid "Reason (optional)"
+msgstr "理由(任意)"
+
+msgid "Recent activity"
+msgstr "最近の活動"
+
+msgid "Recent Members"
+msgstr "最近のメンバー"
+
+msgid "Recently Active"
+msgstr "最近の活動"
+
+msgid "Reconnect"
+msgstr "再接続"
+
+msgid "Reconnect asks Discord to try again now."
+msgstr "リコネクトは、 Discord に質問して、今すぐお試しください。"
+
+msgid "Reconnecting voice..."
+msgstr "音声のリコネクション..."
+
+msgid "Record"
+msgstr "レコード"
+
+msgid "Record keybind"
+msgstr "レコードキーバインド"
+
+msgid "Record voice message"
+msgstr "音声メッセージの記録"
+
+msgid "Records both channels of your microphone or audio interface and sends them apart."
+msgstr "マイクまたはオーディオインターフェイスのチャンネルを録画し、それらを別々に送信します。"
+
+msgid "Recover"
+msgstr "回復する"
+
+msgid "Recovery key"
+msgstr "回復キー"
+
+msgid "Reduce motion"
+msgstr "動きを減らす"
+
+msgid "Reduced motion follows whether your desktop turns its animations off."
+msgstr "デスクトップがアニメーションをオフにするかどうかの動作を減らしました。"
+
+msgid "Reduces animations, hover effects and other moving effects."
+msgstr "アニメーション、ホバー効果および他の移動効果を削減します。"
+
+msgid "Refresh devices"
+msgstr "デバイスをリフレッシュ"
+
+msgid "REGION OVERRIDE"
+msgstr "リージョン・オーバーライド"
+
+msgid "Region:"
+msgstr "地域:"
+
+msgid "RELATED EMOJI"
+msgstr "EMOJIについて"
+
+msgid "Remove"
+msgstr "削除する"
+
+msgid "Remove All Embeds"
+msgstr "すべてのエンベッドを削除します"
+
+msgid "Remove answer"
+msgstr "回答の削除"
+
+msgid "Remove Avatar"
+msgstr "アバターの削除"
+
+msgid "Remove Background"
+msgstr "背景を取り除く"
+
+msgid "Remove Banner"
+msgstr "バナーの削除"
+
+msgid "Remove Friend"
+msgstr "友だちを削除"
+
+msgid "Remove friend"
+msgstr "友人を取除く"
+
+msgid "Remove from channel list"
+msgstr "チャンネルリストから削除"
+
+msgid "Remove from Favorites"
+msgstr "お気に入りから削除"
+
+msgid "Remove From Group"
+msgstr "グループから削除"
+
+msgid "Remove From Top"
+msgstr "トップから削除"
+
+msgid "Remove Icon"
+msgstr "アイコンを削除"
+
+msgid "Remove Item from Home"
+msgstr "ホームからアイテムを削除"
+
+msgid "Remove Keybind"
+msgstr "キーバインドの削除"
+
+msgid "Remove member"
+msgstr "メンバーを削除"
+
+msgid "Remove Reaction"
+msgstr "反応を解除する"
+
+msgid "Remove timeout"
+msgstr "タイムアウトを削除"
+
+msgid "Remove tracking from links you send"
+msgstr "送信するリンクから追跡を削除"
+
+msgid "Remove uploaded file"
+msgstr "アップロードされたファイルを削除します。"
+
+msgid "Remove Vote"
+msgstr "投票を解除する"
+
+msgid "Remove {0} from role {1}?"
+msgstr "{0} をロール {1} から削除しますか?"
+
+msgid "Remove {}"
+msgstr "取除き {}"
+
+msgid "Remove {} as a friend?"
+msgstr "{} を友人として削除しますか?"
+
+msgid "Render with the GPU"
+msgstr "GPUでレンダリングする"
+
+msgid "Reopen post"
+msgstr "投稿を再開"
+
+msgid "Reopen thread"
+msgstr "再オープンスレッド"
+
+msgid "Reopen {}"
+msgstr "再開 {}"
+
+msgid "Replace"
+msgstr "リプレース"
+
+msgid "Replace server previews in closed folders with a single coloured icon."
+msgstr "クローズドフォルダ内のサーバープレビューを単一のカラーアイコンで置き換えます。"
+
+msgid "Reply"
+msgstr "スタッフ"
+
+msgid "Replying to {0}: {1}"
+msgstr "返信 {0}: {1}"
+
+msgid "Request to Speak"
+msgstr "Speakへのリクエスト"
+
+msgid "Requests"
+msgstr "リクエスト"
+
+msgid "REQUESTS — {}"
+msgstr "問い合わせ — {}"
+
+msgid "Require 2FA for moderator actions"
+msgstr "モデレータアクションの2FAが必要"
+
+msgid "Required. Choose at least one."
+msgstr "必須。少なくとも1つを選んで下さい。"
+
+msgid "Required. Choose one."
+msgstr "必須。 1 つを選択します。"
+
+msgid "Resend Code"
+msgstr "コードを送信します。"
+
+msgid "Reset"
+msgstr "リセット"
+
+msgid "Reset Avatar"
+msgstr "リセットアバター"
+
+msgid "Reset Banner"
+msgstr "リセットバナー"
+
+msgid "Reset to default"
+msgstr "デフォルトへのリセット"
+
+msgid "Resolution"
+msgstr "解像度"
+
+msgid "RESOLVING INVITE"
+msgstr "解決する 侵入者"
+
+msgid "Restart Yapfast"
+msgstr "再起動 FastCord"
+
+msgid "Restarting…"
+msgstr "リスターティング..."
+
+msgid "Restore"
+msgstr "リストア"
+
+msgid "Retry"
+msgstr "再試行"
+
+msgid "Retry saved session"
+msgstr "保存されたセッションを再試行"
+
+msgid "Return to Yapfast"
+msgstr "に戻る FastCord"
+
+msgid "Revert"
+msgstr "リバート"
+
+msgid "Revoke Ban"
+msgstr "Revoke Ban(リヴォーク・バン)"
+
+msgid "Revoking..."
+msgstr "リヴォッキング..."
+
+msgid "RNNoise"
+msgstr "RNNoise"
+
+msgid "ROLE COLOR"
+msgstr "ロールカラー"
+
+msgid "ROLE ICON"
+msgstr "ROLE ICON(ロール・アイコン)"
+
+msgid "Role icons must be under 256 KB."
+msgstr "役割のアイコンは256 KB以下でなければなりません。"
+
+msgid "Role is locked because it is a higher rank than your highest role."
+msgstr "一番高い役割よりも高いランクだから、ロールがロックされます。"
+
+msgid "Role is locked because it is your highest ranked role. Please ask a higher rank or Server Owner for help."
+msgstr "ランク上のロールなので、ロールがロックされます。上位のランクやサーバーオーナーにヘルプを依頼してください。"
+
+msgid "ROLE NAME"
+msgstr "ロール名"
+
+msgid "Role/Member"
+msgstr "役割・メンバー"
+
+msgid "ROLES"
+msgstr "ロルズ"
+
+msgid "Roles"
+msgstr "ロールスロイス"
+
+msgid "ROLES – {}"
+msgstr "ロレ - {}"
+
+msgid "ROLES/MEMBERS"
+msgstr "ローズ/メダル"
+
+msgid "Runs the effects Windows and your sound driver add to the microphone."
+msgstr "エフェクトのWindowsとサウンドドライバーがマイクに追加されます。"
+
+msgid "Safety Setup"
+msgstr "安全設定"
+
+msgid "Sakura"
+msgstr "Sakura"
+
+msgid "Save"
+msgstr "保存"
+
+msgid "save"
+msgstr "保存"
+
+msgid "Save attachment"
+msgstr "添付ファイルを保存する"
+
+msgid "Save Changes"
+msgstr "変更を保存"
+
+msgid "Save game"
+msgstr "ゲームの保存"
+
+msgid "Save Image"
+msgstr "保存イメージ"
+
+msgid "Save or cancel the theme being edited first."
+msgstr "最初に編集されたテーマを保存またはキャンセルします。"
+
+msgid "Save Video"
+msgstr "ビデオを保存"
+
+msgid "Save {}"
+msgstr "保存 {}"
+
+msgid "Saving..."
+msgstr "保存..."
+
+msgid "Scan it with the Discord app"
+msgstr "Discord アプリでスキャンする"
+
+msgid "Scanned"
+msgstr "スキャン"
+
+msgid "Science & Tech"
+msgstr "科学と技術"
+
+msgid "SCREEN"
+msgstr "画面について"
+
+msgid "Screen or window"
+msgstr "画面またはウィンドウ"
+
+msgid "Screen sharing uses the graphics card's video encoder."
+msgstr "画面共有は、グラフィックカードのビデオエンコーダを使用します。"
+
+msgid "SCREENS"
+msgstr "スクリーン"
+
+msgid "Scroll speed"
+msgstr "スクロール速度"
+
+msgid "Search"
+msgstr "検索"
+
+msgid "Search Bans by User Id or Username"
+msgstr "ユーザーIDまたはユーザー名で禁止を検索する"
+
+msgid "Search by username or id"
+msgstr "ユーザー名またはIDで検索"
+
+msgid "Search channels"
+msgstr "チャンネル検索"
+
+msgid "Search DMs with the quick switcher"
+msgstr "クイックスイッチャーでDMを検索"
+
+msgid "Search Favorites"
+msgstr "お気に入りを検索"
+
+msgid "Search for Thread Name"
+msgstr "糸名から探す"
+
+msgid "Search installed apps"
+msgstr "インストールしたアプリを検索"
+
+msgid "Search Klipy"
+msgstr "Klipyを検索"
+
+msgid "Search Members"
+msgstr "会員検索"
+
+msgid "Search members"
+msgstr "会員検索"
+
+msgid "Search mutual friends"
+msgstr "相互の友達を探す"
+
+msgid "Search permissions"
+msgstr "許可を検索する"
+
+msgid "Search posts"
+msgstr "投稿の検索"
+
+msgid "Search Results"
+msgstr "結果検索"
+
+msgid "Search results"
+msgstr "結果検索"
+
+msgid "Search Roles"
+msgstr "役割の検索"
+
+msgid "Search settings"
+msgstr "設定検索"
+
+msgid "Search {}"
+msgstr "検索 {}"
+
+msgid "Searching..."
+msgstr "検索する..."
+
+msgid "Searching…"
+msgstr "検索する..."
+
+msgid "Secret Service is unavailable. Credentials are in a private file readable by your Linux user."
+msgstr "シークレットサービスは利用できません。クレデンシャルは、Linuxユーザが読みやすいプライベートファイルです。"
+
+msgid "Secure connection"
+msgstr "セキュアな接続"
+
+msgid "Security Actions"
+msgstr "セキュリティアクション"
+
+msgid "See Thread"
+msgstr "参照の糸"
+
+msgid "See what your camera shows before a call does."
+msgstr "通話の前にカメラが表示されるものを見る。"
+
+msgid "See {} more"
+msgstr "見る {} もっと"
+
+msgid "See-through"
+msgstr "参照スルー"
+
+msgid "See-through window"
+msgstr "窓から見る"
+
+msgid "Select All"
+msgstr "全て選択"
+
+msgid "Select Friends"
+msgstr "友達を選ぶ"
+
+msgid "Select one answer"
+msgstr "1つの回答を選択"
+
+msgid "Select one or more answers"
+msgstr "1つ以上の回答を選択"
+
+msgid "Select up to 30 members to add to role {}"
+msgstr "選択する 30 役割を追加するメンバー {}"
+
+msgid "Select up to 5 tags"
+msgstr "最大5タグを選択"
+
+msgid "Select where you want to share this message."
+msgstr "このメッセージを共有する場所を選択します。"
+
+msgid "Send"
+msgstr "送信"
+
+msgid "Send ({})"
+msgstr "送信 ({})"
+
+msgid "Send a message when someone boosts this server."
+msgstr "誰かがこのサーバーをブーストしたときにメッセージを送信します。"
+
+msgid "Send a random welcome message when someone joins this server."
+msgstr "誰かがこのサーバーに参加したときに、ランダムなウェルカムメッセージを送信する。"
+
+msgid "Send Friend Request"
+msgstr "友人の要求を送って下さい"
+
+msgid "Send helpful tips for server setup."
+msgstr "サーバのセットアップに役立つヒントを送信します。"
+
+msgid "Send Messages"
+msgstr "送信メッセージ"
+
+msgid "Send Messages and Create Posts"
+msgstr "メッセージの送信と投稿の作成"
+
+msgid "Send Messages in Threads"
+msgstr "スレッドでメッセージを送信する"
+
+msgid "Send Messages in Threads and Posts"
+msgstr "スレッドと投稿のメッセージを送信する"
+
+msgid "Send packets before joining a call"
+msgstr "コールに参加する前にパケットを送信します"
+
+msgid "Send request"
+msgstr "リクエストを送信"
+
+msgid "Send someone a friend request on Discord with their username."
+msgstr "友人のリクエストを Discord にユーザ名で送信してください。"
+
+msgid "Send Text-to-Speech Messages"
+msgstr "テキスト・ツー・スピーチのメッセージを送信する"
+
+msgid "Send TTS Messages"
+msgstr "TTSメッセージを送信する"
+
+msgid "Send Voice Messages"
+msgstr "音声メッセージの送信"
+
+msgid "Sending"
+msgstr "送信する"
+
+msgid "Sending is locked until this device is verified."
+msgstr "このデバイスが検証されるまで、送信はロックされます。"
+
+msgid "Sending..."
+msgstr "送信..."
+
+msgid "Sends your microphone as it comes, for a mic you already process yourself."
+msgstr "マイクをマイクに送って、既に処理しているマイクです。"
+
+msgid "SENSITIVE CONTENT FILTERS"
+msgstr "敏感な包囲された濾材"
+
+msgid "Sent excessive DMs to non-friend server members in last 24 hrs"
+msgstr "以前の24時間でサーバーメンバーを非友人に過度なDMを送信"
+
+msgid "Sent you a friend request"
+msgstr "友達のリクエストを送る"
+
+msgid "Sent you a friend request and a message"
+msgstr "友人のリクエストとメッセージを送信する"
+
+msgid "Sent {} a friend request."
+msgstr "Sent {} 友人のリクエスト。"
+
+msgid "SENT — {}"
+msgstr "スタント — {}"
+
+msgid "SERVER"
+msgstr "サーバー"
+
+msgid "Server"
+msgstr "サーバー"
+
+msgid "server"
+msgstr "サーバー"
+
+msgid "Server avatar"
+msgstr "サーバアバター"
+
+msgid "Server Ban List"
+msgstr "サーバー バン リスト"
+
+msgid "Server banner"
+msgstr "サーバー バナー"
+
+msgid "SERVER BANNER BACKGROUND"
+msgstr "サーバーバナーのバックグラウンド"
+
+msgid "Server Boost"
+msgstr "サーバーブースト"
+
+msgid "Server boosting since {}"
+msgstr "{} 年以来のサーバーのブースト"
+
+msgid "Server Boosts"
+msgstr "サーバーボット"
+
+msgid "Server deafen"
+msgstr "サーバの deafen"
+
+msgid "Server Discovery"
+msgstr "サーバーディスカバリー"
+
+msgid "SERVER INVITE BACKGROUND"
+msgstr "SERVER INVITEのバックグランド"
+
+msgid "Server Members"
+msgstr "サーバーメンバー"
+
+msgid "Server mute"
+msgstr "サーバーミュート"
+
+msgid "SERVER NAME"
+msgstr "お名前(必須)"
+
+msgid "Server name"
+msgstr "サーバー名"
+
+msgid "Server nickname"
+msgstr "サーバーのニックネーム"
+
+msgid "Server Profile"
+msgstr "サーバプロファイル"
+
+msgid "Server settings"
+msgstr "サーバー設定"
+
+msgid "Server Tag"
+msgstr "サーバータグ"
+
+msgid "Server Template"
+msgstr "サーバーテンプレート"
+
+msgid "Servers"
+msgstr "サーバー"
+
+msgid "Servers who reach Boosting Level 1 and above get unique invite embeds with custom Server Invite Backgrounds. The recommended minimum size is 1920x1080 and recommended aspect ratio is 16:9."
+msgstr "Boosting Level 1 に到達するサーバーは、カスタム Server Invite Backgrounds でユニークな招待状を受け取ることができます。推奨最小サイズは 1920x1080 で、推奨アスペクト比は 16:9 です。"
+
+msgid "Set a custom status"
+msgstr "カスタムステータスを設定する"
+
+msgid "Set how loud each one is, as a share of the event volume. 0% turns a sound off."
+msgstr "イベントボリュームの共有として、各々の大きな音量を設定してください。 0%は音をオフにします。"
+
+msgid "Set up a keyring"
+msgstr "キーリングを設定する"
+
+msgid "Set Voice Channel Status"
+msgstr "音声チャンネルのステータスを設定する"
+
+msgid "Settings"
+msgstr "設定"
+
+msgid "Share my activity"
+msgstr "活動を共有する"
+
+msgid "Share the game you play"
+msgstr "プレイするゲームを共有する"
+
+msgid "Share your screen"
+msgstr "画面共有"
+
+msgid "Sharing"
+msgstr "シェアリング"
+
+msgid "Sharper, at twice the CPU"
+msgstr "シャープ、CPU2回で"
+
+msgid "Shortcuts"
+msgstr "ショートカット"
+
+msgid "Shorter slowmode"
+msgstr "短いモードの遅い"
+
+msgid "Show"
+msgstr "展示会情報"
+
+msgid "Show Activity Cards"
+msgstr "アクティビティカードを表示"
+
+msgid "Show activity cards"
+msgstr "アクティビティカードを表示"
+
+msgid "Show All"
+msgstr "すべて表示"
+
+msgid "Show all channels"
+msgstr "すべてのチャンネルを表示する"
+
+msgid "Show avatar decorations"
+msgstr "アバターの装飾を表示"
+
+msgid "Show badges"
+msgstr "バッジを表示"
+
+msgid "Show boost gems"
+msgstr "ブーストの宝石を表示する"
+
+msgid "Show boost goal"
+msgstr "ブーストのゴールを表示する"
+
+msgid "Show Boost progress bar"
+msgstr "Boostの進捗バーを表示する"
+
+msgid "Show channels you can't access"
+msgstr "アクセスできないチャンネルを表示"
+
+msgid "Show connections on profile cards"
+msgstr "プロフィールカードの接続を表示"
+
+msgid "Show desktop notifications"
+msgstr "デスクトップ通知を表示する"
+
+msgid "Show Discord's bar"
+msgstr "ショー Discord のバー"
+
+msgid "Show Discord's bar in it"
+msgstr "Discord 's bar in it's を表示"
+
+msgid "Show Discord's bar under it"
+msgstr "ショー Discord のバー それの下で"
+
+msgid "Show it"
+msgstr "それを示して下さい"
+
+msgid "Show less"
+msgstr "少ないショー"
+
+msgid "Show link previews"
+msgstr "リンクプレビューを表示する"
+
+msgid "Show me as idle when I'm away"
+msgstr "私は離れているとき、私はアイドルとして私を見る"
+
+msgid "Show member list"
+msgstr "会員リストを表示"
+
+msgid "Show Members"
+msgstr "メンバー紹介"
+
+msgid "Show more"
+msgstr "もっと表示"
+
+msgid "Show My Own Camera"
+msgstr "自分のカメラを表示"
+
+msgid "Show name styles"
+msgstr "名前のスタイルを表示する"
+
+msgid "Show nameplates"
+msgstr "ネームプレートを表示"
+
+msgid "Show Non-Video Participants"
+msgstr "映像以外の参加者に会う"
+
+msgid "Show post guidelines"
+msgstr "投稿のガイドラインを表示する"
+
+msgid "Show profile"
+msgstr "プロフィールを表示"
+
+msgid "Show profile backgrounds"
+msgstr "プロフィールの背景を表示"
+
+msgid "Show profile frames"
+msgstr "プロファイルフレームを表示"
+
+msgid "Show results"
+msgstr "結果を表示"
+
+msgid "Show seconds"
+msgstr "秒表示"
+
+msgid "Show server tags"
+msgstr "サーバタグを表示する"
+
+msgid "Show Styles"
+msgstr "ショースタイル"
+
+msgid "Show the code"
+msgstr "コードを表示する"
+
+msgid "Show user avatars"
+msgstr "ユーザーアバターを表示"
+
+msgid "Show voice channel"
+msgstr "音声チャンネルを表示する"
+
+msgid "Show what messages say"
+msgstr "メッセージが何を言うかを表示する"
+
+msgid "Show who's in the call under Voice Connected"
+msgstr "Voice Connected の呼び出しで誰が電話にいるかを表示"
+
+msgid "Showing"
+msgstr "インフォメーション"
+
+msgid "Showing {} member"
+msgstr "見る {} メンバー"
+
+msgid "Showing {} members"
+msgstr "見る {} メンバー"
+
+msgid "Showing {}, an installed theme. Choose one above, or manage it in Themes."
+msgstr "{} を表示, インストールされたテーマ. 上記のいずれかを選択, またはテーマでそれを管理."
+
+msgid "Shows your own stream's preview at its resolution and frame rate."
+msgstr "自分のストリームのプレビューを解像度とフレームレートで表示します。"
+
+msgid "Sidebar and member list"
+msgstr "サイドバーとメンバーリスト"
+
+msgid "Sign in"
+msgstr "ログイン"
+
+msgid "Sign in to Yapfast"
+msgstr "FastCordにログイン"
+
+msgid "Sign in with your Matrix password. Single sign-on isn't available yet."
+msgstr "Matrix のパスワードでサインインします。シングルサインオンはまだ使用できません。"
+
+msgid "Sign out"
+msgstr "ログアウト"
+
+msgid "Sign out of Yapfast"
+msgstr "出典: FastCord"
+
+msgid "SIGNALS"
+msgstr "シグネチャー"
+
+msgid "Signs Yapfast out of Discord on this computer."
+msgstr "このコンピュータで Discord のうち、 FastCord に署名します。"
+
+msgid "Skip"
+msgstr "ツイート"
+
+msgid "Skip this version"
+msgstr "このバージョンをスキップする"
+
+msgid "Slide submenus open"
+msgstr "スライドサブメニューを開く"
+
+msgid "Slow down! Are you sure?"
+msgstr "スローダウン! 確かに?"
+
+msgid "SLOWMODE"
+msgstr "スロモディ"
+
+msgid "Small avatars before names in the Compact message display."
+msgstr "コンパクトメッセージ表示に名前を付ける前に小さなアバター。"
+
+msgid "Smileys & emotion"
+msgstr "スマイリー&感情"
+
+msgid "So you can see them from anywhere in the app."
+msgstr "そのため、アプリ内のどこからでも見ることができます。"
+
+msgid "Soft marimba"
+msgstr "ソフトマリンバ"
+
+msgid "Solid"
+msgstr "ソリッド"
+
+msgid "Solve the captcha in your browser"
+msgstr "お使いのブラウザでカプチャを解決"
+
+msgid "Some networks that block calls let them through after a few small packets."
+msgstr "いくつかの小さなパケットの後に呼び出しをブロックするネットワークがあります。"
+
+msgid "Some programs Yapfast takes for games aren't. Name one by its executable, a file name or a full path (Browse finds one), or by the name shown after Playing, and it isn't shown as the game you play."
+msgstr "一部のプログラム FastCord は、ゲームが実行可能で、ファイル名またはフルパス(Browse は 1 つを見つけます)、または再生後に示した名前によって、プレイするゲームとして表示されません。"
+
+msgid "Some routers or internet service providers may misbehave when this is set. Takes effect when you rejoin the call."
+msgstr "一部のルータまたはインターネットサービスプロバイダは、この設定時に誤認する場合があります。コールを再度結合したときに効果を発揮します。"
+
+msgid "someone"
+msgstr "スタッフ"
+
+msgid "Someone joins the call"
+msgstr "誰かが呼び出しに参加"
+
+msgid "Someone leaves the call"
+msgstr "誰かが電話を離れる"
+
+msgid "Someone starts streaming"
+msgstr "誰かがストリーミングを開始"
+
+msgid "Someone starts watching a stream"
+msgstr "誰かがストリームを見始めます"
+
+msgid "Someone stops streaming"
+msgstr "誰かがストリーミングを停止する"
+
+msgid "Someone stops watching a stream"
+msgstr "誰かがストリームを見ているのを止めます"
+
+msgid "Sort"
+msgstr "注文する"
+
+msgid "Sort & View"
+msgstr "ソート&ビュー"
+
+msgid "SORT BY"
+msgstr "SORT による"
+
+msgid "SOUND NAME"
+msgstr "お名前(必須)"
+
+msgid "Sound set"
+msgstr "サウンドセット"
+
+msgid "SOUND VOLUME"
+msgstr "サウンド・ボリューム"
+
+msgid "Soundboard"
+msgstr "サウンドボード"
+
+msgid "Soundboard disabled when deafened"
+msgstr "脱afened時サウンドボードの無効化"
+
+msgid "Soundboard disabled when server muted"
+msgstr "サーバがミュートしたときに無効なサウンドボード"
+
+msgid "Soundboard disabled when suppressed"
+msgstr "抑制される場合のサウンドボードは無効にしました"
+
+msgid "Soundboard volume"
+msgstr "サウンドボードの音量"
+
+msgid "Sounds"
+msgstr "サウンド"
+
+msgid "Source"
+msgstr "ソース"
+
+msgid "Space between message groups"
+msgstr "メッセージグループ間のスペース"
+
+msgid "SPAM — {}"
+msgstr "スパム — {}"
+
+msgid "Speak"
+msgstr "スピーク"
+
+msgid "Speaker volume"
+msgstr "スピーカーの容積"
+
+msgid "Speakers"
+msgstr "スピーカー"
+
+msgid "Speaking"
+msgstr "スピーキング"
+
+msgid "Speaking is restricted in this channel"
+msgstr "このチャンネルでは、スピーキングが制限されています"
+
+msgid "Speaking restricted"
+msgstr "スピーキング制限"
+
+msgid "Spends the whole bitrate on every moment, quiet ones too, rather than on average."
+msgstr "平均ではなく、すべての瞬間にビットレート全体を閉じる、静かなものも。"
+
+msgid "SPOILER"
+msgstr "スポーラー"
+
+msgid "Stable"
+msgstr "安定した"
+
+msgid "Stage Channel Permissions"
+msgstr "段階チャネルの許可"
+
+msgid "Start"
+msgstr "スタート"
+
+msgid "Start a search with @ for people, # for text channels, ! for voice channels or * for servers."
+msgstr "音声チャンネル、またはサーバーの * で @ を使って検索を開始してください。"
+
+msgid "Start Call"
+msgstr "通話開始"
+
+msgid "Start call"
+msgstr "コールの開始"
+
+msgid "START FROM"
+msgstr "から始まる"
+
+msgid "Start Stage"
+msgstr "スタートステージ"
+
+msgid "Start Video Call"
+msgstr "ビデオ通話を開始する"
+
+msgid "Start Voice Call"
+msgstr "音声通話を開始"
+
+msgid "Start watching multiple streams"
+msgstr "複数のストリームを見始める"
+
+msgid "Start Yapfast in the background, out of your way."
+msgstr "スタート FastCord バックグラウンドで, あなたの方法から."
+
+msgid "Start Yapfast minimized"
+msgstr "スタート FastCord 最小限に"
+
+msgid "Started by "
+msgstr "はじめに "
+
+msgid "Starting and closing"
+msgstr "開始と終了"
+
+msgid "Starting camera..."
+msgstr "スタートカメラ..."
+
+msgid "Starting the conversation..."
+msgstr "会話を始める..."
+
+msgid "Starting Yapfast while it runs opens another Yapfast, with its own window and tray icon."
+msgstr "FastCord を起動し、別の FastCord を開きます。, 独自のウィンドウとトレイのアイコンで."
+
+msgid "Starting your camera..."
+msgstr "カメラの起動..."
+
+msgid "Starting your stream..."
+msgstr "ストリームを開始する..."
+
+msgid "Stay focused on a conversation with a thread - a temporary text channel."
+msgstr "一時的なテキストチャネル - スレッドとの会話に焦点を当てた滞在。"
+
+msgid "Stay On Top"
+msgstr "トップへ戻る"
+
+msgid "Stereo microphone"
+msgstr "ステレオマイク"
+
+msgid "STICKER NAME"
+msgstr "ステッカー名"
+
+msgid "Sticker: {}"
+msgstr "ステッカー: {}"
+
+msgid "Stickers"
+msgstr "ステッカー"
+
+msgid "Stickers can be static (JPG, PNG) or animated (APNG, GIF). Stickers must be exactly 320 x 320 pixels and no larger than 512 KB. We will automatically resize static JPG, PNG and animated GIF stickers for you."
+msgstr "ステッカーは静的(JPG、PNG)またはアニメーション(APNG、GIF)することができます。 ステッカーは正確に320 x 320ピクセルでなく、512 KB未満でなければなりません。 私たちは自動的に静的なJPG、PNG、アニメーションGIFステッカーをサイズ変更します。"
+
+msgid "Stills themes' animations and effects, and GIFs, emoji and stickers. Accessibility has it too."
+msgstr "テーマのアニメーションとエフェクト、GIF、絵文字、ステッカー。アクセシビリティも持っています。"
+
+msgid "Stop"
+msgstr "ストップ"
+
+msgid "Stop covering {}"
+msgstr "覆いを止めて下さい {}"
+
+msgid "Stop ignoring"
+msgstr "無視を停止する"
+
+msgid "Stop recording"
+msgstr "録画を停止する"
+
+msgid "Stop sharing"
+msgstr "共有を停止"
+
+msgid "Stop testing"
+msgstr "試験を中止する"
+
+msgid "Stop video"
+msgstr "ビデオを停止する"
+
+msgid "Stop watching"
+msgstr "ストップウォッチング"
+
+msgid "Stream"
+msgstr "配信"
+
+msgid "Stream Settings"
+msgstr "配信設定"
+
+msgid "Stream volume"
+msgstr "ストリームボリューム"
+
+msgid "Streamer Mode"
+msgstr "Streamerモード"
+
+msgid "Streaming to {0} · {1} watching"
+msgstr "{0} ・ {1} の視聴に合流"
+
+msgid "Streaming to {}"
+msgstr "にストリーミング {}"
+
+msgid "Student Hub"
+msgstr "学生ハブ"
+
+msgid "Submenus"
+msgstr "サブメニュー"
+
+msgid "Submit"
+msgstr "送信する"
+
+msgid "Submitting..."
+msgstr "投稿する..."
+
+msgid "Submitting…"
+msgstr "投稿する..."
+
+msgid "Subpixel"
+msgstr "サブピクセル"
+
+msgid "Such as avatars and profile banners."
+msgstr "アバターやプロフィールバナーなど。"
+
+msgid "Such as their own noise suppression. Off, Yapfast skips them, as they can muffle your voice on top of Yapfast's. Turn it on if your microphone sounds worse without them, as some laptop microphones can."
+msgstr "自分のノイズ抑制などの. オフ, FastCord それらをスキップします。, 彼らは、 FastCord の上であなたの声をマッフルすることができますので、. あなたのマイクロフォンがそれらなしで悪く聞こえた場合にそれをオンにします, いくつかのラップトップマイクは、することができますように."
+
+msgid "Suppress @everyone and @here"
+msgstr "@everyone と @here をサプレッス"
+
+msgid "Suppress all role @mentions"
+msgstr "すべてのロールを抑制@mentions"
+
+msgid "Surprise Me"
+msgstr "サプライズミー"
+
+msgid "Switch"
+msgstr "スイッチ"
+
+msgid "Switch Accounts"
+msgstr "アカウントの切り替え"
+
+msgid "Switch channel"
+msgstr "スイッチチャネル"
+
+msgid "Switch voice channel"
+msgstr "音声チャンネルを切り替える"
+
+msgid "Switch voice channel?"
+msgstr "音声チャンネルを切り替える?"
+
+msgid "Symbols"
+msgstr "シンボル"
+
+msgid "Sync Now"
+msgstr "今すぐ同期"
+
+msgid "Sync Permissions"
+msgstr "同期権限"
+
+msgid "Sync permissions?"
+msgstr "権限を同期しますか?"
+
+msgid "Sync with computer setting"
+msgstr "コンピュータの設定と同期"
+
+msgid "System"
+msgstr "システム"
+
+msgid "System default"
+msgstr "システム デフォルト"
+
+msgid "System language"
+msgstr "システムの言語"
+
+msgid "SYSTEM MESSAGES CHANNEL"
+msgstr "システムメッセージ チャンネル"
+
+msgid "TAGS"
+msgstr "タッグ"
+
+msgid "TAGS (REQUIRED)"
+msgstr "TAGS(必須)"
+
+msgid "Take out your room's echo"
+msgstr "客室のエコーを外す"
+
+msgid "Takes background noise out of your microphone."
+msgstr "マイクからバックグラウンドノイズを取り出す。"
+
+msgid "Takes out tags like utm_source and fbclid, and share ids from YouTube, Spotify and X."
+msgstr "Utm_source や fbclid などのタグを取り出し、 YouTube 、 Spotify 、X から ID を共有します。"
+
+msgid "Tell everyone a bit about yourself"
+msgstr "自分を少しでも教えてください。"
+
+msgid "Tell people what your server is about."
+msgstr "あなたのサーバーが何であるかを人々に知らせて下さい。"
+
+msgid "Tell this server a bit about yourself"
+msgstr "自分のサーバーを少しでも教えてください。"
+
+msgid "Tempo"
+msgstr "テンポ"
+
+msgid "Temporarily stop new direct messages from being sent between members in your server. Friends can still DM each other, moderators can still DM members, and your Apps can still DM members."
+msgstr "サーバ内のメンバー間で新しいダイレクトメッセージが送信されるのを一時的に停止します。 友人は引き続きDMを他のユーザーに送ることができますが、モデレータはDMメンバーでも対応できます。また、アプリはDM会員でもOKです。"
+
+msgid "Temporarily stop new members from joining this server via invite or vanity links."
+msgstr "招待または虚栄心リンクを介して、このサーバーに参加する新しいメンバーを一時的に停止します。"
+
+msgid "Terms of Service"
+msgstr "サービス利用規約"
+
+msgid "Test video"
+msgstr "ビデオをテストして下さい"
+
+msgid "Text"
+msgstr "テキスト"
+
+msgid "Text after Playing (up to 128 characters)"
+msgstr "再生後のテキスト(最大128文字)"
+
+msgid "Text Channel Permissions"
+msgstr "テキストチャネルの許可"
+
+msgid "TEXT CHANNELS"
+msgstr "TEXT CHANNELS(トーン)"
+
+msgid "Text size in chat"
+msgstr "チャットでのテキストサイズ"
+
+msgid "Text, menus and popouts stay solid."
+msgstr "テキスト、メニュー、ポップアップは固まります。"
+
+msgid "The accounts people link, such as Steam or GitHub, on the card as on the full profile."
+msgstr "スチームやGitHubなどのアカウントは、フルプロファイルのカードにリンクします。"
+
+msgid "The animations some people put over their profile cards."
+msgstr "アニメーションは、自分のプロフィールカードの上に置く人達がいます。"
+
+msgid "The AppImage has no folder."
+msgstr "AppImageにはフォルダがありません。"
+
+msgid "The AppImage's own path isn't known."
+msgstr "AppImage 独自のパスは知られていません。"
+
+msgid "The application did not respond"
+msgstr "アプリケーションが応答しなかった"
+
+msgid "The badges Discord lists on a profile, and the levels its tooltips show."
+msgstr "Badges Discord はプロフィールにリストされ、そのツールチップが示すレベルです。"
+
+msgid "The banner picture at the top of a profile card, and its colour."
+msgstr "プロフィールカードの上部にあるバナー画像、その色。"
+
+msgid "The bio can be up to {} characters."
+msgstr "生体は {} 文字まで可能です。"
+
+msgid "The bitrate follows what Discord estimates your connection carries. Fast motion at a low bitrate looks blocky to viewers."
+msgstr "ビットレートは、 Discord が接続を運ぶことを推定するものです。ビットレートの速い動きはビューアにブロックされています。"
+
+msgid "The box over the DM list opens the quick switcher instead of filtering the list."
+msgstr "DMリスト上のボックスは、リストをフィルタリングするのではなく、クイックスイッチャーを開きます。"
+
+msgid "The call stays connected while you browse other conversations."
+msgstr "他の会話を閲覧しながら、通話は接続されます。"
+
+msgid "The clipboard holds no text."
+msgstr "クリップボードはテキストを保持しません。"
+
+msgid "The colours that run across a name with a gradient or holographic role colour."
+msgstr "グラデーションやホログラムのロールカラーで名前を越える色。"
+
+msgid "The Discord token is stored in a file on this computer that only your user can read."
+msgstr "Discord トークンは、ユーザーが読むことができる唯一のこのコンピュータ上のファイルに保存されます。"
+
+msgid "The Discord token is stored in the OS credential store."
+msgstr "Discord トークンはOSクレデンシャルストアに保存されます。"
+
+msgid "The download of {} couldn't be verified, so it wasn't installed."
+msgstr "{} のダウンロードは検証できませんでしたので、インストールされていませんでした。"
+
+msgid "The fonts and colours people give their display names."
+msgstr "フォントとカラーは、表示名を付与します。"
+
+msgid "The frames some people put around their profile cards."
+msgstr "プロフィールカードを囲む人もいます。"
+
+msgid "The frost's light wash over the blur."
+msgstr "霜の光がブラーの上に洗い流します。"
+
+msgid "The instrument Yapfast's sounds play on."
+msgstr "楽器 FastCord の音が演じます。"
+
+msgid "The keys you hold while you talk."
+msgstr "あなたが話しながら保持するキー。"
+
+msgid "The last hour"
+msgstr "最後の時間"
+
+msgid "The last {} days"
+msgstr "最後の {} 日"
+
+msgid "The last {} hours"
+msgstr "最後の {} 時間"
+
+msgid "The level meter isn't available on this system yet."
+msgstr "レベルメーターは、このシステムでは利用できません。"
+
+msgid "The line and emoji under your name."
+msgstr "名前の下の行と絵文字。"
+
+msgid "The links still go to the same page."
+msgstr "リンクは同じページに移動します。"
+
+msgid "The log is empty."
+msgstr "ログは空です。"
+
+msgid "The message you added will not be sent to slowmode channel: {}."
+msgstr "追加したメッセージは、slowmodeチャンネルに送信されません: {}."
+
+msgid "The message you added will not be sent to slowmode channels: {}."
+msgstr "追加したメッセージは、slowmodeチャンネルに送信されません。: {}."
+
+msgid "the Microsoft Store"
+msgstr "マイクロソフトストア"
+
+msgid "The new version didn't pass its start-up check."
+msgstr "新規バージョンが起動チェックを通過しなかった。"
+
+msgid "The new version wouldn't start: {}."
+msgstr "新しいバージョンが始まらない: {}."
+
+msgid "The new version's start-up check took too long."
+msgstr "新しいバージョンのスタートアップチェックが長すぎました。"
+
+msgid "The order of the day, month and year."
+msgstr "日・月・年の注文。"
+
+msgid "the other channel"
+msgstr "他のチャネル"
+
+msgid "The pictures around people's avatars."
+msgstr "人々のアバターの周りの写真。"
+
+msgid "The pictures behind people's rows in the member list and on your account card."
+msgstr "メンバーリストとアカウントカードの人列の背後にある写真。"
+
+msgid "The recommended minimum size is 960x540 and recommended aspect ratio is 16:9."
+msgstr "推奨最小サイズは960x540で、推奨アスペクト比は16:9です。"
+
+msgid "The release's signature doesn't check out, so nothing was installed."
+msgstr "リリースのシグネチャはチェックアウトしませんので、何もインストールされていません。"
+
+msgid "The release's signature is for another release, so nothing was installed."
+msgstr "リリースのシグネチャは別のリリースのため、何もインストールされていない。"
+
+msgid "The release's sums are too large to be right."
+msgstr "リリースの要約は大きすぎます。"
+
+msgid "The release's sums aren't text."
+msgstr "リリースの合計はテキストではありません。"
+
+msgid "The selected file {}."
+msgstr "選択したファイル {}."
+
+msgid "The server has limited who can see this profile."
+msgstr "サーバは、このプロファイルを閲覧できる限り制限されています。"
+
+msgid "The server list and channels, and the conversation, are each their own sheet of glass. Off, the whole window is one."
+msgstr "サーバリストとチャンネル、そして会話は、それぞれガラスのシートです。 オフ、ウィンドウ全体が1つです。"
+
+msgid "The server's boost progress bar over its channels."
+msgstr "サーバの進捗バーがチャネルを上回ります。"
+
+msgid "The soft edge a theme puts round text."
+msgstr "ソフトエッジは、テーマが丸いテキストを置きます。"
+
+msgid "The tag and its badge beside people's names."
+msgstr "人の名前の横にあるタグとそのバッジ。"
+
+msgid "The theme's art, colours and layout stay."
+msgstr "テーマのアート、カラー、レイアウトの滞在。"
+
+msgid "The theme's sounds for messages, mentions and calls, in place of Yapfast's."
+msgstr "テーマは、 FastCord 年代のところにあるメッセージ、言及、呼び出しのための音です。"
+
+msgid "The update stopped partway."
+msgstr "アップデートは、部分ウェイを停止しました。"
+
+msgid "The update's path has a character the installer can't be started with."
+msgstr "アップデートのパスにはインストーラが起動できない文字があります。"
+
+msgid "The window can be see-through only while the GPU draws it. Turn on GPU rendering in Advanced."
+msgstr "GPU が描画している間のみ、ウィンドウをビュースルーできます。GPU のレンダリングを詳細にオンにします。"
+
+msgid "The window can't be see-through on Windows yet."
+msgstr "ウィンドウは、まだWindows上で表示できません。"
+
+msgid "The window's title counts mentions and DMs waiting either way."
+msgstr "ウィンドウのタイトルは、どちらかの方法を待っている言及とDMをカウントします。"
+
+msgid "THEIR NICKNAME"
+msgstr "THEIR ニックネーム"
+
+msgid "Theme"
+msgstr "テーマ:"
+
+msgid "Theme & Banner"
+msgstr "テーマ&バナー"
+
+msgid "Theme marketplace"
+msgstr "テーママーケットプレイス"
+
+msgid "Theme options"
+msgstr "テーマオプション"
+
+msgid "Themes"
+msgstr "テーマ"
+
+msgid "Themes restyle Yapfast: its colours, fonts, shapes, art and sounds. A theme is data, never code, and you see what one changes before it's installed."
+msgstr "テーマは FastCord をリスタイル:その色、フォント、形状、芸術と音。テーマはデータであり、決してコードであり、インストールされる前に1つの変更が表示されます。"
+
+msgid "THEMES THAT COULDN'T BE OPENED"
+msgstr "COULDN'Tがオープンしたテーマ"
+
+msgid "Themes' animations stay still, and animated images stop playing."
+msgstr "テーマのアニメーションは、まだとどまり、アニメーション画像は再生を停止します。"
+
+msgid "There are no channels to browse."
+msgstr "閲覧するチャンネルはありません。"
+
+msgid "There are no messages in this thread yet."
+msgstr "まだこのスレッドにはメッセージはありません。"
+
+msgid "There are no posts yet."
+msgstr "投稿はまだありません。"
+
+msgid "There are no recent messages in this thread."
+msgstr "このスレッドには、最近のメッセージはありません。"
+
+msgid "There are no threads."
+msgstr "スレッドはありません。"
+
+msgid "There's no AppImage for this version yet."
+msgstr "このバージョンではAppImageはありません。"
+
+msgid "There's no download for your system yet."
+msgstr "お使いのシステムのダウンロードはありません。"
+
+msgid "There's no Windows installer for this version yet."
+msgstr "このバージョンはまだWindowsインストーラはありません。"
+
+msgid "These are accounts from other platforms. Connecting them here can unlock new features on Discord, like the ability to share what you're currently listening to, get paid safely and securely, and more."
+msgstr "これらは、他のプラットフォームからのアカウントです。 Discord で新しい機能のロックを解除することができます。現在リスニングしているものを共有したり、安全に支払いをしたり、安全かつ安全に支払ったりすることができます。"
+
+msgid "These include third-party services you've given permission to access your Discord account. You can review what each app can do and revoke access anytime."
+msgstr "これらには、 Discord アカウントにアクセスするための許可を与えたサードパーティサービスが含まれます。 各アプリが実行できるものを確認し、いつでもアクセスを取り消すことができます。"
+
+msgid "They appear locked. Server admins hid them on purpose."
+msgstr "それらはロックされています。サーバー管理者は、目的にそれらを隠しました。"
+
+msgid "They get notified of your reply. Switch it for one reply with @ On on the reply bar."
+msgstr "返信通知が届きます。返答バーの@に1回の返信で切り替えてください。"
+
+msgid "They play when pointed at, as in Discord. Off, they hold still."
+msgstr "彼らは、 Discord のように、指摘したときに再生します。 オフ、彼らはまだ保持します。"
+
+msgid "They stay installed, but Yapfast won't use files it can't check."
+msgstr "インストールしたままですが、 FastCord はチェックできないファイルを使用しません。"
+
+msgid "They'll land in {}."
+msgstr "彼らは {} に上陸します。"
+
+msgid "Thinking co-op after nine, if people are up for it."
+msgstr "Nine の後の共同op を考えると、人々がそれを補うなら。"
+
+msgid "This action will remove the link between your Discord account and {}"
+msgstr "このアクションは、 Discord アカウントと {} の間のリンクを削除します。"
+
+msgid "This channel doesn't have any pinned messages yet."
+msgstr "このチャンネルでは、ピン留めされたメッセージはありません。"
+
+msgid "This channel is unencrypted. Yapfast only joins encrypted voice channels."
+msgstr "このチャンネルは暗号化されていません。 FastCord 暗号化された音声チャネルのみに参加します。"
+
+msgid "This conversation doesn't have any pinned messages yet."
+msgstr "この会話はピン留めされたメッセージがまだありません。"
+
+msgid "This copy can't update itself. Get the new version from the release page."
+msgstr "このコピーは更新できません。リリースページから新しいバージョンを入手してください。"
+
+msgid "This device"
+msgstr "このデバイス"
+
+msgid "This form has a part Yapfast can't fill yet. Use it in Discord."
+msgstr "このフォームには、 FastCord がまだ記入できません。 Discord で使用してください。"
+
+msgid "This group has no room for more."
+msgstr "こちらのグループでは、お部屋のご用意はございません。"
+
+msgid "This is a dangerous permission to grant."
+msgstr "これは、付与する危険な許可です。"
+
+msgid "This is Awkward"
+msgstr "これは Awkward です。"
+
+msgid "This is the beginning of this server."
+msgstr "このサーバの先頭です。"
+
+msgid "This is the beginning of your messages with {}."
+msgstr "これは、 {} であなたのメッセージの始まりです。"
+
+msgid "This is the channel we send system event messages to. These can be turned off at any time."
+msgstr "これは、システムイベントメッセージを送信するチャネルです。 これらはいつでもオフにすることができます。"
+
+msgid "This is the start of #{}."
+msgstr "# {} の始まりです。"
+
+msgid "This is the start of #{}. No messages here yet."
+msgstr "# {} の始まりです。まだメッセージはありません。"
+
+msgid "This is the start of the #{} channel."
+msgstr "# {} チャンネルの始まりです。"
+
+msgid "This is the start of the {} thread."
+msgstr "{} スレッドの始まりです。"
+
+msgid "This is the start of the {} thread. No messages here yet."
+msgstr "{} スレッドの始まりです。まだメッセージはありません。"
+
+msgid "This is the start of {}."
+msgstr "これは、 {} の始まりです。"
+
+msgid "This link goes to"
+msgstr "このリンクは、"
+
+msgid "This link {0}{1}."
+msgstr "こちらのリンクは {0} {1} です。"
+
+msgid "This one only shows in Discord for now."
+msgstr "この1つは、唯一のショー Discord これから。"
+
+msgid "This option is not available for Community Servers."
+msgstr "コミュニティサーバーではこのオプションは利用できません。"
+
+msgid "This progress bar will display in your channel list, attached to your server name (or server banner if you have one set)."
+msgstr "このプログレッシブバーは、サーバー名(または1セットの場合のサーバーバナー)に添付されたチャンネルリストに表示されます。"
+
+msgid "This release doesn't publish SHA256SUMS.txt."
+msgstr "This release doesn't publish SHA256SUMS.txt."
+
+msgid "This release isn't signed, so it can't be installed from here."
+msgstr "このリリースは署名されていませんので、ここからインストールすることはできません。"
+
+msgid "This role is automatically managed by an integration."
+msgstr "このロールは、インテグレーションによって自動的に管理されます。"
+
+msgid "This role is automatically managed by Discord for Server Boosting. It cannot be manually assigned to members or deleted."
+msgstr "このロールは、サーバーのブーストのために Discord によって自動的に管理されます。 手動でメンバーに割り当てたり削除したりすることはできません。"
+
+msgid "This server does not have any open emoji slots!"
+msgstr "このサーバーには、開いている emoji スロットはありません!"
+
+msgid "This server has every boost perk."
+msgstr "このサーバーは、すべてのブーストパークを持っています。"
+
+msgid "This setting has been automatically disabled because of your Reduced Motion setting."
+msgstr "この設定は自動的に無効になっています。なぜなら、Resped Motion の設定です。"
+
+msgid "This theme doesn't set a window look, so yours shows."
+msgstr "このテーマはウィンドウの外観を設定していないので、あなたのショー。"
+
+msgid "This theme keeps the window solid. Choose My own to set your own."
+msgstr "このテーマは、ウィンドウの固着を維持します。 自分で選択して、自分で設定してください。"
+
+msgid "This theme makes the window {0}% see-through, {1}. Choose My own to set your own."
+msgstr "このテーマは、ウィンドウを作ります {0}% のシースルー, {1}. 自分で選択して、自分で設定します."
+
+msgid "This will determine whether members who have not explicitly set their notification settings receive a notification for every message sent in this server or not."
+msgstr "これは、通知設定を明示的に設定されていないメンバーが、このサーバーに送信されたすべてのメッセージの通知を受け取るかどうかを決定します。"
+
+msgid "This will mark all your unmuted channels as read. Are you sure you want to continue?"
+msgstr "これは、すべてのミュートされたチャンネルを読み込みます。 続行したいですか?"
+
+msgid "This will remove all embeds on this message for everyone."
+msgstr "これにより、すべての人がこのメッセージに埋め込まれたすべてのものを削除します。"
+
+msgid "This will transfer ownership of {0} to {1}. This cannot be undone!"
+msgstr "これは、 {0} の所有権を {1} に転送します。 これは、元に戻すことができません!"
+
+msgid "This wishlist is private."
+msgstr "このウィッシュリストはプライベートです。"
+
+msgid "thread"
+msgstr "スレッド"
+
+msgid "THREAD NAME"
+msgstr "お名前をお読みください。"
+
+msgid "THREAD NAME (OPTIONAL)"
+msgstr "お名前(必須)"
+
+msgid "Threads"
+msgstr "スレッド"
+
+msgid "Time format"
+msgstr "タイムフォーマット"
+
+msgid "Time out"
+msgstr "タイムアウト"
+
+msgid "Time out {}"
+msgstr "タイムアウト {}"
+
+msgid "Time to impress them with your taste...drop an invite link to your favorite server"
+msgstr "あなたの好みでそれらを印象づける時。..drop あなたの好きなサーバーへの招待リンク"
+
+msgid "Timed out for {}"
+msgstr "{} のタイムアウト"
+
+msgid "Timeout Members"
+msgstr "タイムアウトメンバー"
+
+msgid "TITLE"
+msgstr "タイトル"
+
+msgid "Title"
+msgstr "タイトル"
+
+msgid "Title bar"
+msgstr "タイトルバー"
+
+msgid "To change this setting, first enable 2FA on your account."
+msgstr "この設定を変更するには、まずアカウントで2FAを有効にします。"
+
+msgid "To hide avatars, go to Accessibility and select Compact under Chat Message Display."
+msgstr "アバターを非表示にするには、アクセシビリティに移動し、チャットメッセージ表示の下にコンパクトを選択します。"
+
+msgid "Today"
+msgstr "今日更新"
+
+msgid "Today at {time}"
+msgstr "今日 {time}"
+
+msgid "TOKEN"
+msgstr "トピックス"
+
+msgid "Tomorrow at {time}"
+msgstr "昨日 {time}"
+
+msgid "Too long by {}"
+msgstr "トーロング による {}"
+
+msgid "Toon"
+msgstr "トゥーン"
+
+msgid "Transfer Group Ownership"
+msgstr "グループ所有権の譲渡"
+
+msgid "Transfer Ownership"
+msgstr "譲渡所有権"
+
+msgid "Transfer ownership of this group to {}?"
+msgstr "このグループの所有権を {} に移転しますか?"
+
+msgid "Transferring..."
+msgstr "トランスファー..."
+
+msgid "Transitions between channels"
+msgstr "チャネル間のトランジション"
+
+msgid "Transparency"
+msgstr "透明性"
+
+msgid "Travel & places"
+msgstr "旅行&場所"
+
+msgid "Tray icon"
+msgstr "トレイアイコン"
+
+msgid "Trending GIFs"
+msgstr "GIFのトレンド"
+
+msgid "Try again"
+msgstr "もう一度お試しください。"
+
+msgid "Try sending a new invite"
+msgstr "新規の招待状を送ろう"
+
+msgid "Try the layout with sample conversations. Nothing leaves this computer."
+msgstr "サンプルの会話でレイアウトを試してみてください。このコンピュータは何も残しません。"
+
+msgid "Turn off camera"
+msgstr "オフカメラ"
+
+msgid "Turn off noise suppression"
+msgstr "ノイズの抑制をオフにする"
+
+msgid "Turn off theme"
+msgstr "テーマをオフにする"
+
+msgid "Turn on camera"
+msgstr "カメラをオンにする"
+
+msgid "Turn on noise suppression"
+msgstr "ノイズ抑制をオンに"
+
+msgid "Turn on your microphone when you join a call"
+msgstr "通話に参加するときにマイクをオンにします"
+
+msgid "Turning it off gives them back to the app that had them."
+msgstr "それをオフにすると、それらを持っていたアプリに戻すことができます。"
+
+msgid "Twitch (Integration)"
+msgstr "Twitch (統合)"
+
+msgid "Type a name to find people you know on Discord, or a full Matrix id such as @name:example.org."
+msgstr "Discord で知っている人や、@name:example.orgのような完全な Matrix IDを見つけるための名前を入力します。"
+
+msgid "Type a name to find people you know on Discord."
+msgstr "Discord で知っている人を見つけるための名前を入力します。"
+
+msgid "Type or paste an emoji"
+msgstr "Emoji をタイプまたはペーストする"
+
+msgid "Type the name of a friend"
+msgstr "友人の名前を入力します。"
+
+msgid "Type your answer"
+msgstr "回答の種類"
+
+msgid "Unable to add filter"
+msgstr "フィルターを追加できない"
+
+msgid "Unable to load server profile"
+msgstr "サーバプロファイルをロードできない"
+
+msgid "Unavailable"
+msgstr "ご利用案内"
+
+msgid "Unban Member"
+msgstr "ウンバンメンバー"
+
+msgid "Unblock"
+msgstr "ブロック解除"
+
+msgid "Undeafen"
+msgstr "アンデフエン"
+
+msgid "Undeafening"
+msgstr "未開封"
+
+msgid "Unencrypted room. Reading only in this build."
+msgstr "暗号化されていない部屋。このビルドでのみ読み込みます。"
+
+msgid "Unfollow channel category"
+msgstr "Unfollowチャンネルカテゴリ"
+
+msgid "Unfollow post"
+msgstr "フォロー解除"
+
+msgid "Unignore"
+msgstr "ノリゴール"
+
+msgid "Unknown"
+msgstr "未知の"
+
+msgid "Unknown key"
+msgstr "不明なキー"
+
+msgid "Unknown Server"
+msgstr "未知のサーバー"
+
+msgid "Unlink"
+msgstr "外部リンク"
+
+msgid "Unlink Discord"
+msgstr "Unlink Discord の特長"
+
+msgid "Unlink {}"
+msgstr "Unlink {} の特長"
+
+msgid "Unlock with Nitro"
+msgstr "Nitro でロック解除"
+
+msgid "Unlocked"
+msgstr "ロック解除"
+
+msgid "Unlocks at Level 2"
+msgstr "レベル2でロック解除"
+
+msgid "Unlocks at Level {}"
+msgstr "レベル {} でロック解除"
+
+msgid "Unmute"
+msgstr "ミュート解除"
+
+msgid "Unmute category"
+msgstr "不正なカテゴリ"
+
+msgid "Unmute channel"
+msgstr "ミュートチャンネル"
+
+msgid "Unmute folder"
+msgstr "解凍フォルダ"
+
+msgid "Unmute post"
+msgstr "不正な投稿"
+
+msgid "Unmute server"
+msgstr "不正なサーバー"
+
+msgid "Unmute thread"
+msgstr "ミュートスレッド"
+
+msgid "Unmuting"
+msgstr "ウンミュート"
+
+msgid "Unpin"
+msgstr "アンパン"
+
+msgid "Unpin channel"
+msgstr "Unpin チャンネル"
+
+msgid "Unpin Message"
+msgstr "アンピンメッセージ"
+
+msgid "Unpin message"
+msgstr "Unpin メッセージ"
+
+msgid "Unread messages"
+msgstr "未読メッセージ"
+
+msgid "Unreads"
+msgstr "未読"
+
+msgid "Unrestricted"
+msgstr "制限なし"
+
+msgid "Until I turn it back on"
+msgstr "戻るまで"
+
+msgid "Until it ends, {} can read the server but can't send messages, react, or join voice. The reason goes in the server's audit log."
+msgstr "終了まで、 {} はサーバーを読み込みますが、メッセージの送信や反応、音声への参加はできません。その理由は、サーバの監査ログで行われます。"
+
+msgid "Up to {}"
+msgstr "まで {}"
+
+msgid "Update"
+msgstr "新着情報"
+
+msgid "Update and restart"
+msgstr "アップデートと再起動"
+
+msgid "Update AutoMod Rule"
+msgstr "更新 AutoMod ルール"
+
+msgid "Update available · {}"
+msgstr "更新可能・ {}"
+
+msgid "Update Channel"
+msgstr "更新チャネル"
+
+msgid "Update Channel Permissions"
+msgstr "チャネルの許可を更新して下さい"
+
+msgid "Update checks are turned off."
+msgstr "更新チェックがオフになっています。"
+
+msgid "Update Command Permissions"
+msgstr "コマンド権限の更新"
+
+msgid "Update Customization Question"
+msgstr "カスタム化の質問を更新する"
+
+msgid "Update Emoji"
+msgstr "絵文字の更新"
+
+msgid "Update Event"
+msgstr "更新イベント"
+
+msgid "Update Integration"
+msgstr "アップデートの統合"
+
+msgid "Update Invite"
+msgstr "招待状の更新"
+
+msgid "Update Member"
+msgstr "会員情報"
+
+msgid "Update Member Roles"
+msgstr "メンバーの役割を更新する"
+
+msgid "Update Onboarding"
+msgstr "オンボーディングの更新"
+
+msgid "Update Role"
+msgstr "更新ロール"
+
+msgid "Update Server"
+msgstr "更新サーバー"
+
+msgid "Update Server Guide"
+msgstr "サーバーガイドの更新"
+
+msgid "Update Soundboard Sound"
+msgstr "サウンドボードのサウンドを更新"
+
+msgid "Update Stage"
+msgstr "更新ステージ"
+
+msgid "Update Sticker"
+msgstr "更新ステッカー"
+
+msgid "Update Thread"
+msgstr "更新の糸"
+
+msgid "Update Webhook"
+msgstr "Webhook の更新"
+
+msgid "Updates"
+msgstr "アップデート"
+
+msgid "Upgrade Nitro"
+msgstr "アップグレード Nitro"
+
+msgid "Upload"
+msgstr "投稿ナビゲーション"
+
+msgid "Upload a File"
+msgstr "ファイルのアップロード"
+
+msgid "Upload a Sound"
+msgstr "サウンドをアップロードする"
+
+msgid "Upload an image under 256 KB or use an emoji. We recommend at least 64x64 pixels. Members will see the icon for their highest role if they have multiple roles."
+msgstr "256 KB以下の画像をアップロードするか、絵文字を使用してください。64x64ピクセル以上を推奨します。複数のロールがある場合、メンバーは最も高い役割のアイコンが表示されます。"
+
+msgid "Upload Background"
+msgstr "投稿の背景"
+
+msgid "Upload Emoji"
+msgstr "エモジをアップロードする"
+
+msgid "Upload Icon"
+msgstr "Iconをアップロードする"
+
+msgid "Upload Invite Background"
+msgstr "アップロード Inviteの背景"
+
+msgid "Upload Server Banner"
+msgstr "サーババナーのアップロード"
+
+msgid "Upload Server Icon"
+msgstr "サーバのアイコンをアップロード"
+
+msgid "Upload Sound"
+msgstr "アップロードサウンド"
+
+msgid "Upload Sticker"
+msgstr "アップロードステッカー"
+
+msgid "Upload to "
+msgstr "アップロードする "
+
+msgid "UPLOADED BY"
+msgstr "更新履歴"
+
+msgid "Uploaded file"
+msgstr "アップロードファイル"
+
+msgid "Uploading..."
+msgstr "アップロード..."
+
+msgid "Uploading... {}%"
+msgstr "アップロード... {}%"
+
+msgid "Use a backup code"
+msgstr "バックアップコードを使用する"
+
+msgid "Use a code sent to your phone"
+msgstr "携帯電話に送信されたコードを使用する"
+
+msgid "Use a passkey or security key"
+msgstr "パスキーまたはセキュリティキーを使用する"
+
+msgid "Use a token"
+msgstr "トークンを使用する"
+
+msgid "Use Activities"
+msgstr "活動の活用"
+
+msgid "Use Application Commands"
+msgstr "アプリケーションコマンドを使用する"
+
+msgid "Use category default"
+msgstr "カテゴリのデフォルトを使用する"
+
+msgid "Use channel default"
+msgstr "チャンネルのデフォルトを使用する"
+
+msgid "Use Emoji"
+msgstr "絵文字を使う"
+
+msgid "Use External Apps"
+msgstr "外部アプリを使用する"
+
+msgid "Use External Emoji"
+msgstr "外部の絵文字を使う"
+
+msgid "Use External Sounds"
+msgstr "外部の音を使用する"
+
+msgid "Use External Stickers"
+msgstr "外的なステッカーを使用して下さい"
+
+msgid "Use permissions to customize who can do what in this category."
+msgstr "このカテゴリで何ができるかをカスタマイズするための許可を使用してください。"
+
+msgid "Use permissions to customize who can do what in this channel."
+msgstr "許可を使用して、このチャネルで何ができるかをカスタマイズします。"
+
+msgid "Use plain folder icons"
+msgstr "プレーンフォルダのアイコンを使用する"
+
+msgid "Use roles to group your server members and assign permissions."
+msgstr "役割を使用して、サーバーメンバーをグループ化し、権限を割り当てます。"
+
+msgid "Use server default"
+msgstr "サーバのデフォルトを使用する"
+
+msgid "Use Soundboard"
+msgstr "サウンドボードを使用する"
+
+msgid "Use the application icon in the tray"
+msgstr "トレイのアプリケーションアイコンを使用する"
+
+msgid "Use the system title bar"
+msgstr "システムタイトルバーを使用する"
+
+msgid "Use Voice Activity"
+msgstr "音声アクティビティを使用する"
+
+msgid "Use your authenticator app"
+msgstr "認証アプリを使用する"
+
+msgid "Use your existing Matrix account."
+msgstr "既存の Matrix アカウントを使用します。"
+
+msgid "Use your password"
+msgstr "パスワードを使用する"
+
+msgid "used"
+msgstr "使用条件"
+
+msgid "User can't talk in server until they change their member name"
+msgstr "ユーザは、メンバー名を変更するまでサーバーで話せません"
+
+msgid "User Settings"
+msgstr "ユーザー設定"
+
+msgid "User volume"
+msgstr "ユーザー ボリューム"
+
+msgid "USERNAME"
+msgstr "ユーザー名"
+
+msgid "Username"
+msgstr "ユーザー名"
+
+msgid "Users will need to confirm they are of over legal age to view the content in this channel. Age-restricted channels are exempt from the explicit content filter."
+msgstr "ユーザーは、このチャネルでコンテンツを表示するために、法定年齢以上の年齢であることを確認する必要があります。 年齢制限されたチャンネルは、明示的なコンテンツフィルタから除外されます。"
+
+msgid "Users with the \"Pin Messages\" permission can pin a message from its context menu."
+msgstr "「ピンメッセージ」権限を持つユーザーは、そのコンテキストメニューからメッセージをピントできます。"
+
+msgid "USES"
+msgstr "使用方法"
+
+msgid "Uses a little more processing, and your voice goes out 10 ms later."
+msgstr "もう少し処理しておけば、あと10msも声が出てきます。"
+
+msgid "Uses about {} KB of upload a second, and a weak connection may drop more of it."
+msgstr "{} KBのアップロードを2秒程度使用し、弱い接続がもっと落ちる可能性があります。"
+
+msgid "Uses more resources and applies to the next stream."
+msgstr "より多くのリソースを使用して、次のストリームに適用されます。"
+
+msgid "Vampyre"
+msgstr "Vampyre"
+
+msgid "VERIFICATION CODE"
+msgstr "認証コード"
+
+msgid "Verification code sent."
+msgstr "認証コードが送信されました。"
+
+msgid "VERIFICATION LEVEL"
+msgstr "検証レベル"
+
+msgid "Verify this device to send messages"
+msgstr "このデバイスを検証してメッセージを送信する"
+
+msgid "Verify with something else"
+msgstr "何か他のものを検証する"
+
+msgid "Video"
+msgstr "ビデオビデオ"
+
+msgid "Video and streams"
+msgstr "ビデオとストリーム"
+
+msgid "View"
+msgstr "プロフィール"
+
+msgid "View All Activity"
+msgstr "すべてのアクティビティを表示"
+
+msgid "View all unreads ›"
+msgstr "すべての未読を表示 ›"
+
+msgid "VIEW AS"
+msgstr "ようこそ!"
+
+msgid "View Audit Log"
+msgstr "監査ログを表示"
+
+msgid "View Channel"
+msgstr "チャンネルを見る"
+
+msgid "View Channels"
+msgstr "チャンネルを見る"
+
+msgid "View Friend Requests"
+msgstr "フレンドリクエストを見る"
+
+msgid "View full bio"
+msgstr "完全なバイオビュー"
+
+msgid "View Full Profile"
+msgstr "フルプロフィールを見る"
+
+msgid "View original message to interact"
+msgstr "オリジナルのメッセージを表示して、やり取りする"
+
+msgid "View Reactions"
+msgstr "Reactions を見る"
+
+msgid "View release"
+msgstr "リリースを見る"
+
+msgid "View Server Icon"
+msgstr "サーバのアイコンを見る"
+
+msgid "View Server Insights"
+msgstr "サーバーのインサイトを見る"
+
+msgid "View Server Subscription Insights"
+msgstr "サーバーサブスクリプションのインサイトを見る"
+
+msgid "View Thread"
+msgstr "スレッドを見る"
+
+msgid "Visit site"
+msgstr "訪問サイト"
+
+msgid "Visual density"
+msgstr "視覚密度"
+
+msgid "Voice"
+msgstr "ボイスメッセージ"
+
+msgid "Voice & Video"
+msgstr "音声・ビデオ"
+
+msgid "Voice & Video Settings"
+msgstr "音声とビデオの設定"
+
+msgid "Voice activity"
+msgstr "音声アクティビティ"
+
+msgid "Voice activity sends when you speak. Push to talk sends while you hold a key."
+msgstr "音声のアクティビティは、話すときに送信されます。キーを保持している間、音声の送信にプッシュします。"
+
+msgid "Voice Channel Chat Permissions"
+msgstr "音声チャンネルチャット許可"
+
+msgid "Voice Channel Permissions"
+msgstr "音声チャンネル許可"
+
+msgid "VOICE CHANNELS"
+msgstr "ボイスチャンネル"
+
+msgid "Voice connected"
+msgstr "音声接続"
+
+msgid "Voice disconnected"
+msgstr "音声の切断"
+
+msgid "Voice Privacy Code"
+msgstr "音声プライバシーコード"
+
+msgid "Voice processing"
+msgstr "音声処理"
+
+msgid "Voice Settings"
+msgstr "音声設定"
+
+msgid "Voice stays connected while you browse other conversations."
+msgstr "ボイスは他の会話を閲覧しながら接続を維持します。"
+
+msgid "Vote"
+msgstr "ボーテ"
+
+msgid "Votes"
+msgstr "クーポン"
+
+msgid "Waiting for stream..."
+msgstr "ストリームを待って..."
+
+msgid "Waiting for {}'s picture..."
+msgstr "{} の写真を待って..."
+
+msgid "Want to filter out search results from bots?"
+msgstr "ボットから検索結果をフィルタリングしたいですか?"
+
+msgid "Wants to message you"
+msgstr "あなたにメッセージをしたい"
+
+msgid "Watch"
+msgstr "ウォッチ"
+
+msgid "Watch Stream"
+msgstr "配信を視聴"
+
+msgid "Watch stream"
+msgstr "配信を視聴"
+
+msgid "Watch stream?"
+msgstr "ストリームを見る?"
+
+msgid "Watching"
+msgstr "ウォッチング"
+
+msgid "Watching: {}"
+msgstr "観戦: {}"
+
+msgid "WAV, Ogg, Opus and MP3 files can be up to 1 MiB, with a 4-second limit for events and a 6-second limit for call tones."
+msgstr "WAV、Ogg、Opus、MP3 ファイルが最大 1 個の MiB で、イベントの上限は 4 秒で、コールトーンの 6 秒単位で制限されます。"
+
+msgid "Wave"
+msgstr "ウェーブ"
+
+msgid "We broke something. Come back later."
+msgstr "私たちは何かを壊しました。 後で戻ってきます。"
+
+msgid "We recommend an image of at least 512x512."
+msgstr "512x512以上の画像を推奨します。"
+
+msgid "We searched far and wide. Unfortunately, no results were found."
+msgstr "調査結果は広く、残念ながら、結果が見つかりませんでした。"
+
+msgid "Wear headphones, or it echoes."
+msgstr "ヘッドホンを着用するか、またはエコーします。"
+
+msgid "Website"
+msgstr "サイトマップ"
+
+msgid "Welcome to"
+msgstr "ようこそ!"
+
+msgid "Welcome to #{}"
+msgstr "ようこそ # {}"
+
+msgid "Welcome to #{}!"
+msgstr "ようこそ # {}!"
+
+msgid "We’ve paused this preview to save your resources."
+msgstr "リソースを保存するために、このプレビューをパワフルしました。"
+
+msgid "what happened to all the beans"
+msgstr "すべての豆に何が起こったのか"
+
+msgid "What people in the server are playing, above its member list."
+msgstr "サーバが再生している人、そのメンバーリスト上。"
+
+msgid "What question do you want to ask?"
+msgstr "どんな質問がありますか?"
+
+msgid "What's happening?"
+msgstr "何が起こっていますか?"
+
+msgid "WHAT'S NEW IN {}"
+msgstr "何が新しいで {}"
+
+msgid "When a friend starts an activity — like playing a game or hanging out on voice — we'll show it here!"
+msgstr "友達が活動を始めるとき — ゲームを再生したり、声を掛けたりするような、ここで紹介します!"
+
+msgid "When GIFs, stickers, emoji and other moving pictures play."
+msgstr "GIF、ステッカー、絵文字、その他の移動写真が再生されるとき。"
+
+msgid "When you put a user in timeout they will not be able to send messages in chat, reply within threads, react to messages, or speak in voice or Stage channels."
+msgstr "タイムアウトにユーザーを置くと、チャットでメッセージを送信したり、スレッド内で応答したり、メッセージに反応したり、音声またはステージチャンネルで話したりすることはできません。"
+
+msgid "Whenever someone mentions you it will be saved here for 7 days."
+msgstr "誰かが言及すると、7日間保存されます。"
+
+msgid "Where would you like to go?"
+msgstr "行きたいところは?"
+
+msgid "Where your login is kept"
+msgstr "ログインが保持される場所"
+
+msgid "Whether a row's submenu opens beside the menu or folds down inside it."
+msgstr "メニューの横に行のサブメニューが開き、内側に折りたむか。"
+
+msgid "Which helps when you write apps that use the Discord API."
+msgstr "Discord API を使用するアプリを書くときに役立ちます。"
+
+msgid "While Yapfast is focused"
+msgstr "FastCord が焦点を合わせている間"
+
+msgid "Whispers and shouts still come through as they are."
+msgstr "ウィスパーやシュウトはまだ彼らがいるように見えます。"
+
+msgid "Window"
+msgstr "ウィンドウ"
+
+msgid "WINDOWS"
+msgstr "WINDOWS(ウィンドーズ)"
+
+msgid "Wishlist"
+msgstr "ウィッシュリスト"
+
+msgid "With a message's menu open, 1 to 4 add the four reactions at its top."
+msgstr "メッセージのメニューが開くと、1〜4はトップに4つの反応を追加します。"
+
+msgid "With a notification, until you come back to Yapfast."
+msgstr "通知で、 FastCord に戻って来るまで。"
+
+msgid "with {}"
+msgstr "と {}"
+
+msgid "Would you like to sync {0} permissions with {1}?"
+msgstr "{0} の許可を {1} と同期させたいですか?"
+
+msgid "Write a reply"
+msgstr "返信を書く"
+
+msgid "Write your answer..."
+msgstr "回答を書く"
+
+msgid "Yapfast can't fill this part yet."
+msgstr "FastCord はまだこの部分を埋めることができません。"
+
+msgid "Yapfast can't play your voice back."
+msgstr "FastCord は、あなたの声を再生することはできません。"
+
+msgid "Yapfast can't read this microphone."
+msgstr "FastCord は、このマイクを読めません。"
+
+msgid "Yapfast can't read this microphone. Check that it's connected, or choose another."
+msgstr "FastCord はこのマイクロフォンを読んでも構いません。接続されているか、別のマイクを選ぶか確認してください。"
+
+msgid "Yapfast can't show this part of the message yet."
+msgstr "FastCord は、この部分をまだ表示できません。"
+
+msgid "Yapfast can't watch keys in other apps on this system yet"
+msgstr "FastCord は、このシステム上の他のアプリでキーを見ることができません"
+
+msgid "Yapfast can't write to its own folder."
+msgstr "FastCord は自分のフォルダに書き込むことができません。"
+
+msgid "Yapfast can't write to the AppImage's folder."
+msgstr "FastCord は AppImage のフォルダーに書き込むことができません。"
+
+msgid "Yapfast couldn't watch keys in other apps"
+msgstr "FastCord は他のアプリでキーを見ることができませんでした"
+
+msgid "Yapfast doesn't open when your computer starts."
+msgstr "FastCord コンピューターが起動したときには開いていません。"
+
+msgid "Yapfast has no folder."
+msgstr "FastCord にはフォルダがありません。"
+
+msgid "Yapfast hasn't seen anyone with this role yet."
+msgstr "FastCord はまだこの役割で誰も見ていません。"
+
+msgid "Yapfast is offline"
+msgstr "FastCord オフライン"
+
+msgid "Yapfast isn't detecting any input from your mic."
+msgstr "FastCord は、マイクから任意の入力を検出しません。"
+
+msgid "Yapfast keeps your login in the system keyring, and none is running. It can keep it in a file that only your user can read instead."
+msgstr "FastCord は、システムキーリングでログインを維持し、どれも実行されません。 ユーザのみが代わりに読み込むことができるファイルに保存できます。"
+
+msgid "Yapfast looks for games among the programs running, and on Linux takes the Rich Presence games send."
+msgstr "FastCord は実行中のプログラムの中でゲームを探します。, Linux では、リッチプレゼンスゲームが送信されます。."
+
+msgid "Yapfast lost the X server's keys"
+msgstr "FastCord Xサーバーのキーを失いました"
+
+msgid "Yapfast sends your microphone only while you hold a key."
+msgstr "FastCord は、キーを保持している間だけマイクを送信します。"
+
+msgid "Yapfast sends your voice when it hears you speak."
+msgstr "FastCord が音声を発信します。"
+
+msgid "Yapfast sends your voice when it's louder than the handle."
+msgstr "FastCord は、ハンドルよりも大きければ声を送信します。"
+
+msgid "Yapfast switches to the GPU when it restarts. Restarting leaves any call."
+msgstr "FastCord は、再起動時に GPU に切り替えます。 葉を再起動します。"
+
+msgid "Yapfast switches to the processor when it restarts. Restarting leaves any call."
+msgstr "FastCord は、再起動時にプロセッサーに切り替えます。 任意の呼び出しを再起動します。"
+
+msgid "Yapfast theme"
+msgstr "FastCord テーマ"
+
+msgid "Yapfast {} is available"
+msgstr "FastCord {} は利用できます"
+
+msgid "Yapfast {} is available."
+msgstr "FastCord {} が利用可能です。"
+
+msgid "Yapfast's voice processing hears one channel, so stereo goes out raw. Others hear stereo in Discord's desktop app and Yapfast. The browser and phones may play it as mono."
+msgstr "FastCord の音声処理は1つのチャネルを聞きますので、ステレオは生に行きます。 他の人は Discord のデスクトップアプリと0 FastCord でステレオを聞いています。 ブラウザや携帯電話はモノとして再生することができます。"
+
+msgid "Year-Month-Day"
+msgstr "年-月-日"
+
+msgid "Yesterday at {time}"
+msgstr "昨日 に {time}"
+
+msgid "You can add comments before uploading."
+msgstr "アップロード前にコメントを追加できます。"
+
+msgid "You can add friends with their Discord username."
+msgstr "Discord のユーザ名で友達を追加できます。"
+
+msgid "You can add {n} more friend."
+msgid_plural "You can add {n} more friends."
+msgstr[0] "{n} の友達をもっと追加できます。"
+
+msgid "You can hold down shift when clicking "
+msgstr "クリック時にシフトを抑えることができます "
+
+msgid "You can use markdown and links if you'd like."
+msgstr "マークダウンやリンクは好きなだけ使えます。"
+
+msgid "You can't change your nickname in this server."
+msgstr "このサーバーでニックネームを変更することはできません。"
+
+msgid "You cannot clear permissions because it would remove one or more permissions from you."
+msgstr "あなたから1つ以上の権限を削除するため、許可をクリアすることはできません。"
+
+msgid "You cannot deny this permission to {} because it will deny it to you as well. Allow another role or yourself before trying again."
+msgstr "あなたもあなたにそれを否定するので、この許可を {} に否定することはできません。 別のロールまたは再び試みる前に自分自身を許可します。"
+
+msgid "You cannot modify this permission because none of your roles have it."
+msgstr "この権限を変更することはできません。あなたの役割のどれもそれを持っているからです。"
+
+msgid "You cannot modify this permission because removing it would remove it from you."
+msgstr "削除するので、この権限を変更することはできません。"
+
+msgid "You didn't enter the server name correctly"
+msgstr "サーバ名を正しく入力しなかった"
+
+msgid "You do not have permission to send messages in this channel."
+msgstr "このチャネルでメッセージを送信する権限はありません。"
+
+msgid "You don't have any activity here"
+msgstr "ここには活動がありません。"
+
+msgid "You don't have any friends in common"
+msgstr "友だちがよくない"
+
+msgid "You don't have any servers in common"
+msgstr "共通サーバーがない場合"
+
+msgid "You have reached the maximum length for a search query."
+msgstr "検索クエリの最大長に達しました。"
+
+msgid "You have unsaved changes. Are you sure you want to discard them?"
+msgstr "変更が不用意です。破棄したいですか?"
+
+msgid "You haven't added any custom keybinds yet."
+msgstr "カスタムキーバインドをまだ追加していません。"
+
+msgid "You haven't authorized any apps."
+msgstr "どのアプリも許可されていません。"
+
+msgid "You haven't banned anybody...\nbut if and when you must, do not hesitate!"
+msgstr "誰にも禁止されていない...しかし、いつ必要とすれば、躊躇しないでください!"
+
+msgid "You haven't blocked anyone."
+msgstr "誰にもブロックされていない。"
+
+msgid "You installed Yapfast with {}, so update it there."
+msgstr "FastCord を {} にインストールしたので、更新してください。"
+
+msgid "You made it through everything!"
+msgstr "全てで作りました!"
+
+msgid "You may notice delayed audio at 250 ms or higher. If the problem persists, disconnect and try again.{}"
+msgstr "250 ms以上で遅延したオーディオに気づくことがあります。問題が主張している場合は、再度接続して試してみてください。 {}"
+
+msgid "You must complete a few more steps before you can talk in this server."
+msgstr "このサーバーで話せる前に、もう少し手順を完了する必要があります。"
+
+msgid "You must unfollow this category to add or remove specific channels."
+msgstr "特定のチャンネルを追加または削除するために、このカテゴリをフォロー解除する必要があります。"
+
+msgid "You sent a friend request"
+msgstr "友だちのリクエストを送信しました"
+
+msgid "YOU SENT AN INVITE TO JOIN A SERVER"
+msgstr "あなた SENT へ JOIN A SERVER"
+
+msgid "YOU SENT AN INVITE, BUT"
+msgstr "あなた SENT で 意地の悪い"
+
+msgid "You skipped {}. We'll tell you about the next one."
+msgstr "{} をスキップします。次の1つについてお伝えします。"
+
+msgid "You will no longer be able to access features of the \"{}\" connection on your Discord account. You will also be removed from servers that require it."
+msgstr "「 {} 」の機能は、 Discord アカウントに接続できません。また、必要なサーバーから削除されます。"
+
+msgid "You won't get message notifications."
+msgstr "メッセージ通知は取得できません。"
+
+msgid "You'll appear offline."
+msgstr "オフラインで表示します。"
+
+msgid "You'll be muted and deafened in your call while you test."
+msgstr "テスト中に、あなたの呼び出しでミュートされ、解読されます。"
+
+msgid "You'll need to send {} a friend request to be friends again."
+msgstr "友人のリクエストは、 {} を友達に再度送信する必要があります。"
+
+msgid "You're all caught up!"
+msgstr "全てを巻き上げます!"
+
+msgid "You're already in this server."
+msgstr "既にこのサーバーにいます。"
+
+msgid "You're already in {0}. Leave it and join {1} to watch {2}'s stream?{3}"
+msgstr "あなたは既に {0} にいます。 それを残して、 {1} に参加して {2} のストリームを見ますか? {3}"
+
+msgid "You're already in {0}. Leave it and join {1}?{2}"
+msgstr "あなたは既に {0} にいます。 それを残して、 {1} に参加しますか? {2}"
+
+msgid "You're here alone. Stay as long as you like; others can join later."
+msgstr "あなただけにいます。好きな限り滞在してください。他の人は後で参加することができます。"
+
+msgid "You're in the preview"
+msgstr "プレビュー中"
+
+msgid "You're running a build from source, so there's nothing to update."
+msgstr "ソースからビルドを実行しているので、更新するのは何もありません。"
+
+msgid "You're timed out in this server until {}."
+msgstr "{} まで、このサーバーでタイムアウトします。"
+
+msgid "You're up to date."
+msgstr "最新情報を受け取る"
+
+msgid "You're viewing older messages"
+msgstr "古いメッセージを表示している"
+
+msgid "YOU'VE BEEN INVITED TO JOIN A SERVER"
+msgstr "会員は、会員のJOINに侵入しました。"
+
+msgid "You've been invited to join a server"
+msgstr "サーバへの参加をお願いしました。"
+
+msgid "YOU'VE BEEN INVITED, BUT"
+msgstr "煮込み式焼肉"
+
+msgid "Your desktop doesn't offer Yapfast global shortcuts"
+msgstr "デスクトップは FastCord グローバルショートカットを提供していません"
+
+msgid "Your desktop draws the window's title bar and buttons. Off, Yapfast draws its own."
+msgstr "デスクトップはウィンドウのタイトルバーとボタンを描画します。 オフ、 FastCord 独自の描画を行います。"
+
+msgid "Your Discord account keeps this setting, so it's the same in Discord's apps."
+msgstr "Discord のアカウントは、この設定を維持しているため、 Discord のアプリと同じです。"
+
+msgid "Your display name style, server tag, profile effect and avatar decoration are on your profile card, under Edit Profile."
+msgstr "表示名スタイル、サーバータグ、プロファイルエフェクト、アバターデコレーションはプロフィールカードに、編集プロファイルの下にあります。"
+
+msgid "Your display name, pronouns, avatar, banner and bio."
+msgstr "表示名、名詞、アバター、バナー、バイオ。"
+
+msgid "Your Matrix notification rules decide"
+msgstr "Matrix 通知ルールが決定"
+
+msgid "Your microphone's volume still applies after. A boost goes past what the microphone can reach, so loud sounds clip."
+msgstr "マイクの音量は、後でも適用されます。 ブーストは、マイクが到達できるものを過ぎますので、大きな音クリップ。"
+
+msgid "Your own font"
+msgstr "独自のフォント"
+
+msgid "your package manager"
+msgstr "あなたのパッケージマネージャ"
+
+msgid "Your perfect GIF is in another castle. Try the suggested keywords below!"
+msgstr "あなたの完璧なGIFは別の城にあります。 以下に提案されたキーワードを試してみてください!"
+
+msgid "Your profile in {}"
+msgstr "あなたのプロフィール {}"
+
+msgid "Your roles on this Discord server don't let you join this channel."
+msgstr "この Discord サーバーでの役割は、このチャネルに参加させません。"
+
+msgid "Your screen"
+msgstr "あなたの画面"
+
+msgid "Your sound volumes and Do Not Disturb still apply."
+msgstr "音の音量を抑え、歪めない効果も発揮します。"
+
+msgid "Your stream is still running!"
+msgstr "ストリームがまだ実行中!"
+
+msgid "Your system blurs what's behind the window, as strongly as it blurs its own."
+msgstr "自分のシステムは、それが自分自身をぼかすように強く、窓の背後にあるものを吹きます。"
+
+msgid "Your system doesn't support blur behind windows, so this is tint only."
+msgstr "お使いのシステムがWindowsの背後にあるブラーをサポートしていないので、これはほんの少しだけではありません。"
+
+msgid "Your theme lays messages out its own way, so they keep its layout."
+msgstr "テーマは、メッセージを独自の方法でレイアウトするので、レイアウトを維持します。"
+
+msgid "YOUR THEMES"
+msgstr "あなたのテーマ"
+
+msgid "Your Widgets"
+msgstr "あなたのウィジェット"
+
+msgid "Your wishlist is private: only you can see it."
+msgstr "あなたのウィッシュリストはプライベートです:あなただけがそれを見ることができます。"
+
+msgid "YouTube (Integration)"
+msgstr "YouTube (統合)"
+
+msgid "Zoom in"
+msgstr "ズームイン"
+
+msgid "Zoom out"
+msgstr "ズームアウト"
+
+msgid "{0} and {1}"
+msgstr "{0} と {1}"
+
+msgid "{0} and {1} are"
+msgstr "{0} と {1} は"
+
+msgid "{0} here. {1}"
+msgstr "{0} ここ。 {1}"
+
+msgid "{0} hr {1} min"
+msgstr "{0} 時間 {1} 分"
+
+msgid "{0} of {1}"
+msgstr "{1} の {0}"
+
+msgid "{0} of {1} available"
+msgstr "{1} の {0} 利用可能"
+
+msgid "{0} of {1} slot available"
+msgstr "{1} スロットの {0}"
+
+msgid "{0} of {1} slots available"
+msgstr "{1} スロットの {0}"
+
+msgid "{0} online, {1} members"
+msgstr "{0} オンライン、 {1} メンバー"
+
+msgid "{0} reacted by {1}"
+msgstr "{0} が {1} に反応"
+
+msgid "{0} since {1}"
+msgstr "{1} 以来の {0}"
+
+msgid "{0} since {1} on {2}"
+msgstr "{0} からこそ {1} お問い合わせ {2}"
+
+msgid "{0}, {1} and {2} are"
+msgstr "{0} 、 {1} および {2} はあります"
+
+msgid "{0}, {1} and {2} others are"
+msgstr "{0} 、 {1} および {2} 他はあります"
+
+msgid "{0}, {1}, and {2}"
+msgstr "{0} 、 {1} 、および {2}"
+
+msgid "{0}, {1}, {2}, and {3}"
+msgstr "{0} 、 {1} 、 {2} 、および {3}"
+
+msgid "{0}/{1} Boosts"
+msgstr "{0} / {1} ボッツ"
+
+msgid "{0}:{1}:{2} elapsed"
+msgstr "{0}: {1}: {2} 再燃"
+
+msgid "{day} at {time}"
+msgstr "{day} に {time}"
+
+msgid "{n} account"
+msgid_plural "{n} accounts"
+msgstr[0] "{n} アカウント"
+
+msgid "{n} Boost"
+msgid_plural "{n} Boosts"
+msgstr[0] "{n} ブースト"
+
+msgid "{n} channel"
+msgid_plural "{n} channels"
+msgstr[0] "{n} チャンネル"
+
+msgid "{n} day"
+msgid_plural "{n} days"
+msgstr[0] "{n} 日"
+
+msgid "{n} day ago"
+msgid_plural "{n} days ago"
+msgstr[0] "{n} 日前"
+
+msgid "{n} hour"
+msgid_plural "{n} hours"
+msgstr[0] "{n} 時間"
+
+msgid "{n} hr ago"
+msgid_plural "{n} hrs ago"
+msgstr[0] "{n} hr 前に"
+
+msgid "{n} Item"
+msgid_plural "{n} Items"
+msgstr[0] "{n} アイテム"
+
+msgid "{n} joined thread"
+msgid_plural "{n} joined threads"
+msgstr[0] "{n} 年 入社"
+
+msgid "{n} Member"
+msgid_plural "{n} Members"
+msgstr[0] "{n} メンバー"
+
+msgid "{n} member"
+msgid_plural "{n} members"
+msgstr[0] "{n} メンバー"
+
+msgid "{n} Message"
+msgid_plural "{n} Messages"
+msgstr[0] "{n} メッセージ"
+
+msgid "{n} min ago"
+msgid_plural "{n} mins ago"
+msgstr[0] "{n} 分 前"
+
+msgid "{n} minute"
+msgid_plural "{n} minutes"
+msgstr[0] "{n} 分"
+
+msgid "{n} month ago"
+msgid_plural "{n} months ago"
+msgstr[0] "{n} ヶ月前"
+
+msgid "{n} more Boost to reach {0}."
+msgid_plural "{n} more Boosts to reach {0}."
+msgstr[0] "{n} もっと Boost へ 到達 {0}."
+
+msgid "{n} Mutual Friend"
+msgid_plural "{n} Mutual Friends"
+msgstr[0] "{n} 相互友人"
+
+msgid "{n} Mutual Server"
+msgid_plural "{n} Mutual Servers"
+msgstr[0] "{n} 相互サーバー"
+
+msgid "{n} other"
+msgid_plural "{n} others"
+msgstr[0] "{n} その他"
+
+msgid "{n} other active thread"
+msgid_plural "{n} other active threads"
+msgstr[0] "{n} 他の活動的な糸"
+
+msgid "{n} Result"
+msgid_plural "{n} Results"
+msgstr[0] "{n} 結果"
+
+msgid "{n} second"
+msgid_plural "{n} seconds"
+msgstr[0] "{n} 秒"
+
+msgid "{n} Slot"
+msgid_plural "{n} Slots"
+msgstr[0] "{n} スロット"
+
+msgid "{n} slot available"
+msgid_plural "{n} slots available"
+msgstr[0] "{n} スロットあり"
+
+msgid "{n} vote"
+msgid_plural "{n} votes"
+msgstr[0] "{n} 投票"
+
+msgid "{n} week"
+msgid_plural "{n} weeks"
+msgstr[0] "{n} 週"
+
+msgid "{n} year ago"
+msgid_plural "{n} years ago"
+msgstr[0] "{n} 年 前に"
+
+msgid "{weekday} at {time}"
+msgstr "{weekday} に {time}"
+
+msgid "{} \"typing...\" while you write. Others still show here when they type."
+msgstr "{} 「タイピング...」と書いています。その他は、タイプするときにここに表示されます。"
+
+msgid "{} (not connected)"
+msgstr "{} (接続されていない)"
+
+msgid "{} (unavailable in a Discord outage)"
+msgstr "{} (Discord 年外出不可)"
+
+msgid "{} Boosts"
+msgstr "{} ボオス"
+
+msgid "{} calling"
+msgstr "{} コール"
+
+msgid "{} calling you."
+msgstr "{} があなたを呼び出します。"
+
+msgid "{} can join again with a new invite. The reason goes in the server's audit log."
+msgstr "{} は、新しい招待状で再び参加できます。 理由は、サーバーの監査ログに行きます。"
+
+msgid "{} can't join again until unbanned. The reason goes in the server's audit log."
+msgstr "{} は禁止されるまで再び参加できません。その理由は、サーバーの監査ログに行きます。"
+
+msgid "{} copy"
+msgstr "{} コピー"
+
+msgid "{} Device"
+msgstr "{} 装置"
+
+msgid "{} doesn't have any activity to share here"
+msgstr "{} には、ここで共有する活動はありません"
+
+msgid "{} doesn't match the sum the release published."
+msgstr "{} は、公開されたリリースの合計に一致しません。"
+
+msgid "{} Events"
+msgstr "{} イベント"
+
+msgid "{} fps"
+msgstr "{} fps"
+
+msgid "{} hr"
+msgstr "{} 時間"
+
+msgid "{} in the call."
+msgstr "{} 呼び出しで."
+
+msgid "{} is"
+msgstr "{} はあります"
+
+msgid "{} is thinking…"
+msgstr "{} は考えています..."
+
+msgid "{} left"
+msgstr "{} 左"
+
+msgid "{} MB. Yapfast restarts when it's done."
+msgstr "{} MB. FastCord が終わったら再起動します。"
+
+msgid "{} Member"
+msgstr "{} メンバー"
+
+msgid "{} Members"
+msgstr "{} メンバー"
+
+msgid "{} members"
+msgstr "{} メンバー"
+
+msgid "{} min"
+msgstr "{} 分"
+
+msgid "{} new message"
+msgstr "{} 新しいメッセージ"
+
+msgid "{} new messages"
+msgstr "{} 新しいメッセージ"
+
+msgid "{} Online"
+msgstr "{} オンライン"
+
+msgid "{} Only the server owner can change this setting if they have 2FA enabled."
+msgstr "{} サーバ所有者のみが2FAを有効にしている場合は、この設定を変更できます。"
+
+msgid "{} People"
+msgstr "{} 人"
+
+msgid "{} people"
+msgstr "{} 人"
+
+msgid "{} The channel stays here when empty."
+msgstr "{} チャンネルは空時にここに滞在します。"
+
+msgid "{} To change this setting, first enable 2FA on your account."
+msgstr "{} この設定を変更するには、まずアカウントで2FAを有効にします。"
+
+msgid "{} tracks this week"
+msgstr "{} 今週の追跡"
+
+msgid "{} updates this copy."
+msgstr "{} このコピーを更新します。"
+
+msgid "{} Volume"
+msgstr "{} ボリューム"
+
+msgid "{} wants to message you"
+msgstr "{} あなたにメッセージしたい"
+
+msgid "{} which messages notify: usually DMs and mentions."
+msgstr "{} メッセージが通知する:通常DMと言及。"
+
+msgid "{} · End-to-end encrypted"
+msgstr "{} ・エンドツーエンド暗号化"
+
+msgid "{} · Preview unavailable"
+msgstr "{} ・プレビュー不可"
+
+msgid "{} · Sample"
+msgstr "{} ・サンプル"
+
+msgid "{} · Secure connection"
+msgstr "{} ・セキュアな接続"
+
+msgid "{} • applies to all server members"
+msgstr "{} • すべてのサーバーメンバーに適用されます"
+
+msgid "{}'s screen"
+msgstr "{} のスクリーン"
+
+msgid "{}'s Stream"
+msgstr "{} のストリーム"
+
+msgid "{}d ago"
+msgstr "{} d 前に"
+
+msgid "{}d left"
+msgstr "{} d 左"
+
+msgid "{}h ago"
+msgstr "{} h 前に"
+
+msgid "{}h left"
+msgstr "{} h 左"
+
+msgid "{}m ago"
+msgstr "{} m 前に"
+
+msgid "{}m left"
+msgstr "{} m 左"
+
+msgid "{}mo ago"
+msgstr "{} 前に"
+
+msgid "{}s ago"
+msgstr "{} s 前に"
+
+msgid "{}w ago"
+msgstr "{} w 前に"
+
+msgid "·  Poll closed"
+msgstr "・Pollは閉まり"
+
+msgid "• enter to"
+msgstr "• 入る"
+
+msgctxt "12-hour time"
+msgid "{time} {period}"
+msgstr "{time} {period}"
+
+msgctxt "long date"
+msgid "{day} {month} {year}"
+msgstr "{day} {month} {year}"
+
+msgctxt "long date"
+msgid "{month} {day}, {year}"
+msgstr "{month} {day}, {year}"
+
+msgctxt "long date"
+msgid "{year}-{month}-{day}"
+msgstr "{year}-{month}-{day}"
+
+msgctxt "month"
+msgid "April"
+msgstr "4月4日(月)"
+
+msgctxt "month"
+msgid "August"
+msgstr "8月8日"
+
+msgctxt "month"
+msgid "December"
+msgstr "12月12日"
+
+msgctxt "month"
+msgid "February"
+msgstr "2月2日(月)"
+
+msgctxt "month"
+msgid "January"
+msgstr "1月1日"
+
+msgctxt "month"
+msgid "July"
+msgstr "7月7日(日)"
+
+msgctxt "month"
+msgid "June"
+msgstr "6月6日(月)"
+
+msgctxt "month"
+msgid "March"
+msgstr "3月3日"
+
+msgctxt "month"
+msgid "May"
+msgstr "5月5日"
+
+msgctxt "month"
+msgid "November"
+msgstr "11月11日(日)"
+
+msgctxt "month"
+msgid "October"
+msgstr "10月10日(日)"
+
+msgctxt "month"
+msgid "September"
+msgstr "9月9日"
+
+msgctxt "period"
+msgid "AM"
+msgstr "AM"
+
+msgctxt "period"
+msgid "PM"
+msgstr "PM"
+
+msgctxt "short date"
+msgid "{day}/{month}/{year}"
+msgstr "{day}/{month}/{year}"
+
+msgctxt "short date"
+msgid "{month}/{day}/{year}"
+msgstr "{month}/{day}/{year}"
+
+msgctxt "short date"
+msgid "{year}-{month}-{day}"
+msgstr "{year}-{month}-{day}"
+
+msgctxt "weekday"
+msgid "Friday"
+msgstr "金曜日"
+
+msgctxt "weekday"
+msgid "Monday"
+msgstr "月曜日(祝日)"
+
+msgctxt "weekday"
+msgid "Saturday"
+msgstr "土・日"
+
+msgctxt "weekday"
+msgid "Sunday"
+msgstr "日曜日"
+
+msgctxt "weekday"
+msgid "Thursday"
+msgstr "木曜日, 火曜日"
+
+msgctxt "weekday"
+msgid "Tuesday"
+msgstr "火曜定休"
+
+msgctxt "weekday"
+msgid "Wednesday"
+msgstr "水曜日"
+
+msgctxt "window look"
+msgid "Clear"
+msgstr "クリア"

@@ -1,0 +1,7753 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: yapfast\n"
+"Language: zh-CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid " (up to 4K)"
+msgstr " (至多4K)"
+
+msgid " added someone to the group."
+msgstr " 给组里加了个人"
+
+msgid " added someone to the thread."
+msgstr " ▁在线条上添加了一个人。"
+
+msgid " added {} to the group."
+msgstr " 新增组员 {} 人."
+
+msgid " added {} to the thread."
+msgstr " ▁在线条上增加了 {} 个."
+
+msgid " and works once"
+msgstr " 并工作过一次"
+
+msgid " and works {n} time"
+msgid_plural " and works {n} times"
+msgstr[0] " 工作时间 {n} 次"
+
+msgid " changed the channel name: {}"
+msgstr " 更改频道名称: {}"
+
+msgid " changed the group icon. [Edit Group](<{}>)"
+msgstr " 更改组图标。 [编辑组] (▁< {} ▁>)"
+
+msgid " changed the group name: {}. [Edit Group](<{}>)"
+msgstr " 更改组名: {}. [编辑组] (▁< {} ▁>)"
+
+msgid " changed the post title: {}"
+msgstr " 更改职称: {}"
+
+msgid " left the group."
+msgstr " 离开小组。"
+
+msgid " left the thread."
+msgstr " 留下线条。"
+
+msgid " pinned {} to this channel. See all {}."
+msgstr " 将 {} 钉在这个频道上,看所有 {}"
+
+msgid " removed the custom group name. [Edit Group](<{}>)"
+msgstr " ▁删除自定义组名称 。 [编辑组] (▁< {} ▁>)"
+
+msgid " removed {} from the group."
+msgstr " ▁删除 {} ▁从团体。"
+
+msgid " removed {} from the thread."
+msgstr " ▁从线条上移除了 {} 号."
+
+msgid " to bypass this confirmation entirely."
+msgstr " 完全绕过此确认 。"
+
+msgid " You may sound robotic if your packet loss rate is over 10%."
+msgstr " ▁如果你的包丢失率超过10%,你可能会听起来像机器人。"
+
+msgid " You'll join muted."
+msgstr " ▁你会加入哑巴。"
+
+msgid " {n} colour in the file isn't a colour, so it uses the base theme's."
+msgid_plural " {n} colours in the file aren't colours, so it uses the base theme's."
+msgstr[0] " 文件中的 {n} 颜色不是颜色,所以它使用基主题的颜色."
+
+msgid "(edited)"
+msgstr "(编)"
+
+msgid "+  Add Connection"
+msgstr "+ 添加连接"
+
+msgid "+10 sticker slots (15 total)"
+msgstr "+10贴槽(共计15个)"
+
+msgid "+100 emoji slots (250 total)"
+msgstr "+100 emoji插槽(共计250个)"
+
+msgid "+15 sticker slots (30 total)"
+msgstr "+15贴槽(共计30个)"
+
+msgid "+30 sticker slots (60 total)"
+msgstr "+30贴槽(共计60个)"
+
+msgid "+50 emoji slots (100 total)"
+msgstr "+50 emoji插槽(共计100个)"
+
+msgid "+50 emoji slots (150 total)"
+msgstr "+50 emoji插槽(共计150个)"
+
+msgid "1 day"
+msgstr "1天时间"
+
+msgid "1 Event"
+msgstr "1项活动"
+
+msgid "1 hour"
+msgstr "1小时"
+
+msgid "1 hr"
+msgstr "1小时"
+
+msgid "1 minute"
+msgstr "1分钟"
+
+msgid "1 week"
+msgstr "1个星期"
+
+msgid "100 MB upload limit for all members"
+msgstr "所有成员的100 MB 上传限制"
+
+msgid "100k+ Messages"
+msgstr "100k+ 信件"
+
+msgid "1080p 60 fps streams"
+msgstr "1080p 60 fps 溪流"
+
+msgid "12 hours"
+msgstr "12小时"
+
+msgid "12 hr"
+msgstr "12小时"
+
+msgid "12-hour"
+msgstr "12小时"
+
+msgid "128 Kbps audio quality"
+msgstr "128 Kbps 音频质量"
+
+msgid "15 minutes"
+msgstr "15分钟"
+
+msgid "1m ago"
+msgstr "▁一米前的车程"
+
+msgid "2 hours"
+msgstr "2小时"
+
+msgid "2 weeks"
+msgstr "2个星期"
+
+msgid "24 hours"
+msgstr "24小时"
+
+msgid "24-hour"
+msgstr "24小时"
+
+msgid "256 Kbps audio quality"
+msgstr "256 Kbps 音频质量"
+
+msgid "3 days"
+msgstr "3天时间"
+
+msgid "30 min"
+msgstr "30分钟"
+
+msgid "30 minutes"
+msgstr "30分钟"
+
+msgid "384 Kbps audio quality"
+msgstr "384 Kbps 音频质量"
+
+msgid "4 hours"
+msgstr "4小时"
+
+msgid "5 minutes"
+msgstr "5分钟"
+
+msgid "50 MB upload limit for all members"
+msgstr "所有成员的50 MB 上传限制"
+
+msgid "50+ Messages"
+msgstr "50+ 邮件"
+
+msgid "6 hours"
+msgstr "6小时"
+
+msgid "6 hr"
+msgstr "6小时"
+
+msgid "6-digit code"
+msgstr "6位数代码"
+
+msgid "7 days"
+msgstr "7天时间"
+
+msgid "720p 60 fps streams"
+msgstr "720p 60 fps 溪流"
+
+msgid "8 hours"
+msgstr "8小时"
+
+msgid "8Bit"
+msgstr "8Bit"
+
+msgid "< 1m left"
+msgstr "左侧▁< 1米"
+
+msgid "<1 day ago"
+msgstr "1天前,我看见了..."
+
+msgid ">1y ago"
+msgstr ">1y ago"
+
+msgid ">30d ago"
+msgstr "▁> 30多岁前"
+
+msgid "@ Off"
+msgstr "▁@ 关闭"
+
+msgid "@ On"
+msgstr "▁@ 打开"
+
+msgid "@you:matrix.org"
+msgstr "@you:matrix.org"
+
+msgid "A call's sound and video don't go through it. Use only a proxy you trust. socks5h:// lets the proxy look up Discord's addresses, where your network's lookups are blocked."
+msgstr "▁一个电话的音效和视频不会通过它。▁只使用一个您信任的代理 。 socks5h://▁让代理查看 Discord 的地址,▁您的网络的搜索被屏蔽 。"
+
+msgid "A card, \"{}\", hidden while link previews are off."
+msgstr "一张 \" {} \" 的卡片,在链接预览关闭时隐藏。"
+
+msgid "A card, hidden while link previews are off."
+msgstr "一张卡片,在链接预览关闭时隐藏."
+
+msgid "A copy of {}, with its settings and permissions, in the same category."
+msgstr "一份 {} 年的拷贝,附有其设置和权限,属于同一类别."
+
+msgid "A display name can be up to {} characters."
+msgstr "显示名称最多可达 {} 个字符."
+
+msgid "A gem by the name of each member boosting their Discord server, in the member list."
+msgstr "▁一个宝石,每个成员的名字 推动他们的 Discord 服务器,▁在成员列表。"
+
+msgid "A light line along the top and left, and a soft shadow inside the edges, as themes' glass has."
+msgstr "沿上左侧的光线,边缘内侧的柔软的影子,就像主题的玻璃一样."
+
+msgid "A mention"
+msgstr "▁一个提法"
+
+msgid "A message"
+msgstr "▁一个消息"
+
+msgid "a message"
+msgstr "▁一个消息"
+
+msgid "A name, avatar, banner and bio for one server."
+msgstr "▁一个服务器的名称、造型、横幅和生物"
+
+msgid "A new code is generated when people join or leave this call. Compare it with the others in the call: everyone sees the same numbers."
+msgstr "▁当人们加入或离开这个电话时会生成一个新的代码。 把它与这个电话中的其他代码比较:▁每个人都看到相同的数字 。"
+
+msgid "A nickname can be up to {} characters."
+msgstr "▁一个昵称最多可达 {} 个字符."
+
+msgid "A role icon can't be animated."
+msgstr "角色图标不能是动画."
+
+msgid "A short delay keeps the end of a word from being cut off."
+msgstr "短暂的延迟使得一个字的结尾不被切断."
+
+msgid "A sound that's gone"
+msgstr "声音不见了"
+
+msgid "A theme's fade or dissolve when you change channel or server, at Full."
+msgstr "▁在 Full 更改频道或服务器时,主题会淡出或解散 。"
+
+msgid "About"
+msgstr "▁关于"
+
+msgid "ABOUT ME"
+msgstr "▁关于我"
+
+msgid "About me"
+msgstr "▁关于我"
+
+msgid "Accent"
+msgstr "百分点"
+
+msgid "Accept"
+msgstr "接受(E)"
+
+msgid "Accept Friend Request"
+msgstr "接受朋友请求"
+
+msgid "Accept friend request"
+msgstr "接受朋友的请求"
+
+msgid "Accept Request"
+msgstr "接受请求"
+
+msgid "Accept to reply. Ignoring removes it without telling them."
+msgstr "接受回答,忽略不计会删除它而不告诉他们。"
+
+msgid "Accessibility"
+msgstr "无障碍"
+
+msgid "Account"
+msgstr "账户"
+
+msgid "Accounts linked to your Discord account, such as Steam, Spotify or GitHub."
+msgstr "与你的 Discord 账户相关的账户,例如Steam, Spotify 或GitHub."
+
+msgid "Acrylic (strong)"
+msgstr "丙烯(强)"
+
+msgid "Active account"
+msgstr "活账户"
+
+msgid "ACTIVE INVITE LINKS"
+msgstr "实际连接"
+
+msgid "ACTIVE NOW"
+msgstr "现在就开始"
+
+msgid "Active Now"
+msgstr "▁现在活动"
+
+msgid "Activities"
+msgstr "活动"
+
+msgid "Activity"
+msgstr "活动"
+
+msgid "Activity joining"
+msgstr "活动加盟"
+
+msgid "Activity — {}"
+msgstr "活动—— {}"
+
+msgid "Add"
+msgstr "添加"
+
+msgid "Add a friend"
+msgstr "添加一个朋友"
+
+msgid "Add a Keybind"
+msgstr "添加密钥宾德"
+
+msgid "Add a new connection"
+msgstr "添加新连接"
+
+msgid "Add a role or member"
+msgstr "添加一个角色或成员"
+
+msgid "Add a theme from a URL"
+msgstr "▁从 URL 添加主题"
+
+msgid "Add an account"
+msgstr "添加账号"
+
+msgid "Add an emoji"
+msgstr "添加一个emoji"
+
+msgid "Add an optional message..."
+msgstr "添加可选信件..."
+
+msgid "Add another answer"
+msgstr "添加另一个答案"
+
+msgid "Add Bot"
+msgstr "添加瓶"
+
+msgid "Add date"
+msgstr "添加日期"
+
+msgid "Add Friend"
+msgstr "添加好友"
+
+msgid "Add friend"
+msgstr "添加好友"
+
+msgid "Add friend nickname"
+msgstr "添加朋友昵称"
+
+msgid "Add friends to DM"
+msgstr "向管理部添加朋友"
+
+msgid "Add friends to the group"
+msgstr "向组添加朋友"
+
+msgid "Add from URL"
+msgstr "▁从 URL 添加"
+
+msgid "Add game"
+msgstr "添加游戏"
+
+msgid "Add Members"
+msgstr "添加成员"
+
+msgid "Add members"
+msgstr "添加成员"
+
+msgid "Add note"
+msgstr "添加注释"
+
+msgid "Add pronouns"
+msgstr "添加代名词"
+
+msgid "Add reaction"
+msgstr "添加反应"
+
+msgid "Add Reactions"
+msgstr "添加反应"
+
+msgid "Add someone with their Discord username."
+msgstr "加上一个有他们 Discord 用户名的人."
+
+msgid "Add tags"
+msgstr "添加标签"
+
+msgid "Add to channel list"
+msgstr "添加到频道列表"
+
+msgid "Add to Favorites"
+msgstr "添加到最爱"
+
+msgid "Add to Group"
+msgstr "添加到组"
+
+msgid "ADD TO SERVER"
+msgstr "给服务员"
+
+msgid "Add up to {} custom emojis that anyone can use in this server. Animated GIF emojis may be used by members with Discord Nitro. Emoji names must be at least 2 characters long and can only contain alphanumeric characters and underscores. Emoji must be under 256 KB in size."
+msgstr "添加最多 {} 个定制的emojis,任何人都可以在这个服务器中使用. 动画GIF emojis可能会被成员使用 Discord Nitro. emoji名称必须至少2个字符长,只能包含字母数字字符和下划线. Emoji的大小必须低于256 KB."
+
+msgid "Add up to {} games"
+msgstr "最多添加 {} 个游戏"
+
+msgid "Add your pronouns"
+msgstr "添加您的代名词"
+
+msgid "Add:"
+msgstr "添加:"
+
+msgid "Adding more from Yapfast is coming soon."
+msgstr "FastCord 年增加的更多即将到来."
+
+msgid "Adding..."
+msgstr "正在添加..."
+
+msgid "Adjust each sound"
+msgstr "调整每个声音"
+
+msgid "Adjust the size of the chat font."
+msgstr "调整聊天字体的大小。"
+
+msgid "Adjust the spacing between message groups."
+msgstr "调整信件组之间的间隔 。"
+
+msgid "Administrator"
+msgstr "署长"
+
+msgid "ADMINS"
+msgstr "数据分析系统"
+
+msgid "Advanced"
+msgstr "高级"
+
+msgid "ADVANCED PERMISSIONS"
+msgstr "辅助性工作"
+
+msgid "Advanced Permissions"
+msgstr "高级权限"
+
+msgid "After 10 minutes without using Yapfast, as in Discord."
+msgstr "10分钟后,没有使用 FastCord,▁如 Discord 年。"
+
+msgid "Age-Restricted Channel"
+msgstr "年龄限制频道"
+
+msgid "All"
+msgstr "全部"
+
+msgid "All Actions"
+msgstr "▁所有动作"
+
+msgid "All Friends"
+msgstr "▁所有朋友(A)"
+
+msgid "All Messages"
+msgstr "▁所有信件"
+
+msgid "All messages"
+msgstr "▁所有信件"
+
+msgid "All messages will be filtered for sensitive image-based media."
+msgstr "▁所有消息都将被过滤为敏感的基于图像的媒体."
+
+msgid "All Participants Are Popped Out"
+msgstr "▁所有参与者都弹出"
+
+msgid "All servers"
+msgstr "▁所有服务器"
+
+msgid "All Users"
+msgstr "▁所有用户"
+
+msgid "All your friends are here already."
+msgstr "▁你所有的朋友都在这里了。"
+
+msgid "Allow anyone to @mention this role"
+msgstr "允许任何人使用▁@mention▁此角色"
+
+msgid "Allow DMs from other members in this server"
+msgstr "允许来自此服务器中其它成员的DMs"
+
+msgid "Allow members to change this server's name, switch regions, view all invites, add apps to this server and create and update AutoMod rules."
+msgstr "允许成员更改此服务器的名称,切换区域,查看所有邀请,在此服务器上添加应用,并创建和更新 AutoMod 规则."
+
+msgid "Allow members to create invite-only threads in these channels."
+msgstr "允许成员在这些频道中创建只邀请线程 。"
+
+msgid "Allow members to create invite-only threads in this channel."
+msgstr "允许成员在此频道中创建只邀请线程 。"
+
+msgid "Allow members to create invite-only threads."
+msgstr "允许成员创建只邀请线程 。"
+
+msgid "Allow members to create threads that everyone in a channel can view."
+msgstr "允许成员创建一个频道中的每个人可以查看的线程."
+
+msgid "Allow members to create threads that everyone in these channels can view."
+msgstr "允许成员创建线程,这些频道中的每个人都可以查看."
+
+msgid "Allow members to create threads that everyone in this channel can view."
+msgstr "允许成员创建线程,在这个频道中每个人都可以查看."
+
+msgid "Allow members to send messages and create posts in these channels."
+msgstr "允许成员在这些频道中发送消息并创建帖子."
+
+msgid "Allow members to send messages in text channels and create posts in forum channels."
+msgstr "允许成员在文本频道发送消息,并在论坛频道创建帖子."
+
+msgid "Allow members to send messages in threads and in posts on forum channels."
+msgstr "允许成员在论坛频道的线索和帖子中发送消息."
+
+msgid "Allow members to send messages in threads and posts under these channels."
+msgstr "允许成员在这些频道下以线索和帖子发送消息."
+
+msgid "Allow members to send messages in threads under this channel."
+msgstr "允许成员在此频道下以线索发送消息."
+
+msgid "Allow Multiple Answers"
+msgstr "允许多个答案"
+
+msgid "Allow multiple windows"
+msgstr "允许多个窗口"
+
+msgid "Allow requests to speak in Stage channels. Stage moderators manually approve or deny each request."
+msgstr "允许请求在 Stage 频道中发言。 舞台主持人手动批准或拒绝每个请求 。"
+
+msgid "Allow users to join your activity in this server."
+msgstr "允许用户在此服务器中加入您的活动 。"
+
+msgid "Allows apps that members have added to their account to post messages in these channels. When disabled, the messages will be private."
+msgstr "允许成员在这些频道的账户中添加的应用程序发布信件。 禁用时, 信件将是私有的 。"
+
+msgid "Allows apps that members have added to their account to post messages in this channel. When disabled, the messages will be private."
+msgstr "允许成员在账户中添加的应用程序在此频道发布消息。 禁用时, 消息会是私有的 。"
+
+msgid "Allows apps that members have added to their account to post messages. When disabled, the messages will be private."
+msgstr "允许成员在邮件账户中添加的应用程序。 禁用时, 信件将是私有的 。"
+
+msgid "Allows links that members share to show embedded content in text channels."
+msgstr "允许成员共享的链接在文本通道中显示嵌入内容."
+
+msgid "Allows links that members share to show embedded content in these channels."
+msgstr "允许成员共享的链接在这些频道中显示嵌入内容."
+
+msgid "Allows links that members share to show embedded content in this channel."
+msgstr "允许成员共享的链接在此频道中显示嵌入内容."
+
+msgid "Allows members to add custom emoji, stickers, and sounds in this server."
+msgstr "允许成员在此服务器中添加自定义的emoji,贴纸和声音."
+
+msgid "Allows members to add new emoji reactions to a message in these channels. If this permission is disabled, members can still react using any existing reactions on a message."
+msgstr "允许成员在这些频道中给消息添加新的 emoji 反应。▁如果此权限被禁用, 成员仍然可以使用信件上的任何现有反应来反应 。"
+
+msgid "Allows members to add new emoji reactions to a message in this channel and send reactions in voice channels. If this permission is disabled, members can still react using any existing reactions on a message."
+msgstr "允许成员在此频道中为消息添加新的emoji反应,并在语音频道中发送反应。如果此权限被禁用,则成员仍然可以使用消息上的任何现有反应进行反应."
+
+msgid "Allows members to add new emoji reactions to a message in this channel. If this permission is disabled, members can still react using any existing reactions on a message."
+msgstr "允许成员在此频道中对消息添加新的 emoji 反应。▁如果此权限被禁用, 成员仍然可以使用信件上的任何现有反应来反应 。"
+
+msgid "Allows members to add new emoji reactions to a message. If this permission is disabled, members can still react using any existing reactions on a message."
+msgstr "允许成员在信件中添加新的 emoji 反应。▁如果此权限被禁用, 成员仍然可以使用信件上的任何现有反应来反应 。"
+
+msgid "Allows members to be more easily heard in these voice channels. When activated, the volume of others without this permission will be automatically lowered. Priority Speaker is activated by using the Push to Talk (Priority) keybind."
+msgstr "允许成员在这些语音频道中更容易被听到。▁当启动时,▁没有此权限的其他人的音量会自动降低。▁通过使用 Push to Talk(Priority) keybind 启动优先发言人 。"
+
+msgid "Allows members to be more easily heard in this voice channel. When activated, the volume of others without this permission will be automatically lowered. Priority Speaker is activated by using the Push to Talk (Priority) keybind."
+msgstr "允许成员在这个语音频道中更容易被听到。▁当启动时, 其它没有此权限的音量会自动降低。 优先发言人会通过使用 Push to Talk(Priority) keybind 启动 。"
+
+msgid "Allows members to be more easily heard in voice channels. When activated, the volume of others without this permission will be automatically lowered."
+msgstr "允许成员在语音频道中更容易被听到。▁当启动时,▁没有此权限的其他人的音量会自动降低 。"
+
+msgid "Allows members to change the nicknames of other members."
+msgstr "允许成员更改其他成员的昵称."
+
+msgid "Allows members to change their own nickname, a custom name for just this server."
+msgstr "允许成员更改自己的昵称, 仅此服务器的自定义名称 。"
+
+msgid "Allows members to change these channels’ name, description, and text / voice settings. They can also delete these channels."
+msgstr "允许成员更改这些频道的名称、描述和文本/语音设置。它们也可以删除这些频道。"
+
+msgid "Allows members to change these channels’ permissions."
+msgstr "允许成员更改这些频道的权限。"
+
+msgid "Allows members to change this channel’s name, description, and text settings. They can also delete the channel."
+msgstr "允许成员更改频道的名称、描述和文本设置。他们也可以删除频道。"
+
+msgid "Allows members to change this channel’s name, description, and voice settings. They can also delete the channel."
+msgstr "允许成员更改频道的名称、描述和语音设置。他们也可以删除频道。"
+
+msgid "Allows members to change this channel’s permissions."
+msgstr "允许成员更改此频道的权限 。"
+
+msgid "Allows members to create and edit voice channel status."
+msgstr "允许成员创建和编辑语音频道状态."
+
+msgid "Allows members to create events in these channels."
+msgstr "允许成员在这些频道中创建事件."
+
+msgid "Allows members to create events in this channel."
+msgstr "允许成员在此频道创建事件."
+
+msgid "Allows members to create events."
+msgstr "允许成员创建事件."
+
+msgid "Allows members to create new roles and edit or delete roles lower than their highest role. Also allows members to change permissions of individual channels that they have access to."
+msgstr "允许成员创建新角色,编辑或删除低于其最高角色的角色,也允许成员更改他们可以访问的单个频道的权限."
+
+msgid "Allows members to create polls in these channels."
+msgstr "允许成员通过这些渠道创建民意测验."
+
+msgid "Allows members to create polls in this channel."
+msgstr "允许成员在此频道创建民调."
+
+msgid "Allows members to create polls."
+msgstr "允许会员创建民意调查."
+
+msgid "Allows members to create, edit, or delete channels."
+msgstr "允许成员创建,编辑或删除频道."
+
+msgid "Allows members to create, edit, or delete webhooks in these channels, which can post messages from other apps or sites."
+msgstr "允许成员在这些频道中创建,编辑或删除webhooks,这些频道可以发送来自其他应用程序或网站的信息."
+
+msgid "Allows members to create, edit, or delete webhooks in this channel, which can post messages from other apps or sites."
+msgstr "允许成员在此频道中创建,编辑或删除webhooks,该频道可以发送来自其他应用程序或站点的信息."
+
+msgid "Allows members to create, edit, or delete webhooks, which can post messages from other apps or sites into this server."
+msgstr "允许成员创建,编辑或删除webhooks,这些webhooks可以将来自其他应用程序或站点的信息发送到此服务器."
+
+msgid "Allows members to deafen other members in these voice channels, which means they won’t be able to speak or hear others."
+msgstr "▁让成员在这些语音频道中耳聋,"
+
+msgid "Allows members to deafen other members in this voice channel, which means they won’t be able to speak or hear others."
+msgstr "▁让成员在这个语音频道中耳聋,"
+
+msgid "Allows members to deafen other members in voice channels, which means they won’t be able to speak or hear others."
+msgstr "▁让成员在语音频道中耳聋,"
+
+msgid "Allows members to delete or remove embeds from messages by other members in these channels."
+msgstr "允许成员在这些频道中删除或删除其他成员从信件中嵌入的内容."
+
+msgid "Allows members to delete or remove embeds from messages by other members in this channel."
+msgstr "允许成员删除或删除其它成员在此频道中发送的消息中的嵌入符."
+
+msgid "Allows members to delete or remove embeds from messages by other members."
+msgstr "允许成员删除或删除来自其他成员信件的嵌入符."
+
+msgid "Allows members to disconnect or move other members between voice channels that the member with this permission has access to."
+msgstr "允许成员在拥有此权限的成员可访问的语音频道之间断开或移动其他成员."
+
+msgid "Allows members to disconnect other members from these channels. They will also be able to move somebody into other channels that they have this permission in."
+msgstr "允许成员从这些频道中断开其他成员的连接。▁他们还可以将某人移入他们有这种许可的其他频道 。"
+
+msgid "Allows members to disconnect other members from this channel. They will also be able to move somebody into other channels that they have this permission in."
+msgstr "允许成员从这个频道中断开其他成员的连接。▁他们也可以将某人移动到他们有此权限的其他频道 。"
+
+msgid "Allows members to edit and cancel events in these channels."
+msgstr "允许成员在这些频道中编辑和取消事件."
+
+msgid "Allows members to edit and cancel events in this channel."
+msgstr "允许成员在此频道编辑和取消事件."
+
+msgid "Allows members to edit and cancel events."
+msgstr "允许成员编辑和取消事件."
+
+msgid "Allows members to edit or remove custom emoji, stickers, and sounds in this server."
+msgstr "允许成员在此服务器中编辑或删除自定义的emoji,贴纸,以及声音."
+
+msgid "Allows members to invite new people to this server via a direct invite link to these channels."
+msgstr "允许成员通过直接邀请链接到这些频道邀请新人访问此服务器."
+
+msgid "Allows members to invite new people to this server via a direct invite link to this channel."
+msgstr "允许成员通过直接邀请链接到此频道邀请新人访问此服务器."
+
+msgid "Allows members to invite new people to this server via a direct invite link to this channel. The recipient will automatically join the voice channel if they have permission to connect."
+msgstr "允许成员通过直接邀请链接到此频道邀请新人访问此服务器。 接收者将自动加入语音频道,▁如果他们有连接权限的话 。"
+
+msgid "Allows members to invite new people to this server."
+msgstr "允许成员邀请新人到此服务器."
+
+msgid "Allows members to join these voice channels and hear others."
+msgstr "允许成员加入这些语音频道并听到其他人的声音."
+
+msgid "Allows members to join these voice channels and hear others. Disabling this and the View Channel permissions for @everyone will make these channels private."
+msgstr "允许成员加入这些语音频道并听到其它频道。 禁用此频道, 查看频道权限为▁@ Everyone 将使这些频道成为私人频道 。"
+
+msgid "Allows members to join this voice channel and hear others."
+msgstr "允许成员加入这个语音频道并听到其他人的声音."
+
+msgid "Allows members to join this voice channel and hear others. Disabling this and the View Channel permissions for @everyone will make this channel private."
+msgstr "允许成员加入此语音频道并听到其他声音。 禁用此频道, 查看频道权限为▁@ Everyone 将使此频道成为私人频道 。"
+
+msgid "Allows members to join voice channels and hear others."
+msgstr "允许成员加入语音频道并听到其他人的声音."
+
+msgid "Allows members to mute other members in these voice channels for everyone."
+msgstr "允许成员在这些语音频道中对其他成员进行哑音,为所有人服务."
+
+msgid "Allows members to mute other members in this voice channel for everyone."
+msgstr "允许成员在这个语音频道中为每个人默化其他成员."
+
+msgid "Allows members to mute other members in voice channels for everyone."
+msgstr "允许成员在每个人的语音频道中对其他成员进行哑音."
+
+msgid "Allows members to permanently ban and delete the message history of other members from this server."
+msgstr "允许成员永久禁止并删除来自此服务器的其他成员的信件历史 。"
+
+msgid "Allows members to pin or unpin any message in these channels."
+msgstr "允许成员在这些频道中固定或解开任何消息."
+
+msgid "Allows members to pin or unpin any message in this channel."
+msgstr "允许成员在此频道中锁定或解开任何消息 。"
+
+msgid "Allows members to pin or unpin any message."
+msgstr "允许成员绑定或解开任何信息。"
+
+msgid "Allows members to read previous messages sent in channels. If this permission is disabled, members only see messages sent when they are online. This does not fully apply to threads and forum posts."
+msgstr "允许成员读取通过频道发送的先前信件。▁如果禁用此权限, 成员只看到在线发送的信件。▁这不完全适用于线索和论坛帖 。"
+
+msgid "Allows members to read previous messages sent in these channels. If this permission is disabled, members only see messages sent when they are online."
+msgstr "允许成员读取在这些频道发送的先前信件。▁如果此权限被禁用, 成员只看到在线发送的信件 。"
+
+msgid "Allows members to read previous messages sent in this channel. If this permission is disabled, members only see messages sent when they are online."
+msgstr "允许成员读取此频道发送的先前信件。▁如果禁用此权限, 成员只看到在线发送的信件 。"
+
+msgid "Allows members to rename, delete, close, and turn on slow mode for threads and posts in these channels. They can also view private threads."
+msgstr "允许成员对这些频道的线程和帖子重命名,删除,关闭并打开慢模式,也可以查看私线."
+
+msgid "Allows members to rename, delete, close, and turn on slow mode for threads and posts. They can also view private threads."
+msgstr "允许成员重命名、删除、关闭和打开线程和帖子的慢模式。它们也可以查看私线程。"
+
+msgid "Allows members to rename, delete, close, and turn on slow mode for threads in this channel. They can also view private threads."
+msgstr "允许成员在此频道中重命名、删除、关闭并打开慢模式。它们也可以查看私有线程。"
+
+msgid "Allows members to send messages in these channels without being affected by slowmode."
+msgstr "允许成员在这些频道发送消息,而不受慢速模式的影响."
+
+msgid "Allows members to send messages in this channel without being affected by slowmode."
+msgstr "允许成员在此频道发送消息,而不受慢速模式的影响."
+
+msgid "Allows members to send messages in this channel."
+msgstr "允许成员在此频道中发送消息."
+
+msgid "Allows members to send messages without being affected by slowmode."
+msgstr "允许成员发送消息而不受慢模式的影响."
+
+msgid "Allows members to send sounds from server soundboard in these voice channels."
+msgstr "允许成员从这些语音频道的服务器声音板发送声音."
+
+msgid "Allows members to send sounds from server soundboard in this voice channel."
+msgstr "允许成员从此语音频道的服务器声音板发送声音."
+
+msgid "Allows members to send sounds from server soundboard."
+msgstr "允许成员从服务器声音板发送声音."
+
+msgid "Allows members to send text-to-speech messages by starting a message with /tts. These messages can be heard by anyone focused on the channel."
+msgstr "允许成员以 /ts 开始发送文本到语音消息。▁这些消息可以被任何关注频道的人听到 。"
+
+msgid "Allows members to send text-to-speech messages in these channels by starting a message with /tts. These messages can be heard by anyone focused on that channel."
+msgstr "允许成员通过以 /tts 启动消息来在这些频道中发送文字对语音消息。这些消息可以被任何关注该频道的人听到 。"
+
+msgid "Allows members to send text-to-speech messages in this channel by starting a message with /tts. These messages can be heard by anyone focused on this channel."
+msgstr "允许成员通过以 /▁tts 启动消息来在此频道中发送文字对语音消息。 任何关注此频道的人都可以听到这些消息 。"
+
+msgid "Allows members to send voice messages in these channels. Requires the \"Attach Files\" permission as well."
+msgstr "允许成员在这些频道中发送语音信息。 还需要“ 调试文件” 权限 。"
+
+msgid "Allows members to send voice messages in this channel. Requires the \"Attach Files\" permission as well."
+msgstr "允许成员在此频道中发送语音消息。 还需要“ 调试文件” 权限 。"
+
+msgid "Allows members to send voice messages."
+msgstr "允许成员发送语音信息."
+
+msgid "Allows members to share their video, screen share, or stream a game in these voice channels."
+msgstr "允许成员在这些语音频道中分享视频,屏幕共享,或流出一款游戏."
+
+msgid "Allows members to share their video, screen share, or stream a game in this server."
+msgstr "允许成员在此服务器中分享视频,屏幕共享,或流出游戏."
+
+msgid "Allows members to share their video, screen share, or stream a game in this voice channel."
+msgstr "允许成员在此语音频道中分享视频,屏幕共享,或流出一个游戏."
+
+msgid "Allows members to speak in these voice channels by simply talking. If this permission is disabled, members are required to use Push-to-talk. Good for controlling background noise or noisy members."
+msgstr "允许成员通过简单的交谈在这些语音频道中发言。▁如果此权限被禁用, 需要成员使用 Push- to-▁talk。 有利于控制背景噪音或吵闹的成员 。"
+
+msgid "Allows members to speak in this voice channel by simply talking. If this permission is disabled, members are required to use Push-to-talk. Good for controlling background noise or noisy members."
+msgstr "允许成员在此语音频道中通过简单的交谈说话。▁如果此权限被禁用, 则需要成员使用 Push- to-▁talk。 有利于控制背景噪音或吵闹的成员 。"
+
+msgid "Allows members to speak in voice channels by simply talking. If this permission is disabled, members are required to use Push-to-talk. Good for controlling background noise or noisy members."
+msgstr "允许成员通过简单的交谈在语音频道发言。▁如果此权限被禁用, 则需要成员使用 Push- to-▁talk。 有利于控制背景噪音或吵闹的成员 。"
+
+msgid "Allows members to talk in these voice channels. If this permission is disabled, members are default muted until somebody with the “Mute Members” permission un-mutes them."
+msgstr "允许成员在这些语音频道中交谈。▁如果此权限被禁用, 成员会被默认变哑, 直至拥有“ Mute Members” 权限的某个人取消其权限 。"
+
+msgid "Allows members to talk in this voice channel. If this permission is disabled, members are default muted until somebody with the “Mute Members” permission un-mutes them."
+msgstr "允许成员在此语音频道中交谈。▁如果此权限被禁用, 成员会被默认变音, 直至拥有“ Mute Members” 权限的人取消权限 。"
+
+msgid "Allows members to talk in voice channels. If this permission is disabled, members are default muted until somebody with the “Mute Members” permission un-mutes them."
+msgstr "允许成员在语音频道中交谈。▁如果此权限被禁用, 则成员会被默认变哑, 直至拥有“ Mute Members” 权限的某个人取消权限 。"
+
+msgid "Allows members to upload files or media in text channels."
+msgstr "允许成员在文本频道上传文件或媒体."
+
+msgid "Allows members to upload files or media in these channels."
+msgstr "允许成员在这些频道上传文件或媒体."
+
+msgid "Allows members to upload files or media in this channel."
+msgstr "允许成员在此频道上传文件或媒体."
+
+msgid "Allows members to use @everyone (everyone in the server) or @here (only online members in that channel). They can also @mention all roles, even if the role’s “Allow anyone to mention this role” permission is disabled."
+msgstr "允许成员使用▁@ everyone(每个人在服务器中)或@ here(只有该频道的在线成员),他们也可以使用@mention所有角色,即使该角色的“让任何人提及这个角色”权限被禁用。"
+
+msgid "Allows members to use @everyone or @here (only online members) in these channels. They can also @mention all roles in these channels, even if the role’s “Allow anyone to mention this role” permission is disabled."
+msgstr "允许成员在这些频道中使用@everone或@here(只使用在线成员),他们也可以使用@mention这些频道中的所有角色,即使该角色的“让任何人提及这个角色”的许可被禁用。"
+
+msgid "Allows members to use @everyone or @here (only online members) in this channel. They can also @mention all roles in this channel, even if the role’s “Allow anyone to mention this role” permission is disabled."
+msgstr "允许成员在此频道使用▁@ everyone 或▁@ here(只使用在线成员) 。▁即使该角色的“让任何人提及此角色” 权限被禁用,他们也可以使用@mention▁此频道的所有角色 。"
+
+msgid "Allows members to use Activities in these channels."
+msgstr "允许成员在这些渠道中使用活动。"
+
+msgid "Allows members to use Activities in this channel."
+msgstr "允许成员在此频道使用活动."
+
+msgid "Allows members to use Activities."
+msgstr "允许成员使用活动."
+
+msgid "Allows members to use commands from applications in these channels, including slash commands and context menu commands."
+msgstr "允许成员使用来自这些频道中的应用程序的命令,包括斜线命令和上下文菜单命令."
+
+msgid "Allows members to use commands from applications in this channel, including slash commands and context menu commands."
+msgstr "允许成员使用来自此频道应用程序的命令,包括斜线命令和上下文菜单命令."
+
+msgid "Allows members to use commands from applications, including slash commands and context menu commands."
+msgstr "允许成员使用应用程序的命令,包括斜线命令和上下文菜单命令."
+
+msgid "Allows members to use emoji from other servers in these channels, if they’re a Discord Nitro member."
+msgstr "▁如果成员是 Discord 年 Nitro 年的成员,"
+
+msgid "Allows members to use emoji from other servers in this channel, if they’re a Discord Nitro member."
+msgstr "▁如果成员是 Discord Nitro 成员,则允许成员使用来自该频道其他服务器的emoji。"
+
+msgid "Allows members to use emoji from other servers, if they’re a Discord Nitro member."
+msgstr "允许成员使用来自其他服务器的emoji,如果它们是一个 Discord Nitro 成员。"
+
+msgid "Allows members to use sounds from other servers, if they're a Discord Nitro member."
+msgstr "允许成员使用来自其他服务器的声音,如果是 Discord Nitro 成员的话."
+
+msgid "Allows members to use stickers from other servers in these channels, if they’re a Discord Nitro member."
+msgstr "允许成员使用这些频道中其他服务器的贴纸, Discord Nitro 成员。"
+
+msgid "Allows members to use stickers from other servers in this channel, if they’re a Discord Nitro member."
+msgstr "允许成员使用来自该频道其他服务器的标签,如果是 Discord Nitro 成员的话."
+
+msgid "Allows members to use stickers from other servers, if they’re a Discord Nitro member."
+msgstr "允许成员使用来自其他服务器的标签,如果它们是 Discord Nitro 成员。"
+
+msgid "Allows members to view a record of who made which changes in this server."
+msgstr "允许成员查看此服务器中谁做了哪些修改的记录 。"
+
+msgid "Allows members to view channels by default (excluding private channels)."
+msgstr "允许成员默认查看频道(不包括私人频道)."
+
+msgid "Allows members to view Server Insights, which shows data on community growth, engagement, and more. This will allow them to see certain data about channel activity, even for channels they cannot access."
+msgstr "允许成员查看 Server Insights,▁它显示关于社区生长、 参与和更多数据。▁这将让他们看到某些关于频道活动的数据,▁即使是他们无法访问的频道。"
+
+msgid "Allows members to view these channels by default."
+msgstr "允许成员默认查看这些频道."
+
+msgid "Allows members to view these channels by default. Disabling this for @everyone will make text channels private. Disabling this and the Connect permission for @everyone will make voice channels private."
+msgstr "允许成员默认查看这些频道。▁为▁@ everyone 禁用此功能将使文本频道变得私密 。 禁用此功能, 并且对▁@ everyone 的 Connect 权限将使语音频道私密 。"
+
+msgid "Allows members to view this channel by default."
+msgstr "允许成员默认查看此频道 。"
+
+msgid "Allows members to view this channel by default. Disabling this and the Connect permission for @everyone will make this channel private."
+msgstr "允许成员默认查看此频道 。 禁用此选项, 并且连接权限为▁@ everyone 将使此频道成为私有 。"
+
+msgid "Allows members to view this channel by default. Disabling this for @everyone will make this channel private."
+msgstr "允许成员默认查看此频道。 禁用此频道为▁@ everyone 将使此频道成为私人频道 。"
+
+msgid "Always"
+msgstr "总是"
+
+msgid "An animated icon unlocks at boost level 1."
+msgstr "动画图标解锁助推级1."
+
+msgid "and {} more"
+msgstr "和 {} 年增加的"
+
+msgid "Animals & nature"
+msgstr "动物和自然"
+
+msgid "Animate decorations and nameplates"
+msgstr "动画装饰和名牌"
+
+msgid "Animate emoji"
+msgstr "动画情感"
+
+msgid "Animate GIFs"
+msgstr "动画 GIFs"
+
+msgid "Animate other images"
+msgstr "激活其他图像"
+
+msgid "Animate stickers"
+msgstr "动画贴纸"
+
+msgid "Animated Emoji"
+msgstr "动画 Emoji"
+
+msgid "Animated server banner"
+msgstr "动画服务器横幅"
+
+msgid "Animated server icon"
+msgstr "动画服务器图标"
+
+msgid "ANSWERS"
+msgstr "答复"
+
+msgid "Any changes you made will be lost if you exit now."
+msgstr "▁如果你现在退出,你所做的任何改变都会丢失。"
+
+msgid "APP"
+msgstr "APP 应用程序"
+
+msgid "App language"
+msgstr "应用语言"
+
+msgid "Appearance"
+msgstr "外观"
+
+msgid "AppImages are for Linux."
+msgstr "附录是给Linux的."
+
+msgid "Application icon"
+msgstr "应用程序图标"
+
+msgid "Applied theme"
+msgstr "应用主题"
+
+msgid "Apply"
+msgstr "应用"
+
+msgid "Apply Filters"
+msgstr "应用过滤器"
+
+msgid "Apply, update or remove the themes you have."
+msgstr "应用、更新或删除您拥有的主题 。"
+
+msgid "APPS"
+msgstr "APPS 应用程序"
+
+msgid "Apps"
+msgstr "应用程序"
+
+msgid "Apps and bots allowed to use your Discord account."
+msgstr "允许你用你的 Discord 账户"
+
+msgid "Apps Permissions"
+msgstr "Apps 权限"
+
+msgid "Are you sure you want to delete the {} role? This action cannot be undone."
+msgstr "▁您确定要删除 {} 角色吗?▁此动作无法撤销 。"
+
+msgid "Are you sure you want to delete this message?"
+msgstr "▁您确定要删除此信件吗?"
+
+msgid "Are you sure you want to delete {} permissions? This action cannot be undone."
+msgstr "▁您确定要删除 {} 个权限吗?▁此动作无法撤销 。"
+
+msgid "Are you sure you want to delete {}? This action cannot be undone."
+msgstr "▁您确定要删除 {} 吗?▁此动作无法撤销 。"
+
+msgid "Are you sure you want to delete {}? This cannot be undone."
+msgstr "▁您确定要删除 {} 吗?▁这不能被撤销 。"
+
+msgid "Are you sure you want to go?"
+msgstr "▁你真的想去吗?"
+
+msgid "Are you sure you want to leave {}? You won't be able to rejoin this group unless you are re-invited."
+msgstr "▁你确定要离开 {} 吗?"
+
+msgid "Are you sure you want to leave {}? You won't be able to rejoin this server unless you are re-invited."
+msgstr "▁您确定要离开 {} 吗?▁您不会重新加入服务器,▁除非您再次被邀请 。"
+
+msgid "Are you sure?"
+msgstr "▁你确定吗?"
+
+msgid "As Discord's \"Find or start a conversation\" does."
+msgstr "▁如 Discord 年的\"寻找或开始谈话\"所言."
+
+msgid "Ask for a new invite"
+msgstr "请求新邀请"
+
+msgid "Attach Files"
+msgstr "附加文件"
+
+msgid "Attach files"
+msgstr "附加文件"
+
+msgid "Audio"
+msgstr "音频"
+
+msgid "Audit Log"
+msgstr "审计日志"
+
+msgid "Authorized apps"
+msgstr "授权的应用程序"
+
+msgid "Authorized on {}"
+msgstr "{} 年核准数"
+
+msgid "Auto"
+msgstr "自动"
+
+msgid "Auto follows your system's time format."
+msgstr "自动遵循您的系统的时间格式 。"
+
+msgid "Automatic"
+msgstr "自动"
+
+msgid "Automatically move members to this channel and mute them when they have been idle for longer than the inactive timeout. This does not affect browsers."
+msgstr "自动将成员移动到此频道, 并在闲置时间超过不活动超时时关闭它们 。▁这不影响浏览器 。"
+
+msgid "Automatically open Yapfast when your computer starts up"
+msgstr "▁当计算机启动时自动打开 FastCord"
+
+msgid "AutoMod Block Message"
+msgstr "AutoMod 块信件"
+
+msgid "Avatar"
+msgstr "▁阿凡达"
+
+msgid "Avatar & Decoration"
+msgstr "▁阿凡达和装饰"
+
+msgid "Average ping:"
+msgstr "平均键:"
+
+msgid "Back"
+msgstr "返回"
+
+msgid "Back and Forward, where you are, the Inbox and Help, as Discord's app shows them."
+msgstr "返回和前进,你在哪里,收件箱和帮助,作为 Discord 的应用程序显示它们."
+
+msgid "Back to editing"
+msgstr "返回编辑"
+
+msgid "Back to sign in"
+msgstr "回来签到"
+
+msgid "Backup code"
+msgstr "备份代码"
+
+msgid "Ban"
+msgstr "禁止"
+
+msgid "Ban Member"
+msgstr "禁止成员"
+
+msgid "Ban Members"
+msgstr "禁止成员"
+
+msgid "Ban Reason"
+msgstr "禁止理由"
+
+msgid "Ban {}"
+msgstr "禁令 {}"
+
+msgid "Ban {}?"
+msgstr "封禁 {} 号?"
+
+msgid "Banner"
+msgstr "横幅"
+
+msgid "Banner color"
+msgstr "条形颜色"
+
+msgid "Bans"
+msgstr "禁令"
+
+msgid "Bans by default are by account and IP.\nA user can circumvent an IP ban by using a proxy.\nBan circumvention can be made very hard by enabling phone verification in Safety Setup."
+msgstr "默认的封禁是通过账户和IP. 用户可以通过使用代理来规避IP封禁. 封禁可以通过允许在安全设置中进行电话验证来非常困难地规避."
+
+msgid "Before a call connects, sends a few small packets to the voice server, then waits, as Discord Drover does. Joining a call takes the wait longer."
+msgstr "▁在呼叫连接之前, 发送一些小包到语音服务器,▁然后等待,▁如 Discord Drover 那样。 加入一个呼叫需要更长的等待 。"
+
+msgid "Before searching, we need to index this server. Give us a bit."
+msgstr "▁在搜索前,我们需要给这个服务器做索引。▁请给我们一点 。"
+
+msgid "Before you can talk here..."
+msgstr "▁在你在这里说话之前..."
+
+msgid "Bio"
+msgstr "生物"
+
+msgid "Bitrate"
+msgstr "▁比特率"
+
+msgid "Block"
+msgstr "块"
+
+msgid "Block {}?"
+msgstr "{} 区?"
+
+msgid "Blocked"
+msgstr "已屏蔽"
+
+msgid "Blocked accounts"
+msgstr "被封存的账户"
+
+msgid "Blocked message."
+msgstr "被封杀的消息。"
+
+msgid "Blocked user"
+msgstr "被屏蔽的用户"
+
+msgid "Blocked — {}"
+msgstr "被封锁 -- -- {}"
+
+msgid "Blocking {} also removes them as a friend. Their messages show collapsed, and they can't message you."
+msgstr "屏蔽 {} 也解除了他们作为朋友的功能,他们的信息显示崩溃了,他们无法传达你的信息."
+
+msgid "Blurred"
+msgstr "模糊"
+
+msgid "blurred"
+msgstr "模糊"
+
+msgid "Board"
+msgstr "董事会"
+
+msgid "Boost Goal"
+msgstr "推进目标"
+
+msgid "Boost Perks"
+msgstr "助推码"
+
+msgid "BOOSTER"
+msgstr "鲍斯特"
+
+msgid "BOT"
+msgstr "BOT"
+
+msgid "Bot Invite"
+msgstr "瓶邀请"
+
+msgid "Browse"
+msgstr "浏览"
+
+msgid "Browse Channels"
+msgstr "浏览频道"
+
+msgid "Browse channels"
+msgstr "浏览频道"
+
+msgid "Browse the Marketplace"
+msgstr "浏览“市场”"
+
+msgid "Browse themes"
+msgstr "浏览主题"
+
+msgid "Browse themes people made and install one."
+msgstr "浏览主题人物制作并安装一个 。"
+
+msgid "Bulk Delete Messages"
+msgstr "散装删除信件"
+
+msgid "By making a category private, only select members and roles will be able to view this category. Linked channels in this category will automatically match to this setting."
+msgstr "▁通过将类别私密化,只有选定的成员和角色才能查看此类别。该类别的链接频道将自动匹配到此设置 。"
+
+msgid "By making a channel private, only select members and roles will be able to view this channel."
+msgstr "▁通过让一个频道变得私人化,只有选定的成员和角色才能观看这个频道."
+
+msgid "By making a channel private, only select members and roles will have access to view or connect to this channel."
+msgstr "▁通过让一个频道变得私人化,只有选定的成员和角色才能访问或连接到这个频道."
+
+msgid "Bypass Slowmode"
+msgstr "绕行慢速模式"
+
+msgid "Call in progress."
+msgstr "呼叫正在进行中。"
+
+msgid "Call tones and sounds for messages, voice and streams play on the speakers chosen for calls."
+msgstr "呼唤声和声音,用于在被选打电话的发言者上播放信息、声音和流音。"
+
+msgid "Calling {}..."
+msgstr "拨打 {}..."
+
+msgid "Calling..."
+msgstr "呼叫..."
+
+msgid "Camera"
+msgstr "摄像头"
+
+msgid "Camera preview"
+msgstr "相机预览"
+
+msgid "CAMERAS"
+msgstr "喀麦隆"
+
+msgid "Cancel"
+msgstr "取消"
+
+msgid "cancel"
+msgstr "取消"
+
+msgid "Cancel AutoMod Rule"
+msgstr "取消规则 AutoMod"
+
+msgid "Cancel Event"
+msgstr "取消事件"
+
+msgid "Cancel friend request"
+msgstr "取消朋友请求"
+
+msgid "Cancel reply"
+msgstr "取消回复"
+
+msgid "Cards for links, videos and bots under messages. Linked pictures still show."
+msgstr "信件下的链接、视频和 bots 的卡片。 链接图片仍然显示 。"
+
+msgid "Careful — you have unsaved changes!"
+msgstr "小心点,你有未保存的更改!"
+
+msgid "category"
+msgstr "类别"
+
+msgid "CATEGORY NAME"
+msgstr "类别名称"
+
+msgid "Category Settings"
+msgstr "类别设置"
+
+msgid "Change Avatar"
+msgstr "改变神通"
+
+msgid "Change Banner"
+msgstr "更改标签"
+
+msgid "Change custom status"
+msgstr "更改自定义状态"
+
+msgid "Change Display Name Style"
+msgstr "更改显示名称样式"
+
+msgid "Change friend nickname"
+msgstr "更改朋友昵称"
+
+msgid "Change Nickname"
+msgstr "更改昵称"
+
+msgid "Change nickname"
+msgstr "更改昵称"
+
+msgid "Change Server Icon"
+msgstr "更改服务器图标"
+
+msgid "Change the appearance of chat messages."
+msgstr "更改聊天消息的外观 。"
+
+msgid "Change your Discord username."
+msgstr "更改您的 Discord 用户名 。"
+
+msgid "Change your nickname"
+msgstr "更改您的昵称"
+
+msgid "Change your username"
+msgstr "更改您的用户名"
+
+msgid "Change {}'s nickname"
+msgstr "更改 {} 的昵称"
+
+msgid "Changes apply immediately"
+msgstr "更改立即适用"
+
+msgid "Channel"
+msgstr "频道"
+
+msgid "channel"
+msgstr "频道"
+
+msgid "CHANNEL NAME"
+msgstr "钱内尔名字"
+
+msgid "Channel Permissions"
+msgstr "频道权限"
+
+msgid "Channel settings"
+msgstr "频道设置"
+
+msgid "CHANNEL TOPIC"
+msgstr "钱德尔主题"
+
+msgid "CHANNEL TYPE"
+msgstr "汉字类型"
+
+msgid "CHANNELS"
+msgstr "汉字"
+
+msgid "Channels you read in Yapfast show as read in the Discord apps too."
+msgstr "▁在 FastCord 年你读的频道 显示在 Discord 年的应用中读到。"
+
+msgid "Chat message display"
+msgstr "聊天消息显示"
+
+msgid "Check again"
+msgstr "▁再检查一遍"
+
+msgid "Check for updates"
+msgstr "检查更新"
+
+msgid "Check now"
+msgstr "检查一下"
+
+msgid "Check that it's connected, or choose another."
+msgstr "检查是否连接,▁或者选择另一个 。"
+
+msgid "Check your email: we sent you a verification code. Enter it here to verify you’re really you."
+msgstr "检查您的电子邮件:▁我们发送了一个验证代码。▁在此输入以验证您是否真的是你 。"
+
+msgid "Check your speakers, or choose others."
+msgstr "检查您的扬声器,▁或者选择其它的 。"
+
+msgid "Checking for updates…"
+msgstr "正在检查更新..."
+
+msgid "Checking the token..."
+msgstr "正在检查标志..."
+
+msgid "Checking the update…"
+msgstr "正在检查更新..."
+
+msgid "Checks for new versions every 6 hours."
+msgstr "▁每6小时检查一次新版本."
+
+msgid "Choose"
+msgstr "选择"
+
+msgid "Choose 1 game"
+msgstr "选择一局"
+
+msgid "Choose a custom sound"
+msgstr "选择自定义声音"
+
+msgid "Choose a DM or server channel to write a message."
+msgstr "选择一个 DM 或服务器频道来写入信件 。"
+
+msgid "Choose a file"
+msgstr "选择文件"
+
+msgid "Choose a server"
+msgstr "选择服务器"
+
+msgid "Choose a server to change your nickname, avatar, banner and About Me there. What you leave alone stays as your main profile has it."
+msgstr "选择一个服务器来更改您的昵称、 假名、 横幅和 About Me 。▁您所留下的内容将保留为您的主要配置文件 。"
+
+msgid "Choose all that apply."
+msgstr "选择所有应用。"
+
+msgid "Choose an entrance sound"
+msgstr "选择一个入口声音"
+
+msgid "Choose an icon"
+msgstr "选择图标"
+
+msgid "Choose files"
+msgstr "选择文件"
+
+msgid "Choose font files"
+msgstr "选择字体文件"
+
+msgid "Choose from detected games"
+msgstr "▁从检测到的游戏中选择"
+
+msgid "Choose how to confirm it's you."
+msgstr "选择如何确认是你"
+
+msgid "Choose if server members can share image-based media detected by Discord's sensitive content filters. This setting will apply to channels that are not age-restricted."
+msgstr "选择服务器成员是否可以共享 Discord 敏感内容过滤器检测到的基于图像的媒体。▁此设置将适用于没有年龄限制的频道 。"
+
+msgid "Choose Image"
+msgstr "选择图像"
+
+msgid "Choose its TTF, OTF, TTC or WOFF files, every weight and italic you have. WOFF2 isn't supported."
+msgstr "选择它的 TTF, OTF, TTC 或 WOFF▁文件,▁您拥有的每个重量和斜体。 WOFF2▁不支持 。"
+
+msgid "Choose one."
+msgstr "选一个吧"
+
+msgid "Choose Role Icon"
+msgstr "选择角色图标"
+
+msgid "Choose what to share"
+msgstr "选择要分享的内容"
+
+msgid "Chosen device"
+msgstr "选择设备"
+
+msgid "Clear"
+msgstr "清除"
+
+msgid "clear"
+msgstr "清除"
+
+msgid "CLEAR AFTER"
+msgstr "清点后"
+
+msgid "Clear permissions"
+msgstr "清除权限"
+
+msgid "Clear search"
+msgstr "清除搜索"
+
+msgid "Clear status"
+msgstr "清除状态"
+
+msgid "Click a sticker to send it."
+msgstr "点击贴纸发送."
+
+msgid "Click one to show it, or its pencil to edit it."
+msgstr "点击一个来显示它,或者它的铅笔来编辑它."
+
+msgid "Click to add a note"
+msgstr "单击以添加注释"
+
+msgid "Click to copy"
+msgstr "单击以复制"
+
+msgid "Click to see what's new."
+msgstr "点击看什么是新事物."
+
+msgid "Clicks, hovers, menus and send. Only while Yapfast is in front, never in Do Not Disturb."
+msgstr "点击、徘徊、菜单和发送。 仅在 FastCord 之前, 绝不在 Do Not Distrub 中 。"
+
+msgid "Close"
+msgstr "关闭"
+
+msgid "Close all folders"
+msgstr "关闭所有文件夹"
+
+msgid "Close DM"
+msgstr "关闭管理部"
+
+msgid "Close post"
+msgstr "关闭员额"
+
+msgid "Close search"
+msgstr "关闭搜索"
+
+msgid "Close Settings"
+msgstr "关闭设置"
+
+msgid "Close thread"
+msgstr "关闭线程"
+
+msgid "Close to tray"
+msgstr "接近托盘"
+
+msgid "Close {}"
+msgstr "关闭 {}"
+
+msgid "Closing the window keeps Yapfast running in the system tray, with any call."
+msgstr "关闭窗口保持 FastCord 在系统托盘中运行,任意呼叫."
+
+msgid "Collapse"
+msgstr "折叠"
+
+msgid "Collapse long messages"
+msgstr "折叠长消息"
+
+msgid "Colour"
+msgstr "颜色"
+
+msgid "Colours and effects don't show in servers, and may look different across Discord."
+msgstr "颜色和效果不会在服务器上显示,▁在 Discord 年可能看起来不同。"
+
+msgid "Colours, fonts, shapes and spacing only: no theme animation, effect or motion."
+msgstr "颜色,字体,形状和间距仅限:没有主题动画,效果或运动."
+
+msgid "Compact"
+msgstr "压缩"
+
+msgid "Compact puts each message on one line: the time, the name, then the text. A theme that lays messages out its own way keeps its layout."
+msgstr "Contract 将每个消息放在一行上: 时间、 名称、▁然后是文本。▁一个将消息排出自己方式的主题会保持其布局 。"
+
+msgid "Complete"
+msgstr "完成"
+
+msgid "Confirm"
+msgstr "▁确认"
+
+msgid "Confirm on your phone"
+msgstr "电话确认"
+
+msgid "Confirming..."
+msgstr "正在确认..."
+
+msgid "Connect"
+msgstr "连接"
+
+msgid "Connect your accounts to share your in-game status and activity. You're in control of what you share."
+msgstr "连接您的账户来分享您的游戏状态和活动。▁您控制您共享的内容 。"
+
+msgid "Connect your accounts to unlock special Discord integrations"
+msgstr "连接您的账户以解锁特殊 Discord 集成"
+
+msgid "Connected Apps"
+msgstr "已连接的应用程序"
+
+msgid "Connected on another client"
+msgstr "连接到另一个客户端"
+
+msgid "Connecting to {}'s stream..."
+msgstr "正在连接到 {} 的溪流..."
+
+msgid "Connecting..."
+msgstr "正在连接..."
+
+msgid "Connection"
+msgstr "连接"
+
+msgid "Connection lost"
+msgstr "连接已丢失"
+
+msgid "Connections"
+msgstr "连接"
+
+msgid "Constant bitrate"
+msgstr "常数位速率"
+
+msgid "Context Menu"
+msgstr "上下文菜单"
+
+msgid "Copied"
+msgstr "已复制"
+
+msgid "Copied the theme to the clipboard."
+msgstr "将主题复制到剪贴板 。"
+
+msgid "Copy"
+msgstr "复制"
+
+msgid "Copy diagnostics"
+msgstr "复制诊断"
+
+msgid "Copy ID"
+msgstr "复制标识"
+
+msgid "Copy Image"
+msgstr "复制图像"
+
+msgid "Copy Link"
+msgstr "复制链接"
+
+msgid "Copy link"
+msgstr "复制链接"
+
+msgid "Copy Message ID"
+msgstr "复制信件代号"
+
+msgid "Copy Message Link"
+msgstr "复制信件链接"
+
+msgid "Copy selection"
+msgstr "复制选择"
+
+msgid "Copy text"
+msgstr "复制文本"
+
+msgid "Copy thread ID"
+msgstr "复制线程标识"
+
+msgid "Copy User ID"
+msgstr "复制用户代号"
+
+msgid "Copy version"
+msgstr "复制版本"
+
+msgid "Could not clear the log: {}"
+msgstr "无法清除日志: {}"
+
+msgid "Could not read the log: {}"
+msgstr "无法读取日志: {}"
+
+msgid "Could not start your camera."
+msgstr "无法启动您的相机 。"
+
+msgid "Couldn't check for updates: {}"
+msgstr "无法检查更新: {}"
+
+msgid "Couldn't load earlier messages. Retry"
+msgstr "无法装入较早的消息。 重试"
+
+msgid "Couldn't load newer messages. Retry"
+msgstr "无法装入新信件 。 重试"
+
+msgid "Couldn't load the board."
+msgstr "无法装填板子。"
+
+msgid "Couldn't load the wishlist."
+msgstr "无法装填愿望列表。"
+
+msgid "Couldn't play the sound. {}"
+msgstr "无法播放的声音。 {}"
+
+msgid "Couldn't read the file: {}"
+msgstr "无法读取文件: {}"
+
+msgid "Couldn't read the selected file. {}"
+msgstr "无法读取选中的文件 。 {}"
+
+msgid "Couldn't remove the sound. {}"
+msgstr "无法删除声音, {}"
+
+msgid "Couldn't save the sound. {}"
+msgstr "无法保存声音。 {}"
+
+msgid "Couldn't save the theme file: {}"
+msgstr "无法保存主题文件: {}"
+
+msgid "Couldn't update: {}"
+msgstr "无法更新: {}"
+
+msgid "Couldn’t load available voice regions."
+msgstr "无法装入可用的语音区域 。"
+
+msgid "Couldn’t load regions"
+msgstr "无法装入区域"
+
+msgid "Create"
+msgstr "创建"
+
+msgid "Create a Poll"
+msgstr "创建 Poll 选项"
+
+msgid "Create a Server"
+msgstr "创建服务器"
+
+msgid "Create a theme"
+msgstr "创建主题"
+
+msgid "Create an invite link anyone can use to join, or invite friends directly."
+msgstr "创建一个邀请链接 任何人都可以用来加入,或者直接邀请朋友."
+
+msgid "Create AutoMod Rule"
+msgstr "创建 AutoMod 规则"
+
+msgid "Create category"
+msgstr "创建类别"
+
+msgid "Create Channel"
+msgstr "创建频道"
+
+msgid "Create channel"
+msgstr "创建频道"
+
+msgid "Create Channel Permissions"
+msgstr "创建频道权限"
+
+msgid "Create Customization Question"
+msgstr "创建自定义问题"
+
+msgid "Create Emoji"
+msgstr "创建 Emoji"
+
+msgid "Create Event"
+msgstr "创建事件"
+
+msgid "Create Events"
+msgstr "创建事件"
+
+msgid "Create Expressions"
+msgstr "创建表达式"
+
+msgid "Create Group DM"
+msgstr "创建组 DM"
+
+msgid "Create Integration"
+msgstr "创建集成"
+
+msgid "Create Invite"
+msgstr "创建邀请"
+
+msgid "Create invite"
+msgstr "创建邀请"
+
+msgid "Create Invite Link"
+msgstr "创建邀请链接"
+
+msgid "Create Onboarding"
+msgstr "创建登机"
+
+msgid "Create Poll"
+msgstr "创建 Poll"
+
+msgid "Create Polls"
+msgstr "创建民意调查"
+
+msgid "Create Private Threads"
+msgstr "创建私有线索"
+
+msgid "Create Public Threads"
+msgstr "创建公共线索"
+
+msgid "Create Role"
+msgstr "创建角色"
+
+msgid "Create Server Guide"
+msgstr "创建服务器指南"
+
+msgid "Create Soundboard Sound"
+msgstr "创建音板声音"
+
+msgid "Create Sticker"
+msgstr "创建标签"
+
+msgid "Create text channel"
+msgstr "创建文本通道"
+
+msgid "Create Thread"
+msgstr "创建线索"
+
+msgid "Create voice channel"
+msgstr "创建语音频道"
+
+msgid "Create Voice Channel Status"
+msgstr "创建语音频道状态"
+
+msgid "Create Webhook"
+msgstr "创建 Webhook"
+
+msgid "Create {}"
+msgstr "创建 {}"
+
+msgid "Creating server..."
+msgstr "正在创建服务器..."
+
+msgid "Creating..."
+msgstr "正在创建..."
+
+msgid "Credentials are stored in the OS credential store."
+msgstr "证书存放在OS证书商店."
+
+msgid "Current activity"
+msgstr "▁目前的活动"
+
+msgid "CURRENT PASSWORD"
+msgstr "现时的帕斯特语"
+
+msgid "Current: {}"
+msgstr "▁目前: {} 年"
+
+msgid "Custom"
+msgstr "▁自定义"
+
+msgid "Custom games"
+msgstr "▁自定义游戏"
+
+msgid "Custom invite link"
+msgstr "▁自定义邀请链接"
+
+msgid "Custom keybinds"
+msgstr "▁自定义密钥框"
+
+msgid "Custom role icons"
+msgstr "▁自定义角色图标"
+
+msgid "Custom server invite background"
+msgstr "▁自定义服务器邀请背景"
+
+msgid "Custom sound set"
+msgstr "▁自定义声音集"
+
+msgid "Custom status"
+msgstr "▁自定义状态"
+
+msgid "Custom themes"
+msgstr "▁自定义主题"
+
+msgid "Customize"
+msgstr "▁自定义"
+
+msgid "Customize how your server appears in invite links and, if enabled, in Server Discovery and Announcement Channel messages."
+msgstr "▁自定义您服务器在邀请链接中的显示方式,▁如果启用,▁在服务器发现和宣布频道消息中显示 。"
+
+msgid "Customize your profile for every server, from avatar decorations to bios. Only with Nitro."
+msgstr "▁自定义每个服务器的配置,▁从浮雕装饰到生物。▁只有 Nitro 。"
+
+msgid "Customize Your Server"
+msgstr "▁自定义您的服务器"
+
+msgid "Cut"
+msgstr "剪切(E)"
+
+msgid "Dark"
+msgstr "阴暗"
+
+msgid "Date and time"
+msgstr "日期和时间"
+
+msgid "Date format"
+msgstr "日期格式"
+
+msgid "Date Posted"
+msgstr "已发送日期"
+
+msgid "dates, author type, and more"
+msgstr "日期、作者类型和更多"
+
+msgid "Day/Month/Year"
+msgstr "日/月/年份"
+
+msgid "Deafen"
+msgstr "聋子"
+
+msgid "Deafen Members"
+msgstr "聋人成员"
+
+msgid "Deafened"
+msgstr "失聪"
+
+msgid "Deafening"
+msgstr "失聪"
+
+msgid "Deauthorize"
+msgstr "取消授权"
+
+msgid "Deauthorize Application"
+msgstr "取消应用程序的授权"
+
+msgid "Deauthorizing..."
+msgstr "取消授权..."
+
+msgid "Decline"
+msgstr "缩写"
+
+msgid "DeepFilterNet"
+msgstr "DeepFilterNet"
+
+msgid "DeepFilterNet also takes out typing and other sudden noise. RNNoise uses less processing. Off sends your microphone as it is, for a quiet room. A call going on switches straight away."
+msgstr "DeepFilterNet 也发出打字和其他突然的噪音。 RNNoise 使用更少的处理。关闭您的麦克风,作为安静的房间。一个正在开关的电话。"
+
+msgid "Default"
+msgstr "默认"
+
+msgid "Default ({})"
+msgstr "默认 ({})"
+
+msgid "Default keybinds"
+msgstr "默认密钥框"
+
+msgid "DEFAULT NOTIFICATION SETTINGS"
+msgstr "国防通知安排"
+
+msgid "Default Permissions"
+msgstr "默认权限"
+
+msgid "Del"
+msgstr "德尔"
+
+msgid "Delete"
+msgstr "删除"
+
+msgid "Delete '{}'"
+msgstr "▁删除“ {} ”"
+
+msgid "Delete Category"
+msgstr "▁删除类别"
+
+msgid "Delete category"
+msgstr "▁删除类别"
+
+msgid "Delete Channel"
+msgstr "▁删除频道"
+
+msgid "Delete channel"
+msgstr "▁删除频道"
+
+msgid "Delete Channel Permissions"
+msgstr "▁删除频道权限"
+
+msgid "Delete Customization Question"
+msgstr "▁删除自定义问题"
+
+msgid "Delete Emoji"
+msgstr "▁删除 Emoji"
+
+msgid "Delete Integration"
+msgstr "▁删除集成"
+
+msgid "Delete Invite"
+msgstr "▁删除邀请"
+
+msgid "Delete it for good"
+msgstr "永远删除它"
+
+msgid "Delete Message"
+msgstr "▁删除信件"
+
+msgid "Delete message"
+msgstr "▁删除信件"
+
+msgid "delete message"
+msgstr "▁删除信件"
+
+msgid "Delete Messages"
+msgstr "▁删除信件"
+
+msgid "Delete Permission Settings"
+msgstr "▁删除权限设置"
+
+msgid "Delete post"
+msgstr "▁删除员额"
+
+msgid "Delete Role"
+msgstr "▁删除角色"
+
+msgid "Delete Server"
+msgstr "▁删除服务器"
+
+msgid "Delete Soundboard Sound"
+msgstr "▁删除音板声音"
+
+msgid "Delete Sticker"
+msgstr "▁删除标签"
+
+msgid "DELETE THEIR MESSAGES FROM"
+msgstr "把他们的言论从"
+
+msgid "Delete theme"
+msgstr "▁删除主题"
+
+msgid "Delete Thread"
+msgstr "▁删除线索"
+
+msgid "Delete thread"
+msgstr "▁删除线程"
+
+msgid "Delete Voice Channel Status"
+msgstr "▁删除语音频道状态"
+
+msgid "Delete Webhook"
+msgstr "▁删除 Webhook"
+
+msgid "Delete {}"
+msgstr "▁删除 {}"
+
+msgid "Deleting..."
+msgstr "正在删除..."
+
+msgid "DESCRIPTION"
+msgstr "定义"
+
+msgid "Descriptions are optional but must be more than 1 character."
+msgstr "描述是可选的,但必须超过1个字符。"
+
+msgid "Desktop notifications"
+msgstr "桌面通知"
+
+msgid "Desktop notifications are off."
+msgstr "桌面通知关闭 。"
+
+msgid "Developer"
+msgstr "开发者"
+
+msgid "Developer Mode"
+msgstr "开发者模式"
+
+msgid "Development build"
+msgstr "发展建设"
+
+msgid "Devices"
+msgstr "设备"
+
+msgid "Didn’t receive a code or it expired? Resend it."
+msgstr "代码没有收到或过期吗? 重新发送 。"
+
+msgid "Direct message"
+msgstr "直接消息"
+
+msgid "Direct Messages"
+msgstr "私信"
+
+msgid "Direct messages"
+msgstr "私信"
+
+msgid "Disable Video"
+msgstr "禁用视频"
+
+msgid "Discard"
+msgstr "丢弃"
+
+msgid "Discard unsaved changes?"
+msgstr "丢弃未保存的更改?"
+
+msgid "Disconnect"
+msgstr "断开"
+
+msgid "Disconnect Member"
+msgstr "断开成员"
+
+msgid "Discord and Matrix show"
+msgstr "Discord 和 Matrix 节目"
+
+msgid "Discord asks for a captcha first. Solve it in your browser."
+msgstr "Discord 先要一个卡布查,在您的浏览器中解决."
+
+msgid "Discord is disconnected. Yapfast is reconnecting."
+msgstr "Discord 已断开, FastCord 已重联."
+
+msgid "Discord is sending a code to your phone."
+msgstr "Discord 正在给你的手机发送密码"
+
+msgid "Discord keeps it for all your devices."
+msgstr "Discord 保存它的所有设备。"
+
+msgid "Discord no longer trusts this link. Remove it and link the account again."
+msgstr "Discord 不再信任此链接,▁删除它并再次链接账户 。"
+
+msgid "Discord shows"
+msgstr "Discord 显示"
+
+msgid "Discord thinks {} may be spam"
+msgstr "Discord 认为 {} 可能是垃圾邮件"
+
+msgid "Discord token"
+msgstr "Discord 个令牌"
+
+msgid "Discord voice and its level aren't available on this system yet."
+msgstr "Discord 语音及其水平尚未在这个系统中提供."
+
+msgid "Discord's own app sends the channel's bitrate, 64 kbps unless the server changes it, and at most 384 kbps on a server with three boosts, which is as far as this goes."
+msgstr "Discord 自己的应用发送频道的比特速率,64kbps,除非服务器更改,最多384kbps在服务器上有3个助推器,这就足够了."
+
+msgid "discord:// links from other apps and shortcuts open here instead of Discord."
+msgstr "而非 Discord 年。"
+
+msgid "Discover"
+msgstr "发现"
+
+msgid "Dismiss"
+msgstr "开除"
+
+msgid "Dismiss message"
+msgstr "解职消息"
+
+msgid "Display"
+msgstr "显示"
+
+msgid "Display name"
+msgstr "显示名称"
+
+msgid "Display Name Style"
+msgstr "显示名称样式"
+
+msgid "Display on profile"
+msgstr "▁在配置文件上显示"
+
+msgid "Display role members separately from online members"
+msgstr "将角色成员与在线成员分开显示"
+
+msgid "Display {} as your status"
+msgstr "显示 {} ▁作为您的状态"
+
+msgid "Do Not Disturb"
+msgstr "请勿打扰"
+
+msgid "Do not filter"
+msgstr "▁不过滤"
+
+msgid "Don't ask again"
+msgstr "别再问了"
+
+msgid "Don't delete any"
+msgstr "▁不要删除任何内容"
+
+msgid "Don't show again"
+msgstr "别再来了"
+
+msgid "Done"
+msgstr "完成"
+
+msgid "Downloading"
+msgstr "下载中"
+
+msgid "Downloading {}%"
+msgstr "下载 {}%"
+
+msgid "Draw all of Yapfast in your own font. Code and emoji keep their fonts."
+msgstr "▁在您自己的字体中绘制全部 FastCord 。 代码和 emoji 保留其字体 。"
+
+msgid "Draw role colour gradients"
+msgstr "绘制角色颜色梯度"
+
+msgid "Draw text glow"
+msgstr "绘制文字光芒"
+
+msgid "Drop-down lists and scroll bars draw dark to match."
+msgstr "下拉列表和滚动条显示暗色以匹配 。"
+
+msgid "Duplicate channel"
+msgstr "复制频道"
+
+msgid "Duplicate Role"
+msgstr "复制角色"
+
+msgid "DURATION"
+msgstr "期限"
+
+msgid "e.g.: Airhorn"
+msgstr "▁例如: 气喇叭"
+
+msgid "e.g.: cat hug"
+msgstr "▁例如: 拥抱猫"
+
+msgid "Each as #rgb, #rrggbb or #rrggbbaa, or picked from its swatch. The window shows a change as you make it."
+msgstr "▁每个都作为#rgb、#rggbbb或#rggbbaa,或者从它的表里选择。窗口显示一个变化。"
+
+msgid "Each Discord server's notification settings and your Matrix notification rules decide"
+msgstr "▁每个 Discord 服务器的通知设置和你的 Matrix 通知规则决定"
+
+msgid "Each Discord server's notification settings decide"
+msgstr "▁每个 Discord 服务器的通知设置决定"
+
+msgid "Each is numbered in its corner."
+msgstr "每一个都在它的角落里编号。"
+
+msgid "Each sound"
+msgstr "▁每个声音"
+
+msgid "Earlier messages"
+msgstr "早点留言"
+
+msgid "Edit"
+msgstr "编辑"
+
+msgid "Edit category"
+msgstr "编辑类别"
+
+msgid "Edit channel"
+msgstr "编辑频道"
+
+msgid "Edit Group"
+msgstr "编辑组"
+
+msgid "Edit group"
+msgstr "编辑组"
+
+msgid "Edit Group Icon"
+msgstr "编辑组图标"
+
+msgid "Edit keybind"
+msgstr "编辑密钥连接"
+
+msgid "Edit message"
+msgstr "编辑信件"
+
+msgid "Edit post"
+msgstr "编辑文章"
+
+msgid "Edit Profile"
+msgstr "编辑配置文件"
+
+msgid "Edit profile"
+msgstr "编辑配置文件"
+
+msgid "Edit Role — {}"
+msgstr "编辑角色▁— {}"
+
+msgid "Edit server profile"
+msgstr "编辑服务器配置文件"
+
+msgid "Edit Sound"
+msgstr "编辑声音"
+
+msgid "Edit Sticker"
+msgstr "编辑贴纸"
+
+msgid "Edit tags"
+msgstr "编辑标签"
+
+msgid "Edit thread"
+msgstr "编辑线索"
+
+msgid "Edit {}"
+msgstr "编辑 {}"
+
+msgid "Education"
+msgstr "学历"
+
+msgid "Effect"
+msgstr "效果"
+
+msgid "Effect on"
+msgstr "▁对下列物体的影响:"
+
+msgid "Either way, your phone gets notifications while you're away."
+msgstr "▁不管怎样,你的手机在离开时会收到通知"
+
+msgid "Embed Links"
+msgstr "嵌入链接"
+
+msgid "Emoji"
+msgstr "爱莫吉"
+
+msgid "EMOJI MATCHING :{}"
+msgstr "编辑: {}"
+
+msgid "Enable Invites"
+msgstr "启用邀请"
+
+msgid "Enable Reduced Motion"
+msgstr "启用减少运动"
+
+msgid "Encode streams with the GPU"
+msgstr "▁用 GPU 编码流"
+
+msgid "End Poll Now"
+msgstr "立刻结束投注"
+
+msgid "End Stage"
+msgstr "结束阶段"
+
+msgid "End the poll now? This will close it immediately and reveal the results."
+msgstr "▁现在结束民意调查?"
+
+msgid "End-to-end encrypted"
+msgstr "端对端加密"
+
+msgid "Engaged in suspected spam activity"
+msgstr "从事可疑的垃圾邮件活动"
+
+msgid "Engagement"
+msgstr "参与"
+
+msgid "Enhanced live preview quality"
+msgstr "增强现场预览质量"
+
+msgid "Enjoy this moment. Then jump in when you're ready."
+msgstr "享受这一刻,等你准备好了再跳进去"
+
+msgid "Enter a message to start the conversation!"
+msgstr "输入消息开始对话!"
+
+msgid "Enter a message..."
+msgstr "输入消息..."
+
+msgid "Enter a new username and your existing password."
+msgstr "输入新的用户名和您现有的密码。"
+
+msgid "Enter a username"
+msgstr "输入用户名"
+
+msgid "Enter an executable and a name of up to 128 characters, without line breaks."
+msgstr "输入可执行文件和最多128个字符的名称,不设换行符。"
+
+msgid "Enter an executable or a name, without line breaks."
+msgstr "输入可执行文件或名称,没有换行符。"
+
+msgid "Enter one of your 8-digit backup codes. Each works only once."
+msgstr "输入您八位数的备份代码之一。▁每个代码只工作一次 。"
+
+msgid "ENTER SERVER NAME"
+msgstr "ENTER服务器名称"
+
+msgid "Enter the 6-digit code Discord sent to {}."
+msgstr "输入发送到 {} 年的6位数代码 Discord."
+
+msgid "Enter the 6-digit code from your authenticator app."
+msgstr "▁从您的认证程序输入六位数代码 。"
+
+msgid "Enter your password."
+msgstr "输入密码 。"
+
+msgid "Entertainment"
+msgstr "娱乐"
+
+msgid "Entrance sound"
+msgstr "入口声音"
+
+msgid "Entrance sounds play to everyone as you join a voice channel. They need Nitro."
+msgstr "入口的声音在大家的语音频道播放▁他们需要 Nitro"
+
+msgid "ESC"
+msgstr "ESC"
+
+msgid "escape to"
+msgstr "逃脱到"
+
+msgid "Est. {}"
+msgstr "▁第 {} 号"
+
+msgid "Even out your voice"
+msgstr "连你的声音都说出来了"
+
+msgid "Event volume"
+msgstr "活动量"
+
+msgid "Events"
+msgstr "活动"
+
+msgid "Events Permissions"
+msgstr "事件权限"
+
+msgid "EVERY COLOUR"
+msgstr "每一个寒冷"
+
+msgid "Everyone in this channel"
+msgstr "每个人在这个频道"
+
+msgid "Everyone in this server sees it. Leave it empty to go by your name."
+msgstr "服务器上的每个人都看到它,让它空着用你的名字。"
+
+msgid "Everyone in this server sees it. Leave it empty to reset it to their name."
+msgstr "▁此服务器中的每个人都看到它。 留空以重置它的名称 。"
+
+msgid "Everyone online here"
+msgstr "这儿的人都上线了"
+
+msgid "Everything an installed theme has: every animation, at the rate it asks for."
+msgstr "▁所有安装的主题:▁每部动画, 以它所要求的速度。"
+
+msgid "ex. True"
+msgstr "▁前为真"
+
+msgid "Executable name or full path"
+msgstr "▁可执行名称或完整路径"
+
+msgid "Executable, full path or name shown after Playing"
+msgstr "播放后显示的可执行、完整路径或名称"
+
+msgid "Exit"
+msgstr "退出"
+
+msgid "Exit full screen"
+msgstr "退出全屏"
+
+msgid "Expand"
+msgstr "扩展"
+
+msgid "Experience"
+msgstr "经历"
+
+msgid "EXPIRE AFTER"
+msgstr "任务结束后"
+
+msgid "EXPIRES"
+msgstr "表达式"
+
+msgid "expires in 30 minutes"
+msgstr "30分钟后到期"
+
+msgid "expires in a day"
+msgstr "一天内到期"
+
+msgid "expires in an hour"
+msgstr "▁一个小时后期满"
+
+msgid "expires in {n} day"
+msgid_plural "expires in {n} days"
+msgstr[0] "{n} 年9月1日任期届满"
+
+msgid "expires in {n} hour"
+msgid_plural "expires in {n} hours"
+msgstr[0] "{n} 小时期满"
+
+msgid "Explore communities"
+msgstr "探索社区"
+
+msgid "Explore local preview"
+msgstr "探索本地预览"
+
+msgid "Export"
+msgstr "▁导出"
+
+msgid "Export theme"
+msgstr "▁导出主题"
+
+msgid "Exported to {}."
+msgstr "出口至 {} 年."
+
+msgid "EXPRESSION"
+msgstr "发言"
+
+msgid "Favorites"
+msgstr "爱好者"
+
+msgid "Feature Item on Home"
+msgstr "家庭特色项目"
+
+msgid "Felt piano"
+msgstr "感觉钢琴"
+
+msgid "FILE"
+msgstr "档案"
+
+msgid "File should be APNG, JPG, PNG or GIF (512 KB max)"
+msgstr "▁文件应为APNG,JPG,PNG或GIF(512 KB 最大)"
+
+msgid "Filter"
+msgstr "过滤器"
+
+msgid "Filter by Action"
+msgstr "▁通过动作过滤"
+
+msgid "Filter by User"
+msgstr "用户过滤器"
+
+msgid "Filter messages from all members"
+msgstr "过滤来自所有成员的信件"
+
+msgid "Filter messages from server members without roles"
+msgstr "▁从没有角色的服务器成员过滤信件"
+
+msgid "Filter messages from server members you may not know."
+msgstr "▁从您可能不知道的服务器成员过滤信件 。"
+
+msgid "Filters"
+msgstr "过滤器"
+
+msgid "Find a conversation"
+msgstr "找到一个对话"
+
+msgid "Find a friend"
+msgstr "找个朋友"
+
+msgid "Find a friend, or type a Matrix id"
+msgstr "找到一个朋友,或者打 Matrix ID"
+
+msgid "Find an emoji"
+msgstr "找到一个Emoji"
+
+msgid "Find Invite"
+msgstr "查找邀请"
+
+msgid "Find one in the Marketplace, add one from its GitHub repository, or make your own in Create."
+msgstr "▁在市场找到一个,▁从它的 GitHub 寄存器中添加一个,▁或者在 Create 中自制一个 。"
+
+msgid "Find or start a conversation"
+msgstr "找到或启动对话"
+
+msgid "Find the perfect sticker"
+msgstr "找到完美的贴纸"
+
+msgid "Fine noise in the frost, as on frosted glass."
+msgstr "冰霜中细细的噪音▁就像冰霜玻璃上一样"
+
+msgid "Finish"
+msgstr "完成"
+
+msgid "Finish linking {} in your browser, signed in to Discord there. It shows here once Discord has it."
+msgstr "▁在您的浏览器中完成连接 {}, 并签名到 Discord 。▁它显示在 Discord ▁有它的时候 。"
+
+msgid "Finish this server's onboarding questions to customize your channels and roles."
+msgstr "完成这个服务器的登机问题,以自定义您的频道和角色."
+
+msgid "Flags"
+msgstr "旗帜"
+
+msgid "Flash the taskbar"
+msgstr "闪烁任务栏"
+
+msgid "Flute"
+msgstr "笛声"
+
+msgid "Fold down"
+msgstr "放下来"
+
+msgid "Follow"
+msgstr "跟着"
+
+msgid "Follow category"
+msgstr "后续类别"
+
+msgid "Follow post"
+msgstr "跟着帖子"
+
+msgid "Follow the theme"
+msgstr "跟着主题"
+
+msgid "Following"
+msgstr "随行"
+
+msgid "Font"
+msgstr "字体"
+
+msgid "Font smoothing"
+msgstr "字体平滑"
+
+msgid "Font smoothing changes when Yapfast restarts. Restarting leaves any call."
+msgstr "▁当 FastCord 重启时字体平滑变化。 重新启动会留下任何调用 。"
+
+msgid "Fonts"
+msgstr "字体"
+
+msgid "Food & drink"
+msgstr "食物和饮料"
+
+msgid "For 1 hour"
+msgstr "▁一个小时"
+
+msgid "For 15 minutes"
+msgstr "15分钟"
+
+msgid "For a bare or echoey room that makes your voice sound far away."
+msgstr "▁为了一个空洞的或回声的房间 让你的声音听起来很远。"
+
+msgid "For a mic you process with EasyEffects and the like. Turns off echo cancellation, noise suppression, automatic gain, evening out your voice and the voice gate, so voice activity sends all the time. Push to talk still works."
+msgstr "关闭回声取消、噪声抑制、自动增益、晚间发出声音和声门,所以声音活动总是发出。推动说话仍然有效。"
+
+msgid "For a mic you process with Equalizer APO and the like. Turns off echo cancellation, noise suppression, automatic gain, evening out your voice and the voice gate, so voice activity sends all the time. Push to talk still works. Turning it on also lets Windows' effects run, which Equalizer APO needs."
+msgstr "▁对于一个▁mic,▁您会用 Sealizer APO 等处理。 关闭回声取消、 噪声抑制、 自动增益、 晚间退出您的语音和语音门,▁所以语音活动总是发出。 推动说话仍然有效 。 打开它也可以让 Windows 的效果运行,▁这是 Sealizer APO 所需要的 。"
+
+msgid "For Discord's messages, pictures, captchas and the connections calls start with."
+msgstr "▁对于 Discord 的留言,图片,captchas和连接调用开始."
+
+msgid "For new messages while Yapfast isn't in front. Clicking one opens the conversation."
+msgstr "▁对于 FastCord 不在前面的新消息,点击一个打开对话."
+
+msgid "for {} d"
+msgstr "{} d) (单位:千美元)"
+
+msgid "For {} hours"
+msgstr "{} 小时"
+
+msgid "for {} hr"
+msgstr "{} 小时"
+
+msgid "for {} min"
+msgstr "{} 分钟"
+
+msgid "For {} minutes"
+msgstr "{} 分钟"
+
+msgid "Forward"
+msgstr "前进"
+
+msgid "Forward To"
+msgstr "转发至"
+
+msgid "Forwarded"
+msgstr "已转发"
+
+msgid "Frame rate"
+msgstr "帧率"
+
+msgid "Free Slots"
+msgstr "空闲槽"
+
+msgid "Frequently Used"
+msgstr "经常使用"
+
+msgid "Friend Request Sent"
+msgstr "朋友请求发送"
+
+msgid "Friend requests and messages from people you don't know show up here."
+msgstr "朋友的请求和消息▁来自你不认识的人 出现在这里。"
+
+msgid "Friends"
+msgstr "好友"
+
+msgid "Friends Since"
+msgstr "朋友自来"
+
+msgid "From clipboard"
+msgstr "▁从剪贴板"
+
+msgid "From file"
+msgstr "▁从文件"
+
+msgid "Frost"
+msgstr "霜冻"
+
+msgid "Frost each pane"
+msgstr "▁每个窗帘都冰霜"
+
+msgid "Frosted glass"
+msgstr "冰冻玻璃"
+
+msgid "frosted glass"
+msgstr "冰冻玻璃"
+
+msgid "Full"
+msgstr "满"
+
+msgid "Full screen"
+msgstr "全屏"
+
+msgid "Full takes out the most noise, but can cut off giggles and breathy laughs. Medium and Light leave a little of the room's sound in, which can sound more natural, and let a little more noise through."
+msgstr "完全取出最吵的声调,但可以切除笑声和喘息的笑声,中和光会留下一些房间的声音,声音可以更自然,让更多噪音通过."
+
+msgid "Gallery View"
+msgstr "图片库视图"
+
+msgid "Game Activity"
+msgstr "游戏活动"
+
+msgid "Gaming"
+msgstr "赌博"
+
+msgid "General Category Permissions"
+msgstr "普通类权限"
+
+msgid "General Channel Permissions"
+msgstr "▁一般频道权限"
+
+msgid "General Server Permissions"
+msgstr "▁一般服务器权限"
+
+msgid "Generate a new link"
+msgstr "生成新链接"
+
+msgid "Get the newest features before release. Expect some bugs."
+msgstr "▁在发布前获取最新特性, 等待一些错误 。"
+
+msgid "Get the party started by uploading a sound"
+msgstr "▁通过上传一个声音来启动派对"
+
+msgid "Get the party started by uploading an emoji"
+msgstr "▁通过上传一个emoji来启动派对"
+
+msgid "Getting a code..."
+msgstr "获取密码..."
+
+msgid "Gg"
+msgstr "Gg"
+
+msgid "GIFs"
+msgstr "GIFs"
+
+msgid "Give it a name."
+msgstr "赐名曰."
+
+msgid "Give the role a name."
+msgstr "给角色一个名字。"
+
+msgid "Give your new server a personality with a name and an icon. You can always change it later."
+msgstr "给您的新服务器一个带有名称和图标的个性。▁您以后可以随时更改它 。"
+
+msgid "Glass edges"
+msgstr "玻璃边缘"
+
+msgid "Glow"
+msgstr "光线"
+
+msgid "Go back"
+msgstr "滚回去"
+
+msgid "Go back to vote"
+msgstr "回去投票吧"
+
+msgid "Go Live"
+msgstr "上场吧"
+
+msgid "Go to Server"
+msgstr "转到服务器"
+
+msgid "Go to server"
+msgstr "转到服务器"
+
+msgid "Go to Settings"
+msgstr "转到设置"
+
+msgid "Got It"
+msgstr "明白了,我们走"
+
+msgid "GPU encoding is unavailable for this stream. Using H.264 on the CPU."
+msgstr "▁此流无法使用 GPU 编码。▁在 CPU 上使用 H.264 。"
+
+msgid "GPU rendering failed to start, so Yapfast is using software rendering."
+msgstr "GPU渲染失败启动,因此 FastCord 正在使用软件渲染."
+
+msgid "Gradient"
+msgstr "渐变"
+
+msgid "Grain"
+msgstr "谷物"
+
+msgid "Grayscale"
+msgstr "灰度(E)"
+
+msgid "Grayscale smooths letter edges with shades of gray. Subpixel uses the display's color channels for sharper edges. None turns smoothing off."
+msgstr "灰度平滑的字母边缘带有灰色的阴影. subpixel 使用显示器的颜色通道进行更锋利的边缘,▁无任何光滑关闭."
+
+msgid "Grid View"
+msgstr "网格视图"
+
+msgid "group"
+msgstr "组"
+
+msgid "Gummy"
+msgstr "Gummy"
+
+msgid "Happening now"
+msgstr "▁现在发生"
+
+msgid "Hardware acceleration. Off, Yapfast draws on the processor, which uses about half the memory."
+msgstr "硬件加速,关闭, FastCord 借鉴了处理器,它使用大约一半的内存."
+
+msgid "Headbang"
+msgstr "Headbang"
+
+msgid "Heavy animations stay still, the rest run at up to 30 frames a second and pause while Yapfast isn't focused."
+msgstr "重型动画保持原状,其余的每秒最多运行30帧,暂停,而 FastCord 则不集中."
+
+msgid "Help"
+msgstr "帮助"
+
+msgid "here's a link "
+msgstr "▁这里有一个链接 "
+
+msgid "Hidden by streamer mode"
+msgstr "由流媒体模式隐藏"
+
+msgid "Hide Activity Cards"
+msgstr "隐藏活动卡"
+
+msgid "Hide cursor when sharing"
+msgstr "共享时隐藏光标"
+
+msgid "Hide member list"
+msgstr "隐藏成员列表"
+
+msgid "Hide Members"
+msgstr "隐藏成员"
+
+msgid "Hide messages from people you blocked"
+msgstr "隐藏被你封锁的人的消息"
+
+msgid "Hide muted channels"
+msgstr "隐藏变声通道"
+
+msgid "Hide post guidelines"
+msgstr "隐藏员额准则"
+
+msgid "Hide preview"
+msgstr "隐藏预览"
+
+msgid "Hide profile"
+msgstr "隐藏配置"
+
+msgid "Hide Styles"
+msgstr "隐藏样式"
+
+msgid "Hide Voice Channels"
+msgstr "隐藏语音频道"
+
+msgid "High"
+msgstr "高级"
+
+msgid "Higher quality"
+msgstr "更高质量"
+
+msgid "Highest"
+msgstr "最高"
+
+msgid "Hints to your router that voice packets are high priority."
+msgstr "提示你的路由器 语音包是高优先级。"
+
+msgid "Hold Alt over a channel or DM to see its newest messages without opening it."
+msgstr "阿尔特在频道或DM上看到最新消息而不打开."
+
+msgid "Hold shift when clearing embeds to skip this modal."
+msgstr "清理嵌入处跳过此模式时,▁请保持换乘 。"
+
+msgid "HOMESERVER"
+msgstr "家庭服务员"
+
+msgid "How far the mouse wheel or touchpad moves lists and message fields."
+msgstr "鼠标转盘或触控板移动列表和消息字段有多远 。"
+
+msgid "How letter edges are smoothed. Changes take effect after restarting Yapfast."
+msgstr "字母边缘是如何平滑的。 更改在重新启动 FastCord 后生效 。"
+
+msgid "How long your microphone keeps sending after you let go of the key."
+msgstr "多久你的麦克风一直发送 之后,你松开钥匙。"
+
+msgid "How loud calls play."
+msgstr "多么响亮的电话播放。"
+
+msgid "How loud calls send your microphone."
+msgstr "这么大声的电话 发出你的麦克风。"
+
+msgid "How loud soundboard sounds play in calls, yours and everyone else's."
+msgstr "声音板的声音在呼叫中有多响,▁你和别人的。"
+
+msgid "How loud sounds for messages, voice and streams play."
+msgstr "消息、声音和溪流的音响多么响亮。"
+
+msgid "How loud the theme's interface sounds play."
+msgstr "主题的界面听起来有多响亮."
+
+msgid "How much data your voice takes. Yapfast sends 128 kbps unless changed."
+msgstr "▁你的声音需要多少数据 FastCord 发送 128 kbps▁除非改变。"
+
+msgid "How much of an installed theme runs: every animation, the light ones, or none."
+msgstr "已安装主题运行多少:每部动画,光线动画,或无."
+
+msgid "How much of the noise it takes out."
+msgstr "其能灭多少声."
+
+msgid "How much of your desktop shows through the window's background."
+msgstr "▁您的桌面通过窗口的背景显示多少 。"
+
+msgid "How much of your desktop shows through the window's background. Text, menus and popouts stay solid. 0% is the solid window."
+msgstr "▁您的桌面在窗口背景中显示多少内容。 文本、 菜单和弹出保持固态 。 0%▁是固态窗口 。"
+
+msgid "How much Yapfast writes to its log."
+msgstr "FastCord 号写到它的日志上。"
+
+msgid "I acknowledge that by transferring ownership of this server to {}, it officially belongs to them."
+msgstr "▁我承认,通过将这个服务器的所有权转移到 {} 年,它正式属于他们."
+
+msgid "I have read and agree to the rules"
+msgstr "▁我读过并同意规矩"
+
+msgid "ICON"
+msgstr "ICON(ICON) 语言"
+
+msgid "Icons"
+msgstr "图标"
+
+msgid "Icons from Solar by 480 Design (CC BY 4.0), many of them adapted, and from Lucide (ISC)."
+msgstr "由480 Design(CC BY 4.0)制作的来自Solar的图标,其中许多是经过改造的,还有Lucide(ISC)的图标."
+
+msgid "Idle"
+msgstr "闲置"
+
+msgid "Ignore"
+msgstr "忽略"
+
+msgid "Ignore Request"
+msgstr "忽略请求"
+
+msgid "Ignored accounts"
+msgstr "已忽略账户"
+
+msgid "Ignored message."
+msgstr "被忽略的消息 。"
+
+msgid "Ignored user"
+msgstr "被忽略用户"
+
+msgid "IMAGE"
+msgstr "图像"
+
+msgid "Images"
+msgstr "图像"
+
+msgid "Import"
+msgstr "导入"
+
+msgid "Import theme"
+msgstr "导入主题"
+
+msgid "Imported {}."
+msgstr "进口 {}."
+
+msgid "In a Voice Channel"
+msgstr "▁在语音频道"
+
+msgid "In order to change this setting, you must have 2FA enabled on your account."
+msgstr "▁要改变此设置,▁您必须启用 2FA 。"
+
+msgid "In voice"
+msgstr "▁在声音中"
+
+msgid "In voice for {}"
+msgstr "▁在 {} 的声音中"
+
+msgid "In {}"
+msgstr "于 {} 年(明治9年)废"
+
+msgid "INACTIVE CHANNEL"
+msgstr "隐形图案"
+
+msgid "Inbox"
+msgstr "收件箱"
+
+msgid "Include nightly builds"
+msgstr "包含夜间构建"
+
+msgid "Include seconds in message timestamps."
+msgstr "▁在信件时间戳中包含秒数 。"
+
+msgid "Incoming call"
+msgstr "来电了"
+
+msgid "Incoming call."
+msgstr "来电了"
+
+msgid "Indexing"
+msgstr "索引编制"
+
+msgid "Input"
+msgstr "投入"
+
+msgid "INPUT LEVEL"
+msgstr "输入级别"
+
+msgid "Input mode"
+msgstr "输入模式"
+
+msgid "Input options"
+msgstr "输入选项"
+
+msgid "Input sensitivity"
+msgstr "输入敏感性"
+
+msgid "Install a theme from its GitHub repository."
+msgstr "▁从它的 GitHub 寄存器中安装主题 。"
+
+msgid "Install updates automatically"
+msgstr "自动安装更新"
+
+msgid "INSTALLED"
+msgstr "已删除"
+
+msgid "Installed"
+msgstr "已安装"
+
+msgid "Installed themes"
+msgstr "已安装主题"
+
+msgid "Installers are for Windows."
+msgstr "安装器用于 Windows 。"
+
+msgid "INTEGRATION"
+msgstr "整合"
+
+msgid "Integration"
+msgstr "一体化"
+
+msgid "Integrations"
+msgstr "一体化"
+
+msgid "Interface sound volume"
+msgstr "界面音量"
+
+msgid "Interface sounds"
+msgstr "接口声音"
+
+msgid "Invalid Invite"
+msgstr "无效的邀请"
+
+msgid "Invisible"
+msgstr "隐身"
+
+msgid "INVITE CODE"
+msgstr "虚拟代码"
+
+msgid "Invite friends to {}"
+msgstr "▁邀请朋友到 {}"
+
+msgid "INVITE LINK"
+msgstr "互联网档案馆的存檔,存档日期2013-03-02"
+
+msgid "Invite people"
+msgstr "▁邀请人"
+
+msgid "Invite to channel"
+msgstr "▁邀请频道"
+
+msgid "Invite to server"
+msgstr "▁请访问服务器"
+
+msgid "Invite to Voice"
+msgstr "▁邀请到语音"
+
+msgid "INVITER"
+msgstr "进 题"
+
+msgid "Invites"
+msgstr "▁邀请"
+
+msgid "It holds whatever Performance is set to."
+msgstr "它可以保持任何的性能设定。"
+
+msgid "It takes almost no processor time and looks better at low bitrates. Off, or without one, Yapfast encodes on the processor."
+msgstr "▁它几乎不需要处理器时间,在低比特率时看起来更好. 关闭,或者在处理器上没有一个, FastCord 编码."
+
+msgid "It's quiet for now..."
+msgstr "▁现在很安静..."
+
+msgid "Its unread messages aren't here anymore."
+msgstr "▁它的未读消息已经不在这里了."
+
+msgid "I’m sure, use a backup code"
+msgstr "▁我肯定,用一个备份代码"
+
+msgid "Jellybean"
+msgstr "Jellybean"
+
+msgid "Join"
+msgstr "联合"
+
+msgid "Join a Server"
+msgstr "加入服务器"
+
+msgid "Join and hang out."
+msgstr "加入并挂出来。"
+
+msgid "Join call"
+msgstr "联合调用"
+
+msgid "Join calls deafened"
+msgstr "接通电话耳聋"
+
+msgid "Join calls muted"
+msgstr "接通电话后无动于衷"
+
+msgid "Join calls undeafened"
+msgstr "加入未听觉的呼叫"
+
+msgid "Join calls unmuted"
+msgstr "加入未调用通话"
+
+msgid "Join in Browser"
+msgstr "加入浏览器"
+
+msgid "JOIN METHOD"
+msgstr "联合方法"
+
+msgid "Join muted and hang out."
+msgstr "加入哑巴和挂出。"
+
+msgid "Join the call"
+msgstr "加入这个电话"
+
+msgid "Join thread"
+msgstr "加入线程"
+
+msgid "Join Voice"
+msgstr "加入语音"
+
+msgid "Join voice"
+msgstr "加入语音"
+
+msgid "Join Voice Call"
+msgstr "加入语音呼叫"
+
+msgid "Join {0} to watch {1}'s stream?"
+msgstr "加入 {0} 年观看 {1} 的溪流?"
+
+msgid "Joined"
+msgstr "已经加入"
+
+msgid "JOINED DISCORD"
+msgstr "▁约旦分会"
+
+msgid "Joined Discord (Newest first)"
+msgstr "加入 Discord (最新第一)"
+
+msgid "Joined Discord (Oldest first)"
+msgstr "加入 Discord (最老的先)"
+
+msgid "Joining voice..."
+msgstr "正在加入声音..."
+
+msgid "Joining..."
+msgstr "正在加入..."
+
+msgid "Journal"
+msgstr "日刊"
+
+msgid "Jump"
+msgstr "跳跃"
+
+msgid "Jump to present"
+msgstr "跳转到当前"
+
+msgid "Just looking?"
+msgstr "▁只是看看吗?"
+
+msgid "Just now"
+msgstr "刚才"
+
+msgid "just now"
+msgstr "刚才"
+
+msgid "just started"
+msgstr "刚刚开始"
+
+msgid "Keep"
+msgstr "保留"
+
+msgid "Keep Current Permissions"
+msgstr "保留当前权限"
+
+msgid "Keep Editing"
+msgstr "继续编辑"
+
+msgid "Keep it in a file"
+msgstr "放在档案里"
+
+msgid "Keeps your mouse pointer out of shared screens and windows. Applies to your next stream."
+msgstr "使鼠标指针远离共享屏幕和窗口。应用到您的下一流中。"
+
+msgid "Keeps your voice steady as you lean towards the microphone or away from it."
+msgstr "保持你的声音稳定▁当你向麦克风倾斜或远离它。"
+
+msgid "Keybinds"
+msgstr "键盘"
+
+msgid "Keybinds mute, deafen or talk from any app. Add one, choose what it does, and record its keys."
+msgstr "Keybinds 变哑、聋哑或从任何应用程序说话。 添加一个, 选择它做什么, 并记录它的密钥 。"
+
+msgid "Kick"
+msgstr "脚踢"
+
+msgid "Kick Member"
+msgstr "踢成员"
+
+msgid "Kick Members"
+msgstr "踢成员"
+
+msgid "Kick will remove other members from this server. Kicked members will be able to rejoin if they have another invite. If the server enables Member Requirements, this permission enables the ability to approve or reject members who request to join."
+msgstr "Kick▁会从服务器中移除其他成员。 Kicked 成员如果收到另一个邀请,▁可以重新加入。▁如果服务器允许成员要求,▁此权限将允许批准或拒绝请求加入的成员 。"
+
+msgid "Kick {}"
+msgstr "脚踢 {}"
+
+msgid "Kick {}?"
+msgstr "踢 {} 吗?"
+
+msgid "Kick, Approve, and Reject Members"
+msgstr "踢、核准和拒绝成员"
+
+msgid "Language"
+msgstr "语言"
+
+msgid "Language & Time"
+msgstr "语言和时间"
+
+msgid "Last active {}"
+msgstr "最后一个活动 {}"
+
+msgid "Last ping:"
+msgstr "最后一个键:"
+
+msgid "Last {weekday} at {time}"
+msgstr "▁最后 {weekday} 年,在 {time} 年时"
+
+msgid "Leave '{}'"
+msgstr "离开 \" {} \""
+
+msgid "Leave group"
+msgstr "离开组"
+
+msgid "Leave server"
+msgstr "离开服务器"
+
+msgid "Leave this account on this device."
+msgstr "▁在此设备上保留此账户 。"
+
+msgid "Leave thread"
+msgstr "离开线程"
+
+msgid "Leave voice"
+msgstr "离开语音"
+
+msgid "Leave without notifying other members"
+msgstr "▁不通知其他成员而请假"
+
+msgid "Leave {}"
+msgstr "离开 {} 年"
+
+msgid "Leaves them out entirely, rather than showing a line you can open."
+msgstr "把它们完全抛在一边, 而不是显示一条你可以打开的线条。"
+
+msgid "Leaving voice..."
+msgstr "离开声音..."
+
+msgid "Leaving Yapfast"
+msgstr "离开 FastCord 年"
+
+msgid "Less"
+msgstr "减"
+
+msgid "less than a minute"
+msgstr "不到一分钟"
+
+msgid "Let everyone know how to use this channel!"
+msgstr "▁让大家知道如何使用这个频道!"
+
+msgid "Let others see when you're typing"
+msgstr "▁你打字的时候让别人看看"
+
+msgid "Let the theme style people's profiles and media"
+msgstr "▁让主题样式 人物简介和媒体"
+
+msgid "Let Windows process your microphone"
+msgstr "▁让Windows处理您的麦克风"
+
+msgid "Let's check"
+msgstr "▁我们来查查"
+
+msgid "Level 1"
+msgstr "1级"
+
+msgid "Level 2"
+msgstr "2级"
+
+msgid "Level 3"
+msgstr "▁第3级"
+
+msgid "Level {0} - {1} of {2} available"
+msgstr "现有 {0} - {1} 级 {2}"
+
+msgid "Level {}"
+msgstr "{} 级"
+
+msgid "Light"
+msgstr "光线"
+
+msgid "Link"
+msgstr "链接"
+
+msgid "Link a Discord account first."
+msgstr "▁先链接一个 Discord 账户。"
+
+msgid "Link again"
+msgstr "▁再次链接"
+
+msgid "Link your Discord account to see its servers and DMs in Yapfast, and join its calls. The login stays on this computer."
+msgstr "链接您的 Discord 账户,▁在 FastCord 中查看其服务器和 DMs, 并加入其调用。 登录会停留在这个计算机上 。"
+
+msgid "Link your Discord account with your phone."
+msgstr "把你的 Discord 帐号和手机连起来"
+
+msgid "Linked Channel"
+msgstr "已链接的频道"
+
+msgid "Linking {}. Tap Log in on your phone to finish."
+msgstr "连接 {} 电话里有磁带记录要完成"
+
+msgid "Links"
+msgstr "链接"
+
+msgid "List View"
+msgstr "列表视图"
+
+msgid "Listening"
+msgstr "监听"
+
+msgid "Lists the first eight people in your call at the sidebar's foot."
+msgstr "列出您在侧边栏脚下拨打的前8个人."
+
+msgid "LIVE"
+msgstr "活着"
+
+msgid "Live"
+msgstr "现场直播"
+
+msgid "Load More"
+msgstr "更多装入"
+
+msgid "Load more servers"
+msgstr "装入更多服务器"
+
+msgid "Loading conversation..."
+msgstr "正在装入对话..."
+
+msgid "Loading discoverable servers..."
+msgstr "正在装入可发现的服务器..."
+
+msgid "Loading earlier messages..."
+msgstr "正在装入早先的消息..."
+
+msgid "Loading members..."
+msgstr "正在装入成员..."
+
+msgid "Loading more unreads..."
+msgstr "正在装入更多未读..."
+
+msgid "Loading newer messages..."
+msgstr "正在装入新信件..."
+
+msgid "Loading pinned messages..."
+msgstr "正在装入绑定的信件..."
+
+msgid "Loading posts..."
+msgstr "正在装入帖子..."
+
+msgid "Loading public servers..."
+msgstr "正在装入公共服务器..."
+
+msgid "Loading server onboarding..."
+msgstr "正在装入服务器..."
+
+msgid "Loading sounds..."
+msgstr "正在装入声音..."
+
+msgid "Loading the board..."
+msgstr "正在装入棋盘..."
+
+msgid "Loading the full image..."
+msgstr "正在装入完整图像..."
+
+msgid "Loading the profile..."
+msgstr "正在装入配置文件..."
+
+msgid "Loading the wishlist..."
+msgstr "正在装入愿望列表..."
+
+msgid "Loading threads..."
+msgstr "正在装入线程..."
+
+msgid "Loading your profile in this server..."
+msgstr "正在在此服务器中装入您的配置文件..."
+
+msgid "Loading your profile..."
+msgstr "正在装入您的配置文件..."
+
+msgid "Loading..."
+msgstr "正在装入..."
+
+msgid "Loading…"
+msgstr "正在装入..."
+
+msgid "Local only"
+msgstr "仅当地"
+
+msgid "Local preview: sample data. Nothing leaves this computer."
+msgstr "本地预览: 样本数据。▁此计算机没有留下任何数据 。"
+
+msgid "Log"
+msgstr "日志"
+
+msgid "Log level"
+msgstr "日志级别"
+
+msgid "Login"
+msgstr "登录"
+
+msgid "Long messages and code show their first lines, with Show more to see the rest."
+msgstr "长消息和代码显示他们的第一行,而Show更多可以看到其余部分."
+
+msgid "Longer slowmode"
+msgstr "更长的慢速模式"
+
+msgid "Look and feel"
+msgstr "看着和感觉"
+
+msgid "Looking for accounts you've blocked or ignored?"
+msgstr "寻找你封锁或忽略的账户?"
+
+msgid "Looking up the invite..."
+msgstr "正在寻找邀请..."
+
+msgid "Looks like this profile is still a work in progress - send them a message to say hi!"
+msgstr "▁看来这个档案还在进行中 - 给他们一个消息打个招呼!"
+
+msgid "Low"
+msgstr "低级"
+
+msgid "Main Profile"
+msgstr "▁主要简介"
+
+msgid "Main profile"
+msgstr "▁主要概况"
+
+msgid "Mainframe"
+msgstr "Mainframe"
+
+msgid "Make a selection"
+msgstr "选择"
+
+msgid "Make a theme of your own"
+msgstr "自己编一个主题"
+
+msgid "Make a theme of your own from a colour or a picture."
+msgstr "▁从颜色或图片来制作自己的主题 。"
+
+msgid "Make Group Owner"
+msgstr "Make 组所有者"
+
+msgid "Make unique profiles for each server"
+msgstr "▁为每个服务器制作独特的配置文件"
+
+msgid "Making a link..."
+msgstr "做一个链接..."
+
+msgid "Manage Accounts"
+msgstr "管理账户"
+
+msgid "Manage Channel"
+msgstr "管理频道"
+
+msgid "Manage Channels"
+msgstr "管理频道"
+
+msgid "Manage Events"
+msgstr "管理事件"
+
+msgid "Manage Expressions"
+msgstr "管理表达式"
+
+msgid "Manage Members ({})"
+msgstr "管理成员({} 年)"
+
+msgid "Manage Messages"
+msgstr "管理信件"
+
+msgid "Manage Nicknames"
+msgstr "管理昵称"
+
+msgid "Manage Permissions"
+msgstr "管理权限"
+
+msgid "Manage Privacy"
+msgstr "管理隐私"
+
+msgid "Manage Roles"
+msgstr "管理角色"
+
+msgid "Manage Server"
+msgstr "管理服务器"
+
+msgid "Manage Threads"
+msgstr "管理线索"
+
+msgid "Manage Threads and Posts"
+msgstr "管理线索和员额"
+
+msgid "Manage Webhooks"
+msgstr "管理 Webhooks"
+
+msgid "Manual Verification"
+msgstr "手动核查"
+
+msgid "Manual Verification ({})"
+msgstr "人工核查({} 年)"
+
+msgid "Mark All as Read"
+msgstr "全部标为已读"
+
+msgid "Mark all as read?"
+msgstr "全部标为已读?"
+
+msgid "Mark As Read"
+msgstr "标记为已读"
+
+msgid "Mark as read"
+msgstr "标记为已读"
+
+msgid "Mark folder as read"
+msgstr "将文件夹标记为已读"
+
+msgid "Mark messages read on Discord"
+msgstr "▁在 Discord 年读取的标记信件"
+
+msgid "Mark Unread"
+msgstr "标记未读"
+
+msgid "Mark {} as a spoiler"
+msgstr "标记 {} 为破坏者"
+
+msgid "Marketplace"
+msgstr "采购网"
+
+msgid "MATRIX ID"
+msgstr "MATRIX 标识"
+
+msgid "Matrix shows"
+msgstr "Matrix 显示"
+
+msgid "MAX NUMBER OF USES"
+msgstr "使用数量"
+
+msgid "Maximum {} places at once."
+msgstr "一次最多 {} 个位子."
+
+msgid "Maybe spam"
+msgstr "▁也许垃圾邮件"
+
+msgid "Medieval"
+msgstr "中世纪"
+
+msgid "Medium"
+msgstr "中型"
+
+msgid "Mellow Rhodes"
+msgstr "▁梅卢·罗兹(签名)"
+
+msgid "Member"
+msgstr "成员"
+
+msgid "MEMBER SINCE"
+msgstr "委员自"
+
+msgid "Member Since"
+msgstr "成员"
+
+msgid "Member Since (Newest first)"
+msgstr "成员自(最新第一名)"
+
+msgid "Member Since (Oldest first)"
+msgstr "成员自(最老者第一)"
+
+msgid "Member since {}"
+msgstr "{} 年起为委员"
+
+msgid "MEMBERS"
+msgstr "成员"
+
+msgid "Members"
+msgstr "成员"
+
+msgid "Members cannot be manually added or removed from this role"
+msgstr "成员不能被手工添加或删除"
+
+msgid "Members of the server must meet the following criteria before they can send messages in text channels or initiate a direct message conversation. If a member has an assigned role and server onboarding is not enabled, this does not apply. We recommend setting a verification level for a Community Server."
+msgstr "服务器成员必须满足以下标准,才能在文本频道发送消息或启动直接信件对话。如果一个成员没有指定角色,而服务器无法登机,则这不适用。我们建议为社区服务器设定一个验证级别。"
+
+msgid "Members of the server must meet the following criteria before they can send messages. If a member has an assigned role and server onboarding is not enabled, this does not apply."
+msgstr "服务器成员在发送消息之前必须满足以下标准。如果一个成员拥有指定的角色,而服务器在机上无法使用,则不适用。"
+
+msgid "members of {}"
+msgstr "▁第 {} 次会议成员"
+
+msgid "Members use the color of the highest role they have on the roles list."
+msgstr "成员使用他们角色列表中最高角色的颜色."
+
+msgid "Members use the color of the highest role they have on this list. Drag roles to reorder them."
+msgstr "成员使用他们在这个列表中最高角色的颜色,拖动角色来重新排列它们."
+
+msgid "Members will be restricted to sending one message and creating one thread per this interval, unless they have Bypass Slowmode, Manage Channel or Manage Messages permissions."
+msgstr "成员将被限制在此间隔内发送一个消息和创建一个线索,除非他们拥有Bypass Slowmode,管理频道或管理信件的权限."
+
+msgid "Members with this permission will have every permission and will also bypass all channel specific permissions or restrictions (for example, these members would get access to all private channels)."
+msgstr "拥有此许可的成员将获得所有许可,还将绕过所有频道特定许可或限制(例如,这些成员可以进入所有私人频道)."
+
+msgid "Membership Permissions"
+msgstr "成员权限"
+
+msgid "Mention"
+msgstr "提及"
+
+msgid "Mention @everyone, @here, and All Roles"
+msgstr "提及▁@ everyone,▁@ here, and all 角色"
+
+msgid "Mention people you reply to"
+msgstr "提到你对别人的答复"
+
+msgid "Mention the person you reply to"
+msgstr "提到你对那个人的答复"
+
+msgid "MENTIONS"
+msgstr "意见"
+
+msgid "Mentions"
+msgstr "提及"
+
+msgid "Menus"
+msgstr "菜单"
+
+msgid "Menus offer Copy ID for servers, channels and people."
+msgstr "Menus为服务器,频道和人员提供复制ID."
+
+msgid "Message"
+msgstr "消息"
+
+msgid "Message #{}"
+msgstr "信息▁# {}"
+
+msgid "Message @{}"
+msgstr "信件▁@ {}"
+
+msgid "Message requests"
+msgstr "信件请求"
+
+msgid "Message {}"
+msgstr "电文 {}"
+
+msgid "Messages"
+msgstr "信件"
+
+msgid "Messages from server members without a role will be filtered for sensitive image-based media."
+msgstr "▁没有角色的服务器成员发来的消息会被过滤给敏感的基于图像的媒体."
+
+msgid "Messages will not be filtered for sensitive image-based media."
+msgstr "消息将不会被过滤为敏感图像媒体 。"
+
+msgid "Messages, names, channels and what you type use Yapfast's own font in every theme."
+msgstr "信件,名称,频道以及您输入的内容在每个主题中使用了 FastCord 自己的字体."
+
+msgid "Mic test"
+msgstr "Mic 测试"
+
+msgid "Mica (light)"
+msgstr "▁米卡(轻)"
+
+msgid "Mica Alt"
+msgstr "Mica Alt"
+
+msgid "Microphone"
+msgstr "麦克风"
+
+msgid "Microphone boost"
+msgstr "麦克风助推"
+
+msgid "Microphone volume"
+msgstr "麦克风音量"
+
+msgid "MODERATION"
+msgstr "模式"
+
+msgid "MODERATORS"
+msgstr "移动器"
+
+msgid "Moderators must have two-factor authentication enabled to ban, kick, or timeout members and delete messages."
+msgstr "主持人必须具备能够禁止、踢或暂停成员并删除消息的两要素认证。"
+
+msgid "Modern"
+msgstr "现代"
+
+msgid "Monkey Bars"
+msgstr "猴子栏"
+
+msgid "Month/Day/Year"
+msgstr "月/日/年 数"
+
+msgid "More"
+msgstr "更多(E)"
+
+msgid "More actions"
+msgstr "更多行动"
+
+msgid "More channels with mentions"
+msgstr "更多提及频道"
+
+msgid "More Options"
+msgstr "更多选项"
+
+msgid "More options"
+msgstr "更多选项"
+
+msgid "Most played: {}h"
+msgstr "大部分演奏时间: {} 小时"
+
+msgid "Motion"
+msgstr "动议"
+
+msgid "Move Channel"
+msgstr "移动频道"
+
+msgid "Move Down"
+msgstr "向下移动"
+
+msgid "Move Member"
+msgstr "移动成员"
+
+msgid "Move Members"
+msgstr "移动成员"
+
+msgid "Move Role"
+msgstr "移动角色"
+
+msgid "Move to"
+msgstr "移动到"
+
+msgid "Move Up"
+msgstr "向上移动"
+
+msgid "Moving pictures"
+msgstr "移动图片"
+
+msgid "Multi-Factor Authentication"
+msgstr "▁多要素认证"
+
+msgid "Music"
+msgstr "音乐"
+
+msgid "Must also be a member of this server for longer than 10 minutes."
+msgstr "也必须是这个服务器的成员 超过10分钟。"
+
+msgid "Must also be registered on Discord for longer than 5 minutes."
+msgstr "还必须在 Discord 年注册,登记时间超过5分钟."
+
+msgid "Must have a verified email on their Discord account."
+msgstr "▁他们的 Discord 帐号上肯定有经过核实的邮件"
+
+msgid "Must have a verified phone on their Discord account."
+msgstr "▁他们的 Discord 账户里肯定有经过核实的电话"
+
+msgid "Mute"
+msgstr "静音"
+
+msgid "Mute category"
+msgstr "静音类别"
+
+msgid "Mute channel"
+msgstr "静音频道"
+
+msgid "Mute folder"
+msgstr "静音文件夹"
+
+msgid "Mute Members"
+msgstr "静音成员"
+
+msgid "Mute post"
+msgstr "静音员额"
+
+msgid "Mute server"
+msgstr "静音服务器"
+
+msgid "Mute Soundboard"
+msgstr "静音声板"
+
+msgid "Mute Stream"
+msgstr "静音流"
+
+msgid "Mute thread"
+msgstr "静音线程"
+
+msgid "Mute, deafen or talk from any app."
+msgstr "静音、聋哑或从任何应用程序说话。"
+
+msgid "Muted"
+msgstr "静音"
+
+msgid "Muted until {}"
+msgstr "静音至 {} 年"
+
+msgid "Muted. Nothing you say is sent."
+msgstr "哑巴,你说什么都没寄出去"
+
+msgid "Muting"
+msgstr "静音"
+
+msgid "Mutual Friends"
+msgstr "互为朋友"
+
+msgid "Mutual Servers"
+msgstr "互换服务器"
+
+msgid "My Account"
+msgstr "我的账号"
+
+msgid "My own"
+msgstr "▁我亲生的"
+
+msgid "My theme"
+msgstr "▁我的主题"
+
+msgid "NAME"
+msgstr "名称"
+
+msgid "Name a game by its executable, a file name or a full path (Browse finds one), and what to show after Playing. These come before the games Yapfast knows, but a game's Rich Presence comes first."
+msgstr "以游戏的可执行文件、▁文件名或完整路径(Browse find one) 命名游戏, 并在游戏播放后显示什么。▁这些在游戏 FastCord 之前出现,▁但游戏的 Rich Institute 排名第一 。"
+
+msgid "Nameplate"
+msgstr "名牌游戏"
+
+msgid "Neon"
+msgstr "霓虹"
+
+msgid "Network"
+msgstr "网络"
+
+msgid "Never"
+msgstr "永远"
+
+msgid "never expires"
+msgstr "永不过期"
+
+msgid "Never show"
+msgstr "永远不显示"
+
+msgid "Never show as a game"
+msgstr "永远不要显示为游戏"
+
+msgid "NEW"
+msgstr "新建"
+
+msgid "New"
+msgstr "新设"
+
+msgid "New Category"
+msgstr "新建类别"
+
+msgid "New Group DM"
+msgstr "▁新组合管理部"
+
+msgid "New Kalimba"
+msgstr "▁新卡林巴语Name"
+
+msgid "New message"
+msgstr "▁新消息"
+
+msgid "New Post"
+msgstr "新员额"
+
+msgid "New theme"
+msgstr "▁新主题"
+
+msgid "New Thread"
+msgstr "新建线索"
+
+msgid "Newer messages"
+msgstr "更新消息"
+
+msgid "Next"
+msgstr "下一步"
+
+msgid "Nickname"
+msgstr "昵称"
+
+msgid "Nickname for {}"
+msgstr "{} 的昵称"
+
+msgid "Nightly"
+msgstr "夜以继日"
+
+msgid "NO ACTIVE INVITE LINKS"
+msgstr "▁没有实际的内线"
+
+msgid "No apps match your search."
+msgstr "▁没有与搜索相匹配的应用程序 。"
+
+msgid "No banner"
+msgstr "▁没有横幅"
+
+msgid "No Bans"
+msgstr "▁无禁忌"
+
+msgid "No blocked account matches that."
+msgstr "▁没有被屏蔽的账户符合这个要求。"
+
+msgid "No camera found. Connect one and try again."
+msgstr "找不到相机,连接一个再试一次"
+
+msgid "No camera found. Connect one, then refresh."
+msgstr "找不到相机,连接一个,然后刷新"
+
+msgid "No channel's name matches that."
+msgstr "▁没有频道的名字符合这个要求。"
+
+msgid "No channels in this server that you can see."
+msgstr "▁此服务器中没有您可以看到的频道 。"
+
+msgid "No Connections"
+msgstr "▁无连接"
+
+msgid "No conversations match."
+msgstr "对话不匹配 。"
+
+msgid "No direct messages yet. Existing DMs appear here after syncing."
+msgstr "还没有直接消息。 同步后会出现现有的模式 。"
+
+msgid "No Emoji"
+msgstr "▁没有伊莫吉"
+
+msgid "No emoji match \"{}\"."
+msgstr "▁没有\" {} \"的emoji匹配."
+
+msgid "No favorite GIFs match your search."
+msgstr "▁没有最喜欢的GIF 匹配您的搜索 。"
+
+msgid "No Favorites yet. Right-click a Discord channel or DM to add one."
+msgstr "还没有喜欢。 右键点击一个 Discord 频道或 DM 以添加一个 。"
+
+msgid "No friend's name matches that."
+msgstr "▁没有朋友的名字符合这个要求"
+
+msgid "No friends match."
+msgstr "▁没有朋友匹配。"
+
+msgid "No friends yet"
+msgstr "还没有朋友呢"
+
+msgid "No game detected right now"
+msgstr "▁现在没有检测到游戏"
+
+msgid "No GIFs match your search."
+msgstr "▁没有与搜索匹配的GIFs 。"
+
+msgid "No image"
+msgstr "▁无图像"
+
+msgid "No Inactive Channel"
+msgstr "▁无非活动频道"
+
+msgid "No Keybind Set"
+msgstr "▁没有键位集"
+
+msgid "No keybind set"
+msgstr "▁没有密钥连接集"
+
+msgid "No keyring is running"
+msgstr "▁无密钥环正在运行"
+
+msgid "No Level"
+msgstr "▁无级别"
+
+msgid "No limit"
+msgstr "▁无限制"
+
+msgid "No Logs Yet"
+msgstr "还没有日志"
+
+msgid "No matching conversations."
+msgstr "▁没有匹配的对话 。"
+
+msgid "No matching options."
+msgstr "▁没有匹配选项 。"
+
+msgid "No members match these search results."
+msgstr "▁没有成员符合这些搜索结果 。"
+
+msgid "No members were found."
+msgstr "没有发现任何成员。"
+
+msgid "No microphone found. Connect one, then refresh."
+msgstr "▁没有找到麦克风,连接一个,然后刷新"
+
+msgid "No microphones found. Connect one, then reopen this menu."
+msgstr "▁没有找到麦克风。 连接一个,▁然后重新打开菜单 。"
+
+msgid "No Mutual Friends"
+msgstr "▁没有共同的朋友"
+
+msgid "No mutual friends yet - perfect time to make a new connection"
+msgstr "还没交朋友呢 时机已到,可以搭上新线了"
+
+msgid "No Mutual Servers"
+msgstr "▁无互换服务器"
+
+msgid "No one else has joined yet."
+msgstr "还没有其他人加入。"
+
+msgid "No one found."
+msgstr "▁没有人找到。"
+
+msgid "No one found. For Matrix, type a full id such as @name:example.org."
+msgstr "▁没人找到,因为... Matrix,键入完整标识,如▁@name:example.org。"
+
+msgid "No permissions found"
+msgstr "▁未找到权限"
+
+msgid "No posts match the selected tags."
+msgstr "▁没有与所选标签匹配的帖子 。"
+
+msgid "No reason provided"
+msgstr "▁没有说明理由"
+
+msgid "No recent messages"
+msgstr "▁没有最近的消息"
+
+msgid "No regions available"
+msgstr "▁无可用区域"
+
+msgid "No requests"
+msgstr "▁无请求"
+
+msgid "No Results"
+msgstr "▁无结果"
+
+msgid "No results"
+msgstr "▁无结果"
+
+msgid "No results found"
+msgstr "▁未找到结果"
+
+msgid "No roles"
+msgstr "▁无角色"
+
+msgid "No Server Tag"
+msgstr "▁无服务器标签"
+
+msgid "No servers in common"
+msgstr "▁没有共同的服务器"
+
+msgid "No servers matched your search."
+msgstr "▁没有服务器匹配您的搜索 。"
+
+msgid "No settings match \"{}\"."
+msgstr "▁没有匹配 \" {} \" 的设置 。"
+
+msgid "no slots available"
+msgstr "▁没有可用的空档"
+
+msgid "No Sounds"
+msgstr "▁没有声音"
+
+msgid "No speakers found. Connect one, then reopen this menu."
+msgstr "找不到扬声器。 连接一个,▁然后打开这个菜单 。"
+
+msgid "No speakers found. Connect some, then refresh."
+msgstr "找不到扬声器,连接一些,然后刷新"
+
+msgid "No stickers match your search."
+msgstr "▁没有贴纸符合你的搜索。"
+
+msgid "No System Messages"
+msgstr "▁没有系统消息"
+
+msgid "No system tray is running, so closing the window quits Yapfast."
+msgstr "▁没有系统托盘运行,所以关闭窗口退出 FastCord."
+
+msgid "No themes yet"
+msgstr "还没有主题"
+
+msgid "No upcoming events"
+msgstr "▁没有即将到来的事件"
+
+msgid "Nobody else is in the call yet."
+msgstr "还没有其他人在电话里。"
+
+msgid "NOISE SUPPRESSION"
+msgstr "声 音 建 设"
+
+msgid "Noise suppression"
+msgstr "噪声抑制"
+
+msgid "Noise suppression is off."
+msgstr "噪音压制关闭。"
+
+msgid "Noise suppression strength"
+msgstr "噪声抑制强度"
+
+msgid "None"
+msgstr "▁无"
+
+msgid "None found"
+msgstr "▁无找到"
+
+msgid "None of your friends are around right now."
+msgstr "▁你朋友现在都不在"
+
+msgid "Not a colour"
+msgstr "▁不是颜色"
+
+msgid "Not all members are shown, use Search to find specific members"
+msgstr "并非所有成员都显示, 使用搜索来找到特定成员"
+
+msgid "Not available yet."
+msgstr "尚未备妥。"
+
+msgid "Not in stage channels. A server's own sound comes before the one for all servers. Choosing one needs Nitro."
+msgstr "▁不在舞台频道中,服务器自己的声音会出现在所有服务器的前面,选择一个需要 Nitro."
+
+msgid "Not sending"
+msgstr "▁未发送"
+
+msgid "Not sent yet. Yapfast sends it when the connection returns."
+msgstr "尚未发送. FastCord ▁当连接返回时发送."
+
+msgid "Not sent."
+msgstr "▁未发."
+
+msgid "Not sent. The server refused this message."
+msgstr "▁未发送。 服务器拒绝此消息 。"
+
+msgid "Not set"
+msgstr "▁未设置"
+
+msgid "Note"
+msgstr "说明"
+
+msgid "Note (only visible to you)"
+msgstr "注释(仅为您可见)"
+
+msgid "Note on {}"
+msgstr "{} 年的说明"
+
+msgid "Note: Members with the \"Mention @everyone, @here, and All Roles\" permission will always be able to ping this role."
+msgstr "注意:拥有\"Mention▁@ everyone,▁@ Here, and All Directs\"权限的成员将永远能够拨打这个角色."
+
+msgid "Nothing"
+msgstr "▁没什么"
+
+msgid "Nothing goes by that name."
+msgstr "名无所出."
+
+msgid "Nothing going on right now."
+msgstr "瞷⊿Τㄆ"
+
+msgid "Nothing on the board yet."
+msgstr "董事会上还没有什么"
+
+msgid "Nothing on their wishlist."
+msgstr "▁他们的遗愿书里什么也没有"
+
+msgid "Nothing on your board yet."
+msgstr "▁你板子上还没有东西"
+
+msgid "Nothing on your wishlist yet."
+msgstr "▁你的愿望书上还没有任何内容"
+
+msgid "Nothing to complete right now."
+msgstr "▁现在没什么好完成的"
+
+msgid "Notification Settings"
+msgstr "通知设置"
+
+msgid "Notification settings"
+msgstr "通知设置"
+
+msgid "Notification settings, muted"
+msgstr "通知设置, 变音"
+
+msgid "Notification sounds"
+msgstr "通知声音"
+
+msgid "Notifications"
+msgstr "通知"
+
+msgid "Notifications disabled"
+msgstr "已禁用通知"
+
+msgid "Number keys for quick reactions"
+msgstr "快速反应的密钥"
+
+msgid "Objects"
+msgstr "对象"
+
+msgid "Off"
+msgstr "关"
+
+msgid "Off shows only who wrote and where, for a screen others can see."
+msgstr "只能显示是谁写的 和在哪里,▁对于一个屏幕其他人可以看到。"
+
+msgid "Off while your microphone goes out raw or in stereo. See Advanced, below."
+msgstr "关掉麦克风 打开或立体声,请看高级,下面"
+
+msgid "Off while your microphone goes out raw or in stereo: voice activity sends all the time."
+msgstr "关掉麦克风 声音活动会一直传出去"
+
+msgid "Off, a channel shows at once."
+msgstr "关闭,一个频道节目一次。"
+
+msgid "Off, a menu's lists open and fold at once."
+msgstr "关闭,菜单的列表 打开和折叠一次。"
+
+msgid "Off, a slim bar keeps only the window's buttons, and the Inbox and Help go to the channel's header."
+msgstr "关闭,一个瘦小的栏杆只保留窗口的按钮,收件箱和帮助去频道头部."
+
+msgid "Off, everyone's pictures, colours and profiles show as they made them."
+msgstr "关闭,每个人的照片, 颜色和简介显示▁他们制作它们。"
+
+msgid "Off, it brings the open window forward."
+msgstr "关闭,它带 打开的窗口向前。"
+
+msgid "Off, neither their pictures nor their levels are asked for."
+msgstr "关闭,他们的照片和水平都不要求。"
+
+msgid "Off, only the Activity heading stays, and its eye shows them again."
+msgstr "关闭,只有活动方向留下,▁它的眼睛再次显示他们。"
+
+msgid "Off, text keeps its shadow and outline and takes less drawing."
+msgstr "关闭,文本保持其阴影和轮廓,并减少绘图。"
+
+msgid "Off, the desktop's title bar alone, and the Inbox and Help in the channel's header."
+msgstr "关闭, 仅桌面的标题栏, 和频道头部的收件箱和帮助 。"
+
+msgid "Off, the Inbox and Help go to the channel's header."
+msgstr "关闭,收件箱和帮助去频道头部。"
+
+msgid "Off, the name keeps the role's first colour."
+msgstr "关闭,这个名字保持了角色的第一个颜色."
+
+msgid "Off, the top keeps the card's own colour and no banner is asked for."
+msgstr "关闭,顶部保留卡片自己的颜色,不需要横幅."
+
+msgid "Off, the tray icon has its own choice."
+msgstr "关闭,托盘图标有自己的选择。"
+
+msgid "Off, you join muted and unmute when you're ready."
+msgstr "关,你加入 哑哑和未哑▁当你准备好了。"
+
+msgid "OFFICIAL"
+msgstr "正式身份"
+
+msgid "Official Discord Message"
+msgstr "官方 Discord 号信件"
+
+msgid "Offline"
+msgstr "离线"
+
+msgid "Offline, sync paused"
+msgstr "下线,同步暂停"
+
+msgid "Okay"
+msgstr "▁好,我们先走"
+
+msgid "OLDER POSTS"
+msgstr "老头子"
+
+msgid "OLDER THREADS"
+msgstr "老年人三岁"
+
+msgid "on @{}"
+msgstr "▁在 {} 号公路上"
+
+msgid "On hover"
+msgstr "▁在徘徊时"
+
+msgid "Once moderators begin moderating, you can moderate the moderation here."
+msgstr "▁一旦主持人开始调和,你可以在这里温和地进行节制."
+
+msgid "Online"
+msgstr "在线"
+
+msgid "Only @mentions"
+msgstr "▁只有▁@ mentions"
+
+msgid "Only people you invite and moderators can see"
+msgstr "▁只有你邀请的人和主持人才能看见"
+
+msgid "Only people you invite and moderators can see. You can invite new people by @mentioning them."
+msgstr "▁只有你邀请的人和主持人才能看见。您可以通过@mentioning邀请新人。"
+
+msgid "Only visible to you"
+msgstr "▁只有你看得见"
+
+msgid "Only you and the others in this call can hear you. Nobody else, not even Discord, can listen in."
+msgstr "▁只有你和其他人能听见你的声音 其他人,甚至 Discord 年,都听不进去"
+
+msgid "Only you can see this ·"
+msgstr "▁只有你才能看见这个..."
+
+msgid "Only you see the nickname you give a friend. Leave it empty to remove it."
+msgstr "▁只有你看到了你给朋友的昵称, 留空去删除它."
+
+msgid "Only you see your note, in Discord too."
+msgstr "▁只有你在 Discord 年看到了你的纸条"
+
+msgid "OP"
+msgstr "OP"
+
+msgid "Open"
+msgstr "打开"
+
+msgid "Open beside"
+msgstr "打开旁边"
+
+msgid "Open chat"
+msgstr "打开聊天"
+
+msgid "Open Discord links in Yapfast"
+msgstr "FastCord 年打开 Discord 链接"
+
+msgid "Open GIF picker"
+msgstr "打开 GIF 拾取器"
+
+msgid "Open in Discord"
+msgstr "Discord 年开机"
+
+msgid "Open in full view"
+msgstr "▁在全景区打开"
+
+msgid "Open it again"
+msgstr "▁再打开一次"
+
+msgid "Open Link"
+msgstr "打开链接"
+
+msgid "Open Server"
+msgstr "打开服务器"
+
+msgid "Open Soundboard"
+msgstr "打开音盘"
+
+msgid "Open sticker picker"
+msgstr "打开标签拾取器"
+
+msgid "Open the captcha again"
+msgstr "▁再打开卡布查"
+
+msgid "Open the Inbox by pressing CMD+I, and mark your top message as read with CMD+Shift+E."
+msgstr "▁按 CMD+I 打开收件箱,并用 CMD+Shift+E 来标记您的顶端消息。"
+
+msgid "Open the Inbox by pressing CTRL+I, and mark your top message as read with CTRL+Shift+E."
+msgstr "▁按 CTRL+I 打开收件箱,并用 CTRL+Shift+E 标记您的顶端信件。"
+
+msgid "Open to read their message"
+msgstr "打开读取信件"
+
+msgid "Open Voice"
+msgstr "打开声音"
+
+msgid "Open Yapfast"
+msgstr "打开 FastCord"
+
+msgid "Optional emoji"
+msgstr "▁可选的情感"
+
+msgid "Original message was deleted"
+msgstr "原始消息已删除"
+
+msgid "Other people's profiles"
+msgstr "其他人的简介"
+
+msgid "Other sounds are sent when they're 18 dB louder still. The bar is your microphone after noise suppression and at its volume, as Yapfast hears it to decide."
+msgstr "▁其他的声音在18dB更响时发出,酒吧是您在噪声压制之后的麦克风,并且音量很大,因为 FastCord 听到它来决定."
+
+msgid "Others still show here when they type."
+msgstr "其他人在打字时仍然在这里出现."
+
+msgid "Outbound packet loss rate:"
+msgstr "外出包损失率:"
+
+msgid "Outgoing call"
+msgstr "调用中"
+
+msgid "Output"
+msgstr "产出"
+
+msgid "Output options"
+msgstr "输出选项"
+
+msgid "Overview"
+msgstr "概览"
+
+msgid "Page {0} of {1}"
+msgstr "▁第 {0} 页,第 {1} 页"
+
+msgid "Partnered or Verified servers must reach out to the Community team for ownership transfer requests. However, our Partner and Verified Server Programs are currently paused and not able to handle any requests."
+msgstr "合伙或验证的服务器必须联系社区团队请求所有权转移。然而,我们的合伙人和验证的服务器程序目前暂停,无法处理任何请求。"
+
+msgid "PASSWORD"
+msgstr "密码"
+
+msgid "Password"
+msgstr "密码"
+
+msgid "Past what your microphone can reach, so loud sounds clip."
+msgstr "过了你的麦克风可以达到的, 如此响亮的声音夹。"
+
+msgid "Paste"
+msgstr "粘贴"
+
+msgid "Paste an invite link or code to join a server you were invited to."
+msgstr "粘贴一个邀请链接或代码加入您被邀请的服务器 。"
+
+msgid "Pause"
+msgstr "暂停"
+
+msgid "Pause DMs"
+msgstr "暂停模式"
+
+msgid "Pause Invites"
+msgstr "暂停邀请"
+
+msgid "Peek at channels"
+msgstr "▁在频道里尿尿"
+
+msgid "Peeking doesn't mark it read."
+msgstr "皮青不标其读."
+
+msgid "Pending"
+msgstr "▁待决"
+
+msgid "PEOPLE"
+msgstr "人员"
+
+msgid "People & body"
+msgstr "人与体(B)"
+
+msgid "Per-server Profiles"
+msgstr "服务器简介"
+
+msgid "Per-server profiles"
+msgstr "服务器简介"
+
+msgid "Performance"
+msgstr "业绩"
+
+msgid "Performance and motion"
+msgstr "性能和动议"
+
+msgid "Permissions"
+msgstr "权限"
+
+msgid "Permissions not synced with category: "
+msgstr "权限未与类同步: "
+
+msgid "Permissions synced with category: "
+msgstr "权限与类同步: "
+
+msgid "Permissions: {n} permission enabled"
+msgid_plural "Permissions: {n} permissions enabled"
+msgstr[0] "权限: {n} 权限启用"
+
+msgid "Pick a colour or a picture and Yapfast works out the rest, keeping text readable. Then shape it: message style, corners, fonts, glass. It's saved with your themes, and Export makes it a package you can share."
+msgstr "选择一个颜色或一个图片, FastCord 将其余部分工作完成, 保留文本可读性。▁然后塑造它: 消息样式、 角、 字体、 玻璃 。▁它与您的主题一起保存,▁导出则使它成为您可以共享的软件包 。"
+
+msgid "Pick an emoji for your message."
+msgstr "选个爱莫吉给你听"
+
+msgid "Pick an emoji for your status."
+msgstr "选择一个emoji为您的地位。"
+
+msgid "Pick an emoji to react with."
+msgstr "选择一个emoji反应。"
+
+msgid "Picked in the system's dialog"
+msgstr "▁在系统对话框中选中"
+
+msgid "Pictures"
+msgstr "图片"
+
+msgid "Pin"
+msgstr "键"
+
+msgid "Pin channel to top"
+msgstr "▁到顶端的 Pin 频道"
+
+msgid "Pin Message"
+msgstr "Pin 消息"
+
+msgid "Pin message"
+msgstr "Pin 消息"
+
+msgid "Pin Messages"
+msgstr "Pin 信件"
+
+msgid "PINNED CHANNELS"
+msgstr "硬币"
+
+msgid "Pinned Messages"
+msgstr "已绑定的信件"
+
+msgid "Pinned messages"
+msgstr "已绑定的消息"
+
+msgid "pinned messages"
+msgstr "已绑定的消息"
+
+msgid "Pins"
+msgstr "针"
+
+msgid "Play"
+msgstr "播放(L)"
+
+msgid "Play animations"
+msgstr "播放动画"
+
+msgid "Play profile effects"
+msgstr "播放配置文件效果"
+
+msgid "Play sound files of your own. Choose Custom in a sound's menu to pick its file."
+msgstr "播放您自己的声音文件。▁在声音的菜单中选择自定义来选择文件 。"
+
+msgid "Playing"
+msgstr "正在播放"
+
+msgid "Playing back your beautiful voice"
+msgstr "弹回你美丽的声音"
+
+msgid "Plays to everyone in a voice channel or DM call as you join it."
+msgstr "▁在语音频道或DM的电话里给每个人播放,当你加入的时候。"
+
+msgid "Plays your voice back to you, with your noise suppression and volumes."
+msgstr "播放你的声音回你, 与你的噪声抑制和音量。"
+
+msgid "Please check that you've selected the right input device."
+msgstr "▁请检查您是否选择了正确的输入设备 。"
+
+msgid "Please only use numbers, letters, underscores _ , or periods."
+msgstr "▁请只使用数字、 字母、 下划线_ 或句号 。"
+
+msgid "Plugins"
+msgstr "插件"
+
+msgid "Poll closed"
+msgstr "投票结束"
+
+msgid "Pop"
+msgstr "弹"
+
+msgid "Pop Out Stream"
+msgstr "弹出流"
+
+msgid "Pop Out User"
+msgstr "弹出用户"
+
+msgid "Pop Out Video"
+msgstr "弹出视频"
+
+msgid "Post"
+msgstr "员额"
+
+msgid "post"
+msgstr "员额"
+
+msgid "Post Guidelines"
+msgstr "员额准则"
+
+msgid "POST TITLE"
+msgstr "后图解"
+
+msgid "Posting..."
+msgstr "张贴..."
+
+msgid "Pre-release"
+msgstr "释放前"
+
+msgid "Preparing…"
+msgstr "准备..."
+
+msgid "Press a key..."
+msgstr "▁按键..."
+
+msgid "Press Enter to choose a file for {}"
+msgstr "▁按 Enter 键选择 {} 的文件"
+
+msgid "Press Enter to run /{}"
+msgstr "▁按 Enter 键运行 / {}"
+
+msgid "Press the keys to hold while you talk, together. Escape stops without changing it."
+msgstr "一起说话时按住键。 逃逸停止而不改变它 。"
+
+msgid "Pretty sure you don't want to do this"
+msgstr "肯定你不想这么做"
+
+msgid "PREVIEW"
+msgstr "序言"
+
+msgid "Preview"
+msgstr "预览"
+
+msgid "Preview formatting"
+msgstr "预览格式"
+
+msgid "Preview unavailable"
+msgstr "无法预览"
+
+msgid "Preview voice"
+msgstr "预览声音"
+
+msgid "Preview {}"
+msgstr "预览 {}"
+
+msgid "Previous"
+msgstr "上一个"
+
+msgid "PREVIOUS CHANNELS"
+msgstr "先前的商品"
+
+msgid "Primary"
+msgstr "小学"
+
+msgid "Priority Speaker"
+msgstr "优先发言人"
+
+msgid "Prism"
+msgstr "棱镜"
+
+msgid "Privacy"
+msgstr "隐私"
+
+msgid "Privacy and sync"
+msgstr "隐私与同步"
+
+msgid "Privacy Policy"
+msgstr "隐私政策"
+
+msgid "Privacy settings"
+msgstr "隐私设置"
+
+msgid "Private Category"
+msgstr "私人类别"
+
+msgid "Private Channel"
+msgstr "私人频道"
+
+msgid "Private Profile"
+msgstr "私人简介"
+
+msgid "Private Server"
+msgstr "私人服务器"
+
+msgid "Private Thread"
+msgstr "私人线索"
+
+msgid "Processing..."
+msgstr "正在处理..."
+
+msgid "Profile"
+msgstr "简介"
+
+msgid "Profile Effect & Frame"
+msgstr "配置文件效果框架(F)"
+
+msgid "Profile theme"
+msgstr "简介主题"
+
+msgid "Profiles"
+msgstr "简介"
+
+msgid "Prompt members to reply to welcome messages with a sticker."
+msgstr "促使各成员以贴纸答复欢迎信息。"
+
+msgid "Pronouns"
+msgstr "代名词"
+
+msgid "Pronouns can be up to {} characters."
+msgstr "代词最多可达 {} 个字符."
+
+msgid "Protip:"
+msgstr "Protip: (英语)"
+
+msgid "Protip: "
+msgstr "Protip: (英语) "
+
+msgid "Proxy"
+msgstr "代理服务器"
+
+msgid "Prune Members"
+msgstr "成员"
+
+msgid "Push to talk"
+msgstr "推着说话"
+
+msgid "Push to talk activate"
+msgstr "推动说话激活"
+
+msgid "Push to talk deactivate"
+msgstr "推动解除通话功能"
+
+msgid "Push to talk is on, but no keybind is set, so your microphone sends nothing."
+msgstr "开始说话了,但是没有设置键盘,所以你的麦克风什么也没有发出。"
+
+msgid "Push to talk keybind"
+msgstr "推动交谈键盘"
+
+msgid "Push to talk release delay"
+msgstr "推动谈话延迟释放"
+
+msgid "Quality of Service high packet priority"
+msgstr "服务质量高度优先"
+
+msgid "Quality preset for the GPU encoder"
+msgstr "GPU 编码器的质量预置"
+
+msgid "QUESTION"
+msgstr "问题"
+
+msgid "Question {0} of {1}"
+msgstr "{1} 年第 {0} 号问题"
+
+msgid "Quit"
+msgstr "退出(E)"
+
+msgid "Quit from the tray icon's menu."
+msgstr "▁从托盘图标的菜单退出 。"
+
+msgid "Raises a quiet microphone before anything else hears it."
+msgstr "▁在别人听到之前举起一个安静的麦克风."
+
+msgid "Raw microphone"
+msgstr "原始麦克风"
+
+msgid "React to post"
+msgstr "回复到员额"
+
+msgid "Reactions"
+msgstr "反应"
+
+msgid "Read Message History"
+msgstr "读取信件历史"
+
+msgid "Readable text"
+msgstr "▁可读文本"
+
+msgid "Reading"
+msgstr "阅读"
+
+msgid "Reading audio file..."
+msgstr "正在读取音频文件..."
+
+msgid "Reading picture..."
+msgstr "正在读取图片..."
+
+msgid "Reading the picture..."
+msgstr "▁看这张照片..."
+
+msgid "Reading..."
+msgstr "正在读取..."
+
+msgid "Ready to start a call?"
+msgstr "准备好打电话了吗?"
+
+msgid "Reason (optional)"
+msgstr "理由(可选)"
+
+msgid "Recent activity"
+msgstr "▁最近的活动"
+
+msgid "Recent Members"
+msgstr "▁最近的成员"
+
+msgid "Recently Active"
+msgstr "▁最近活动"
+
+msgid "Reconnect"
+msgstr "重新连接"
+
+msgid "Reconnect asks Discord to try again now."
+msgstr "重联要求 Discord ▁现在再试一次."
+
+msgid "Reconnecting voice..."
+msgstr "正在重新连接声音..."
+
+msgid "Record"
+msgstr "记录"
+
+msgid "Record keybind"
+msgstr "记录密钥连接"
+
+msgid "Record voice message"
+msgstr "记录语音消息"
+
+msgid "Records both channels of your microphone or audio interface and sends them apart."
+msgstr "记录您的麦克风或音频界面的频道,并把它们分开发送."
+
+msgid "Recover"
+msgstr "恢复"
+
+msgid "Recovery key"
+msgstr "回收密钥"
+
+msgid "Reduce motion"
+msgstr "减少运动"
+
+msgid "Reduced motion follows whether your desktop turns its animations off."
+msgstr "▁您的桌面是否关闭其动画, 则会减少运动 。"
+
+msgid "Reduces animations, hover effects and other moving effects."
+msgstr "减少动画,徘徊效果和其他移动效果."
+
+msgid "Refresh devices"
+msgstr "刷新设备"
+
+msgid "REGION OVERRIDE"
+msgstr "区域概况"
+
+msgid "Region:"
+msgstr "区域:"
+
+msgid "RELATED EMOJI"
+msgstr "相关的EMOJI"
+
+msgid "Remove"
+msgstr "▁删除"
+
+msgid "Remove All Embeds"
+msgstr "▁删除所有嵌入"
+
+msgid "Remove answer"
+msgstr "▁删除答案"
+
+msgid "Remove Avatar"
+msgstr "▁删除神通"
+
+msgid "Remove Background"
+msgstr "▁删除背景"
+
+msgid "Remove Banner"
+msgstr "▁删除边框"
+
+msgid "Remove Friend"
+msgstr "▁删除朋友"
+
+msgid "Remove friend"
+msgstr "▁删除好友"
+
+msgid "Remove from channel list"
+msgstr "▁从频道列表中删除"
+
+msgid "Remove from Favorites"
+msgstr "▁从最爱中删除"
+
+msgid "Remove From Group"
+msgstr "▁从组中删除"
+
+msgid "Remove From Top"
+msgstr "▁从顶部删除"
+
+msgid "Remove Icon"
+msgstr "▁删除图标"
+
+msgid "Remove Item from Home"
+msgstr "▁从主目录中删除项目"
+
+msgid "Remove Keybind"
+msgstr "▁删除密钥宾德"
+
+msgid "Remove member"
+msgstr "▁删除成员"
+
+msgid "Remove Reaction"
+msgstr "▁删除反应"
+
+msgid "Remove timeout"
+msgstr "▁删除超时"
+
+msgid "Remove tracking from links you send"
+msgstr "▁从您发送的链接中移除跟踪"
+
+msgid "Remove uploaded file"
+msgstr "▁删除上传的文件"
+
+msgid "Remove Vote"
+msgstr "▁删除票数"
+
+msgid "Remove {0} from role {1}?"
+msgstr "▁从 {1} 角色中删除 {0}?"
+
+msgid "Remove {}"
+msgstr "▁删除 {}"
+
+msgid "Remove {} as a friend?"
+msgstr "以朋友身份去掉 {} 号?"
+
+msgid "Render with the GPU"
+msgstr "带 GPU 的渲染"
+
+msgid "Reopen post"
+msgstr "重新开放员额"
+
+msgid "Reopen thread"
+msgstr "重新打开线程"
+
+msgid "Reopen {}"
+msgstr "重新打开 {}"
+
+msgid "Replace"
+msgstr "替换"
+
+msgid "Replace server previews in closed folders with a single coloured icon."
+msgstr "将关闭文件夹中的服务器预览替换为单一的彩色图标。"
+
+msgid "Reply"
+msgstr "答复"
+
+msgid "Replying to {0}: {1}"
+msgstr "▁对 {0} 的答复: {1}"
+
+msgid "Request to Speak"
+msgstr "请求发言"
+
+msgid "Requests"
+msgstr "请求"
+
+msgid "REQUESTS — {}"
+msgstr "要求 - {} 年"
+
+msgid "Require 2FA for moderator actions"
+msgstr "主持人动作需要 2FA"
+
+msgid "Required. Choose at least one."
+msgstr "要求,至少选择一个"
+
+msgid "Required. Choose one."
+msgstr "要求 选择一个"
+
+msgid "Resend Code"
+msgstr "重新发送代码"
+
+msgid "Reset"
+msgstr "重设"
+
+msgid "Reset Avatar"
+msgstr "重设神通"
+
+msgid "Reset Banner"
+msgstr "重置横幅"
+
+msgid "Reset to default"
+msgstr "重置为默认值"
+
+msgid "Resolution"
+msgstr "分辨率"
+
+msgid "RESOLVING INVITE"
+msgstr "恢复活力"
+
+msgid "Restart Yapfast"
+msgstr "重新开始 FastCord 年"
+
+msgid "Restarting…"
+msgstr "重新启动中..."
+
+msgid "Restore"
+msgstr "恢复"
+
+msgid "Retry"
+msgstr "重试"
+
+msgid "Retry saved session"
+msgstr "重试已保存的会话"
+
+msgid "Return to Yapfast"
+msgstr "回到 FastCord 年时"
+
+msgid "Revert"
+msgstr "▁还原"
+
+msgid "Revoke Ban"
+msgstr "撤销禁令"
+
+msgid "Revoking..."
+msgstr "撤销..."
+
+msgid "RNNoise"
+msgstr "RNNoise"
+
+msgid "ROLE COLOR"
+msgstr "乐 乐"
+
+msgid "ROLE ICON"
+msgstr "角色分类"
+
+msgid "Role icons must be under 256 KB."
+msgstr "角色图标必须低于256 KB."
+
+msgid "Role is locked because it is a higher rank than your highest role."
+msgstr "角色被锁定,因为它的级别高于你的最高角色."
+
+msgid "Role is locked because it is your highest ranked role. Please ask a higher rank or Server Owner for help."
+msgstr "角色被锁定, 因为它是您排名最高的角色。▁请向更高级别或服务器所有者求救 。"
+
+msgid "ROLE NAME"
+msgstr "作用名称"
+
+msgid "Role/Member"
+msgstr "角色/成员"
+
+msgid "ROLES"
+msgstr "作用"
+
+msgid "Roles"
+msgstr "角色"
+
+msgid "ROLES – {}"
+msgstr "鲁尔斯 - {}"
+
+msgid "ROLES/MEMBERS"
+msgstr "角色/记忆器"
+
+msgid "Runs the effects Windows and your sound driver add to the microphone."
+msgstr "运行效果 Windows 和您的音效驱动程序添加到麦克风中."
+
+msgid "Safety Setup"
+msgstr "安全设置"
+
+msgid "Sakura"
+msgstr "Sakura"
+
+msgid "Save"
+msgstr "保存"
+
+msgid "save"
+msgstr "保存"
+
+msgid "Save attachment"
+msgstr "保存附件"
+
+msgid "Save Changes"
+msgstr "保存更改"
+
+msgid "Save game"
+msgstr "保存游戏"
+
+msgid "Save Image"
+msgstr "保存图像"
+
+msgid "Save or cancel the theme being edited first."
+msgstr "▁先保存或取消正在编辑的主题 。"
+
+msgid "Save Video"
+msgstr "保存视频"
+
+msgid "Save {}"
+msgstr "保存 {} (英语)"
+
+msgid "Saving..."
+msgstr "正在保存..."
+
+msgid "Scan it with the Discord app"
+msgstr "▁用 Discord 的应用程序扫描"
+
+msgid "Scanned"
+msgstr "扫描"
+
+msgid "Science & Tech"
+msgstr "科学和技术"
+
+msgid "SCREEN"
+msgstr "斯莱恩"
+
+msgid "Screen or window"
+msgstr "屏幕或窗口"
+
+msgid "Screen sharing uses the graphics card's video encoder."
+msgstr "屏幕共享使用图形卡的视频编码器."
+
+msgid "SCREENS"
+msgstr "屏幕"
+
+msgid "Scroll speed"
+msgstr "滚动速度"
+
+msgid "Search"
+msgstr "搜索"
+
+msgid "Search Bans by User Id or Username"
+msgstr "由用户 ID 或用户名搜索封条"
+
+msgid "Search by username or id"
+msgstr "▁通过用户名或 id 搜索"
+
+msgid "Search channels"
+msgstr "搜索频道"
+
+msgid "Search DMs with the quick switcher"
+msgstr "▁用快速切换器搜索模式"
+
+msgid "Search Favorites"
+msgstr "搜索爱好"
+
+msgid "Search for Thread Name"
+msgstr "搜索线索名称"
+
+msgid "Search installed apps"
+msgstr "搜索已安装的应用程序"
+
+msgid "Search Klipy"
+msgstr "搜索 Klipy"
+
+msgid "Search Members"
+msgstr "搜索成员"
+
+msgid "Search members"
+msgstr "搜索成员"
+
+msgid "Search mutual friends"
+msgstr "寻找朋友"
+
+msgid "Search permissions"
+msgstr "搜索权限"
+
+msgid "Search posts"
+msgstr "搜索员额"
+
+msgid "Search Results"
+msgstr "搜索结果"
+
+msgid "Search results"
+msgstr "搜索结果"
+
+msgid "Search Roles"
+msgstr "搜索角色"
+
+msgid "Search settings"
+msgstr "搜索设置"
+
+msgid "Search {}"
+msgstr "搜索 {}"
+
+msgid "Searching..."
+msgstr "正在搜索中..."
+
+msgid "Searching…"
+msgstr "正在搜索中..."
+
+msgid "Secret Service is unavailable. Credentials are in a private file readable by your Linux user."
+msgstr "特勤服务无法使用。 身份证明在私人文件中,▁您的 Linux 用户可以读取 。"
+
+msgid "Secure connection"
+msgstr "安全连接"
+
+msgid "Security Actions"
+msgstr "安全行动"
+
+msgid "See Thread"
+msgstr "▁见线索"
+
+msgid "See what your camera shows before a call does."
+msgstr "看看你的相机在通话前显示什么"
+
+msgid "See {} more"
+msgstr "▁见 {} 年"
+
+msgid "See-through"
+msgstr "查看通过"
+
+msgid "See-through window"
+msgstr "查看通过窗口"
+
+msgid "Select All"
+msgstr "全部选择"
+
+msgid "Select Friends"
+msgstr "选择朋友"
+
+msgid "Select one answer"
+msgstr "选择一个答案"
+
+msgid "Select one or more answers"
+msgstr "选择一个或多个答案"
+
+msgid "Select up to 30 members to add to role {}"
+msgstr "最多选择30名成员,增加 {} 年的角色"
+
+msgid "Select up to 5 tags"
+msgstr "选择最多 5 个标签"
+
+msgid "Select where you want to share this message."
+msgstr "选择要共享此信件的地方 。"
+
+msgid "Send"
+msgstr "发送"
+
+msgid "Send ({})"
+msgstr "发送 ({})"
+
+msgid "Send a message when someone boosts this server."
+msgstr "▁当有人为服务器助推时发送消息 。"
+
+msgid "Send a random welcome message when someone joins this server."
+msgstr "▁当有人加入此服务器时, 发送随机欢迎信息 。"
+
+msgid "Send Friend Request"
+msgstr "发送朋友请求"
+
+msgid "Send helpful tips for server setup."
+msgstr "▁为服务器设置发送有用的提示 。"
+
+msgid "Send Messages"
+msgstr "发送信件"
+
+msgid "Send Messages and Create Posts"
+msgstr "发送信件并创建员额"
+
+msgid "Send Messages in Threads"
+msgstr "▁在线索中发送信件"
+
+msgid "Send Messages in Threads and Posts"
+msgstr "▁在线索和帖子中发送信件"
+
+msgid "Send packets before joining a call"
+msgstr "加入呼叫前发送数据包"
+
+msgid "Send request"
+msgstr "发送请求"
+
+msgid "Send someone a friend request on Discord with their username."
+msgstr "于 Discord 年以用户名向某人发出朋友请求."
+
+msgid "Send Text-to-Speech Messages"
+msgstr "发送文本到语音信件"
+
+msgid "Send TTS Messages"
+msgstr "发送 TTS 信件"
+
+msgid "Send Voice Messages"
+msgstr "发送语音消息"
+
+msgid "Sending"
+msgstr "发送中"
+
+msgid "Sending is locked until this device is verified."
+msgstr "发送被锁定,▁直到此设备被校验 。"
+
+msgid "Sending..."
+msgstr "正在发送..."
+
+msgid "Sends your microphone as it comes, for a mic you already process yourself."
+msgstr "随时发送麦克风 来一个你已经处理过的麦克风"
+
+msgid "SENSITIVE CONTENT FILTERS"
+msgstr "敏感内容"
+
+msgid "Sent excessive DMs to non-friend server members in last 24 hrs"
+msgstr "▁过去24小时向非朋友服务器成员发送过多的代号"
+
+msgid "Sent you a friend request"
+msgstr "寄给你一个朋友的请求"
+
+msgid "Sent you a friend request and a message"
+msgstr "给您送来一个朋友请求和一个信息"
+
+msgid "Sent {} a friend request."
+msgstr "送 {} 号朋友请求"
+
+msgid "SENT — {}"
+msgstr "SENT - {} (英语)"
+
+msgid "SERVER"
+msgstr "服务器"
+
+msgid "Server"
+msgstr "服务器"
+
+msgid "server"
+msgstr "服务器"
+
+msgid "Server avatar"
+msgstr "服务器变形器"
+
+msgid "Server Ban List"
+msgstr "服务器封禁列表"
+
+msgid "Server banner"
+msgstr "服务器横幅"
+
+msgid "SERVER BANNER BACKGROUND"
+msgstr "服务银行背景"
+
+msgid "Server Boost"
+msgstr "服务器提示"
+
+msgid "Server boosting since {}"
+msgstr "服务器自 {} 年起增强"
+
+msgid "Server Boosts"
+msgstr "服务器脚步"
+
+msgid "Server deafen"
+msgstr "服务器失聪"
+
+msgid "Server Discovery"
+msgstr "服务器发现"
+
+msgid "SERVER INVITE BACKGROUND"
+msgstr "纯净背景"
+
+msgid "Server Members"
+msgstr "服务器成员"
+
+msgid "Server mute"
+msgstr "服务器变哑"
+
+msgid "SERVER NAME"
+msgstr "服务名称"
+
+msgid "Server name"
+msgstr "服务器名称"
+
+msgid "Server nickname"
+msgstr "服务器昵称"
+
+msgid "Server Profile"
+msgstr "服务器配置"
+
+msgid "Server settings"
+msgstr "服务器设置"
+
+msgid "Server Tag"
+msgstr "服务器标记"
+
+msgid "Server Template"
+msgstr "服务器模板"
+
+msgid "Servers"
+msgstr "服务器"
+
+msgid "Servers who reach Boosting Level 1 and above get unique invite embeds with custom Server Invite Backgrounds. The recommended minimum size is 1920x1080 and recommended aspect ratio is 16:9."
+msgstr "达到促进级别1及以上的服务器可以得到自定义服务器邀请背景的独特邀请嵌入。推荐的最低尺寸为1920x1080,推荐的宽度比为16:9."
+
+msgid "Set a custom status"
+msgstr "设置自定义状态"
+
+msgid "Set how loud each one is, as a share of the event volume. 0% turns a sound off."
+msgstr "设定每个声音的大小,▁作为事件音量的一部分。 0% 关闭声音 。"
+
+msgid "Set up a keyring"
+msgstr "设置密钥环"
+
+msgid "Set Voice Channel Status"
+msgstr "设置语音频道状态"
+
+msgid "Settings"
+msgstr "设置"
+
+msgid "Share my activity"
+msgstr "分享我的活动"
+
+msgid "Share the game you play"
+msgstr "分享您玩的游戏"
+
+msgid "Share your screen"
+msgstr "共享屏幕"
+
+msgid "Sharing"
+msgstr "共享"
+
+msgid "Sharper, at twice the CPU"
+msgstr "更锋利,双倍的CPU"
+
+msgid "Shortcuts"
+msgstr "快捷键"
+
+msgid "Shorter slowmode"
+msgstr "较短的慢模式"
+
+msgid "Show"
+msgstr "显示"
+
+msgid "Show Activity Cards"
+msgstr "显示活动卡"
+
+msgid "Show activity cards"
+msgstr "显示活动卡"
+
+msgid "Show All"
+msgstr "全部显示"
+
+msgid "Show all channels"
+msgstr "显示所有频道"
+
+msgid "Show avatar decorations"
+msgstr "显示浮雕装饰"
+
+msgid "Show badges"
+msgstr "显示徽章"
+
+msgid "Show boost gems"
+msgstr "显示助推宝石"
+
+msgid "Show boost goal"
+msgstr "显示助推目标"
+
+msgid "Show Boost progress bar"
+msgstr "显示脚步进度栏"
+
+msgid "Show channels you can't access"
+msgstr "显示无法访问的频道"
+
+msgid "Show connections on profile cards"
+msgstr "▁在配置卡上显示连接"
+
+msgid "Show desktop notifications"
+msgstr "显示桌面通知"
+
+msgid "Show Discord's bar"
+msgstr "显示 Discord 条"
+
+msgid "Show Discord's bar in it"
+msgstr "▁在其中显示 Discord 条"
+
+msgid "Show Discord's bar under it"
+msgstr "显示下面的 Discord 条栏"
+
+msgid "Show it"
+msgstr "显示它"
+
+msgid "Show less"
+msgstr "显示少一点"
+
+msgid "Show link previews"
+msgstr "显示链接预览"
+
+msgid "Show me as idle when I'm away"
+msgstr "▁我走的时候,你给我看看"
+
+msgid "Show member list"
+msgstr "显示成员列表"
+
+msgid "Show Members"
+msgstr "显示成员"
+
+msgid "Show more"
+msgstr "显示更多"
+
+msgid "Show My Own Camera"
+msgstr "显示我的相机"
+
+msgid "Show name styles"
+msgstr "显示名称样式"
+
+msgid "Show nameplates"
+msgstr "显示名牌"
+
+msgid "Show Non-Video Participants"
+msgstr "显示非视频参与者"
+
+msgid "Show post guidelines"
+msgstr "显示员额准则"
+
+msgid "Show profile"
+msgstr "显示配置"
+
+msgid "Show profile backgrounds"
+msgstr "显示配置背景"
+
+msgid "Show profile frames"
+msgstr "显示配置框架"
+
+msgid "Show results"
+msgstr "显示结果"
+
+msgid "Show seconds"
+msgstr "显示秒"
+
+msgid "Show server tags"
+msgstr "显示服务器标签"
+
+msgid "Show Styles"
+msgstr "显示样式"
+
+msgid "Show the code"
+msgstr "显示代码"
+
+msgid "Show user avatars"
+msgstr "显示用户假名"
+
+msgid "Show voice channel"
+msgstr "显示语音频道"
+
+msgid "Show what messages say"
+msgstr "显示信件内容"
+
+msgid "Show who's in the call under Voice Connected"
+msgstr "显示声音连接下的呼叫中是谁"
+
+msgid "Showing"
+msgstr "显示"
+
+msgid "Showing {} member"
+msgstr "显示 {} 名成员"
+
+msgid "Showing {} members"
+msgstr "展示 {} 名成员"
+
+msgid "Showing {}, an installed theme. Choose one above, or manage it in Themes."
+msgstr "显示 {},▁一个已安装的主题。▁在上面选择一个,▁或者在主题中管理它 。"
+
+msgid "Shows your own stream's preview at its resolution and frame rate."
+msgstr "以分辨率和帧率显示自己的流预览 。"
+
+msgid "Sidebar and member list"
+msgstr "边栏和成员列表"
+
+msgid "Sign in"
+msgstr "登录"
+
+msgid "Sign in to Yapfast"
+msgstr "登录 FastCord"
+
+msgid "Sign in with your Matrix password. Single sign-on isn't available yet."
+msgstr "签入你的 Matrix 密码 还没有签到"
+
+msgid "Sign out"
+msgstr "退出登录"
+
+msgid "Sign out of Yapfast"
+msgstr "签出 FastCord 年"
+
+msgid "SIGNALS"
+msgstr "签字"
+
+msgid "Signs Yapfast out of Discord on this computer."
+msgstr "▁这台电脑上 Discord 中的 FastCord 的标志."
+
+msgid "Skip"
+msgstr "跳过"
+
+msgid "Skip this version"
+msgstr "跳过此版本"
+
+msgid "Slide submenus open"
+msgstr "幻灯片子菜单打开"
+
+msgid "Slow down! Are you sure?"
+msgstr "慢点▁你确定吗?"
+
+msgid "SLOWMODE"
+msgstr "软体"
+
+msgid "Small avatars before names in the Compact message display."
+msgstr "▁在 Contract 消息显示中, 名字前的小变形符 。"
+
+msgid "Smileys & emotion"
+msgstr "微笑和情感(M)"
+
+msgid "So you can see them from anywhere in the app."
+msgstr "▁这样你就可以从应用程序的任何地方看到它们."
+
+msgid "Soft marimba"
+msgstr "软马林巴语Name"
+
+msgid "Solid"
+msgstr "固态"
+
+msgid "Solve the captcha in your browser"
+msgstr "解决浏览器中的 captcha"
+
+msgid "Some networks that block calls let them through after a few small packets."
+msgstr "▁一些封锁的网络在几个小包后让他们通过."
+
+msgid "Some programs Yapfast takes for games aren't. Name one by its executable, a file name or a full path (Browse finds one), or by the name shown after Playing, and it isn't shown as the game you play."
+msgstr "▁有些游戏所用的程序 FastCord 不是。请按其可执行文件、文件名称或完整路径命名(Browse find one),或按播放后显示的名称命名,而不是按您玩的游戏显示 。"
+
+msgid "Some routers or internet service providers may misbehave when this is set. Takes effect when you rejoin the call."
+msgstr "▁一些路由器或互联网服务提供商在设定时可能行为不善。 重新通话时生效 。"
+
+msgid "someone"
+msgstr "某个人"
+
+msgid "Someone joins the call"
+msgstr "▁有人加入这个电话"
+
+msgid "Someone leaves the call"
+msgstr "▁有人离开电话"
+
+msgid "Someone starts streaming"
+msgstr "▁有人开始串流"
+
+msgid "Someone starts watching a stream"
+msgstr "▁有人开始看溪流"
+
+msgid "Someone stops streaming"
+msgstr "▁有人停止流传"
+
+msgid "Someone stops watching a stream"
+msgstr "▁有人停止看一条小溪"
+
+msgid "Sort"
+msgstr "排序"
+
+msgid "Sort & View"
+msgstr "排序视图(V)"
+
+msgid "SORT BY"
+msgstr "简洁的,"
+
+msgid "SOUND NAME"
+msgstr "声音名称"
+
+msgid "Sound set"
+msgstr "声音集"
+
+msgid "SOUND VOLUME"
+msgstr "声音的VOLUME"
+
+msgid "Soundboard"
+msgstr "声音板"
+
+msgid "Soundboard disabled when deafened"
+msgstr "失聪时音板已禁用"
+
+msgid "Soundboard disabled when server muted"
+msgstr "服务器变音时音盘被禁用"
+
+msgid "Soundboard disabled when suppressed"
+msgstr "压制时音盘已禁用"
+
+msgid "Soundboard volume"
+msgstr "声板音量"
+
+msgid "Sounds"
+msgstr "声音"
+
+msgid "Source"
+msgstr "来源"
+
+msgid "Space between message groups"
+msgstr "信息组之间的空格"
+
+msgid "SPAM — {}"
+msgstr "SPAM - {}"
+
+msgid "Speak"
+msgstr "说"
+
+msgid "Speaker volume"
+msgstr "演讲者卷"
+
+msgid "Speakers"
+msgstr "发言者"
+
+msgid "Speaking"
+msgstr "说吧"
+
+msgid "Speaking is restricted in this channel"
+msgstr "▁在此频道中发言受限"
+
+msgid "Speaking restricted"
+msgstr "发言限制"
+
+msgid "Spends the whole bitrate on every moment, quiet ones too, rather than on average."
+msgstr "将整个比特率花在每一刻,安静的,而不是平均。"
+
+msgid "SPOILER"
+msgstr "诗人"
+
+msgid "Stable"
+msgstr "稳定"
+
+msgid "Stage Channel Permissions"
+msgstr "阶段频道权限"
+
+msgid "Start"
+msgstr "开始"
+
+msgid "Start a search with @ for people, # for text channels, ! for voice channels or * for servers."
+msgstr "启动以▁@ 搜索人员,▁# 搜索文本频道,! 搜索语音频道或▁* 服务器 。"
+
+msgid "Start Call"
+msgstr "开始调用"
+
+msgid "Start call"
+msgstr "开始调用"
+
+msgid "START FROM"
+msgstr "▁从"
+
+msgid "Start Stage"
+msgstr "开始阶段"
+
+msgid "Start Video Call"
+msgstr "开始视频调用"
+
+msgid "Start Voice Call"
+msgstr "开始语音调用"
+
+msgid "Start watching multiple streams"
+msgstr "开始监视多条流"
+
+msgid "Start Yapfast in the background, out of your way."
+msgstr "▁在背景开始 FastCord,让开."
+
+msgid "Start Yapfast minimized"
+msgstr "开始 FastCord 年"
+
+msgid "Started by "
+msgstr "开始于 "
+
+msgid "Starting and closing"
+msgstr "开始和关闭"
+
+msgid "Starting camera..."
+msgstr "开始摄像头..."
+
+msgid "Starting the conversation..."
+msgstr "开始谈话..."
+
+msgid "Starting Yapfast while it runs opens another Yapfast, with its own window and tray icon."
+msgstr "▁从 FastCord 年开始,它运行时又打开了 FastCord 年,拥有自己的窗口和托盘图标."
+
+msgid "Starting your camera..."
+msgstr "启动相机..."
+
+msgid "Starting your stream..."
+msgstr "开始你的溪流..."
+
+msgid "Stay focused on a conversation with a thread - a temporary text channel."
+msgstr "保持专注于与线程的对话 - 临时文本通道."
+
+msgid "Stay On Top"
+msgstr "留在顶端"
+
+msgid "Stereo microphone"
+msgstr "立体声麦克风"
+
+msgid "STICKER NAME"
+msgstr "STICKER 名称"
+
+msgid "Sticker: {}"
+msgstr "贴纸: {}"
+
+msgid "Stickers"
+msgstr "贴纸"
+
+msgid "Stickers can be static (JPG, PNG) or animated (APNG, GIF). Stickers must be exactly 320 x 320 pixels and no larger than 512 KB. We will automatically resize static JPG, PNG and animated GIF stickers for you."
+msgstr "贴纸可以是静态(JPG,PNG)或动画(APNG,GIF). 贴纸必须是320 x 320像素,且不超过512 KB.▁我们将自动调整静态JPG,PNG和动画GIF贴的大小."
+
+msgid "Stills themes' animations and effects, and GIFs, emoji and stickers. Accessibility has it too."
+msgstr "Stills主题的动画和效果,以及GIFs,emoji和贴纸。无障碍也有。"
+
+msgid "Stop"
+msgstr "停下来"
+
+msgid "Stop covering {}"
+msgstr "停止覆盖 {}"
+
+msgid "Stop ignoring"
+msgstr "▁别无视了"
+
+msgid "Stop recording"
+msgstr "停止录音"
+
+msgid "Stop sharing"
+msgstr "停止共享"
+
+msgid "Stop testing"
+msgstr "停止测试"
+
+msgid "Stop video"
+msgstr "停止视频"
+
+msgid "Stop watching"
+msgstr "▁别看啦"
+
+msgid "Stream"
+msgstr "直播"
+
+msgid "Stream Settings"
+msgstr "直播设置"
+
+msgid "Stream volume"
+msgstr "流量"
+
+msgid "Streamer Mode"
+msgstr "流线模式"
+
+msgid "Streaming to {0} · {1} watching"
+msgstr "流到 {0} 年 –– {1} 年观看"
+
+msgid "Streaming to {}"
+msgstr "流到 {} 年"
+
+msgid "Student Hub"
+msgstr "学生中心"
+
+msgid "Submenus"
+msgstr "子菜单"
+
+msgid "Submit"
+msgstr "提交"
+
+msgid "Submitting..."
+msgstr "正在提交..."
+
+msgid "Submitting…"
+msgstr "正在提交..."
+
+msgid "Subpixel"
+msgstr "子像素"
+
+msgid "Such as avatars and profile banners."
+msgstr "譬如阿 ⁇ 达及剖面旗."
+
+msgid "Such as their own noise suppression. Off, Yapfast skips them, as they can muffle your voice on top of Yapfast's. Turn it on if your microphone sounds worse without them, as some laptop microphones can."
+msgstr "▁比如他们自己的噪音抑制。关闭, FastCord 跳过它们, 因为它们可以打乱你的声音,▁在 FastCord 的顶部。▁如果没有麦克风的话, 打开它,▁就像一些膝上型麦克风一样。"
+
+msgid "Suppress @everyone and @here"
+msgstr "压制▁@ everyone and▁@ here"
+
+msgid "Suppress all role @mentions"
+msgstr "禁止所有角色@mentions"
+
+msgid "Surprise Me"
+msgstr "惊喜我来了"
+
+msgid "Switch"
+msgstr "切换"
+
+msgid "Switch Accounts"
+msgstr "切换账号"
+
+msgid "Switch channel"
+msgstr "切换频道"
+
+msgid "Switch voice channel"
+msgstr "切换语音频道"
+
+msgid "Switch voice channel?"
+msgstr "换语音频道?"
+
+msgid "Symbols"
+msgstr "符号"
+
+msgid "Sync Now"
+msgstr "▁现在同步"
+
+msgid "Sync Permissions"
+msgstr "同步权限"
+
+msgid "Sync permissions?"
+msgstr "同步权限?"
+
+msgid "Sync with computer setting"
+msgstr "与计算机设置同步"
+
+msgid "System"
+msgstr "系统"
+
+msgid "System default"
+msgstr "系统默认"
+
+msgid "System language"
+msgstr "系统语言"
+
+msgid "SYSTEM MESSAGES CHANNEL"
+msgstr "系统媒体 CHANNEL"
+
+msgid "TAGS"
+msgstr "技转系统"
+
+msgid "TAGS (REQUIRED)"
+msgstr "塔斯(降温)"
+
+msgid "Take out your room's echo"
+msgstr "▁把房间的回声取出来"
+
+msgid "Takes background noise out of your microphone."
+msgstr "▁从麦克风里取出背景噪音"
+
+msgid "Takes out tags like utm_source and fbclid, and share ids from YouTube, Spotify and X."
+msgstr "取出 utm_source 和 fbclid 等标签,并共享 ids▁从 YouTube, Spotify 和▁X."
+
+msgid "Tell everyone a bit about yourself"
+msgstr "告诉大家一些关于你自己的事"
+
+msgid "Tell people what your server is about."
+msgstr "告诉大家你的服务器是怎么回事。"
+
+msgid "Tell this server a bit about yourself"
+msgstr "告诉这个服务器一些关于你自己的事"
+
+msgid "Tempo"
+msgstr "临时"
+
+msgid "Temporarily stop new direct messages from being sent between members in your server. Friends can still DM each other, moderators can still DM members, and your Apps can still DM members."
+msgstr "暂时停止在您服务器中的成员之间发送新的直接信息。 朋友仍然可以相互进行DM, 主持人仍然可以进行DM 成员,▁而您的 Apps 仍然可以进行DM 成员。"
+
+msgid "Temporarily stop new members from joining this server via invite or vanity links."
+msgstr "暂时阻止新成员通过邀请或虚构链接加入这个服务器."
+
+msgid "Terms of Service"
+msgstr "服务条件"
+
+msgid "Test video"
+msgstr "测试视频"
+
+msgid "Text"
+msgstr "文字"
+
+msgid "Text after Playing (up to 128 characters)"
+msgstr "播放后的文本(最多128 个字符)"
+
+msgid "Text Channel Permissions"
+msgstr "文本通道权限"
+
+msgid "TEXT CHANNELS"
+msgstr "文本目录"
+
+msgid "Text size in chat"
+msgstr "聊天中的文本大小"
+
+msgid "Text, menus and popouts stay solid."
+msgstr "文字,菜单和弹出保持坚固."
+
+msgid "The accounts people link, such as Steam or GitHub, on the card as on the full profile."
+msgstr "帐号的人会链接到卡片上,如Steam或GitHub,作为全貌图."
+
+msgid "The animations some people put over their profile cards."
+msgstr "动画片中有些人在他们的个人资料卡上放入."
+
+msgid "The AppImage has no folder."
+msgstr "AppImage▁没有文件夹 。"
+
+msgid "The AppImage's own path isn't known."
+msgstr "Appimage自己的路径是未知的."
+
+msgid "The application did not respond"
+msgstr "申请没有回复"
+
+msgid "The badges Discord lists on a profile, and the levels its tooltips show."
+msgstr "徽章 Discord 在剖面图上列出,其工具提示显示的级别."
+
+msgid "The banner picture at the top of a profile card, and its colour."
+msgstr "一张档案卡上方的横幅图片,及其颜色."
+
+msgid "The bio can be up to {} characters."
+msgstr "生物可以高达 {} 个字符."
+
+msgid "The bitrate follows what Discord estimates your connection carries. Fast motion at a low bitrate looks blocky to viewers."
+msgstr "▁比特速率跟随 Discord 估计的连接载荷。低比特速速率的快速运动对观众来说是块块状的。"
+
+msgid "The box over the DM list opens the quick switcher instead of filtering the list."
+msgstr "DM列表上的框打开快速切换器,而不是过滤列表."
+
+msgid "The call stays connected while you browse other conversations."
+msgstr "电话在浏览其他对话时保持连接 。"
+
+msgid "The clipboard holds no text."
+msgstr "剪贴板没有文本 。"
+
+msgid "The colours that run across a name with a gradient or holographic role colour."
+msgstr "▁用梯度或全息角色颜色贯穿一个名称的颜色。"
+
+msgid "The Discord token is stored in a file on this computer that only your user can read."
+msgstr "Discord 令牌存储在本计算机上的文件中,只有您的用户才能读取."
+
+msgid "The Discord token is stored in the OS credential store."
+msgstr "Discord 代币存放于OS证书店."
+
+msgid "The download of {} couldn't be verified, so it wasn't installed."
+msgstr "{} 的下载无法核实,因此没有安装."
+
+msgid "The fonts and colours people give their display names."
+msgstr "字体和颜色的人会给出他们显示的名字."
+
+msgid "The frames some people put around their profile cards."
+msgstr "▁有些人把档案卡套在框里"
+
+msgid "The frost's light wash over the blur."
+msgstr "霜光洗过模糊."
+
+msgid "The instrument Yapfast's sounds play on."
+msgstr "乐器 FastCord 的音响在播放."
+
+msgid "The keys you hold while you talk."
+msgstr "▁你说话的时候拿着钥匙"
+
+msgid "The last hour"
+msgstr "最后一个小时"
+
+msgid "The last {} days"
+msgstr "▁过去 {} 天"
+
+msgid "The last {} hours"
+msgstr "▁过去 {} 小时"
+
+msgid "The level meter isn't available on this system yet."
+msgstr "▁这个系统还没有电位表"
+
+msgid "The line and emoji under your name."
+msgstr "名字下的线条和爱莫吉"
+
+msgid "The links still go to the same page."
+msgstr "链接仍为同一页。"
+
+msgid "The log is empty."
+msgstr "日志为空."
+
+msgid "The message you added will not be sent to slowmode channel: {}."
+msgstr "▁您添加的消息不会被发送到慢模式频道: {}. 。"
+
+msgid "The message you added will not be sent to slowmode channels: {}."
+msgstr "▁您添加的消息不会被发送到慢音频道: {}. 。"
+
+msgid "the Microsoft Store"
+msgstr "微软存储器"
+
+msgid "The new version didn't pass its start-up check."
+msgstr "▁新版本没有通过启动检查."
+
+msgid "The new version wouldn't start: {}."
+msgstr "▁新版本不会开始: {}."
+
+msgid "The new version's start-up check took too long."
+msgstr "▁新版本的启动检查花费了太长的时间."
+
+msgid "The order of the day, month and year."
+msgstr "日,月及年之序也."
+
+msgid "the other channel"
+msgstr "其它频道"
+
+msgid "The pictures around people's avatars."
+msgstr "围绕人们的阿凡达的图片."
+
+msgid "The pictures behind people's rows in the member list and on your account card."
+msgstr "会员名单和你的户口卡上的人行后面的照片."
+
+msgid "The recommended minimum size is 960x540 and recommended aspect ratio is 16:9."
+msgstr "▁建议的最低尺寸为960x540,建议宽比为16:9."
+
+msgid "The release's signature doesn't check out, so nothing was installed."
+msgstr "发行版的签名没有检查出来,所以没有安装任何设备."
+
+msgid "The release's signature is for another release, so nothing was installed."
+msgstr "释放的签名是为了另一个释放,所以没有安装."
+
+msgid "The release's sums are too large to be right."
+msgstr "释放的金额太大了,不能正确。"
+
+msgid "The release's sums aren't text."
+msgstr "发行的金额不是短信."
+
+msgid "The selected file {}."
+msgstr "选中的文件 {}. 。"
+
+msgid "The server has limited who can see this profile."
+msgstr "服务器限制谁可以看到这个配置文件 。"
+
+msgid "The server list and channels, and the conversation, are each their own sheet of glass. Off, the whole window is one."
+msgstr "服务器列表和频道, 以及对话,▁是各自自己的玻璃板。 关闭, 整个窗口是一个 。"
+
+msgid "The server's boost progress bar over its channels."
+msgstr "服务器在它的频道上推进了进步栏."
+
+msgid "The soft edge a theme puts round text."
+msgstr "主题的柔软边缘放入圆形文本 。"
+
+msgid "The tag and its badge beside people's names."
+msgstr "标签和徽章旁边的人的名字。"
+
+msgid "The theme's art, colours and layout stay."
+msgstr "主题的艺术,色彩和布局都留下."
+
+msgid "The theme's sounds for messages, mentions and calls, in place of Yapfast's."
+msgstr "主题为消息的声音,提及和呼叫,以取代 FastCord 's."
+
+msgid "The update stopped partway."
+msgstr "更新停止了部分路段."
+
+msgid "The update's path has a character the installer can't be started with."
+msgstr "更新路径具有安装器无法启动的字符."
+
+msgid "The window can be see-through only while the GPU draws it. Turn on GPU rendering in Advanced."
+msgstr "窗口只能在 GPU 绘制时可见。▁在 Advance 中打开 GPU 渲染 。"
+
+msgid "The window can't be see-through on Windows yet."
+msgstr "窗口尚不能在Windows上通过."
+
+msgid "The window's title counts mentions and DMs waiting either way."
+msgstr "窗口的头衔数起,DMs 无论是哪种方式等待。"
+
+msgid "THEIR NICKNAME"
+msgstr "▁他们的尼克纳姆"
+
+msgid "Theme"
+msgstr "主题"
+
+msgid "Theme & Banner"
+msgstr "主题封条(B)"
+
+msgid "Theme marketplace"
+msgstr "主题市场"
+
+msgid "Theme options"
+msgstr "主题选项"
+
+msgid "Themes"
+msgstr "主题"
+
+msgid "Themes restyle Yapfast: its colours, fonts, shapes, art and sounds. A theme is data, never code, and you see what one changes before it's installed."
+msgstr "主题重塑了 FastCord:▁它的颜色,字体,形状,艺术和声音。一个主题是数据,从来不是代码,你可以看到它安装之前有什么变化。"
+
+msgid "THEMES THAT COULDN'T BE OPENED"
+msgstr "无法打开的场景"
+
+msgid "Themes' animations stay still, and animated images stop playing."
+msgstr "主题动画保持原状,动画画面停止播放."
+
+msgid "There are no channels to browse."
+msgstr "▁没有频道可以浏览。"
+
+msgid "There are no messages in this thread yet."
+msgstr "▁此线索中还没有消息 。"
+
+msgid "There are no posts yet."
+msgstr "▁目前还没有任何职位。"
+
+msgid "There are no recent messages in this thread."
+msgstr "▁此线索中没有最近的消息 。"
+
+msgid "There are no threads."
+msgstr "▁没有线条"
+
+msgid "There's no AppImage for this version yet."
+msgstr "▁这个版本还没有AppImage."
+
+msgid "There's no download for your system yet."
+msgstr "▁您的系统还没有下载。"
+
+msgid "There's no Windows installer for this version yet."
+msgstr "▁这个版本还没有Windows安装器."
+
+msgid "These are accounts from other platforms. Connecting them here can unlock new features on Discord, like the ability to share what you're currently listening to, get paid safely and securely, and more."
+msgstr "▁这些是来自其他平台的账户。在这里连接它们可以解锁 Discord 年的新功能,比如分享你目前收听的内容的能力,安全可靠地获得报酬,等等。"
+
+msgid "These include third-party services you've given permission to access your Discord account. You can review what each app can do and revoke access anytime."
+msgstr "其中包括您已经允许访问您的 Discord 账户的第三方服务。▁您可以审查每个应用程序所能做的, 并随时取消访问 。"
+
+msgid "They appear locked. Server admins hid them on purpose."
+msgstr "▁他们看起来被锁住了 服务器管理员故意把它们藏起来了"
+
+msgid "They get notified of your reply. Switch it for one reply with @ On on the reply bar."
+msgstr "将你的答复通知他们,换成一个答复,在答复栏上写着@On。"
+
+msgid "They play when pointed at, as in Discord. Off, they hold still."
+msgstr "▁他们像 Discord 年一样,一对一地玩耍。"
+
+msgid "They stay installed, but Yapfast won't use files it can't check."
+msgstr "▁他们继续安装,但 FastCord 不会使用它无法检查的文件."
+
+msgid "They'll land in {}."
+msgstr "▁他们将在 {} 年登陆."
+
+msgid "Thinking co-op after nine, if people are up for it."
+msgstr "▁九后思共行,若人有志."
+
+msgid "This action will remove the link between your Discord account and {}"
+msgstr "▁这个动作将取消您 Discord 账户和 {} 账户之间的联系"
+
+msgid "This channel doesn't have any pinned messages yet."
+msgstr "▁这个频道还没有任何封存的信息."
+
+msgid "This channel is unencrypted. Yapfast only joins encrypted voice channels."
+msgstr "▁此频道未加密. FastCord 仅加入加密语音频道."
+
+msgid "This conversation doesn't have any pinned messages yet."
+msgstr "▁这段对话还没有任何固定的信息。"
+
+msgid "This copy can't update itself. Get the new version from the release page."
+msgstr "▁此副本无法自我更新,▁请从发布页面获取新版本 。"
+
+msgid "This device"
+msgstr "▁这个设备"
+
+msgid "This form has a part Yapfast can't fill yet. Use it in Discord."
+msgstr "▁此表有部分 FastCord 尚不能填充,请在 Discord 年使用."
+
+msgid "This group has no room for more."
+msgstr "▁这群人已经没有余地了。"
+
+msgid "This is a dangerous permission to grant."
+msgstr "▁这是危险的许可。"
+
+msgid "This is Awkward"
+msgstr "▁这是尴尬的"
+
+msgid "This is the beginning of this server."
+msgstr "▁这是服务器的开始 。"
+
+msgid "This is the beginning of your messages with {}."
+msgstr "▁这是您 {} 年的留言开始。"
+
+msgid "This is the channel we send system event messages to. These can be turned off at any time."
+msgstr "▁这是我们发送系统事件消息的频道。▁这些消息可以随时关闭 。"
+
+msgid "This is the start of #{}."
+msgstr "▁这是 {} 年的开始。"
+
+msgid "This is the start of #{}. No messages here yet."
+msgstr "▁这是 {} 的开始。▁这里还没有消息 。"
+
+msgid "This is the start of the #{} channel."
+msgstr "▁这是# {} 频道的开始."
+
+msgid "This is the start of the {} thread."
+msgstr "▁这是 {} 线的开始."
+
+msgid "This is the start of the {} thread. No messages here yet."
+msgstr "▁这是 {} 线程的开始。▁这里还没有消息 。"
+
+msgid "This is the start of {}."
+msgstr "▁这是 {} 年的开始。"
+
+msgid "This link goes to"
+msgstr "▁此链接将连接到"
+
+msgid "This link {0}{1}."
+msgstr "▁此链接为 {0} {1}."
+
+msgid "This one only shows in Discord for now."
+msgstr "▁这只显示在 Discord 年▁现在。"
+
+msgid "This option is not available for Community Servers."
+msgstr "▁此选项不适用于社区服务器 。"
+
+msgid "This progress bar will display in your channel list, attached to your server name (or server banner if you have one set)."
+msgstr "▁此进度栏会显示在您的频道列表中, 并附在您的服务器名(或服务器横幅,▁如果您有一个设定) 上 。"
+
+msgid "This release doesn't publish SHA256SUMS.txt."
+msgstr "▁本版不发布SHA256SUMS.txt."
+
+msgid "This release isn't signed, so it can't be installed from here."
+msgstr "▁这个发行版没有签名,所以不能从这里安装."
+
+msgid "This role is automatically managed by an integration."
+msgstr "▁这一角色由整合自动管理."
+
+msgid "This role is automatically managed by Discord for Server Boosting. It cannot be manually assigned to members or deleted."
+msgstr "▁此角色由 Server Boosting Discord 自动管理, 无法手动指派给成员或删除 。"
+
+msgid "This server does not have any open emoji slots!"
+msgstr "▁此服务器没有打开的 emoji 插槽!"
+
+msgid "This server has every boost perk."
+msgstr "▁这个服务器有每一个助推波克。"
+
+msgid "This setting has been automatically disabled because of your Reduced Motion setting."
+msgstr "▁此设置已自动禁用,▁因为您的减动设置 。"
+
+msgid "This theme doesn't set a window look, so yours shows."
+msgstr "▁这个主题没有设置窗口的外观,所以你的节目。"
+
+msgid "This theme keeps the window solid. Choose My own to set your own."
+msgstr "▁此主题保持窗口的固态。 选择我自己来设置您自己的 。"
+
+msgid "This theme makes the window {0}% see-through, {1}. Choose My own to set your own."
+msgstr "▁这个主题让窗口 {0}%的透视率, {1} 。选择我自己来设定自己的窗口 。"
+
+msgid "This will determine whether members who have not explicitly set their notification settings receive a notification for every message sent in this server or not."
+msgstr "▁这将决定未明确设置通知设置的成员是否收到该服务器发送的每封信件的通知。"
+
+msgid "This will mark all your unmuted channels as read. Are you sure you want to continue?"
+msgstr "▁这将标记您所有的未读频道为已读 。▁您确定要继续吗?"
+
+msgid "This will remove all embeds on this message for everyone."
+msgstr "▁这将删除所有嵌入此消息的给大家."
+
+msgid "This will transfer ownership of {0} to {1}. This cannot be undone!"
+msgstr "▁这将将 {0} 年的所有权转移至 {1} 年。这不能取消!"
+
+msgid "This wishlist is private."
+msgstr "▁此愿者谓之私."
+
+msgid "thread"
+msgstr "线程"
+
+msgid "THREAD NAME"
+msgstr "三个名字"
+
+msgid "THREAD NAME (OPTIONAL)"
+msgstr "三个名称(备选)"
+
+msgid "Threads"
+msgstr "线索"
+
+msgid "Time format"
+msgstr "时间格式"
+
+msgid "Time out"
+msgstr "暂停"
+
+msgid "Time out {}"
+msgstr "暂停 {} 年"
+
+msgid "Time to impress them with your taste...drop an invite link to your favorite server"
+msgstr "是时候用你的品味给他们留下深刻的印象了.drop 年的请柬链接到你最喜欢的服务器了"
+
+msgid "Timed out for {}"
+msgstr "超时 {}"
+
+msgid "Timeout Members"
+msgstr "超时成员"
+
+msgid "TITLE"
+msgstr "字节"
+
+msgid "Title"
+msgstr "标题"
+
+msgid "Title bar"
+msgstr "标题栏"
+
+msgid "To change this setting, first enable 2FA on your account."
+msgstr "▁要更改此设置,▁请先启用 2FA 。"
+
+msgid "To hide avatars, go to Accessibility and select Compact under Chat Message Display."
+msgstr "▁要隐藏阿凡达,▁请访问可访问性, 并选择 Chat Message Display 下的 Contract 。"
+
+msgid "Today"
+msgstr "现日(U)"
+
+msgid "Today at {time}"
+msgstr "▁今天,我们...... {time}"
+
+msgid "TOKEN"
+msgstr "托肯岛"
+
+msgid "Tomorrow at {time}"
+msgstr "▁明天见 {time}"
+
+msgid "Too long by {}"
+msgstr "▁到 {} 年太长了"
+
+msgid "Toon"
+msgstr "▁卡通语Name"
+
+msgid "Transfer Group Ownership"
+msgstr "转让集团所有权"
+
+msgid "Transfer Ownership"
+msgstr "转让所有权"
+
+msgid "Transfer ownership of this group to {}?"
+msgstr "将这组人的所有权转移到 {} 年?"
+
+msgid "Transferring..."
+msgstr "正在转移..."
+
+msgid "Transitions between channels"
+msgstr "频道之间的过渡"
+
+msgid "Transparency"
+msgstr "透明度"
+
+msgid "Travel & places"
+msgstr "旅行地点(P)"
+
+msgid "Tray icon"
+msgstr "托盘图标"
+
+msgid "Trending GIFs"
+msgstr "▁全球投资框架趋势"
+
+msgid "Try again"
+msgstr "▁再试一次"
+
+msgid "Try sending a new invite"
+msgstr "尝试发送新邀请"
+
+msgid "Try the layout with sample conversations. Nothing leaves this computer."
+msgstr "试用样本对话的布局,没有东西离开这台计算机。"
+
+msgid "Turn off camera"
+msgstr "关闭相机"
+
+msgid "Turn off noise suppression"
+msgstr "关闭噪音抑制"
+
+msgid "Turn off theme"
+msgstr "关闭主题"
+
+msgid "Turn on camera"
+msgstr "打开相机"
+
+msgid "Turn on noise suppression"
+msgstr "启动噪音抑制"
+
+msgid "Turn on your microphone when you join a call"
+msgstr "▁当你加入一个电话时,打开你的麦克风"
+
+msgid "Turning it off gives them back to the app that had them."
+msgstr "关机后,他们就会回到有他们的应用软件上."
+
+msgid "Twitch (Integration)"
+msgstr "Twitch (合并)"
+
+msgid "Type a name to find people you know on Discord, or a full Matrix id such as @name:example.org."
+msgstr "输入一个名字来寻找您在 Discord 年认识的人,或者一个完整的 Matrix id,如▁@name:example.org."
+
+msgid "Type a name to find people you know on Discord."
+msgstr "输入一个名字来寻找你认识的人▁在 Discord 年。"
+
+msgid "Type or paste an emoji"
+msgstr "类型或粘贴 emoji"
+
+msgid "Type the name of a friend"
+msgstr "键入朋友的名字"
+
+msgid "Type your answer"
+msgstr "输入您的答案"
+
+msgid "Unable to add filter"
+msgstr "无法添加过滤器"
+
+msgid "Unable to load server profile"
+msgstr "无法装入服务器配置文件"
+
+msgid "Unavailable"
+msgstr "无法获取"
+
+msgid "Unban Member"
+msgstr "取消会员资格"
+
+msgid "Unblock"
+msgstr "解锁"
+
+msgid "Undeafen"
+msgstr "失聪"
+
+msgid "Undeafening"
+msgstr "失聪"
+
+msgid "Unencrypted room. Reading only in this build."
+msgstr "▁未加密的房间,只在这栋楼里读。"
+
+msgid "Unfollow channel category"
+msgstr "▁未跟随频道分类"
+
+msgid "Unfollow post"
+msgstr "▁未跟随员额"
+
+msgid "Unignore"
+msgstr "Unignore 无效"
+
+msgid "Unknown"
+msgstr "未知"
+
+msgid "Unknown key"
+msgstr "未知密钥"
+
+msgid "Unknown Server"
+msgstr "未知的服务器"
+
+msgid "Unlink"
+msgstr "取消链接"
+
+msgid "Unlink Discord"
+msgstr "解锁 Discord"
+
+msgid "Unlink {}"
+msgstr "解锁 {}"
+
+msgid "Unlock with Nitro"
+msgstr "与 Nitro 解锁"
+
+msgid "Unlocked"
+msgstr "解锁"
+
+msgid "Unlocks at Level 2"
+msgstr "2级解锁"
+
+msgid "Unlocks at Level {}"
+msgstr "{} 级解锁"
+
+msgid "Unmute"
+msgstr "取消静音"
+
+msgid "Unmute category"
+msgstr "解密类别"
+
+msgid "Unmute channel"
+msgstr "解密频道"
+
+msgid "Unmute folder"
+msgstr "解密文件夹"
+
+msgid "Unmute post"
+msgstr "解密员额"
+
+msgid "Unmute server"
+msgstr "Ummut 服务器"
+
+msgid "Unmute thread"
+msgstr "解密线程"
+
+msgid "Unmuting"
+msgstr "解调"
+
+msgid "Unpin"
+msgstr "撤销(U)"
+
+msgid "Unpin channel"
+msgstr "取消频道"
+
+msgid "Unpin Message"
+msgstr "撤销信件"
+
+msgid "Unpin message"
+msgstr "撤销信件"
+
+msgid "Unread messages"
+msgstr "▁未读信件"
+
+msgid "Unreads"
+msgstr "▁未读"
+
+msgid "Unrestricted"
+msgstr "▁无限制"
+
+msgid "Until I turn it back on"
+msgstr "▁直到我打开它"
+
+msgid "Until it ends, {} can read the server but can't send messages, react, or join voice. The reason goes in the server's audit log."
+msgstr "▁直到它结束, {} 可以读取服务器,但不能发送消息,反应,或加入语音,其原因会出现在服务器的审计日志中."
+
+msgid "Up to {}"
+msgstr "最多 {} 年"
+
+msgid "Update"
+msgstr "更新"
+
+msgid "Update and restart"
+msgstr "更新和重新启动"
+
+msgid "Update AutoMod Rule"
+msgstr "更新第 AutoMod 条规则"
+
+msgid "Update available · {}"
+msgstr "· {} 年"
+
+msgid "Update Channel"
+msgstr "更新频道"
+
+msgid "Update Channel Permissions"
+msgstr "更新频道权限"
+
+msgid "Update checks are turned off."
+msgstr "更新检查被关闭 。"
+
+msgid "Update Command Permissions"
+msgstr "更新命令权限"
+
+msgid "Update Customization Question"
+msgstr "更新自定义问题"
+
+msgid "Update Emoji"
+msgstr "更新 Emoji"
+
+msgid "Update Event"
+msgstr "更新事件"
+
+msgid "Update Integration"
+msgstr "更新整合"
+
+msgid "Update Invite"
+msgstr "更新邀请"
+
+msgid "Update Member"
+msgstr "更新成员"
+
+msgid "Update Member Roles"
+msgstr "更新成员角色"
+
+msgid "Update Onboarding"
+msgstr "更新登机"
+
+msgid "Update Role"
+msgstr "更新角色"
+
+msgid "Update Server"
+msgstr "更新服务器"
+
+msgid "Update Server Guide"
+msgstr "更新服务器指南"
+
+msgid "Update Soundboard Sound"
+msgstr "更新音板声音"
+
+msgid "Update Stage"
+msgstr "更新阶段"
+
+msgid "Update Sticker"
+msgstr "更新贴纸"
+
+msgid "Update Thread"
+msgstr "更新线索"
+
+msgid "Update Webhook"
+msgstr "更新 Webhook"
+
+msgid "Updates"
+msgstr "最新情况"
+
+msgid "Upgrade Nitro"
+msgstr "升级 Nitro"
+
+msgid "Upload"
+msgstr "上传"
+
+msgid "Upload a File"
+msgstr "上传文件"
+
+msgid "Upload a Sound"
+msgstr "上传声音"
+
+msgid "Upload an image under 256 KB or use an emoji. We recommend at least 64x64 pixels. Members will see the icon for their highest role if they have multiple roles."
+msgstr "上传到 256 KB 下的图像或使用 emoji。▁我们推荐至少 64x64▁像素。 成员如果有多个角色, 将会看到图标的最高作用 。"
+
+msgid "Upload Background"
+msgstr "上传背景"
+
+msgid "Upload Emoji"
+msgstr "上传Emoji"
+
+msgid "Upload Icon"
+msgstr "上传图标"
+
+msgid "Upload Invite Background"
+msgstr "上传已邀请的背景"
+
+msgid "Upload Server Banner"
+msgstr "上传服务器封条"
+
+msgid "Upload Server Icon"
+msgstr "上传服务器图标"
+
+msgid "Upload Sound"
+msgstr "上传声音"
+
+msgid "Upload Sticker"
+msgstr "上传标签"
+
+msgid "Upload to "
+msgstr "上传到 "
+
+msgid "UPLOADED BY"
+msgstr "被强奸者"
+
+msgid "Uploaded file"
+msgstr "已上传文件"
+
+msgid "Uploading..."
+msgstr "正在上传..."
+
+msgid "Uploading... {}%"
+msgstr "上传... {}%%"
+
+msgid "Use a backup code"
+msgstr "使用备份代码"
+
+msgid "Use a code sent to your phone"
+msgstr "使用发送给您的手机的代码"
+
+msgid "Use a passkey or security key"
+msgstr "使用密码或安全密钥"
+
+msgid "Use a token"
+msgstr "使用符号"
+
+msgid "Use Activities"
+msgstr "使用活动"
+
+msgid "Use Application Commands"
+msgstr "使用应用程序命令"
+
+msgid "Use category default"
+msgstr "使用类别默认值"
+
+msgid "Use channel default"
+msgstr "使用频道默认"
+
+msgid "Use Emoji"
+msgstr "使用 Emoji"
+
+msgid "Use External Apps"
+msgstr "使用外部应用程序"
+
+msgid "Use External Emoji"
+msgstr "使用外部的 Emoji"
+
+msgid "Use External Sounds"
+msgstr "使用外部声音"
+
+msgid "Use External Stickers"
+msgstr "使用外部标签"
+
+msgid "Use permissions to customize who can do what in this category."
+msgstr "使用权限来自定义该类中谁可以做什么 。"
+
+msgid "Use permissions to customize who can do what in this channel."
+msgstr "使用权限来自定义谁可以在此频道中做什么 。"
+
+msgid "Use plain folder icons"
+msgstr "使用纯文件夹图标"
+
+msgid "Use roles to group your server members and assign permissions."
+msgstr "使用角色组合您的服务器成员并指定权限 。"
+
+msgid "Use server default"
+msgstr "使用服务器默认值"
+
+msgid "Use Soundboard"
+msgstr "使用声音板"
+
+msgid "Use the application icon in the tray"
+msgstr "使用托盘中的应用程序图标"
+
+msgid "Use the system title bar"
+msgstr "使用系统标题栏"
+
+msgid "Use Voice Activity"
+msgstr "使用语音活动"
+
+msgid "Use your authenticator app"
+msgstr "使用您的认证程序"
+
+msgid "Use your existing Matrix account."
+msgstr "使用您现有的 Matrix 账户。"
+
+msgid "Use your password"
+msgstr "使用您的密码"
+
+msgid "used"
+msgstr "使用过的"
+
+msgid "User can't talk in server until they change their member name"
+msgstr "用户在更改成员名称前不能在服务器上交谈"
+
+msgid "User Settings"
+msgstr "用户设置"
+
+msgid "User volume"
+msgstr "用户量"
+
+msgid "USERNAME"
+msgstr "用户名"
+
+msgid "Username"
+msgstr "用户名"
+
+msgid "Users will need to confirm they are of over legal age to view the content in this channel. Age-restricted channels are exempt from the explicit content filter."
+msgstr "用户需要确认自己已超过法定年龄才能在这个频道查看内容. 年龄限制的频道可以免去明文内容过滤功能."
+
+msgid "Users with the \"Pin Messages\" permission can pin a message from its context menu."
+msgstr "拥有\"Pin Messages\"权限的用户可以从上下文菜单中标注一个消息."
+
+msgid "USES"
+msgstr "用户"
+
+msgid "Uses a little more processing, and your voice goes out 10 ms later."
+msgstr "▁再用点加工,你的声音10毫秒后就会发出"
+
+msgid "Uses about {} KB of upload a second, and a weak connection may drop more of it."
+msgstr "使用 {} KB左右的上传秒,一个弱连接可能会减少更多."
+
+msgid "Uses more resources and applies to the next stream."
+msgstr "使用更多的资源并适用于下一流。"
+
+msgid "Vampyre"
+msgstr "Vampyre"
+
+msgid "VERIFICATION CODE"
+msgstr "核查守则"
+
+msgid "Verification code sent."
+msgstr "验证码已发出。"
+
+msgid "VERIFICATION LEVEL"
+msgstr "核查级别"
+
+msgid "Verify this device to send messages"
+msgstr "校验此设备以发送信件"
+
+msgid "Verify with something else"
+msgstr "▁用别的东西校验"
+
+msgid "Video"
+msgstr "视频"
+
+msgid "Video and streams"
+msgstr "视频和流"
+
+msgid "View"
+msgstr "视图"
+
+msgid "View All Activity"
+msgstr "查看全部活动"
+
+msgid "View all unreads ›"
+msgstr "查看所有未读的QQ"
+
+msgid "VIEW AS"
+msgstr "意见"
+
+msgid "View Audit Log"
+msgstr "查看审计日志"
+
+msgid "View Channel"
+msgstr "查看频道"
+
+msgid "View Channels"
+msgstr "查看频道"
+
+msgid "View Friend Requests"
+msgstr "查看朋友请求"
+
+msgid "View full bio"
+msgstr "查看完整的生物"
+
+msgid "View Full Profile"
+msgstr "查看完整配置文件"
+
+msgid "View original message to interact"
+msgstr "查看要交互的原始信件"
+
+msgid "View Reactions"
+msgstr "查看反应"
+
+msgid "View release"
+msgstr "查看释放"
+
+msgid "View Server Icon"
+msgstr "查看服务器图标"
+
+msgid "View Server Insights"
+msgstr "查看服务器透视"
+
+msgid "View Server Subscription Insights"
+msgstr "查看服务器订阅透视"
+
+msgid "View Thread"
+msgstr "查看线索"
+
+msgid "Visit site"
+msgstr "访问网站"
+
+msgid "Visual density"
+msgstr "视觉密度"
+
+msgid "Voice"
+msgstr "语音"
+
+msgid "Voice & Video"
+msgstr "语音和视频"
+
+msgid "Voice & Video Settings"
+msgstr "语音视频设置(V)"
+
+msgid "Voice activity"
+msgstr "语音活动"
+
+msgid "Voice activity sends when you speak. Push to talk sends while you hold a key."
+msgstr "语音活动在说话时发出,在握着钥匙时按住说话信号."
+
+msgid "Voice Channel Chat Permissions"
+msgstr "语音频道聊天权限"
+
+msgid "Voice Channel Permissions"
+msgstr "语音频道权限"
+
+msgid "VOICE CHANNELS"
+msgstr "声音的曲目"
+
+msgid "Voice connected"
+msgstr "语音连接"
+
+msgid "Voice disconnected"
+msgstr "语音断开"
+
+msgid "Voice Privacy Code"
+msgstr "语音隐私代码"
+
+msgid "Voice processing"
+msgstr "语音处理"
+
+msgid "Voice Settings"
+msgstr "语音设置"
+
+msgid "Voice stays connected while you browse other conversations."
+msgstr "▁在浏览其他对话时声音会保持连接 。"
+
+msgid "Vote"
+msgstr "票数"
+
+msgid "Votes"
+msgstr "所得票数"
+
+msgid "Waiting for stream..."
+msgstr "正在等待溪流..."
+
+msgid "Waiting for {}'s picture..."
+msgstr "等待 {} 的图片..."
+
+msgid "Want to filter out search results from bots?"
+msgstr "▁想从bots过滤搜索结果吗?"
+
+msgid "Wants to message you"
+msgstr "想要给你留言"
+
+msgid "Watch"
+msgstr "看着"
+
+msgid "Watch Stream"
+msgstr "观看直播"
+
+msgid "Watch stream"
+msgstr "观看直播"
+
+msgid "Watch stream?"
+msgstr "▁看溪流吗?"
+
+msgid "Watching"
+msgstr "观看"
+
+msgid "Watching: {}"
+msgstr "观察: {}"
+
+msgid "WAV, Ogg, Opus and MP3 files can be up to 1 MiB, with a 4-second limit for events and a 6-second limit for call tones."
+msgstr "WAV,Ogg,Opus和MP3文件最多可达1米B,事件限为4秒,调用音量限为6秒."
+
+msgid "Wave"
+msgstr "挥手"
+
+msgid "We broke something. Come back later."
+msgstr "▁我们弄坏了东西,晚点再来"
+
+msgid "We recommend an image of at least 512x512."
+msgstr "▁我们推荐一个至少512x512的图像."
+
+msgid "We searched far and wide. Unfortunately, no results were found."
+msgstr "▁我们到处搜索,可惜没有发现结果。"
+
+msgid "Wear headphones, or it echoes."
+msgstr "戴耳机,或作回声."
+
+msgid "Website"
+msgstr "网站"
+
+msgid "Welcome to"
+msgstr "▁欢迎光临"
+
+msgid "Welcome to #{}"
+msgstr "▁欢迎来到# {}"
+
+msgid "Welcome to #{}!"
+msgstr "▁欢迎来到# {}!"
+
+msgid "We’ve paused this preview to save your resources."
+msgstr "▁我们暂停了这个预览来保存您的资源 。"
+
+msgid "what happened to all the beans"
+msgstr "豆子上发生的事"
+
+msgid "What people in the server are playing, above its member list."
+msgstr "服务器里的人在玩什么, 超过它的会员名单。"
+
+msgid "What question do you want to ask?"
+msgstr "▁你想问什么问题?"
+
+msgid "What's happening?"
+msgstr "发生了什么事?"
+
+msgid "WHAT'S NEW IN {}"
+msgstr "{} 年的新情况"
+
+msgid "When a friend starts an activity — like playing a game or hanging out on voice — we'll show it here!"
+msgstr "▁当朋友开始一项活动——比如玩游戏或挂在声音上——我们会在这里展示!"
+
+msgid "When GIFs, stickers, emoji and other moving pictures play."
+msgstr "▁当GIFs,贴纸,emoji等移动图片播放时."
+
+msgid "When you put a user in timeout they will not be able to send messages in chat, reply within threads, react to messages, or speak in voice or Stage channels."
+msgstr "▁当你将一个用户放入超时时,他们将无法在聊天中发送消息,在线程内回复,对消息作出反应,或者在语音或舞台频道中发言."
+
+msgid "Whenever someone mentions you it will be saved here for 7 days."
+msgstr "每当有人提到你,它会在这里保存7天。"
+
+msgid "Where would you like to go?"
+msgstr "▁你想去哪儿? 说吧!"
+
+msgid "Where your login is kept"
+msgstr "▁您的登录被保存的地方"
+
+msgid "Whether a row's submenu opens beside the menu or folds down inside it."
+msgstr "▁一行的子菜单是打开在菜单旁,还是在菜单内折叠."
+
+msgid "Which helps when you write apps that use the Discord API."
+msgstr "写使用 Discord API的应用程序会有所帮助。"
+
+msgid "While Yapfast is focused"
+msgstr "▁虽然 FastCord 是重点"
+
+msgid "Whispers and shouts still come through as they are."
+msgstr "低声和高声呼喊 仍然通过他们现在。"
+
+msgid "Window"
+msgstr "窗口"
+
+msgid "WINDOWS"
+msgstr "温多斯"
+
+msgid "Wishlist"
+msgstr "愿望列表"
+
+msgid "With a message's menu open, 1 to 4 add the four reactions at its top."
+msgstr "▁随着一个消息的菜单打开,1到4在它的顶部加上了这四个反应."
+
+msgid "With a notification, until you come back to Yapfast."
+msgstr "通知你,直到你回到 FastCord 年为止"
+
+msgid "with {}"
+msgstr "与 {} 号"
+
+msgid "Would you like to sync {0} permissions with {1}?"
+msgstr "▁您希望与 {1} 同步 {0} 权限吗?"
+
+msgid "Write a reply"
+msgstr "写回信"
+
+msgid "Write your answer..."
+msgstr "写你的答案..."
+
+msgid "Yapfast can't fill this part yet."
+msgstr "FastCord 年尚不能填充这部分."
+
+msgid "Yapfast can't play your voice back."
+msgstr "FastCord 不能播放你的声音回。"
+
+msgid "Yapfast can't read this microphone."
+msgstr "FastCord 不能读这个麦克风."
+
+msgid "Yapfast can't read this microphone. Check that it's connected, or choose another."
+msgstr "FastCord 无法读取这个麦克风,检查它是否连接,或者选择另一个."
+
+msgid "Yapfast can't show this part of the message yet."
+msgstr "FastCord 尚不能显示此部分信息."
+
+msgid "Yapfast can't watch keys in other apps on this system yet"
+msgstr "FastCord 尚不能在这个系统中查看其他应用程序的密钥"
+
+msgid "Yapfast can't write to its own folder."
+msgstr "FastCord 不能写到自己的文件夹."
+
+msgid "Yapfast can't write to the AppImage's folder."
+msgstr "FastCord 无法写入 AppImage 的文件夹."
+
+msgid "Yapfast couldn't watch keys in other apps"
+msgstr "FastCord 无法在其他应用程序中观看密钥"
+
+msgid "Yapfast doesn't open when your computer starts."
+msgstr "FastCord 电脑启动时没有打开."
+
+msgid "Yapfast has no folder."
+msgstr "FastCord 没有文件夹."
+
+msgid "Yapfast hasn't seen anyone with this role yet."
+msgstr "FastCord 年还没有看到过任何有这个角色的人."
+
+msgid "Yapfast is offline"
+msgstr "FastCord 已下线"
+
+msgid "Yapfast isn't detecting any input from your mic."
+msgstr "FastCord 没有检测到你的麦克风的任何输入."
+
+msgid "Yapfast keeps your login in the system keyring, and none is running. It can keep it in a file that only your user can read instead."
+msgstr "FastCord 将您的登录保留在系统密钥环中,▁没有在运行。▁它可以将其保存在一个只有用户才能读取的文件里 。"
+
+msgid "Yapfast looks for games among the programs running, and on Linux takes the Rich Presence games send."
+msgstr "FastCord 在运行的程序中寻找游戏,在Linux上获取Rich Sentences游戏发送."
+
+msgid "Yapfast lost the X server's keys"
+msgstr "FastCord 丢失了▁X 服务器的密钥"
+
+msgid "Yapfast sends your microphone only while you hold a key."
+msgstr "FastCord 号,你拿着钥匙的时候才发出麦克风"
+
+msgid "Yapfast sends your voice when it hears you speak."
+msgstr "FastCord 听到你说话时发出你的声音."
+
+msgid "Yapfast sends your voice when it's louder than the handle."
+msgstr "FastCord 发出你的声音▁当它比手柄大。"
+
+msgid "Yapfast switches to the GPU when it restarts. Restarting leaves any call."
+msgstr "FastCord 重启时切换到 GPU 。 重新启动时会留下任何调用 。"
+
+msgid "Yapfast switches to the processor when it restarts. Restarting leaves any call."
+msgstr "FastCord 重启时切换到处理器。 重新启动时会留下任何调用 。"
+
+msgid "Yapfast theme"
+msgstr "FastCord 年主题"
+
+msgid "Yapfast {} is available"
+msgstr "FastCord {} 备查"
+
+msgid "Yapfast {} is available."
+msgstr "FastCord {} 可供使用. 星洲网."
+
+msgid "Yapfast's voice processing hears one channel, so stereo goes out raw. Others hear stereo in Discord's desktop app and Yapfast. The browser and phones may play it as mono."
+msgstr "FastCord 的语音处理能听到一个信道,所以立体声发出生动的声音,其他的则在 Discord 的桌面应用和 FastCord 中听到立体声. 浏览器和手机可以作为单声道播放."
+
+msgid "Year-Month-Day"
+msgstr "星期一"
+
+msgid "Yesterday at {time}"
+msgstr "▁昨天,我们... {time}"
+
+msgid "You can add comments before uploading."
+msgstr "▁您可以在上传前添加注释 。"
+
+msgid "You can add friends with their Discord username."
+msgstr "▁你可以用他们的 Discord 用户名添加朋友."
+
+msgid "You can add {n} more friend."
+msgid_plural "You can add {n} more friends."
+msgstr[0] "▁你可以再加 {n} 个朋友."
+
+msgid "You can hold down shift when clicking "
+msgstr "点击时可以按住班次 "
+
+msgid "You can use markdown and links if you'd like."
+msgstr "▁如果你愿意的话,你可以使用马克下和链接."
+
+msgid "You can't change your nickname in this server."
+msgstr "▁您不能在此服务器中更改昵称 。"
+
+msgid "You cannot clear permissions because it would remove one or more permissions from you."
+msgstr "▁您不能清除权限, 因为它会从您中移除一个或多个权限 。"
+
+msgid "You cannot deny this permission to {} because it will deny it to you as well. Allow another role or yourself before trying again."
+msgstr "▁您不能拒绝对 {} 的许可, 因为它也会拒绝给您。▁在再次尝试之前,▁请您允许其他角色或您自己 。"
+
+msgid "You cannot modify this permission because none of your roles have it."
+msgstr "▁您不能修改此权限,▁因为您没有一个角色拥有此权限 。"
+
+msgid "You cannot modify this permission because removing it would remove it from you."
+msgstr "▁您无法修改此权限, 因为它会从您身上删除 。"
+
+msgid "You didn't enter the server name correctly"
+msgstr "▁您没有正确输入服务器名"
+
+msgid "You do not have permission to send messages in this channel."
+msgstr "▁您没有权限在此频道中发送消息 。"
+
+msgid "You don't have any activity here"
+msgstr "▁你这里没有活动"
+
+msgid "You don't have any friends in common"
+msgstr "▁你没有共同的朋友"
+
+msgid "You don't have any servers in common"
+msgstr "▁你没有任何共同的服务器"
+
+msgid "You have reached the maximum length for a search query."
+msgstr "▁您已达到搜索查询的最大长度 。"
+
+msgid "You have unsaved changes. Are you sure you want to discard them?"
+msgstr "▁您有未保存的更改。▁您确定要丢弃它们吗?"
+
+msgid "You haven't added any custom keybinds yet."
+msgstr "▁您还没有添加任何自定义的 keybind 。"
+
+msgid "You haven't authorized any apps."
+msgstr "▁你没有授权任何应用软件。"
+
+msgid "You haven't banned anybody...\nbut if and when you must, do not hesitate!"
+msgstr "▁你没有禁止任何人...▁但是,如果你必须,不要犹豫!"
+
+msgid "You haven't blocked anyone."
+msgstr "▁你没有阻止任何人。"
+
+msgid "You installed Yapfast with {}, so update it there."
+msgstr "▁你安装了 FastCord 和 {},所以更新它在那里。"
+
+msgid "You made it through everything!"
+msgstr "▁你熬过了一切!"
+
+msgid "You may notice delayed audio at 250 ms or higher. If the problem persists, disconnect and try again.{}"
+msgstr "▁您可能注意到延迟的音频在250毫秒或更高。▁如果问题持续存在,▁请断开并再次尝试 。 {}"
+
+msgid "You must complete a few more steps before you can talk in this server."
+msgstr "▁您必须完成几个步骤才能在这个服务器上说话 。"
+
+msgid "You must unfollow this category to add or remove specific channels."
+msgstr "▁要添加或删除特定频道,您必须取消此分类 。"
+
+msgid "You sent a friend request"
+msgstr "▁你发了一个朋友的请求"
+
+msgid "YOU SENT AN INVITE TO JOIN A SERVER"
+msgstr "▁你给一个进入一个服务员"
+
+msgid "YOU SENT AN INVITE, BUT"
+msgstr "▁你送了一个入门,但是"
+
+msgid "You skipped {}. We'll tell you about the next one."
+msgstr "▁你跳过 {},我们再告诉你下一个"
+
+msgid "You will no longer be able to access features of the \"{}\" connection on your Discord account. You will also be removed from servers that require it."
+msgstr "▁您将无法再访问您 Discord 账户上的 \" {} \" 连接功能,▁您也将从需要的服务器上移除 。"
+
+msgid "You won't get message notifications."
+msgstr "▁你不会收到通知的"
+
+msgid "You'll appear offline."
+msgstr "▁你会出现脱机。"
+
+msgid "You'll be muted and deafened in your call while you test."
+msgstr "▁在测试时,你的电话会变哑聋的"
+
+msgid "You'll need to send {} a friend request to be friends again."
+msgstr "▁你需要寄 {} 个朋友请求再做朋友."
+
+msgid "You're all caught up!"
+msgstr "▁你们都追上来了!"
+
+msgid "You're already in this server."
+msgstr "▁你已经在这个服务器上。"
+
+msgid "You're already in {0}. Leave it and join {1} to watch {2}'s stream?{3}"
+msgstr "▁你已经加入了 {0}。离开它并加入 {1} 观看 {2}溪流吗?{3}"
+
+msgid "You're already in {0}. Leave it and join {1}?{2}"
+msgstr "▁你已经加入了 {0}。离开它并加入 {1}?{2}"
+
+msgid "You're here alone. Stay as long as you like; others can join later."
+msgstr "▁你一个人在这,你愿意待多久就待多久,其他人可以待会再来"
+
+msgid "You're in the preview"
+msgstr "▁你在预览中"
+
+msgid "You're running a build from source, so there's nothing to update."
+msgstr "▁你从源头运行一个建筑,▁所以没有什么更新。"
+
+msgid "You're timed out in this server until {}."
+msgstr "▁你在这个服务器上被定时到 {} 年."
+
+msgid "You're up to date."
+msgstr "尔时世尊."
+
+msgid "You're viewing older messages"
+msgstr "▁你在看旧消息"
+
+msgid "YOU'VE BEEN INVITED TO JOIN A SERVER"
+msgstr "▁你被邀请加入一个服务员"
+
+msgid "You've been invited to join a server"
+msgstr "▁你被邀请加入一个服务器"
+
+msgid "YOU'VE BEEN INVITED, BUT"
+msgstr "▁你被邀请了,但是"
+
+msgid "Your desktop doesn't offer Yapfast global shortcuts"
+msgstr "▁您的桌面不提供 FastCord 个全局快捷键"
+
+msgid "Your desktop draws the window's title bar and buttons. Off, Yapfast draws its own."
+msgstr "▁您的桌面绘制了窗口的标题栏和按钮。 关闭 FastCord 。"
+
+msgid "Your Discord account keeps this setting, so it's the same in Discord's apps."
+msgstr "▁你的 Discord 账户维持了这个设置,所以在 Discord 年的应用程序中是相同的."
+
+msgid "Your display name style, server tag, profile effect and avatar decoration are on your profile card, under Edit Profile."
+msgstr "▁您的显示名称样式、 服务器标签、 配置文件效果和外观装饰都在您的配置文件卡上,▁在“ 编辑配置” 下。"
+
+msgid "Your display name, pronouns, avatar, banner and bio."
+msgstr "▁你的展示名称,代词,阿凡达,横幅和生物。"
+
+msgid "Your Matrix notification rules decide"
+msgstr "▁你的 Matrix 通知规则决定"
+
+msgid "Your microphone's volume still applies after. A boost goes past what the microphone can reach, so loud sounds clip."
+msgstr "▁你的麦克风的音量在之后仍然适用,一个振动超过麦克风所能达到的,那么响亮的声音夹."
+
+msgid "Your own font"
+msgstr "▁您的字体(O)"
+
+msgid "your package manager"
+msgstr "▁您的软件包管理器"
+
+msgid "Your perfect GIF is in another castle. Try the suggested keywords below!"
+msgstr "▁你完美的GIF在另一座城堡里 试试下面建议的关键词!"
+
+msgid "Your profile in {}"
+msgstr "▁你 {} 年的档案"
+
+msgid "Your roles on this Discord server don't let you join this channel."
+msgstr "▁你在这个 Discord 服务器上的角色不允许你加入这个频道."
+
+msgid "Your screen"
+msgstr "▁您的屏幕"
+
+msgid "Your sound volumes and Do Not Disturb still apply."
+msgstr "▁你的音量和\"不要烦恼\"仍然适用."
+
+msgid "Your stream is still running!"
+msgstr "▁你的溪流还在流!"
+
+msgid "Your system blurs what's behind the window, as strongly as it blurs its own."
+msgstr "▁你的系统模糊了窗后的东西, 强烈地模糊了它自己的。"
+
+msgid "Your system doesn't support blur behind windows, so this is tint only."
+msgstr "▁你的系统不支持模糊的窗口后,所以这仅仅是一丁点。"
+
+msgid "Your theme lays messages out its own way, so they keep its layout."
+msgstr "▁您的主题将信息排出自己的方向,▁所以它们保持它的布局。"
+
+msgid "YOUR THEMES"
+msgstr "▁你的理论"
+
+msgid "Your Widgets"
+msgstr "▁您的部件"
+
+msgid "Your wishlist is private: only you can see it."
+msgstr "▁你的遗愿书是私人的▁只有你能看见"
+
+msgid "YouTube (Integration)"
+msgstr "YouTube (合并)"
+
+msgid "Zoom in"
+msgstr "缩放"
+
+msgid "Zoom out"
+msgstr "缩小"
+
+msgid "{0} and {1}"
+msgstr "{0} 和 {1} (中文(简体))"
+
+msgid "{0} and {1} are"
+msgstr "{0} 和 {1} 分别是:"
+
+msgid "{0} here. {1}"
+msgstr "{0} ▁这里。 {1}"
+
+msgid "{0} hr {1} min"
+msgstr "{0} 小时 {1} 分钟"
+
+msgid "{0} of {1}"
+msgstr "{1} 年第 {0} 号"
+
+msgid "{0} of {1} available"
+msgstr "{1} 年中的 {0} 个"
+
+msgid "{0} of {1} slot available"
+msgstr "现有 {1} 个空档中的 {0} 个"
+
+msgid "{0} of {1} slots available"
+msgstr "现有 {1} 个空档中的 {0} 个"
+
+msgid "{0} online, {1} members"
+msgstr "{0} 在线, {1} 会员"
+
+msgid "{0} reacted by {1}"
+msgstr "{0} 反应 by {1}"
+
+msgid "{0} since {1}"
+msgstr "▁自 {1} 年起为 {0} 年"
+
+msgid "{0} since {1} on {2}"
+msgstr "{0} 年,自 {1} 年起,在 {2} 年时"
+
+msgid "{0}, {1} and {2} are"
+msgstr "{0} 、 {1} 和 {2} 分别是:"
+
+msgid "{0}, {1} and {2} others are"
+msgstr "{0} 年、 {1} 年和 {2} 年的其他国家是:"
+
+msgid "{0}, {1}, and {2}"
+msgstr "{0} 、 {1} 和 {2} 互联网档案馆的存檔,存档日期2013-12-04"
+
+msgid "{0}, {1}, {2}, and {3}"
+msgstr "{0} 、 {1} 、 {2} 和 {3}"
+
+msgid "{0}/{1} Boosts"
+msgstr "{0} / {1} 靴头"
+
+msgid "{0}:{1}:{2} elapsed"
+msgstr "{0} 年: {1} 年: {2} 年过"
+
+msgid "{day} at {time}"
+msgstr "{day}, at {time} (中文(简体))"
+
+msgid "{n} account"
+msgid_plural "{n} accounts"
+msgstr[0] "{n} 账户"
+
+msgid "{n} Boost"
+msgid_plural "{n} Boosts"
+msgstr[0] "{n} 脚"
+
+msgid "{n} channel"
+msgid_plural "{n} channels"
+msgstr[0] "{n} 频道"
+
+msgid "{n} day"
+msgid_plural "{n} days"
+msgstr[0] "{n} 日数"
+
+msgid "{n} day ago"
+msgid_plural "{n} days ago"
+msgstr[0] "{n} 天前,我看见了..."
+
+msgid "{n} hour"
+msgid_plural "{n} hours"
+msgstr[0] "{n} 小时"
+
+msgid "{n} hr ago"
+msgid_plural "{n} hrs ago"
+msgstr[0] "{n} 小时前"
+
+msgid "{n} Item"
+msgid_plural "{n} Items"
+msgstr[0] "{n} ▁项目"
+
+msgid "{n} joined thread"
+msgid_plural "{n} joined threads"
+msgstr[0] "{n} 加入线程"
+
+msgid "{n} Member"
+msgid_plural "{n} Members"
+msgstr[0] "{n} 成员"
+
+msgid "{n} member"
+msgid_plural "{n} members"
+msgstr[0] "{n} 名成员"
+
+msgid "{n} Message"
+msgid_plural "{n} Messages"
+msgstr[0] "{n} 个消息"
+
+msgid "{n} min ago"
+msgid_plural "{n} mins ago"
+msgstr[0] "{n} 分钟前"
+
+msgid "{n} minute"
+msgid_plural "{n} minutes"
+msgstr[0] "{n} 分钟"
+
+msgid "{n} month ago"
+msgid_plural "{n} months ago"
+msgstr[0] "{n} 个月前"
+
+msgid "{n} more Boost to reach {0}."
+msgid_plural "{n} more Boosts to reach {0}."
+msgstr[0] "{n} 更多布斯特达到 {0}."
+
+msgid "{n} Mutual Friend"
+msgid_plural "{n} Mutual Friends"
+msgstr[0] "{n} 互助会"
+
+msgid "{n} Mutual Server"
+msgid_plural "{n} Mutual Servers"
+msgstr[0] "{n} 互换服务器"
+
+msgid "{n} other"
+msgid_plural "{n} others"
+msgstr[0] "其它 {n} 个"
+
+msgid "{n} other active thread"
+msgid_plural "{n} other active threads"
+msgstr[0] "{n} ▁其他活动线程"
+
+msgid "{n} Result"
+msgid_plural "{n} Results"
+msgstr[0] "{n} ▁结果"
+
+msgid "{n} second"
+msgid_plural "{n} seconds"
+msgstr[0] "{n} 秒钟"
+
+msgid "{n} Slot"
+msgid_plural "{n} Slots"
+msgstr[0] "{n} 个槽"
+
+msgid "{n} slot available"
+msgid_plural "{n} slots available"
+msgstr[0] "现有 {n} 个空档"
+
+msgid "{n} vote"
+msgid_plural "{n} votes"
+msgstr[0] "{n} 票)"
+
+msgid "{n} week"
+msgid_plural "{n} weeks"
+msgstr[0] "{n} 个星期"
+
+msgid "{n} year ago"
+msgid_plural "{n} years ago"
+msgstr[0] "{n} 年前,我们..."
+
+msgid "{weekday} at {time}"
+msgstr "{weekday}, at {time} (中文(简体))"
+
+msgid "{} \"typing...\" while you write. Others still show here when they type."
+msgstr "{} \"打字...\"同时写,其他的在打字时仍然显示在这里."
+
+msgid "{} (not connected)"
+msgstr "{} (未连接)"
+
+msgid "{} (unavailable in a Discord outage)"
+msgstr "{} 年(Discord 年停电时未见)"
+
+msgid "{} Boosts"
+msgstr "{} 脚"
+
+msgid "{} calling"
+msgstr "{} 电话"
+
+msgid "{} calling you."
+msgstr "{} 打给你"
+
+msgid "{} can join again with a new invite. The reason goes in the server's audit log."
+msgstr "{} 可以再次加入新邀请,原因在服务器的审计日志中进行."
+
+msgid "{} can't join again until unbanned. The reason goes in the server's audit log."
+msgstr "{} 在未被封禁之前不能再次加入,原因出现在服务器的审计日志中."
+
+msgid "{} copy"
+msgstr "{} 号副本"
+
+msgid "{} Device"
+msgstr "{} 设备"
+
+msgid "{} doesn't have any activity to share here"
+msgstr "{} 这里没有活动可分享"
+
+msgid "{} doesn't match the sum the release published."
+msgstr "{} 年与公布的总和不符."
+
+msgid "{} Events"
+msgstr "{} 事件"
+
+msgid "{} fps"
+msgstr "{} fps"
+
+msgid "{} hr"
+msgstr "{} 小时"
+
+msgid "{} in the call."
+msgstr "{} ▁在调用中."
+
+msgid "{} is"
+msgstr "{} ▁为:"
+
+msgid "{} is thinking…"
+msgstr "{} 在考虑..."
+
+msgid "{} left"
+msgstr "左转 {}"
+
+msgid "{} MB. Yapfast restarts when it's done."
+msgstr "{} MB. FastCord 完成后重启."
+
+msgid "{} Member"
+msgstr "{} 成员"
+
+msgid "{} Members"
+msgstr "{} 个成员"
+
+msgid "{} members"
+msgstr "{} 名成员"
+
+msgid "{} min"
+msgstr "{} 分钟"
+
+msgid "{} new message"
+msgstr "{} 条新消息"
+
+msgid "{} new messages"
+msgstr "{} 条新消息"
+
+msgid "{} Online"
+msgstr "{} 在线"
+
+msgid "{} Only the server owner can change this setting if they have 2FA enabled."
+msgstr "{} ▁只有服务器所有者可以更改此设置,▁如果他们有 2FA 启用 。"
+
+msgid "{} People"
+msgstr "{} 个人"
+
+msgid "{} people"
+msgstr "{} 人 人口数"
+
+msgid "{} The channel stays here when empty."
+msgstr "{} 频道空闲时留在此处."
+
+msgid "{} To change this setting, first enable 2FA on your account."
+msgstr "{} ▁要改变这个设置,▁首先启用您账户上的 2FA 。"
+
+msgid "{} tracks this week"
+msgstr "▁这周有 {} 个音轨"
+
+msgid "{} updates this copy."
+msgstr "{} 年更新本副本."
+
+msgid "{} Volume"
+msgstr "{} 册"
+
+msgid "{} wants to message you"
+msgstr "{} 想给你留言"
+
+msgid "{} which messages notify: usually DMs and mentions."
+msgstr "{} 信息通知:通常为DMs和提及."
+
+msgid "{} · End-to-end encrypted"
+msgstr "{} ▁– 端对端加密"
+
+msgid "{} · Preview unavailable"
+msgstr "{} 不可预览"
+
+msgid "{} · Sample"
+msgstr "{} 样本"
+
+msgid "{} · Secure connection"
+msgstr "{} 安全连接"
+
+msgid "{} • applies to all server members"
+msgstr "▁• {} 年适用于所有服务器成员"
+
+msgid "{}'s screen"
+msgstr "{} 的屏幕"
+
+msgid "{}'s Stream"
+msgstr "{} 年的流线"
+
+msgid "{}d ago"
+msgstr "{} 年9月9日,纽约"
+
+msgid "{}d left"
+msgstr "左侧 {} d"
+
+msgid "{}h ago"
+msgstr "{} 小时前"
+
+msgid "{}h left"
+msgstr "左转 {} 小时"
+
+msgid "{}m ago"
+msgstr "{}刚才"
+
+msgid "{}m left"
+msgstr "左侧 {} 米"
+
+msgid "{}mo ago"
+msgstr "{} 年莫尔"
+
+msgid "{}s ago"
+msgstr "▁前 {} 年的事迹"
+
+msgid "{}w ago"
+msgstr "{} 年(约前919年)"
+
+msgid "·  Poll closed"
+msgstr "· 停止投票"
+
+msgid "• enter to"
+msgstr "▁• 进入"
+
+msgctxt "12-hour time"
+msgid "{time} {period}"
+msgstr "{time} {period}"
+
+msgctxt "long date"
+msgid "{day} {month} {year}"
+msgstr "{day} {month} {year}"
+
+msgctxt "long date"
+msgid "{month} {day}, {year}"
+msgstr "{month} {day}, {year}"
+
+msgctxt "long date"
+msgid "{year}-{month}-{day}"
+msgstr "{year}-{month}-{day}"
+
+msgctxt "month"
+msgid "April"
+msgstr "4月 (中文(简体))"
+
+msgctxt "month"
+msgid "August"
+msgstr "8月(半天)"
+
+msgctxt "month"
+msgid "December"
+msgstr "12月(半天)"
+
+msgctxt "month"
+msgid "February"
+msgstr "2月(半天会议)"
+
+msgctxt "month"
+msgid "January"
+msgstr "1月1日,纽约"
+
+msgctxt "month"
+msgid "July"
+msgstr "7月(半天会议)"
+
+msgctxt "month"
+msgid "June"
+msgstr "6月(半天)"
+
+msgctxt "month"
+msgid "March"
+msgstr "3月(半天会议)"
+
+msgctxt "month"
+msgid "May"
+msgstr "5月(半天会议)"
+
+msgctxt "month"
+msgid "November"
+msgstr "11月 (中文(简体))"
+
+msgctxt "month"
+msgid "October"
+msgstr "10月(半天会议)"
+
+msgctxt "month"
+msgid "September"
+msgstr "9月(半天会议)"
+
+msgctxt "period"
+msgid "AM"
+msgstr "AM"
+
+msgctxt "period"
+msgid "PM"
+msgstr "PM"
+
+msgctxt "short date"
+msgid "{day}/{month}/{year}"
+msgstr "{day}/{month}/{year}"
+
+msgctxt "short date"
+msgid "{month}/{day}/{year}"
+msgstr "{month}/{day}/{year}"
+
+msgctxt "short date"
+msgid "{year}-{month}-{day}"
+msgstr "{year}-{month}-{day}"
+
+msgctxt "weekday"
+msgid "Friday"
+msgstr "星期五(上午)"
+
+msgctxt "weekday"
+msgid "Monday"
+msgstr "星期一"
+
+msgctxt "weekday"
+msgid "Saturday"
+msgstr "星期六(星期六)"
+
+msgctxt "weekday"
+msgid "Sunday"
+msgstr "星期日(星期日)"
+
+msgctxt "weekday"
+msgid "Thursday"
+msgstr "星期四"
+
+msgctxt "weekday"
+msgid "Tuesday"
+msgstr "星期二"
+
+msgctxt "weekday"
+msgid "Wednesday"
+msgstr "星期三"
+
+msgctxt "window look"
+msgid "Clear"
+msgstr "清除"

@@ -1,0 +1,3636 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: yapfast\n"
+"Language: uk\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+msgid " (up to 4K)"
+msgstr " (до 4K)"
+
+msgid " added someone to the group."
+msgstr " додано когось в групу."
+
+msgid " added someone to the thread."
+msgstr " додається хтось на нитку."
+
+msgid " added {} to the group."
+msgstr " додано {} до групи."
+
+msgid " added {} to the thread."
+msgstr " додано {} до нитки."
+
+msgid " and works {n} time"
+msgid_plural " and works {n} times"
+msgstr[0] " і роботи {n} час"
+msgstr[1] " роботи {n} раз(ів)"
+msgstr[2] " роботи {n} раз(ів)"
+
+msgid " changed the channel name: {}"
+msgstr " змінив назву каналу: {}"
+
+msgid " changed the group icon. [Edit Group](<{}>)"
+msgstr " змінено значок групи. [Редагувати групу](< {} >)"
+
+msgid " changed the group name: {}. [Edit Group](<{}>)"
+msgstr " змінено назву групи: {}. [Редагувати групу](< {} >)"
+
+msgid " changed the post title: {}"
+msgstr " змінив назву посади: {}"
+
+msgid " left the group."
+msgstr " залишила групу."
+
+msgid " left the thread."
+msgstr " ліву нитку."
+
+msgid " pinned {} to this channel. See all {}."
+msgstr " Приколоний {} до цього каналу. Див. всі {}."
+
+msgid " removed the custom group name. [Edit Group](<{}>)"
+msgstr " Видалити ім'я користувача групи. [Редагувати групу](< {} >)"
+
+msgid " removed {} from the group."
+msgstr " видалено {} з групи."
+
+msgid " removed {} from the thread."
+msgstr " Знімаємо {} з ниток."
+
+msgid " to bypass this confirmation entirely."
+msgstr " щоб обійти це підтвердження повністю."
+
+msgid " You may sound robotic if your packet loss rate is over 10%."
+msgstr " Ви можете звучати робототехніку, якщо рівень втрати пакета перевищує 10%."
+
+msgid " You'll join muted."
+msgstr " Приєднуйтеся до приглушеного."
+
+msgid " {n} colour in the file isn't a colour, so it uses the base theme's."
+msgid_plural " {n} colours in the file aren't colours, so it uses the base theme's."
+msgstr[0] " {n} колір у файлі не є кольором, тому він використовує базову тему."
+msgstr[1] " {n} кольори у файлі не кольорові, тому використовується базова тема."
+msgstr[2] " {n} кольори у файлі не кольорові, тому використовується базова тема."
+
+msgid "(edited)"
+msgstr "(видалено)"
+
+msgid "+  Add Connection"
+msgstr "+ Додати підключення"
+
+msgid "+10 sticker slots (15 total)"
+msgstr "+10 слоти наклейки (15 всього)"
+
+msgid "+100 emoji slots (250 total)"
+msgstr "+100 слоти смайлів (250 всього)"
+
+msgid "+15 sticker slots (30 total)"
+msgstr "+15 слоти наклейки (30 всього)"
+
+msgid "+30 sticker slots (60 total)"
+msgstr "+30 слоти наклейки (60 всього)"
+
+msgid "+50 emoji slots (100 total)"
+msgstr "+50 слоти смайлів (100 всього)"
+
+msgid "+50 emoji slots (150 total)"
+msgstr "+50 слоти смайлів (150 загальний)"
+
+msgid "1 Event"
+msgstr "1 Захід"
+
+msgid "100 MB upload limit for all members"
+msgstr "100 Мб обмеження завантаження для всіх членів"
+
+msgid "100k+ Messages"
+msgstr "100k+ повідомлень"
+
+msgid "1080p 60 fps streams"
+msgstr "1080p 60 fps потік"
+
+msgid "12 hours"
+msgstr "12 годин"
+
+msgid "128 Kbps audio quality"
+msgstr "128 Kbps аудіо якість"
+
+msgid "1m ago"
+msgstr "1м тому"
+
+msgid "2 hours"
+msgstr "1 час"
+
+msgid "2 weeks"
+msgstr "2 тижні"
+
+msgid "24 hours"
+msgstr "1 час"
+
+msgid "256 Kbps audio quality"
+msgstr "256 Kbps аудіо якість"
+
+msgid "3 days"
+msgstr "3 дні"
+
+msgid "384 Kbps audio quality"
+msgstr "384 Kbps аудіо якість"
+
+msgid "50 MB upload limit for all members"
+msgstr "50 MB обмеження завантаження для всіх членів"
+
+msgid "50+ Messages"
+msgstr "50+ повідомлень"
+
+msgid "6 hours"
+msgstr "1 час"
+
+msgid "720p 60 fps streams"
+msgstr "720p 60 fps потік"
+
+msgid "8 hours"
+msgstr "8 годин"
+
+msgid "8Bit"
+msgstr "8Bit"
+
+msgid "< 1m left"
+msgstr "< 1м лівий"
+
+msgid ">1y ago"
+msgstr ">1й час назад"
+
+msgid ">30d ago"
+msgstr ">30d назад"
+
+msgid "@ Off"
+msgstr "@ Офф"
+
+msgid "@ On"
+msgstr "@ Про нас"
+
+msgid "@you:matrix.org"
+msgstr "@you:matrix.org"
+
+msgid "A call's sound and video don't go through it. Use only a proxy you trust. socks5h:// lets the proxy look up Discord's addresses, where your network's lookups are blocked."
+msgstr "Звук і відео не ходять через нього. Використовуйте тільки проксі, які ви довіряєте. шкарпетки5h:// дозволяє proxy виглядати Discord 's адреси, де ваші погляди мережі заблоковані."
+
+msgid "A card, \"{}\", hidden while link previews are off."
+msgstr "Картка, \" {} \", прихована під час попереднього перегляду посилань."
+
+msgid "A card, hidden while link previews are off."
+msgstr "Картка, прихована при перегляді посилання вимкнено."
+
+msgid "A display name can be up to {} characters."
+msgstr "Назва дисплея може бути до {} символів."
+
+msgid "A light line along the top and left, and a soft shadow inside the edges, as themes' glass has."
+msgstr "Легка лінія по верхньому і лівому, а м'які тіні всередині країв, як скло тем має."
+
+msgid "a message"
+msgstr "повідомлення"
+
+msgid "A name, avatar, banner and bio for one server."
+msgstr "Назва, аватар, банер та біо для одного сервера."
+
+msgid "A new code is generated when people join or leave this call. Compare it with the others in the call: everyone sees the same numbers."
+msgstr "Новий код генерується при вступі людей або залишають цей виклик. Порівняйте його з іншими в дзвінку: кожен бачить однакові номери."
+
+msgid "A nickname can be up to {} characters."
+msgstr "Прізвище може бути до {} символів."
+
+msgid "A short delay keeps the end of a word from being cut off."
+msgstr "Коротка затримка зберігає кінець слова від вирубки."
+
+msgid "A sound that's gone"
+msgstr "Звук, який пішов"
+
+msgid "A theme's fade or dissolve when you change channel or server, at Full."
+msgstr "Якщо ви змінюєте канал або сервер, то в повному обсязі."
+
+msgid "ABOUT ME"
+msgstr "ПРО МЕНЕ"
+
+msgid "About me"
+msgstr "Про мене"
+
+msgid "Accent"
+msgstr "Приват"
+
+msgid "Accept Friend Request"
+msgstr "Прийняття Другого запиту"
+
+msgid "Accounts linked to your Discord account, such as Steam, Spotify or GitHub."
+msgstr "Рахунки, пов'язані з обліковим записом Discord, такі як Steam, Spotify або GitHub."
+
+msgid "Acrylic (strong)"
+msgstr "Акрилові (синій)"
+
+msgid "ACTIVE INVITE LINKS"
+msgstr "АКТИВНІ ІНВИТНІ ЛІНКИ"
+
+msgid "ACTIVE NOW"
+msgstr "АКТИВНИЙ ЗАРАЗ"
+
+msgid "Activities"
+msgstr "Заходи"
+
+msgid "Activity joining"
+msgstr "Вступ до діяльності"
+
+msgid "Activity — {}"
+msgstr "Діяльність — {}"
+
+msgid "Add a new connection"
+msgstr "Додати нове підключення"
+
+msgid "Add a theme from a URL"
+msgstr "Додати тему з URL"
+
+msgid "Add an optional message..."
+msgstr "Додати додаткове повідомлення..."
+
+msgid "Add pronouns"
+msgstr "Додати імена"
+
+msgid "Add to Group"
+msgstr "Додати в групу"
+
+msgid "Add up to {} games"
+msgstr "Додати до {} ігор"
+
+msgid "Add your pronouns"
+msgstr "Додати ваші займенники"
+
+msgid "Adding..."
+msgstr "Додати..."
+
+msgid "Adjust the spacing between message groups."
+msgstr "Налаштуйте інтервал між групами повідомлень."
+
+msgid "ADMINS"
+msgstr "АДМІНИ"
+
+msgid "After 10 minutes without using Yapfast, as in Discord."
+msgstr "За 10 хвилин без використання FastCord, як в Discord."
+
+msgid "All Participants Are Popped Out"
+msgstr "Усі учасники звернулися"
+
+msgid "All your friends are here already."
+msgstr "Всі ваші друзі тут вже."
+
+msgid "Allow DMs from other members in this server"
+msgstr "Дозволити DM з інших членів на цьому сервері"
+
+msgid "Allow users to join your activity in this server."
+msgstr "Дозвольте користувачам приєднатися до вашої активності в цьому сервері."
+
+msgid "and {} more"
+msgstr "і {} докладніше"
+
+msgid "Animals & nature"
+msgstr "Тварини та природа"
+
+msgid "Animate emoji"
+msgstr "Animate смайли"
+
+msgid "Animate GIFs"
+msgstr "Анімовані GIF"
+
+msgid "Animate other images"
+msgstr "Анімація інших зображень"
+
+msgid "Animate stickers"
+msgstr "Аніматові наклейки"
+
+msgid "Animated server banner"
+msgstr "Анімований банер сервера"
+
+msgid "Animated server icon"
+msgstr "Анімація іконки сервера"
+
+msgid "ANSWERS"
+msgstr "АНСВЕРИ"
+
+msgid "APP"
+msgstr "ЗАМОВИТИ"
+
+msgid "App language"
+msgstr "Мова додатка"
+
+msgid "AppImages are for Linux."
+msgstr "AppImages для Linux."
+
+msgid "Application icon"
+msgstr "Ім'я користувача"
+
+msgid "Applied theme"
+msgstr "Прикладна тема"
+
+msgid "Apply, update or remove the themes you have."
+msgstr "Застосувати, оновити або видалити теми, які ви маєте."
+
+msgid "APPS"
+msgstr "ЗАСТОСУНКИ"
+
+msgid "Apps and bots allowed to use your Discord account."
+msgstr "Додатки та боти дозволяють використовувати свій обліковий запис Discord."
+
+msgid "Are you sure you want to delete the {} role? This action cannot be undone."
+msgstr "Ви впевнені, що ви хочете видалити роль {}? Ця дія не може бути скасована."
+
+msgid "Are you sure you want to delete {} permissions? This action cannot be undone."
+msgstr "Ви впевнені, що ви хочете видалити {} дозволів? Ця дія не може бути скасована."
+
+msgid "Are you sure?"
+msgstr "Ви впевнені?"
+
+msgid "As Discord's \"Find or start a conversation\" does."
+msgstr "Як Discord «Знайди або почати розмову»."
+
+msgid "Ask for a new invite"
+msgstr "Запрошення до участі у конкурсі"
+
+msgid "Authorized apps"
+msgstr "Застосунки"
+
+msgid "Authorized on {}"
+msgstr "Авторизація на {}"
+
+msgid "Auto follows your system's time format."
+msgstr "Автоматично слідувати за форматом часу системи."
+
+msgid "Automatic"
+msgstr "Автоматика"
+
+msgid "Avatar"
+msgstr "Аватар"
+
+msgid "Avatar & Decoration"
+msgstr "Аватар і декорація"
+
+msgid "Average ping:"
+msgstr "Середня пінг:"
+
+msgid "Back and Forward, where you are, the Inbox and Help, as Discord's app shows them."
+msgstr "Назад і вперед, де ви, Inbox і Допомога, як Discord 's додаток показує їх."
+
+msgid "Ban {}"
+msgstr "Лот {}"
+
+msgid "Banner"
+msgstr "Плеймейт"
+
+msgid "Before a call connects, sends a few small packets to the voice server, then waits, as Discord Drover does. Joining a call takes the wait longer."
+msgstr "Перед підключенням виклику надішлемо кілька невеликих пакетів на голосовий сервер, потім очікується, як Discord Drover. Приєднання до дзвінка займає більше очікування."
+
+msgid "Bio"
+msgstr "Біопаливо"
+
+msgid "Bitrate"
+msgstr "Бітрей"
+
+msgid "Blocked"
+msgstr "Заблоковано"
+
+msgid "Blocked — {}"
+msgstr "Заблоковано — {}"
+
+msgid "Blurred"
+msgstr "Бруней Даруслам"
+
+msgid "blurred"
+msgstr "чорне дерево"
+
+msgid "BOOSTER"
+msgstr "БООСТЕР"
+
+msgid "BOT"
+msgstr "BOT"
+
+msgid "Browse themes people made and install one."
+msgstr "Переглядайте теми людей, зроблені і встановіть один."
+
+msgid "Calling {}..."
+msgstr "Дзвінки {}..."
+
+msgid "Camera"
+msgstr "Камери"
+
+msgid "Camera preview"
+msgstr "Камера попереднього перегляду"
+
+msgid "cancel"
+msgstr "апошні"
+
+msgid "category"
+msgstr "категорії"
+
+msgid "Change the appearance of chat messages."
+msgstr "Зміна зовнішнього вигляду чат-повідань."
+
+msgid "Change your Discord username."
+msgstr "Зміна імені користувача Discord."
+
+msgid "Change your username"
+msgstr "Зміна імені користувача"
+
+msgid "Channel"
+msgstr "Канали"
+
+msgid "channel"
+msgstr "Канали"
+
+msgid "Channel settings"
+msgstr "Налаштування каналів"
+
+msgid "CHANNELS"
+msgstr "КАННЕЛІ"
+
+msgid "Chat message display"
+msgstr "Відобразити чат повідомлення"
+
+msgid "Checking the update…"
+msgstr "Перевірити оновлення"
+
+msgid "Choose 1 game"
+msgstr "Виберіть 1 гру"
+
+msgid "Choose a server"
+msgstr "Виберіть сервер"
+
+msgid "Choose a server to change your nickname, avatar, banner and About Me there. What you leave alone stays as your main profile has it."
+msgstr "Виберіть сервер для зміни прізвища, аватара, банера та про мене. Що ви залишаєте себе самостійно, як ваш головний профіль має його."
+
+msgid "Choose its TTF, OTF, TTC or WOFF files, every weight and italic you have. WOFF2 isn't supported."
+msgstr "Виберіть його TTF, OTF, TTC або WOFF файли, кожну вагу та italic у вас є. WOFF2 не підтримується."
+
+msgid "Chosen device"
+msgstr "Чосеновий пристрій"
+
+msgid "Clear"
+msgstr "Прозорий"
+
+msgid "clear"
+msgstr "прозорий"
+
+msgid "Clear search"
+msgstr "Очистити пошук"
+
+msgid "Click a sticker to send it."
+msgstr "Клацніть наклейку, щоб відправити його."
+
+msgid "Click to see what's new."
+msgstr "Натисніть, щоб побачити, що нового."
+
+msgid "Clicks, hovers, menus and send. Only while Yapfast is in front, never in Do Not Disturb."
+msgstr "Клацніть, вішалка, меню та відправка. Тільки тоді як FastCord передня, ніколи не в Недисктурі."
+
+msgid "Close post"
+msgstr "Закрити повідомлення"
+
+msgid "Close search"
+msgstr "Закрити пошук"
+
+msgid "Close thread"
+msgstr "Закрита нитка"
+
+msgid "Close {}"
+msgstr "Закрити {}"
+
+msgid "Closing the window keeps Yapfast running in the system tray, with any call."
+msgstr "Закриття вікна зберігає FastCord, що працює в системному лотку, з будь-яким викликом."
+
+msgid "Collapse"
+msgstr "Збірник"
+
+msgid "Colour"
+msgstr "Колір"
+
+msgid "Compact"
+msgstr "Компактний"
+
+msgid "Compact puts each message on one line: the time, the name, then the text. A theme that lays messages out its own way keeps its layout."
+msgstr "Компактний надягає кожне повідомлення на одному рядку: час, ім'я, потім текст. Тема, яка викладає повідомлення самостійно, зберігає її макет."
+
+msgid "Connect your accounts to share your in-game status and activity. You're in control of what you share."
+msgstr "Підключіть свої облікові записи, щоб поділитися своїм статусом в грі та діяльністю. Ви контролюєте, що ви поділитесь."
+
+msgid "Connect your accounts to unlock special Discord integrations"
+msgstr "Підключіть свої облікові записи, щоб розблокувати спеціальні інтеграції Discord"
+
+msgid "Connected Apps"
+msgstr "Підключені додатки"
+
+msgid "Connecting to {}'s stream..."
+msgstr "Підключення до {} 's потік..."
+
+msgid "Connection"
+msgstr "Зв'язок"
+
+msgid "Connection lost"
+msgstr "Загублений зв'язок"
+
+msgid "Constant bitrate"
+msgstr "Постійний бітрейт"
+
+msgid "Context Menu"
+msgstr "Контекстне меню"
+
+msgid "Copy diagnostics"
+msgstr "Аналітика"
+
+msgid "Copy Image"
+msgstr "Копіювати зображення"
+
+msgid "Copy thread ID"
+msgstr "Копіювати ідентифікатор нитки"
+
+msgid "Could not clear the log: {}"
+msgstr "Чи не очистити колоду: {}"
+
+msgid "Could not read the log: {}"
+msgstr "Чи не прочитав журнал: {}"
+
+msgid "Could not start your camera."
+msgstr "Не запустіть вашу камеру."
+
+msgid "Couldn't load the board."
+msgstr "Не навантажуйте дошку."
+
+msgid "Couldn't load the wishlist."
+msgstr "Не завантажуйте бажаний список."
+
+msgid "Couldn’t load available voice regions."
+msgstr "Не завантажується наявні голосові регіони."
+
+msgid "Couldn’t load regions"
+msgstr "Чи не навантажувати регіони"
+
+msgid "Create a Server"
+msgstr "Створення сервера"
+
+msgid "Create a theme"
+msgstr "Створення теми"
+
+msgid "Create Group DM"
+msgstr "Створити групу DM"
+
+msgid "Create {}"
+msgstr "Створення {}"
+
+msgid "Creating server..."
+msgstr "Створення сервера..."
+
+msgid "Creating..."
+msgstr "Створення..."
+
+msgid "Credentials are stored in the OS credential store."
+msgstr "Поведінкові дані зберігаються в обліковому магазині OS."
+
+msgid "CURRENT PASSWORD"
+msgstr "КУРЕНТ ПАСВОРД"
+
+msgid "Current: {}"
+msgstr "Поточний: {}"
+
+msgid "Custom games"
+msgstr "Користувальницькі ігри"
+
+msgid "Custom invite link"
+msgstr "Користувальницьке запрошення"
+
+msgid "Custom keybinds"
+msgstr "Користувальницькі комбінезони"
+
+msgid "Custom role icons"
+msgstr "Користувальницькі іконки ролі"
+
+msgid "Custom server invite background"
+msgstr "Спеціальний сервер запрошувати фон"
+
+msgid "Custom status"
+msgstr "Спеціальний статус"
+
+msgid "Custom themes"
+msgstr "Користувацькі теми"
+
+msgid "Customize Your Server"
+msgstr "Налаштування вашого сервера"
+
+msgid "Cut"
+msgstr "Нарізка"
+
+msgid "Date and time"
+msgstr "Дата і час"
+
+msgid "Date format"
+msgstr "Дата формат"
+
+msgid "Date Posted"
+msgstr "Дата публікації"
+
+msgid "Deafened"
+msgstr "Запечена"
+
+msgid "Deauthorize"
+msgstr "Депутатизувати"
+
+msgid "Deauthorize Application"
+msgstr "Заява про декларацію"
+
+msgid "Deauthorizing..."
+msgstr "Десанкціонування..."
+
+msgid "Decline"
+msgstr "Деклін"
+
+msgid "DeepFilterNet"
+msgstr "DeepFilterNet"
+
+msgid "Default ({})"
+msgstr "За замовчуванням ({})"
+
+msgid "Default keybinds"
+msgstr "Клапани за замовчуванням"
+
+msgid "Del"
+msgstr "Дельсаль"
+
+msgid "Delete it for good"
+msgstr "Видаліть його для хорошого"
+
+msgid "delete message"
+msgstr "Видалити повідомлення"
+
+msgid "Delete post"
+msgstr "Видалити повідомлення"
+
+msgid "Delete theme"
+msgstr "Видалити тему"
+
+msgid "Delete thread"
+msgstr "Видалити нитку"
+
+msgid "Delete {}"
+msgstr "Видалити {}"
+
+msgid "Desktop notifications"
+msgstr "Повідомлень на робочому столі"
+
+msgid "Desktop notifications are off."
+msgstr "Відключені повідомлення на робочому столі."
+
+msgid "Developer"
+msgstr "Про компанію"
+
+msgid "Devices"
+msgstr "Пристрої"
+
+msgid "Direct message"
+msgstr "Прямі повідомлення"
+
+msgid "Direct messages"
+msgstr "Прямі повідомлення"
+
+msgid "Disable Video"
+msgstr "Вимкнути відео"
+
+msgid "Discard"
+msgstr "Проксимус"
+
+msgid "Discard unsaved changes?"
+msgstr "Відхилити незбережені зміни?"
+
+msgid "Discord and Matrix show"
+msgstr "Discord та Matrix показати"
+
+msgid "Discord keeps it for all your devices."
+msgstr "Discord зберігає для всіх пристроїв."
+
+msgid "Discord no longer trusts this link. Remove it and link the account again."
+msgstr "Discord Більше не довіряє цьому посилання. Видаліть його і знову зв'язуйте обліковий запис."
+
+msgid "Discord shows"
+msgstr "Discord Переглядів"
+
+msgid "Discord thinks {} may be spam"
+msgstr "Discord думає {} може бути спамом"
+
+msgid "Discord's own app sends the channel's bitrate, 64 kbps unless the server changes it, and at most 384 kbps on a server with three boosts, which is as far as this goes."
+msgstr "Discord - власний додаток надсилає бітрейт каналу, 64 кбіт/с, якщо сервер змінив його, а в більшості 384 кбіт/с на сервері з трьома прискорювачами, які знаходяться далеко, як це йде."
+
+msgid "discord:// links from other apps and shortcuts open here instead of Discord."
+msgstr "discord: посилання з інших додатків і скорочень, відкриті тут замість Discord."
+
+msgid "Discover"
+msgstr "Про нас"
+
+msgid "Display name"
+msgstr "Ім'я користувача"
+
+msgid "Display Name Style"
+msgstr "Стиль ім'я користувача"
+
+msgid "Display on profile"
+msgstr "Показати на профіль"
+
+msgid "Display {} as your status"
+msgstr "Відображення {} як ваш статус"
+
+msgid "Don't ask again"
+msgstr "Не питайте"
+
+msgid "Downloading"
+msgstr "Завантаження"
+
+msgid "Downloading {}%"
+msgstr "Завантаження {}%"
+
+msgid "Draw all of Yapfast in your own font. Code and emoji keep their fonts."
+msgstr "Налаштуйте всі FastCord у свій власний шрифт. Код та смайлики зберігайте свої шрифти."
+
+msgid "Drop-down lists and scroll bars draw dark to match."
+msgstr "Списки згортання і прокрутки фіксують темним, щоб відповідати."
+
+msgid "Duplicate Role"
+msgstr "Дублікатна роль"
+
+msgid "e.g.: Airhorn"
+msgstr "e.g.: Чорнило"
+
+msgid "e.g.: cat hug"
+msgstr "Наприклад: кішка hug"
+
+msgid "Each Discord server's notification settings and your Matrix notification rules decide"
+msgstr "Кожна Discord налаштування повідомлень сервера і правила сповіщення про Matrix"
+
+msgid "Each Discord server's notification settings decide"
+msgstr "Кожна Discord налаштування сповіщення про сервер"
+
+msgid "Each is numbered in its corner."
+msgstr "Кожен занурюється в кутку."
+
+msgid "Each sound"
+msgstr "Кожен звук"
+
+msgid "Edit Group"
+msgstr "Редагування групи"
+
+msgid "Edit group"
+msgstr "Редагувати групу"
+
+msgid "Edit Group Icon"
+msgstr "Ікона Редагування групи"
+
+msgid "Edit keybind"
+msgstr "Редагувати keybind"
+
+msgid "Edit post"
+msgstr "Редагувати повідомлення"
+
+msgid "Edit Sticker"
+msgstr "Редагувати наклейки"
+
+msgid "Edit tags"
+msgstr "Редагувати теги"
+
+msgid "Edit thread"
+msgstr "Редагувати нитку"
+
+msgid "Edit {}"
+msgstr "Редагування {}"
+
+msgid "Education"
+msgstr "Освіта"
+
+msgid "Effect"
+msgstr "Послідовність"
+
+msgid "Either way, your phone gets notifications while you're away."
+msgstr "Якщо ви не вимкнете, телефон оплачує повідомлення."
+
+msgid "EMOJI MATCHING :{}"
+msgstr "EMOJI МАТЧИНГ: {}"
+
+msgid "Enable Invites"
+msgstr "Увімкнути запрошення"
+
+msgid "End-to-end encrypted"
+msgstr "Зашифрований кінець"
+
+msgid "Engaged in suspected spam activity"
+msgstr "Узгоджується з підозрою на спам-активність"
+
+msgid "Enter a message to start the conversation!"
+msgstr "Введіть повідомлення для запуску розмови!"
+
+msgid "Enter a message..."
+msgstr "Введіть повідомлення..."
+
+msgid "Enter a new username and your existing password."
+msgstr "Введіть нове ім'я користувача та пароль."
+
+msgid "Entertainment"
+msgstr "Розвага"
+
+msgid "Entrance sound"
+msgstr "Вхідний звук"
+
+msgid "ESC"
+msgstr "ESC"
+
+msgid "escape to"
+msgstr "Втеча"
+
+msgid "Est. {}"
+msgstr "Лот {}"
+
+msgid "Events"
+msgstr "Події"
+
+msgid "Everyone in this channel"
+msgstr "Всі в цьому каналі"
+
+msgid "Everyone online here"
+msgstr "Всі онлайн"
+
+msgid "Exit full screen"
+msgstr "Випадковий повноекранний екран"
+
+msgid "Expand"
+msgstr "Розгорнути"
+
+msgid "EXPIRES"
+msgstr "ЕКСПРЕС"
+
+msgid "expires in {n} day"
+msgid_plural "expires in {n} days"
+msgstr[0] "закінчується в {n} день"
+msgstr[1] "закінчується в {n} днів"
+msgstr[2] "закінчується в {n} днів"
+
+msgid "expires in {n} hour"
+msgid_plural "expires in {n} hours"
+msgstr[0] "закінчується в {n} годину"
+msgstr[1] "Закінчується в {n} годин"
+msgstr[2] "Закінчується в {n} годин"
+
+msgid "Explore communities"
+msgstr "Дослідницькі громади"
+
+msgid "Favorites"
+msgstr "Вибрані"
+
+msgid "Felt piano"
+msgstr "Фултан фортепіано"
+
+msgid "File should be APNG, JPG, PNG or GIF (512 KB max)"
+msgstr "Файл повинен бути APNG, JPG, PNG або GIF (512 KB макс.)"
+
+msgid "Filter messages from server members you may not know."
+msgstr "Фільтрувати повідомлення від користувачів сервера, які ви не можете знати."
+
+msgid "Find a friend"
+msgstr "Знайди друга"
+
+msgid "Find a friend, or type a Matrix id"
+msgstr "Знайдіть друга, або введіть Matrix id"
+
+msgid "Find an emoji"
+msgstr "Знайти смайликів"
+
+msgid "Find the perfect sticker"
+msgstr "Знайти ідеальний стікер"
+
+msgid "Fine noise in the frost, as on frosted glass."
+msgstr "Відмінний шум в морозі, як на замороженому склі."
+
+msgid "Finish linking {} in your browser, signed in to Discord there. It shows here once Discord has it."
+msgstr "Оздоблення посилання {} у вашому браузері, підписаному до Discord там. Він показує тут, як тільки Discord має це."
+
+msgid "Flags"
+msgstr "Прапори"
+
+msgid "Flute"
+msgstr "Флейта"
+
+msgid "Fold down"
+msgstr "Складати"
+
+msgid "Follow"
+msgstr "Підписатися"
+
+msgid "Follow post"
+msgstr "Підписатися на розсилку"
+
+msgid "Follow the theme"
+msgstr "Слідкуйте за темою"
+
+msgid "Following"
+msgstr "Зареєструватися"
+
+msgid "Font"
+msgstr "Фокачча"
+
+msgid "Font smoothing"
+msgstr "Шрифт розгладжування"
+
+msgid "Font smoothing changes when Yapfast restarts. Restarting leaves any call."
+msgstr "Шрифт розгладжування змін при перезавантаженні FastCord. Перезапуск листя будь-якого дзвінка."
+
+msgid "Food & drink"
+msgstr "Продукти харчування та напої"
+
+msgid "For a bare or echoey room that makes your voice sound far away."
+msgstr "Для бару або лунки, що робить ваш голос відданим."
+
+msgid "For a mic you process with EasyEffects and the like. Turns off echo cancellation, noise suppression, automatic gain, evening out your voice and the voice gate, so voice activity sends all the time. Push to talk still works."
+msgstr "Для мийки ви обробляєте з EasyEffects і так само. Відключає від ануляції ехо, шумопригнічення, автоматичний приріст, вечори вашого голосу і голосових воріт, тому голосова активність наділяє весь час. Поставтеся до розмови ще працює."
+
+msgid "For a mic you process with Equalizer APO and the like. Turns off echo cancellation, noise suppression, automatic gain, evening out your voice and the voice gate, so voice activity sends all the time. Push to talk still works. Turning it on also lets Windows' effects run, which Equalizer APO needs."
+msgstr "Для мийки ви обробляєте Equalizer APO і так само. Відключає від ануляції ехо, шуму пригнічення, автоматичний приріст, вечірній голос і голосові ворота, тому голосова активність відправляє весь час. Подушка говорити ще працює. Увімкніть його також дозволяє запустити ефект Windows, який Equalizer APO потребує."
+
+msgid "For Discord's messages, pictures, captchas and the connections calls start with."
+msgstr "Для Discord «повідомлень, зображень, кетчів і викликів з'єднань починаються з."
+
+msgid "For new messages while Yapfast isn't in front. Clicking one opens the conversation."
+msgstr "Для нових повідомлень, в той час як FastCord не перебуває у передній частині. Клацніть один відкриває бесіду."
+
+msgid "for {} d"
+msgstr "за {} д"
+
+msgid "For {} hours"
+msgstr "Для {} годин"
+
+msgid "for {} hr"
+msgstr "за {} р"
+
+msgid "for {} min"
+msgstr "за {} хв"
+
+msgid "For {} minutes"
+msgstr "Для {} хвилин"
+
+msgid "Frame rate"
+msgstr "Нормативно-правова база"
+
+msgid "Frequently Used"
+msgstr "Часто використовується"
+
+msgid "Frost"
+msgstr "Фосток"
+
+msgid "Frost each pane"
+msgstr "Поза «Ложки»"
+
+msgid "Frosted glass"
+msgstr "Стекло зі скла"
+
+msgid "frosted glass"
+msgstr "змочене скло"
+
+msgid "Full screen"
+msgstr "Повний екран"
+
+msgid "Gallery View"
+msgstr "Галерея Переглянути"
+
+msgid "Gaming"
+msgstr "Про компанію"
+
+msgid "Gg"
+msgstr "Gg"
+
+msgid "GIFs"
+msgstr "GIFs"
+
+msgid "Give your new server a personality with a name and an icon. You can always change it later."
+msgstr "Подаруйте свій новий сервер особистістю з ім'ям та іконою. Ви завжди можете змінити його пізніше."
+
+msgid "Glass edges"
+msgstr "Скляні краї"
+
+msgid "Glow"
+msgstr "Глоденька"
+
+msgid "Go back to vote"
+msgstr "Повернутися до голосування"
+
+msgid "Go Live"
+msgstr "Про нас"
+
+msgid "GPU encoding is unavailable for this stream. Using H.264 on the CPU."
+msgstr "Кодування GPU є недоступним для цього потоку. Використовуючи H.264 на процесорі."
+
+msgid "GPU rendering failed to start, so Yapfast is using software rendering."
+msgstr "GPU рендеринг не вдалося розпочати, тому FastCord використовує програмне забезпечення."
+
+msgid "Gradient"
+msgstr "Випадковий"
+
+msgid "Grain"
+msgstr "Зерно"
+
+msgid "Grayscale"
+msgstr "Сірий"
+
+msgid "Grayscale smooths letter edges with shades of gray. Subpixel uses the display's color channels for sharper edges. None turns smoothing off."
+msgstr "Сірий масштаб розгладжує літерні краї з відтінками сірого. Підпіксель використовує кольорові канали дисплея для заточування країв. Ніяких обертається згладжування."
+
+msgid "Grid View"
+msgstr "Сітка Перегляд"
+
+msgid "group"
+msgstr "группа"
+
+msgid "Gummy"
+msgstr "Gummy"
+
+msgid "Happening now"
+msgstr "Захоплення зараз"
+
+msgid "Headbang"
+msgstr "Headbang"
+
+msgid "Hide Activity Cards"
+msgstr "Приховати карти активності"
+
+msgid "Hide cursor when sharing"
+msgstr "Приховати курсор при обміні"
+
+msgid "Hide Members"
+msgstr "Прихильники"
+
+msgid "Hide post guidelines"
+msgstr "Прихильники по публікаціям"
+
+msgid "Hide preview"
+msgstr "Приховати попередній перегляд"
+
+msgid "Hide Styles"
+msgstr "Приховати стилі"
+
+msgid "Hide Voice Channels"
+msgstr "Приховати голосові канали"
+
+msgid "Higher quality"
+msgstr "Вища якість"
+
+msgid "Hints to your router that voice packets are high priority."
+msgstr "До вашого маршрутизатора, який голосові пакети є високим пріоритетом."
+
+msgid "Hold Alt over a channel or DM to see its newest messages without opening it."
+msgstr "Утримайте Alt через канал або DM, щоб побачити його нові повідомлення без відкриття."
+
+msgid "Hold shift when clearing embeds to skip this modal."
+msgstr "Утриманий зсув при очищенні рельєфів, щоб пропустити цей модаль."
+
+msgid "How far the mouse wheel or touchpad moves lists and message fields."
+msgstr "Наскільки миша або сенсорна панель переходить список і поля повідомлень."
+
+msgid "How letter edges are smoothed. Changes take effect after restarting Yapfast."
+msgstr "Як розгладжуються краї літери. Зміни приймають ефект після перезавантаження FastCord."
+
+msgid "How long your microphone keeps sending after you let go of the key."
+msgstr "Як довго ваш мікрофон зберігає відправку після того, як ви даєте перевагу ключу."
+
+msgid "How loud calls play."
+msgstr "Як програти гучні дзвінки."
+
+msgid "How loud calls send your microphone."
+msgstr "Як гучні дзвінки надсилають мікрофон."
+
+msgid "How loud soundboard sounds play in calls, yours and everyone else's."
+msgstr "Як звучать гучні звуконепроникні звуки в дзвінках, ваших і всіх інших."
+
+msgid "How loud sounds for messages, voice and streams play."
+msgstr "Як голосувати звуки для повідомлень, голосу та потокового передавання."
+
+msgid "How loud the theme's interface sounds play."
+msgstr "Як звучати інтерфейс теми."
+
+msgid "How much data your voice takes. Yapfast sends 128 kbps unless changed."
+msgstr "Скільки даних голосу займає FastCord. Відправляє 128 кбіт/с, якщо змінено."
+
+msgid "How much of an installed theme runs: every animation, the light ones, or none."
+msgstr "Скільки коштує встановлена тема: кожна анімація, світло або ні."
+
+msgid "How much of the noise it takes out."
+msgstr "Скільки шуму він виходить."
+
+msgid "How much of your desktop shows through the window's background."
+msgstr "Скільки вашого робочого столу показує фон вікна."
+
+msgid "How much of your desktop shows through the window's background. Text, menus and popouts stay solid. 0% is the solid window."
+msgstr "Скільки вашого робочого столу показує через фон вікна. Текст, меню та попаути залишаються твердими. 0% - це тверде вікно."
+
+msgid "How much Yapfast writes to its log."
+msgstr "Скільки FastCord написати в свій журнал."
+
+msgid "I acknowledge that by transferring ownership of this server to {}, it officially belongs to them."
+msgstr "Я визнаю, що шляхом передачі права на цей сервер до {}, він офіційно належить до них."
+
+msgid "Icons"
+msgstr "Ікона"
+
+msgid "Ignored accounts"
+msgstr "Ignored акаунти"
+
+msgid "Imported {}."
+msgstr "Імпорт {}."
+
+msgid "In voice"
+msgstr "У голосі"
+
+msgid "In voice for {}"
+msgstr "У голосі за {}"
+
+msgid "Include seconds in message timestamps."
+msgstr "Включіть секунди в тимчасовій кількості повідомлень."
+
+msgid "Incoming call."
+msgstr "Вхідний дзвінок."
+
+msgid "Input"
+msgstr "Вхід"
+
+msgid "Input mode"
+msgstr "Вхідний режим"
+
+msgid "Install a theme from its GitHub repository."
+msgstr "Встановіть тему з репозиторію GitHub."
+
+msgid "Installed themes"
+msgstr "Встановлюються теми"
+
+msgid "Installers are for Windows."
+msgstr "Інсталятори для Windows."
+
+msgid "INTEGRATION"
+msgstr "ІНТЕГРАЦІЯ"
+
+msgid "Integrations"
+msgstr "Інтеграція"
+
+msgid "Interface sound volume"
+msgstr "Інтерфейс звукового об'єму"
+
+msgid "Interface sounds"
+msgstr "Інтерфейсні звуки"
+
+msgid "Invalid Invite"
+msgstr "Інвалідне запрошення"
+
+msgid "INVITE CODE"
+msgstr "ІНВИТ КОД"
+
+msgid "Invite to Voice"
+msgstr "Запрошення до голосу"
+
+msgid "INVITER"
+msgstr "ВИСТАВКА"
+
+msgid "It holds whatever Performance is set to."
+msgstr "Він має те, що продуктивність встановлена."
+
+msgid "It takes almost no processor time and looks better at low bitrates. Off, or without one, Yapfast encodes on the processor."
+msgstr "Займає практично не час роботи процесора і краще виглядає при низьких бітрейтах. Вимкнено, або без того, FastCord кодує на процесорі."
+
+msgid "Its unread messages aren't here anymore."
+msgstr "Не пропустіть своє повідомлення."
+
+msgid "Jellybean"
+msgstr "Jellybean"
+
+msgid "Join"
+msgstr "Зареєструватися"
+
+msgid "Join and hang out."
+msgstr "Приєднатися і висить."
+
+msgid "Join muted and hang out."
+msgstr "Приєднуйся до приглушеного і висить."
+
+msgid "Join the call"
+msgstr "Приєднатися до виклику"
+
+msgid "Join Voice"
+msgstr "Приєднуйтесь до голосу"
+
+msgid "Join {0} to watch {1}'s stream?"
+msgstr "Приєднуйтесь {0}, щоб дивитися {1} 's потік?"
+
+msgid "Joined"
+msgstr "Приєднатися"
+
+msgid "Journal"
+msgstr "Журнали"
+
+msgid "just started"
+msgstr "просто розпочати"
+
+msgid "Keep Editing"
+msgstr "Збережіть редагування"
+
+msgid "Keep it in a file"
+msgstr "Зберігати його в файлі"
+
+msgid "Keeps your mouse pointer out of shared screens and windows. Applies to your next stream."
+msgstr "Зберігайте натискання миші з роздільних екранів та вікон. Застосуйте свій наступний потік."
+
+msgid "Keeps your voice steady as you lean towards the microphone or away from it."
+msgstr "Зберігайте свій голос міцним, як ви не нахиляєте до мікрофона або від нього."
+
+msgid "Kick Members"
+msgstr "Члени удару"
+
+msgid "Kick {}"
+msgstr "Курча {}"
+
+msgid "Language"
+msgstr "Українська"
+
+msgid "Last active {}"
+msgstr "Остання активність {}"
+
+msgid "Last ping:"
+msgstr "Останній пінг:"
+
+msgid "Leave this account on this device."
+msgstr "Залиште цей обліковий запис на цьому пристрої."
+
+msgid "Leave {}"
+msgstr "Лист {}"
+
+msgid "Less"
+msgstr "Уроки"
+
+msgid "less than a minute"
+msgstr "менше, ніж за хвилину"
+
+msgid "Let the theme style people's profiles and media"
+msgstr "Нехай тематичний стиль народні профілі та медіа"
+
+msgid "Let Windows process your microphone"
+msgstr "Нехай процес Windows, мікрофон"
+
+msgid "Level 1"
+msgstr "Рівень 1"
+
+msgid "Level 2"
+msgstr "Рівень 2"
+
+msgid "Level 3"
+msgstr "Рівень 3"
+
+msgid "Level {0} - {1} of {2} available"
+msgstr "Рівень {0} - {1} від {2}"
+
+msgid "Link a Discord account first."
+msgstr "Посилання на обліковий запис Discord."
+
+msgid "Link again"
+msgstr "Зворотній зв'язок"
+
+msgid "Link your Discord account to see its servers and DMs in Yapfast, and join its calls. The login stays on this computer."
+msgstr "Посилання на ваш обліковий запис Discord, щоб побачити його сервери та DMs в FastCord і приєднатися до своїх дзвінків. Логін залишається на цьому комп'ютері."
+
+msgid "Links"
+msgstr "Посилання"
+
+msgid "List View"
+msgstr "Перегляд списку"
+
+msgid "Listening"
+msgstr "Послухати"
+
+msgid "Lists the first eight people in your call at the sidebar's foot."
+msgstr "Списки перших восьми осіб у вашому дзвінку на нозі боковини."
+
+msgid "LIVE"
+msgstr "ЖИТТЄВІ"
+
+msgid "Load More"
+msgstr "Завантажити більше"
+
+msgid "Load more servers"
+msgstr "Завантаження більше серверів"
+
+msgid "Loading discoverable servers..."
+msgstr "Завантаження виділених серверів..."
+
+msgid "Loading members..."
+msgstr "Навантаження членів..."
+
+msgid "Loading more unreads..."
+msgstr "Завантаження більш..."
+
+msgid "Loading pinned messages..."
+msgstr "Завантаження кріплених повідомлень..."
+
+msgid "Loading posts..."
+msgstr "Навантаження повідомлень..."
+
+msgid "Loading public servers..."
+msgstr "Завантаження публічних серверів..."
+
+msgid "Loading the board..."
+msgstr "Завантаження дошки..."
+
+msgid "Loading the full image..."
+msgstr "Завантаження повного зображення..."
+
+msgid "Loading the profile..."
+msgstr "Завантаження профілю..."
+
+msgid "Loading the wishlist..."
+msgstr "Завантаження списку бажань..."
+
+msgid "Loading threads..."
+msgstr "Навантаження ниток..."
+
+msgid "Loading your profile in this server..."
+msgstr "Завантаження профілю в цьому сервері..."
+
+msgid "Loading your profile..."
+msgstr "Завантаження профілю..."
+
+msgid "Local only"
+msgstr "Місцева мова"
+
+msgid "Log"
+msgstr "Логін"
+
+msgid "Log level"
+msgstr "Рівень входу"
+
+msgid "Login"
+msgstr "Логін"
+
+msgid "Longer slowmode"
+msgstr "Тривалий повільний"
+
+msgid "Look and feel"
+msgstr "Дивитися і відчувати себе"
+
+msgid "Looks like this profile is still a work in progress - send them a message to say hi!"
+msgstr "Як виглядає цей профіль, як і раніше робота в прогресі - надсилайте їм повідомлення, щоб сказати Привіт!"
+
+msgid "Main profile"
+msgstr "Головна"
+
+msgid "Mainframe"
+msgstr "Mainframe"
+
+msgid "Make a selection"
+msgstr "Зробіть вибір"
+
+msgid "Make a theme of your own from a colour or a picture."
+msgstr "Зробіть тему своєї справи з кольору або малюнка."
+
+msgid "Make Group Owner"
+msgstr "Зробимо власника групи"
+
+msgid "Manage Privacy"
+msgstr "Управління конфіденційності"
+
+msgid "Mark all as read?"
+msgstr "Познайомитися з усіма як читати?"
+
+msgid "Mark As Read"
+msgstr "Марка як читання"
+
+msgid "Mark {} as a spoiler"
+msgstr "Марк {} як зіпсувач"
+
+msgid "Matrix shows"
+msgstr "Matrix Переглядів"
+
+msgid "Maximum {} places at once."
+msgstr "Максимально {} місць одночасно."
+
+msgid "Medieval"
+msgstr "Середньовіччя"
+
+msgid "Mellow Rhodes"
+msgstr "Mellow Родос"
+
+msgid "Member"
+msgstr "Члени"
+
+msgid "Member Since"
+msgstr "Учасник з"
+
+msgid "Member since {}"
+msgstr "Члени з {}"
+
+msgid "Members cannot be manually added or removed from this role"
+msgstr "Користувачі не можуть бути вручну додані або видалені з цієї ролі"
+
+msgid "members of {}"
+msgstr "членів {}"
+
+msgid "Menus"
+msgstr "Кошик"
+
+msgid "Menus offer Copy ID for servers, channels and people."
+msgstr "Меню пропонують Скопіювати ID для серверів, каналів і людей."
+
+msgid "Message requests"
+msgstr "Запити на повідомлення"
+
+msgid "Messages, names, channels and what you type use Yapfast's own font in every theme."
+msgstr "Повідомлень, імен, каналів і які ви використовуєте FastCord 's власний шрифт в кожній темі."
+
+msgid "Mic test"
+msgstr "Mic тест"
+
+msgid "Mica (light)"
+msgstr "Mica (світло)"
+
+msgid "Mica Alt"
+msgstr "Mica Alt"
+
+msgid "Microphone"
+msgstr "Мікрофони"
+
+msgid "Microphone boost"
+msgstr "Мікрофонний підсилювач"
+
+msgid "MODERATORS"
+msgstr "МОДЕРАТОРИ"
+
+msgid "Modern"
+msgstr "Модернізація"
+
+msgid "Monkey Bars"
+msgstr "Батонні бари"
+
+msgid "More actions"
+msgstr "Більше дій"
+
+msgid "More Options"
+msgstr "Додаткові параметри"
+
+msgid "Most played: {}h"
+msgstr "Найпопулярніші: {} h"
+
+msgid "Motion"
+msgstr "Проксимус"
+
+msgid "Move Down"
+msgstr "Погляд"
+
+msgid "Move Up"
+msgstr "Перемістити"
+
+msgid "Moving pictures"
+msgstr "Переміщення фотографії"
+
+msgid "Music"
+msgstr "Мистецтво"
+
+msgid "Mute post"
+msgstr "Малютний пост"
+
+msgid "Mute Stream"
+msgstr "Малютний потік"
+
+msgid "Mute thread"
+msgstr "Матовна нитка"
+
+msgid "Mute, deafen or talk from any app."
+msgstr "З будь-якого додатку, глухий або розмовний з будь-яким додатком."
+
+msgid "Muted. Nothing you say is sent."
+msgstr "Приглушені. Ніщо ви не скажете"
+
+msgid "My own"
+msgstr "Мій власний"
+
+msgid "My theme"
+msgstr "Моя тема"
+
+msgid "Name a game by its executable, a file name or a full path (Browse finds one), and what to show after Playing. These come before the games Yapfast knows, but a game's Rich Presence comes first."
+msgstr "Ім'я гри за її виконуваних, ім'я файлу або повний шлях (Броузе знаходить один), і що показати після відтворення. Вони приходять до ігор FastCord знає, але гра Rich Presence є першим."
+
+msgid "Nameplate"
+msgstr "Ім'я"
+
+msgid "Neon"
+msgstr "Неон"
+
+msgid "Network"
+msgstr "Веб-сайт"
+
+msgid "Never show as a game"
+msgstr "Ніколи не показувати як гру"
+
+msgid "New Kalimba"
+msgstr "Нова Калімба"
+
+msgid "New Thread"
+msgstr "Нова нитка"
+
+msgid "Nightly"
+msgstr "Нічний"
+
+msgid "NO ACTIVE INVITE LINKS"
+msgstr "БЕЗ АКТИВНИХ ІНВИТНИХ ЛІНКІВ"
+
+msgid "No apps match your search."
+msgstr "Немає додатків, які відповідають вашому пошуку."
+
+msgid "No Bans"
+msgstr "Ні Банки"
+
+msgid "No blocked account matches that."
+msgstr "Ні заблокований обліковий запис, який відповідає."
+
+msgid "No camera found. Connect one and try again."
+msgstr "Не знайдено камери. З'єднайте один і спробуйте знову."
+
+msgid "No channel's name matches that."
+msgstr "Не відповідає назв каналів."
+
+msgid "No Connections"
+msgstr "Немає підключень"
+
+msgid "No conversations match."
+msgstr "Ні бесіди матчу."
+
+msgid "No favorite GIFs match your search."
+msgstr "Ви не хочете шукати подарунки."
+
+msgid "No friends match."
+msgstr "Немає друзів матчу."
+
+msgid "No GIFs match your search."
+msgstr "Немає GIF-файлів, які відповідають вашому пошуку."
+
+msgid "No Keybind Set"
+msgstr "No Keybind Set"
+
+msgid "No keybind set"
+msgstr "Немає комплекту ключів"
+
+msgid "No keyring is running"
+msgstr "Немає ключів працює"
+
+msgid "No Logs Yet"
+msgstr "Ні Журнали Yet"
+
+msgid "No microphone found. Connect one, then refresh."
+msgstr "Не знайдено мікрофона. З'єднайте один, потім освіжте."
+
+msgid "No microphones found. Connect one, then reopen this menu."
+msgstr "Не знайдено мікрофонів. З'єднайте один, потім перекрийте цей меню."
+
+msgid "No mutual friends yet - perfect time to make a new connection"
+msgstr "Ніяких друзів - ідеальний час, щоб зробити новий зв'язок"
+
+msgid "No one else has joined yet."
+msgstr "Ні один ще долучився."
+
+msgid "No one found."
+msgstr "Не знайдено."
+
+msgid "No one found. For Matrix, type a full id such as @name:example.org."
+msgstr "Не знайдено. Для Matrix, введіть повну id, наприклад @name:example.org."
+
+msgid "No posts match the selected tags."
+msgstr "Немає повідомлень, які відповідають вибраним тегам."
+
+msgid "No reason provided"
+msgstr "Немає причин, що надаються"
+
+msgid "No recent messages"
+msgstr "Недавні повідомлення"
+
+msgid "No regions available"
+msgstr "Немає доступних регіонів"
+
+msgid "No results found"
+msgstr "Немає результатів"
+
+msgid "No Server Tag"
+msgstr "Немає тегів сервера"
+
+msgid "No servers in common"
+msgstr "Немає серверів у загальному режимі"
+
+msgid "No servers matched your search."
+msgstr "Немає серверів, які відповідають вашому пошуку."
+
+msgid "No settings match \"{}\"."
+msgstr "Немає настройок матчу \" {} \"."
+
+msgid "No speakers found. Connect one, then reopen this menu."
+msgstr "Не знайдено динаміків. З'єднайте один, потім перекрийте цей меню."
+
+msgid "No speakers found. Connect some, then refresh."
+msgstr "Не знайдено динаміків. З'єднайте деякі, потім освіжте."
+
+msgid "No stickers match your search."
+msgstr "Немає наклейки, які відповідають вашому пошуку."
+
+msgid "Nobody else is in the call yet."
+msgstr "Нікому ще в дзвінку."
+
+msgid "Noise suppression"
+msgstr "Пригнічення шуму"
+
+msgid "Noise suppression is off."
+msgstr "Пригнічення шуму вимкнено."
+
+msgid "Noise suppression strength"
+msgstr "Міцність пригнічення шуму"
+
+msgid "None found"
+msgstr "Не знайдено"
+
+msgid "Not in stage channels. A server's own sound comes before the one for all servers. Choosing one needs Nitro."
+msgstr "Не на сценічних каналах. Власний звук сервера надходить до одного для всіх серверів. Вибираючи один необхідний Nitro."
+
+msgid "Not sending"
+msgstr "Не відправляйте"
+
+msgid "Not set"
+msgstr "Не знайдено"
+
+msgid "Note: Members with the \"Mention @everyone, @here, and All Roles\" permission will always be able to ping this role."
+msgstr "Примітка: Члени з \"Ментіоном @everyone, @here, і всі ролі\" завжди зможуть пінгувати цю роль."
+
+msgid "Nothing going on right now."
+msgstr "Ніщо не йде прямо зараз."
+
+msgid "Nothing on the board yet."
+msgstr "Ніщо на дошці ще немає."
+
+msgid "Nothing on their wishlist."
+msgstr "Ніщо на своєму списку бажань."
+
+msgid "Nothing on your board yet."
+msgstr "Ніщо на дошці ще немає."
+
+msgid "Nothing on your wishlist yet."
+msgstr "Ніщо на Вашому бажанні."
+
+msgid "Notification Settings"
+msgstr "Налаштування сповіщення"
+
+msgid "Notification sounds"
+msgstr "Звуки маніпуляції"
+
+msgid "Notifications disabled"
+msgstr "Повідомлення вимкнено"
+
+msgid "Objects"
+msgstr "Об'єкти"
+
+msgid "Off while your microphone goes out raw or in stereo. See Advanced, below."
+msgstr "Вимкніть, коли мікрофон виходить сирою або в стерео. Див. Розширений, нижче."
+
+msgid "Off while your microphone goes out raw or in stereo: voice activity sends all the time."
+msgstr "Вимкнено, коли мікрофон виходить на сиру або в стерео: голосова активність відправляє весь час."
+
+msgid "Off, a channel shows at once."
+msgstr "Від, канал показує один раз."
+
+msgid "Off, a menu's lists open and fold at once."
+msgstr "Вимкніть список меню, відкрийте та складіть один раз."
+
+msgid "Off, everyone's pictures, colours and profiles show as they made them."
+msgstr "Вимкнено, всі фотографії, кольори та профілі, як вони зробили їх."
+
+msgid "Off, it brings the open window forward."
+msgstr "Вимкнено, це приносить вікно відкритим."
+
+msgid "Off, neither their pictures nor their levels are asked for."
+msgstr "Вимкнено, ані їх фотографії, ані їхні рівні."
+
+msgid "Off, only the Activity heading stays, and its eye shows them again."
+msgstr "Вимкнено, тільки заголовок діяльності залишаються, і його очі показує їх знову."
+
+msgid "Off, text keeps its shadow and outline and takes less drawing."
+msgstr "Вимкнено, текст зберігає його тінь і окреслює і приймає менший малюнок."
+
+msgid "Off, the Inbox and Help go to the channel's header."
+msgstr "Вимкніть, встановіть прапорець і допоможи перейти на заголовок каналу."
+
+msgid "Off, the name keeps the role's first colour."
+msgstr "Вимкнено ім'я зберігає перший колір ролі."
+
+msgid "Off, the top keeps the card's own colour and no banner is asked for."
+msgstr "Вимкнено, топ зберігає власний колір картки та не запрошує банер."
+
+msgid "Off, the tray icon has its own choice."
+msgstr "Вимкнено, іконка для лотка має власний вибір."
+
+msgid "Off, you join muted and unmute when you're ready."
+msgstr "Ви приєднаєтесь і не змийте, коли ви готові."
+
+msgid "Offline, sync paused"
+msgstr "Оффлайн, синхронізація пауза"
+
+msgid "OLDER POSTS"
+msgstr "ОЛДЕРЖАВИ"
+
+msgid "OLDER THREADS"
+msgstr "ОЛЬДЕРЖАВИ"
+
+msgid "on @{}"
+msgstr "від @ {}"
+
+msgid "On hover"
+msgstr "На конюшину"
+
+msgid "Once moderators begin moderating, you can moderate the moderation here."
+msgstr "Після запуску модераторів ви можете модерувати модерацію тут."
+
+msgid "Only people you invite and moderators can see"
+msgstr "Тільки люди, які ви запрошують і модератори можуть бачити"
+
+msgid "Only people you invite and moderators can see. You can invite new people by @mentioning them."
+msgstr "Ви можете запросити нових людей за допомогою @mentioning."
+
+msgid "Only visible to you"
+msgstr "Тільки видимі для вас"
+
+msgid "Only you and the others in this call can hear you. Nobody else, not even Discord, can listen in."
+msgstr "Тільки ви і інші в цьому дзвінку можуть почути вас. Ніхто інший, не навіть Discord, може слухатися."
+
+msgid "OP"
+msgstr "OP"
+
+msgid "Open"
+msgstr "Відкрито"
+
+msgid "Open beside"
+msgstr "Відкрита сторона"
+
+msgid "Open in Discord"
+msgstr "Відкрито в Discord"
+
+msgid "Open in full view"
+msgstr "Відкрийте для себе повний вигляд"
+
+msgid "Open the Inbox by pressing CMD+I, and mark your top message as read with CMD+Shift+E."
+msgstr "Відкрийте Inbox, натиснувши CMD+I, і позначте своє повідомлення про те, як читати з CMD+Shift+E."
+
+msgid "Open the Inbox by pressing CTRL+I, and mark your top message as read with CTRL+Shift+E."
+msgstr "Відкрийте Inbox, натиснувши CTRL + I, і позначте своє повідомлення про те, як читати з CTRL + Shift+E."
+
+msgid "Open Voice"
+msgstr "Відкриті голоси"
+
+msgid "Open Yapfast"
+msgstr "Відкрито FastCord"
+
+msgid "Original message was deleted"
+msgstr "Оригінальне повідомлення було видалено"
+
+msgid "Other people's profiles"
+msgstr "Інші профілі людей"
+
+msgid "Other sounds are sent when they're 18 dB louder still. The bar is your microphone after noise suppression and at its volume, as Yapfast hears it to decide."
+msgstr "Інші звуки направляються, коли ще більше 18 дБ. Бар є вашим мікрофоном після шумопоглинання і на його об'ємі, так як FastCord чує його, щоб вирішити."
+
+msgid "Others still show here when they type."
+msgstr "Інші, як і раніше відображають тут, коли вони типу."
+
+msgid "Outbound packet loss rate:"
+msgstr "Вимкнути швидкість втрати пакета:"
+
+msgid "Output"
+msgstr "Випадковий"
+
+msgid "Past what your microphone can reach, so loud sounds clip."
+msgstr "Встановити, що ваш мікрофон може досягати, так гучний кліп звуків."
+
+msgid "Pause"
+msgstr "Пауза"
+
+msgid "Peeking doesn't mark it read."
+msgstr "Опитування не позначить його читати."
+
+msgid "People & body"
+msgstr "Люди та тіла"
+
+msgid "Per-server Profiles"
+msgstr "Профілі сервера Per-server"
+
+msgid "Per-server profiles"
+msgstr "Профільи сервера Per-server"
+
+msgid "Performance"
+msgstr "Випробувано"
+
+msgid "Performance and motion"
+msgstr "Продуктивність і рух"
+
+msgid "Permissions not synced with category: "
+msgstr "Дозволяє не синхронізуватися за категоріями: "
+
+msgid "Permissions synced with category: "
+msgstr "Дозволяє скопіювати за категоріями: "
+
+msgid "Permissions: {n} permission enabled"
+msgid_plural "Permissions: {n} permissions enabled"
+msgstr[0] "Дозвіл: {n} дозвіл включений"
+msgstr[1] "Дозвілля: {n} дозволи включено"
+msgstr[2] "Дозвілля: {n} дозволи включено"
+
+msgid "Pick an emoji for your message."
+msgstr "Виберіть смайл для вашого повідомлення."
+
+msgid "Pick an emoji for your status."
+msgstr "Виберіть смайли для вашого стану."
+
+msgid "Pick an emoji to react with."
+msgstr "Підберіть смайлики для реагації."
+
+msgid "Picked in the system's dialog"
+msgstr "Вибрані в діалоговому вікні системи"
+
+msgid "pinned messages"
+msgstr "анульовані повідомлення"
+
+msgid "Pins"
+msgstr "Пилки"
+
+msgid "Play animations"
+msgstr "Грати анімації"
+
+msgid "Plays to everyone in a voice channel or DM call as you join it."
+msgstr "Грати на всіх в голосовому каналі або DM виклик, як ви приєднаєтеся до нього."
+
+msgid "Plays your voice back to you, with your noise suppression and volumes."
+msgstr "Відтворює ваш голос назад до вас, з придушенням шуму та обсягами."
+
+msgid "Please only use numbers, letters, underscores _ , or periods."
+msgstr "Будь ласка, користуйтеся номерами, літерами, символами _, або періодами."
+
+msgid "Poll closed"
+msgstr "Закрили"
+
+msgid "Pop"
+msgstr "Поза «69»"
+
+msgid "Pop Out Stream"
+msgstr "Попмузика"
+
+msgid "Pop Out User"
+msgstr "Поповнення користувача"
+
+msgid "Pop Out Video"
+msgstr "Поза «69»"
+
+msgid "Post"
+msgstr "Пошти"
+
+msgid "post"
+msgstr "Пошти"
+
+msgid "Posting..."
+msgstr "Розсилка..."
+
+msgid "Pre-release"
+msgstr "Попереднє видання"
+
+msgid "Preparing…"
+msgstr "Підготовка..."
+
+msgid "Press a key..."
+msgstr "Прес-релізи"
+
+msgid "Press Enter to choose a file for {}"
+msgstr "Натисніть Enter, щоб вибрати файл для {}"
+
+msgid "Press Enter to run /{}"
+msgstr "Натисніть Enter, щоб запустити / {}"
+
+msgid "Preview formatting"
+msgstr "Форматування перегляду"
+
+msgid "Preview unavailable"
+msgstr "Огляд 0"
+
+msgid "Preview {}"
+msgstr "Попередній перегляд {}"
+
+msgid "Primary"
+msgstr "Головна"
+
+msgid "Prism"
+msgstr "Призм"
+
+msgid "Privacy"
+msgstr "Конфіденційність"
+
+msgid "Privacy and sync"
+msgstr "Конфіденційність та синхронізація"
+
+msgid "Privacy Policy"
+msgstr "Політика конфіденційності"
+
+msgid "Private Server"
+msgstr "Статус на сервери"
+
+msgid "Processing..."
+msgstr "Переробка..."
+
+msgid "Profile Effect & Frame"
+msgstr "Розширення профілю та кадри"
+
+msgid "Profile theme"
+msgstr "Тематика профілю"
+
+msgid "Profiles"
+msgstr "Профілі"
+
+msgid "Pronouns"
+msgstr "Проноуни"
+
+msgid "Pronouns can be up to {} characters."
+msgstr "Ноуни можуть бути до {} символів."
+
+msgid "Proxy"
+msgstr "Проксі"
+
+msgid "Push to talk activate"
+msgstr "Натисніть, щоб поділитися активами"
+
+msgid "Push to talk deactivate"
+msgstr "Пошати говорити деактивувати"
+
+msgid "Push to talk keybind"
+msgstr "Push для розмови keybind"
+
+msgid "Quality of Service high packet priority"
+msgstr "Якість сервісу високого класу пакету"
+
+msgid "Quality preset for the GPU encoder"
+msgstr "Якість пресету для енкодера GPU"
+
+msgid "QUESTION"
+msgstr "ЗАПИТАННЯ"
+
+msgid "Quit"
+msgstr "Кайт"
+
+msgid "Quit from the tray icon's menu."
+msgstr "Перевірити з меню іконки лотка."
+
+msgid "Raises a quiet microphone before anything else hears it."
+msgstr "Займає тихий мікрофон, перш ніж все інше чути його."
+
+msgid "Raw microphone"
+msgstr "Сирий мікрофон"
+
+msgid "React to post"
+msgstr "Реакція на пост"
+
+msgid "Reactions"
+msgstr "Редакція"
+
+msgid "Reading"
+msgstr "Читання"
+
+msgid "Reading picture..."
+msgstr "Читання картини..."
+
+msgid "Recently Active"
+msgstr "Недавній активний"
+
+msgid "Reconnect asks Discord to try again now."
+msgstr "Відключення просить Discord спробувати знову зараз."
+
+msgid "Record"
+msgstr "Записатися"
+
+msgid "Record keybind"
+msgstr "Запис брелоків"
+
+msgid "Record voice message"
+msgstr "Запис голосового повідомлення"
+
+msgid "Records both channels of your microphone or audio interface and sends them apart."
+msgstr "Записи як каналів мікрофона, так і аудіо інтерфейсу, а також відправляє їх окремо."
+
+msgid "Reduces animations, hover effects and other moving effects."
+msgstr "Знижує анімацію, ефект конюшини та інші рухомі ефекти."
+
+msgid "REGION OVERRIDE"
+msgstr "ОБЛАДНАННЯ ЕКСПОРТУ"
+
+msgid "Region:"
+msgstr "Регіон:"
+
+msgid "Remove All Embeds"
+msgstr "Видалити всі вбудовування"
+
+msgid "Remove answer"
+msgstr "Видалити відповідь"
+
+msgid "Remove Avatar"
+msgstr "Видалити Avatar"
+
+msgid "Remove Banner"
+msgstr "Видалити банер"
+
+msgid "Remove From Group"
+msgstr "Видалити з групи"
+
+msgid "Remove From Top"
+msgstr "Видалити зверху"
+
+msgid "Remove Keybind"
+msgstr "Видалити Keybind"
+
+msgid "Remove member"
+msgstr "Видалити учасника"
+
+msgid "Remove Vote"
+msgstr "Видалити Vote"
+
+msgid "Remove {0} from role {1}?"
+msgstr "Видалити {0} від ролі {1}?"
+
+msgid "Remove {}"
+msgstr "Знімання {}"
+
+msgid "Reopen post"
+msgstr "Відкрите повідомлення"
+
+msgid "Reopen thread"
+msgstr "Відкрита нитка"
+
+msgid "Reopen {}"
+msgstr "Відкрито {}"
+
+msgid "Replace server previews in closed folders with a single coloured icon."
+msgstr "Замінити перегляд сервера у закритих папках з одним кольоровим іконкою."
+
+msgid "Replying to {0}: {1}"
+msgstr "Відповісти на {0}: {1}"
+
+msgid "REQUESTS — {}"
+msgstr "ЗАПИТАННЯ — {}"
+
+msgid "Reset Avatar"
+msgstr "Скинути Avatar"
+
+msgid "Reset Banner"
+msgstr "Зареєструвати банер"
+
+msgid "Resolution"
+msgstr "Редакція"
+
+msgid "RESOLVING INVITE"
+msgstr "ВИСТАВКА САЙТУ"
+
+msgid "Restarting…"
+msgstr "Перезавантаження..."
+
+msgid "Restore"
+msgstr "Відновити"
+
+msgid "Return to Yapfast"
+msgstr "Повернутися до FastCord"
+
+msgid "Revoke Ban"
+msgstr "Рекомендаційний банк"
+
+msgid "Revoking..."
+msgstr "Відкликання..."
+
+msgid "RNNoise"
+msgstr "RNNoise"
+
+msgid "Role/Member"
+msgstr "Роль/Метер"
+
+msgid "ROLES – {}"
+msgstr "РОСЛИН – {}"
+
+msgid "Runs the effects Windows and your sound driver add to the microphone."
+msgstr "Виконує ефекти Windows і драйвер звуку додають в мікрофон."
+
+msgid "Sakura"
+msgstr "Sakura"
+
+msgid "save"
+msgstr "Зберегти"
+
+msgid "Save game"
+msgstr "Заощаджувати гру"
+
+msgid "Save Image"
+msgstr "Зберегти зображення"
+
+msgid "Save or cancel the theme being edited first."
+msgstr "Заощаджуйте або скасуйте тему, що було відредаговано."
+
+msgid "Save Video"
+msgstr "Збережіть відео"
+
+msgid "Save {}"
+msgstr "Економія {}"
+
+msgid "Science & Tech"
+msgstr "Науково-технічні науки"
+
+msgid "Screen or window"
+msgstr "Екран або вікно"
+
+msgid "Screen sharing uses the graphics card's video encoder."
+msgstr "Перегляд екрана використовує відеоредакцію графіки карти."
+
+msgid "SCREENS"
+msgstr "КРЕДИТ"
+
+msgid "Scroll speed"
+msgstr "Швидкість прокрутки"
+
+msgid "Search channels"
+msgstr "Пошук каналів"
+
+msgid "Search Favorites"
+msgstr "Пошук уподобань"
+
+msgid "Search for Thread Name"
+msgstr "Пошук по назві ниток"
+
+msgid "Search installed apps"
+msgstr "Пошук встановлених додатків"
+
+msgid "Search Klipy"
+msgstr "Пошук кліпи"
+
+msgid "Search Members"
+msgstr "Пошук членів"
+
+msgid "Search members"
+msgstr "Пошук членів"
+
+msgid "Search mutual friends"
+msgstr "Пошук взаємних друзів"
+
+msgid "Search posts"
+msgstr "Пошук поштових повідомлень"
+
+msgid "Search Results"
+msgstr "Результати пошуку"
+
+msgid "Search results"
+msgstr "Результати пошуку"
+
+msgid "Search Roles"
+msgstr "Пошук ролей"
+
+msgid "Secret Service is unavailable. Credentials are in a private file readable by your Linux user."
+msgstr "Таємна служба є недоступною. Потенціали в приватному файлі, що читається користувачем Linux."
+
+msgid "Secure connection"
+msgstr "Безпечне підключення"
+
+msgid "See Thread"
+msgstr "Дивитися нитки"
+
+msgid "See what your camera shows before a call does."
+msgstr "Дивись, що ваша камера показує до дзвінка."
+
+msgid "See {} more"
+msgstr "Див {} докладніше"
+
+msgid "See-through"
+msgstr "Почати"
+
+msgid "See-through window"
+msgstr "Дивитися вікно"
+
+msgid "Select All"
+msgstr "Виберіть все"
+
+msgid "Select one answer"
+msgstr "Виберіть одну відповідь"
+
+msgid "Select one or more answers"
+msgstr "Виберіть одну або більше відповідей"
+
+msgid "Select up to 30 members to add to role {}"
+msgstr "Виберіть до 30 членів, щоб додати до ролі {}"
+
+msgid "Select where you want to share this message."
+msgstr "Виберіть, де ви хочете поділитися цим повідомленням."
+
+msgid "Send"
+msgstr "Відправити"
+
+msgid "Send ({})"
+msgstr "Відправлення ({})"
+
+msgid "Send packets before joining a call"
+msgstr "Відправте пакети перед вступом на дзвінок"
+
+msgid "Send TTS Messages"
+msgstr "Надіслати повідомлення TTS"
+
+msgid "Sending"
+msgstr "Відправлення"
+
+msgid "Sends your microphone as it comes, for a mic you already process yourself."
+msgstr "Відправляє мікрофон, як він приходить, для миття ви вже обробляєте себе."
+
+msgid "Sent excessive DMs to non-friend server members in last 24 hrs"
+msgstr "Відхилити зайві DM до нефридних користувачів сервера в останні 24 години"
+
+msgid "SENT — {}"
+msgstr "СТЕНТ — {}"
+
+msgid "SERVER"
+msgstr "СЕРВІС"
+
+msgid "Server"
+msgstr "Статус на сервери"
+
+msgid "server"
+msgstr "Сервери"
+
+msgid "Server avatar"
+msgstr "Сервер аватара"
+
+msgid "Server banner"
+msgstr "Статус на сервери"
+
+msgid "Server boosting since {}"
+msgstr "Серверний прискорювач з {}"
+
+msgid "Server Boosts"
+msgstr "Статус на сервери"
+
+msgid "SERVER NAME"
+msgstr "ЗАМОВИТИ НАМ"
+
+msgid "Server name"
+msgstr "Назва сервера"
+
+msgid "Server nickname"
+msgstr "Серверний нік"
+
+msgid "Server Template"
+msgstr "Статус на сервери"
+
+msgid "Set how loud each one is, as a share of the event volume. 0% turns a sound off."
+msgstr "Встановити, як голосувати кожен, як частка об'єму події. 0% вимкнено звук."
+
+msgid "Set up a keyring"
+msgstr "Встановити ключ"
+
+msgid "Share my activity"
+msgstr "Поділіться своєю діяльністю"
+
+msgid "Sharing"
+msgstr "Шприц"
+
+msgid "Sharper, at twice the CPU"
+msgstr "Точилка, в двічі на процесорі"
+
+msgid "Shortcuts"
+msgstr "Шорти"
+
+msgid "Shorter slowmode"
+msgstr "Швидке повільне"
+
+msgid "Show"
+msgstr "Почати"
+
+msgid "Show Activity Cards"
+msgstr "Показати карти активності"
+
+msgid "Show All"
+msgstr "Показати всі"
+
+msgid "Show boost goal"
+msgstr "Показати кінцеві цілі"
+
+msgid "Show Discord's bar"
+msgstr "Показати Discord 's bar"
+
+msgid "Show Members"
+msgstr "Показати учасників"
+
+msgid "Show My Own Camera"
+msgstr "Показати свою власну камеру"
+
+msgid "Show Non-Video Participants"
+msgstr "Показати не відео-учасники"
+
+msgid "Show post guidelines"
+msgstr "Повідомлення про подачу документів"
+
+msgid "Show Styles"
+msgstr "Показати стилі"
+
+msgid "Show user avatars"
+msgstr "Показати аватари користувача"
+
+msgid "Show who's in the call under Voice Connected"
+msgstr "Показати, хто в дзвінку під голосовим підключенням"
+
+msgid "Showing {} member"
+msgstr "Перегляди {}"
+
+msgid "Showing {} members"
+msgstr "Перегляди {}"
+
+msgid "Showing {}, an installed theme. Choose one above, or manage it in Themes."
+msgstr "Показати {}, встановлена тема. Виберіть один вище, або керувати ним в темах."
+
+msgid "Shows your own stream's preview at its resolution and frame rate."
+msgstr "Показує попередній перегляд потоку у своїй роздільній здатності та частоті кадрів."
+
+msgid "Sidebar and member list"
+msgstr "Список учасників"
+
+msgid "Sign out of Yapfast"
+msgstr "З FastCord"
+
+msgid "Signs Yapfast out of Discord on this computer."
+msgstr "Ознаки FastCord з Discord на цьому комп'ютері."
+
+msgid "Slide submenus open"
+msgstr "Відкритий підменус"
+
+msgid "Small avatars before names in the Compact message display."
+msgstr "Невеликі аватари перед іменами в Компактному відображенні повідомлення."
+
+msgid "Smileys & emotion"
+msgstr "Посмішки та емоції"
+
+msgid "So you can see them from anywhere in the app."
+msgstr "Так ви можете бачити їх з будь-якої точки в додатку."
+
+msgid "Soft marimba"
+msgstr "М'який марімба"
+
+msgid "Solid"
+msgstr "Супутникові"
+
+msgid "Some networks that block calls let them through after a few small packets."
+msgstr "Деякі мережі, які блокують дзвінки, дозволяють їх через кілька невеликих пакетів."
+
+msgid "Some programs Yapfast takes for games aren't. Name one by its executable, a file name or a full path (Browse finds one), or by the name shown after Playing, and it isn't shown as the game you play."
+msgstr "Деякі програми FastCord беруть на ігри не є. Ім'я одного за її виконанням, ім'я файлу або повний шлях (див. один), або ім'я, показано після відтворення, і це не відображається як гра, яку ви граєте."
+
+msgid "Some routers or internet service providers may misbehave when this is set. Takes effect when you rejoin the call."
+msgstr "Деякі маршрутизатори або інтернет-провайдери можуть помилитися, коли це встановлено. Приймає ефект, коли ви будете радіти виклику."
+
+msgid "someone"
+msgstr "Хто-небудь"
+
+msgid "Sort & View"
+msgstr "Сортування та перегляд"
+
+msgid "SORT BY"
+msgstr "ЗАМОВИТИ"
+
+msgid "Sound set"
+msgstr "Звуковий набір"
+
+msgid "Soundboard disabled when deafened"
+msgstr "Відключені звукові плати при глухих"
+
+msgid "Soundboard disabled when server muted"
+msgstr "Відключені звукові плати при підключенні сервера"
+
+msgid "Soundboard disabled when suppressed"
+msgstr "Відключені звукові плати при при пригніченні"
+
+msgid "Source"
+msgstr "Зареєструватися"
+
+msgid "Space between message groups"
+msgstr "Простір між групами повідомлень"
+
+msgid "SPAM — {}"
+msgstr "Спам — {}"
+
+msgid "Speakers"
+msgstr "Спікери"
+
+msgid "Speaking"
+msgstr "Просування"
+
+msgid "Speaking restricted"
+msgstr "Вимова обмежена"
+
+msgid "Spends the whole bitrate on every moment, quiet ones too, rather than on average."
+msgstr "Сприяє цілій бітрейті на кожен момент, тихі, а не в середньому."
+
+msgid "Stable"
+msgstr "Стабільний"
+
+msgid "Start watching multiple streams"
+msgstr "Почати перегляд кількох потоків"
+
+msgid "Started by "
+msgstr "Почати "
+
+msgid "Starting and closing"
+msgstr "Початок та закриття"
+
+msgid "Starting the conversation..."
+msgstr "Почати розмову..."
+
+msgid "Starting Yapfast while it runs opens another Yapfast, with its own window and tray icon."
+msgstr "Починаючи FastCord, поки він працює ще FastCord, з власним вікном і піктограмою."
+
+msgid "Stay On Top"
+msgstr "Зареєструватися"
+
+msgid "Stereo microphone"
+msgstr "Стерео мікрофон"
+
+msgid "Sticker: {}"
+msgstr "Наклейка: {}"
+
+msgid "Stills themes' animations and effects, and GIFs, emoji and stickers. Accessibility has it too."
+msgstr "Анімація тем і ефекти, а також GIF-файли, смайлики та наклейки. Доступність має це теж."
+
+msgid "Stop"
+msgstr "Зареєструватися"
+
+msgid "Stop covering {}"
+msgstr "Зупинка покриття {}"
+
+msgid "Stop recording"
+msgstr "Стоп запис"
+
+msgid "Stop watching"
+msgstr "Зупинити перегляд"
+
+msgid "Stream"
+msgstr "Потоки"
+
+msgid "Stream Settings"
+msgstr "Налаштування потоку"
+
+msgid "Stream volume"
+msgstr "Об'єм потоку"
+
+msgid "Submenus"
+msgstr "Нарвегія"
+
+msgid "Subpixel"
+msgstr "Підпилювачі"
+
+msgid "Such as avatars and profile banners."
+msgstr "Такі як аватари і профільні банери."
+
+msgid "Such as their own noise suppression. Off, Yapfast skips them, as they can muffle your voice on top of Yapfast's. Turn it on if your microphone sounds worse without them, as some laptop microphones can."
+msgstr "Так само, як і власне пригнічення шуму. Від FastCord пропускає їх, так як вони можуть заглушувати голос на вершині FastCord 's. Увімкніть його, якщо ваші мікрофони погіршуються без них, оскільки деякі мікрофони для ноутбуків можуть."
+
+msgid "Switch channel"
+msgstr "Вимикач канал"
+
+msgid "Switch voice channel"
+msgstr "Перемикач голосового каналу"
+
+msgid "Switch voice channel?"
+msgstr "Перемикач голосового каналу?"
+
+msgid "Symbols"
+msgstr "Символи"
+
+msgid "System"
+msgstr "Система"
+
+msgid "System default"
+msgstr "За замовчуванням системи"
+
+msgid "TAGS"
+msgstr "ТАГС"
+
+msgid "TAGS (REQUIRED)"
+msgstr "ТАГС (ОБЛАДНАННЯ)"
+
+msgid "Take out your room's echo"
+msgstr "Зробіть свій номер в номері"
+
+msgid "Takes background noise out of your microphone."
+msgstr "Виконує фоновий шум з мікрофона."
+
+msgid "Takes out tags like utm_source and fbclid, and share ids from YouTube, Spotify and X."
+msgstr "Вимкніть теги, такі як utm_source і fbclid, а також діляться ids від YouTube, Spotify і X."
+
+msgid "Tell everyone a bit about yourself"
+msgstr "Повідомляємо про себе"
+
+msgid "Tell this server a bit about yourself"
+msgstr "Покажіть цей сервер трохи про себе"
+
+msgid "Tempo"
+msgstr "Теґи"
+
+msgid "Temporarily stop new direct messages from being sent between members in your server. Friends can still DM each other, moderators can still DM members, and your Apps can still DM members."
+msgstr "Тимчасово припиняйте нові прямі повідомлення від відправки між членами вашого сервера. Друзі можуть все ще DM один, модератори можуть все ще DM-учасники, і ваші програми можуть бути як і раніше DM-члени."
+
+msgid "Temporarily stop new members from joining this server via invite or vanity links."
+msgstr "Тимчасово припиняйте нові члени з приєднання до цього сервера за допомогою запрошених або фурнітурних посилань."
+
+msgid "Terms of Service"
+msgstr "Умови надання послуг"
+
+msgid "TEXT CHANNELS"
+msgstr "TEXT CHANNELS ТЕХНІКА"
+
+msgid "Text, menus and popouts stay solid."
+msgstr "Текст, меню та додатки залишаються твердими."
+
+msgid "The AppImage has no folder."
+msgstr "Додаток не має папки."
+
+msgid "The AppImage's own path isn't known."
+msgstr "Власний шлях AppImage не відомий."
+
+msgid "The badges Discord lists on a profile, and the levels its tooltips show."
+msgstr "Списки на значках Discord на профілі, а рівень його інструментальних точок шоу."
+
+msgid "The banner picture at the top of a profile card, and its colour."
+msgstr "Картина банера у верхній частині профільної картки та її колір."
+
+msgid "The bio can be up to {} characters."
+msgstr "Біо може бути до {} символів."
+
+msgid "The bitrate follows what Discord estimates your connection carries. Fast motion at a low bitrate looks blocky to viewers."
+msgstr "У бітрейт означають, що Discord оцінює ваше з'єднання. Швидкий рух на малому бітрейті виглядає блокно для глядачів."
+
+msgid "The box over the DM list opens the quick switcher instead of filtering the list."
+msgstr "Коробка над Список DM відкриває швидкий вимикач замість фільтрування списку."
+
+msgid "The call stays connected while you browse other conversations."
+msgstr "Під час перегляду інших розмов перейде виклик."
+
+msgid "The colours that run across a name with a gradient or holographic role colour."
+msgstr "Кольори, які виконуються в ім'я з градієнтом або голографічним кольором ролі."
+
+msgid "The Discord token is stored in a file on this computer that only your user can read."
+msgstr "Про нас Discord токени зберігаються в файлі на цьому комп'ютері, тільки ваш користувач може прочитати."
+
+msgid "The download of {} couldn't be verified, so it wasn't installed."
+msgstr "Завантаження {} не може бути перевірено, тому це не було встановлено."
+
+msgid "The frost's light wash over the blur."
+msgstr "Легка промивання морозу над розмиттям."
+
+msgid "The instrument Yapfast's sounds play on."
+msgstr "Інструмент FastCord \"s звуки грають на."
+
+msgid "The keys you hold while you talk."
+msgstr "Під час розмови ви тримаєте ключі."
+
+msgid "The level meter isn't available on this system yet."
+msgstr "На цій системі ще не доступний метр рівня."
+
+msgid "The line and emoji under your name."
+msgstr "Лінія та смайлики під Вашим ім'ям."
+
+msgid "The links still go to the same page."
+msgstr "На тій же сторінці з’являються посилання."
+
+msgid "The log is empty."
+msgstr "Лог порожній."
+
+msgid "The message you added will not be sent to slowmode channel: {}."
+msgstr "Повідомлення, що ви додали, не буде відправлено на повільний канал: {}."
+
+msgid "The message you added will not be sent to slowmode channels: {}."
+msgstr "Повідомлення, що ви додали, не буде відправлено на повільні канали: {}."
+
+msgid "the Microsoft Store"
+msgstr "Магазин Microsoft"
+
+msgid "The new version didn't pass its start-up check."
+msgstr "Нова версія не пройшла перевірку."
+
+msgid "The new version wouldn't start: {}."
+msgstr "Нова версія не стартувала: {}."
+
+msgid "The new version's start-up check took too long."
+msgstr "Займав ще довгий час новий варіант."
+
+msgid "The order of the day, month and year."
+msgstr "Порядок дня, місяця та року."
+
+msgid "the other channel"
+msgstr "інший канал"
+
+msgid "The pictures behind people's rows in the member list and on your account card."
+msgstr "Знімки за рядами користувачів у списку учасників та на карті облікового запису."
+
+msgid "The release's signature doesn't check out, so nothing was installed."
+msgstr "Підпис випуску не перевіряється, тому нічого не було встановлено."
+
+msgid "The release's signature is for another release, so nothing was installed."
+msgstr "Підпис релізу на інший випуск, тому нічого не було встановлено."
+
+msgid "The release's sums are too large to be right."
+msgstr "Суми релізу занадто великі, щоб бути правими."
+
+msgid "The release's sums aren't text."
+msgstr "Суми релізу не є текстом."
+
+msgid "The server has limited who can see this profile."
+msgstr "Сервер має обмежений, який може бачити цей профіль."
+
+msgid "The server list and channels, and the conversation, are each their own sheet of glass. Off, the whole window is one."
+msgstr "Список серверів і каналів, і бесіда, кожен власний аркуш скла. Вимкнено, весь вікно є одним."
+
+msgid "The server's boost progress bar over its channels."
+msgstr "Перехід сервера над каналами."
+
+msgid "The soft edge a theme puts round text."
+msgstr "М'який край тема надягає круглий текст."
+
+msgid "The theme's art, colours and layout stay."
+msgstr "Мистецтво теми, кольори та планування."
+
+msgid "The theme's sounds for messages, mentions and calls, in place of Yapfast's."
+msgstr "Звуки теми для повідомлень, згадки та дзвінки, у місці FastCordР."
+
+msgid "The update stopped partway."
+msgstr "Оновлення припинило пересувну частину."
+
+msgid "The update's path has a character the installer can't be started with."
+msgstr "Шлях оновлення має символ, який не може бути запущений."
+
+msgid "The window can be see-through only while the GPU draws it. Turn on GPU rendering in Advanced."
+msgstr "Вікно можна побачити лише в той час як графічний процесор виводить його. Увімкніть рендеринг GPU у розширеному режимі."
+
+msgid "The window can't be see-through on Windows yet."
+msgstr "Вікно ще не можна побачити на Windows."
+
+msgid "The window's title counts mentions and DMs waiting either way."
+msgstr "Заголовок вікна згадує і DM чекають як спосіб."
+
+msgid "Theme"
+msgstr "Теґи"
+
+msgid "Theme & Banner"
+msgstr "Теми та банери"
+
+msgid "Theme marketplace"
+msgstr "Тематичний ринок"
+
+msgid "Theme options"
+msgstr "Тематичні параметри"
+
+msgid "Themes' animations stay still, and animated images stop playing."
+msgstr "Анімація на тему: «Темати» продовжується, а анімаційні образи."
+
+msgid "There are no channels to browse."
+msgstr "Не існує каналів для перегляду."
+
+msgid "There are no messages in this thread yet."
+msgstr "Не існує повідомлень в цій нитки."
+
+msgid "There are no posts yet."
+msgstr "Ще немає постів."
+
+msgid "There are no recent messages in this thread."
+msgstr "Не існує останніх повідомлень в цій нитки."
+
+msgid "There's no AppImage for this version yet."
+msgstr "Для цієї версії немає програми."
+
+msgid "There's no download for your system yet."
+msgstr "Ви не можете завантажити для вашої системи."
+
+msgid "There's no Windows installer for this version yet."
+msgstr "Для цієї версії ще немає Windows."
+
+msgid "These are accounts from other platforms. Connecting them here can unlock new features on Discord, like the ability to share what you're currently listening to, get paid safely and securely, and more."
+msgstr "Ці облікові записи з інших платформ. Підключаючи їх тут можна розблокувати нові функції на Discord, як можливість поділитися тим, що ви в даний час прослуховуєте, оплачується безпечно і надійно, і багато іншого."
+
+msgid "These include third-party services you've given permission to access your Discord account. You can review what each app can do and revoke access anytime."
+msgstr "До послуг третіх осіб ви маєте дозвіл на доступ до облікового запису Discord. Ви можете переглянути те, що кожен додаток може здійснюватися і відкликати доступ в будь-який час."
+
+msgid "This action will remove the link between your Discord account and {}"
+msgstr "Ця дія виведе посилання між обліковим записом Discord та {}"
+
+msgid "This channel doesn't have any pinned messages yet."
+msgstr "Цей канал не має ніяких пінованих повідомлень."
+
+msgid "This conversation doesn't have any pinned messages yet."
+msgstr "Ця бесіда не має ніяких засвідчених повідомлень."
+
+msgid "This copy can't update itself. Get the new version from the release page."
+msgstr "Ця копія не може оновити себе. Отримайте нову версію з сторінки релізу."
+
+msgid "This device"
+msgstr "Пристрої"
+
+msgid "This form has a part Yapfast can't fill yet. Use it in Discord."
+msgstr "Ця форма є частиною FastCord ще не може заповнювати. Використовуйте її в Discord."
+
+msgid "This is Awkward"
+msgstr "Це Awkward"
+
+msgid "This release doesn't publish SHA256SUMS.txt."
+msgstr "Цей реліз не публікує SHA256SUMS.txt."
+
+msgid "This release isn't signed, so it can't be installed from here."
+msgstr "Цей реліз не підписаний, тому він не може бути встановлений звідси."
+
+msgid "This server has every boost perk."
+msgstr "Цей сервер має кожен поштовх."
+
+msgid "This theme doesn't set a window look, so yours shows."
+msgstr "Ця тема не встановлює вікно вигляду, тому ваші шоу."
+
+msgid "This theme keeps the window solid. Choose My own to set your own."
+msgstr "Ця тема зберігає вікно твердим. Виберіть власний, щоб встановити свій власний."
+
+msgid "This theme makes the window {0}% see-through, {1}. Choose My own to set your own."
+msgstr "Ця тема робить вікно {0}% прорив, {1}. Виберіть власний для встановлення власної."
+
+msgid "This will mark all your unmuted channels as read. Are you sure you want to continue?"
+msgstr "Це буде відмітити всі ваші невимушені канали, як читати. Ви впевнені, що ви хочете продовжити?"
+
+msgid "This will remove all embeds on this message for everyone."
+msgstr "Це дозволить видалити всі посольства на цьому повідомленні для всіх."
+
+msgid "This will transfer ownership of {0} to {1}. This cannot be undone!"
+msgstr "Це передасть право власності {0} до {1}. Це не може бути неоновим!"
+
+msgid "This wishlist is private."
+msgstr "Цей список бажань є приватним."
+
+msgid "thread"
+msgstr "нитки"
+
+msgid "THREAD NAME"
+msgstr "ЦЕНА ЗА ЧАС:"
+
+msgid "THREAD NAME (OPTIONAL)"
+msgstr "НАМ (ОПІОНАЛ)"
+
+msgid "Time format"
+msgstr "Часовий формат"
+
+msgid "Time to impress them with your taste...drop an invite link to your favorite server"
+msgstr "Час вразити їх зі смаком..drop запрошувати посилання на улюблений сервер"
+
+msgid "Timed out for {}"
+msgstr "Час на {}"
+
+msgid "TITLE"
+msgstr "ТИТЛИЙ"
+
+msgid "Title"
+msgstr "Заголовок"
+
+msgid "Title bar"
+msgstr "Назва бару"
+
+msgid "To hide avatars, go to Accessibility and select Compact under Chat Message Display."
+msgstr "Щоб приховати аватари, перейдіть на доступність і виберіть Компактний під час відображення повідомлення чату."
+
+msgid "Too long by {}"
+msgstr "Довгий на {}"
+
+msgid "Toon"
+msgstr "Навігація"
+
+msgid "Transfer Group Ownership"
+msgstr "Власники групи трансферу"
+
+msgid "Transfer ownership of this group to {}?"
+msgstr "Передача володіння цією групою до {}?"
+
+msgid "Transparency"
+msgstr "Прозорість"
+
+msgid "Travel & places"
+msgstr "Подорожі та місця"
+
+msgid "Tray icon"
+msgstr "Ікона під старовину"
+
+msgid "Try sending a new invite"
+msgstr "Поспішайте поспілкуватися з новими пропозиціями"
+
+msgid "Turning it off gives them back to the app that had them."
+msgstr "Увімкніть його, відпустіть їх назад до програми, яка мала їх."
+
+msgid "Type a name to find people you know on Discord, or a full Matrix id such as @name:example.org."
+msgstr "Введіть ім'я, щоб знайти людей, які ви знаєте на Discord, або повну Matrix id, таку як @name:example.org."
+
+msgid "Type a name to find people you know on Discord."
+msgstr "Введіть ім'я, щоб знайти людей, які ви знаєте на Discord."
+
+msgid "Type or paste an emoji"
+msgstr "Тип або вставте смайлики"
+
+msgid "Type your answer"
+msgstr "Введіть свою відповідь"
+
+msgid "Unable to load server profile"
+msgstr "Увімкніть профіль сервера завантаження"
+
+msgid "Unfollow post"
+msgstr "Недоліки повідомлення"
+
+msgid "Unignore"
+msgstr "Унігнор"
+
+msgid "Unknown key"
+msgstr "Невідомий ключ"
+
+msgid "Unknown Server"
+msgstr "Невідомий сервер"
+
+msgid "Unlink"
+msgstr "Незв'язок"
+
+msgid "Unlink {}"
+msgstr "Нелінк {}"
+
+msgid "Unlock with Nitro"
+msgstr "Розблокування з Nitro"
+
+msgid "Unlocked"
+msgstr "Розблокувати"
+
+msgid "Unmute post"
+msgstr "Непрозорий пост"
+
+msgid "Unmute thread"
+msgstr "Непрозора нитка"
+
+msgid "Unread messages"
+msgstr "Непрочитані повідомлення"
+
+msgid "Up to {}"
+msgstr "До {}"
+
+msgid "Update available · {}"
+msgstr "Доступно оновлення · {}"
+
+msgid "Updates"
+msgstr "Оновити"
+
+msgid "Upgrade Nitro"
+msgstr "Оновлення Nitro"
+
+msgid "Upload Icon"
+msgstr "Завантажити іконку"
+
+msgid "Upload Server Icon"
+msgstr "Завантаження іконки сервера"
+
+msgid "Uploading... {}%"
+msgstr "Завантаження... {}%"
+
+msgid "Use channel default"
+msgstr "Використання за замовчуванням каналів"
+
+msgid "Use plain folder icons"
+msgstr "Використовуйте іконки папок звичайний"
+
+msgid "User can't talk in server until they change their member name"
+msgstr "Користувач не може говорити на сервері, доки вони змінюють ім'я користувача"
+
+msgid "User volume"
+msgstr "Об'єм користувача"
+
+msgid "USERNAME"
+msgstr "USERNAME (ШУРНАМ)"
+
+msgid "USES"
+msgstr "ЗАМОВИТИ"
+
+msgid "Uses a little more processing, and your voice goes out 10 ms later."
+msgstr "Використовуйте трохи більше обробки, і ваш голос виходить на 10 мс пізніше."
+
+msgid "Uses about {} KB of upload a second, and a weak connection may drop more of it."
+msgstr "Використовуйте близько {} КБ завантажити другий, а слабке з'єднання може зменшити більше."
+
+msgid "Uses more resources and applies to the next stream."
+msgstr "Використовуйте більше ресурсів і поширюється на наступний потік."
+
+msgid "Vampyre"
+msgstr "Vampyre"
+
+msgid "Video and streams"
+msgstr "Відео та потокові відео"
+
+msgid "View"
+msgstr "Переглянути"
+
+msgid "View All Activity"
+msgstr "Переглянути всі дії"
+
+msgid "View all unreads ›"
+msgstr "Переглянути останнє непрочитане повідомлення ›"
+
+msgid "VIEW AS"
+msgstr "ПЕРЕГЛЯД ЯК"
+
+msgid "View Server Icon"
+msgstr "Перегляд іконки сервера"
+
+msgid "View Server Subscription Insights"
+msgstr "Перегляд інформації про підписку на сервер"
+
+msgid "Visual density"
+msgstr "Візуальна щільність"
+
+msgid "Voice & Video Settings"
+msgstr "Налаштування голосових та відео"
+
+msgid "Voice activity sends when you speak. Push to talk sends while you hold a key."
+msgstr "Голосова активність надсилається, коли ви спілкуєтесь. Натисніть, щоб поговорити над тим, як ви тримаєте ключ."
+
+msgid "VOICE CHANNELS"
+msgstr "ВОЙСЬКІ ЗМІНИ"
+
+msgid "Voice processing"
+msgstr "Обробка голосу"
+
+msgid "Voice Settings"
+msgstr "Параметри голосу"
+
+msgid "Voice stays connected while you browse other conversations."
+msgstr "Голос залишається підключеним під час перегляду інших розмов."
+
+msgid "Vote"
+msgstr "Голосування"
+
+msgid "Votes"
+msgstr "Голоси"
+
+msgid "Waiting for {}'s picture..."
+msgstr "Чекає на {} 's картина..."
+
+msgid "Watch"
+msgstr "Про нас"
+
+msgid "Watch Stream"
+msgstr "Дивитися потік"
+
+msgid "Watch stream"
+msgstr "Перегляд потоку"
+
+msgid "Watch stream?"
+msgstr "Дивитися потік?"
+
+msgid "Watching: {}"
+msgstr "Спостереження: {}"
+
+msgid "We broke something. Come back later."
+msgstr "Ми зламали щось. Повернемося пізніше."
+
+msgid "We searched far and wide. Unfortunately, no results were found."
+msgstr "На жаль, не знайдено результатів."
+
+msgid "Wear headphones, or it echoes."
+msgstr "Навушники засихають, або він лунає."
+
+msgid "What people in the server are playing, above its member list."
+msgstr "Які люди в сервері грають, над його списком."
+
+msgid "What question do you want to ask?"
+msgstr "Що ви хочете запитати?"
+
+msgid "When GIFs, stickers, emoji and other moving pictures play."
+msgstr "Коли GIFs, наклейки, смайлики та інші рухомі фотографії грають."
+
+msgid "Where would you like to go?"
+msgstr "Де б ви хотіли піти?"
+
+msgid "Where your login is kept"
+msgstr "Де зберігається ваш логін"
+
+msgid "Whether a row's submenu opens beside the menu or folds down inside it."
+msgstr "Якщо підменю рядка відкривається біля меню або розгортається всередині нього."
+
+msgid "Which helps when you write apps that use the Discord API."
+msgstr "Що допомагає при написанні додатків, які використовують API Discord."
+
+msgid "Whispers and shouts still come through as they are."
+msgstr "В'язі і шаути все ще приходять через те, що вони є."
+
+msgid "Window"
+msgstr "Вікно"
+
+msgid "WINDOWS"
+msgstr "ЗАМОВИТИ"
+
+msgid "With a message's menu open, 1 to 4 add the four reactions at its top."
+msgstr "З меню повідомлення відкрийте, 1 до 4 додайте чотири реакції у верхній частині."
+
+msgid "With a notification, until you come back to Yapfast."
+msgstr "З повідомленням, доки ви повернетеся до FastCord."
+
+msgid "Yapfast can't watch keys in other apps on this system yet"
+msgstr "FastCord не може дивитися ключі в інших додатках на цій системі, але"
+
+msgid "Yapfast can't write to its own folder."
+msgstr "FastCord не може писати на власну папку."
+
+msgid "Yapfast can't write to the AppImage's folder."
+msgstr "FastCord не може записатися на папку AppImage."
+
+msgid "Yapfast couldn't watch keys in other apps"
+msgstr "FastCord не може дивитися ключі в інших додатках"
+
+msgid "Yapfast doesn't open when your computer starts."
+msgstr "FastCord не працює при запуску комп'ютера."
+
+msgid "Yapfast has no folder."
+msgstr "FastCord не має папки."
+
+msgid "Yapfast hasn't seen anyone with this role yet."
+msgstr "FastCord не бачив нікого з цією роллю."
+
+msgid "Yapfast is offline"
+msgstr "FastCord автономний"
+
+msgid "Yapfast keeps your login in the system keyring, and none is running. It can keep it in a file that only your user can read instead."
+msgstr "FastCord зберігає ваш логін у ключі системи, і ніхто не працює. Він може зберігати його в файлі, який тільки користувач може прочитати замість того, щоб."
+
+msgid "Yapfast looks for games among the programs running, and on Linux takes the Rich Presence games send."
+msgstr "FastCord дивиться на ігри серед програм, які працюють, і на Linux приймає Rich Presence ігор."
+
+msgid "Yapfast lost the X server's keys"
+msgstr "FastCord втратив ключі сервера X"
+
+msgid "Yapfast sends your voice when it's louder than the handle."
+msgstr "FastCord відправляє ваш голос, коли він голосує, ніж ручка."
+
+msgid "Yapfast {} is available"
+msgstr "FastCord {} доступна"
+
+msgid "Yapfast's voice processing hears one channel, so stereo goes out raw. Others hear stereo in Discord's desktop app and Yapfast. The browser and phones may play it as mono."
+msgstr "FastCord 's голосова обробка чути один канал, тому стерео виходить сирою. Інші чують стерео в Discord 's настільний додаток і FastCord. Переглядач і телефони можуть грати його як моно."
+
+msgid "You can add {n} more friend."
+msgid_plural "You can add {n} more friends."
+msgstr[0] "Ви можете додати {n} ще один."
+msgstr[1] "Ви можете додати {n} більше друзів."
+msgstr[2] "Ви можете додати {n} більше друзів."
+
+msgid "You can hold down shift when clicking "
+msgstr "Ви можете увімкнути зсув при натисканні "
+
+msgid "You can't change your nickname in this server."
+msgstr "Ви не можете змінити свій нікзак в цьому сервері."
+
+msgid "You cannot deny this permission to {} because it will deny it to you as well. Allow another role or yourself before trying again."
+msgstr "Ви не можете заперечувати це дозвіл на {}, оскільки він заперечить вас, а також. Дозволити іншу роль або себе перед спробою знову."
+
+msgid "You don't have any activity here"
+msgstr "Ви не маєте ніякої активності тут"
+
+msgid "You don't have any friends in common"
+msgstr "Ви не маєте ніяких друзів"
+
+msgid "You don't have any servers in common"
+msgstr "Ви не маєте ніяких серверів у загальному обсязі"
+
+msgid "You have unsaved changes. Are you sure you want to discard them?"
+msgstr "У вас є незбережені зміни. Ви впевнені, що ви хочете відкинути їх?"
+
+msgid "You haven't authorized any apps."
+msgstr "Ви не авторизовані будь-які програми."
+
+msgid "You haven't banned anybody...\nbut if and when you must, do not hesitate!"
+msgstr "Ви не можете заборонити будь-якого тіла... але якщо і коли ви повинні, не соромтеся!"
+
+msgid "You haven't blocked anyone."
+msgstr "Ви не заблокували всіх."
+
+msgid "You may notice delayed audio at 250 ms or higher. If the problem persists, disconnect and try again.{}"
+msgstr "Ви можете помітити затримку звуку в 250 мс або вище. Якщо проблема зберігається, відключіть і спробуйте знову. {}"
+
+msgid "You must unfollow this category to add or remove specific channels."
+msgstr "Ви повинні не дотримуватися цієї категорії, щоб додати або видалити конкретні канали."
+
+msgid "YOU SENT AN INVITE TO JOIN A SERVER"
+msgstr "ВИ СТУДАТИ ІНСТИТУТ ДЛЯ ЗАБЕЗПЕЧЕННЯ СЕРВЕРА"
+
+msgid "YOU SENT AN INVITE, BUT"
+msgstr "ВАМ ВИСТАВКУ, АЛЕ"
+
+msgid "You will no longer be able to access features of the \"{}\" connection on your Discord account. You will also be removed from servers that require it."
+msgstr "Ви більше не зможете отримати доступ до функцій \" {} \" з'єднанням на обліковому записі Discord. Ви також будете видалені з серверів, які вимагають його."
+
+msgid "You're all caught up!"
+msgstr "Ти все спійманий!"
+
+msgid "You're already in {0}. Leave it and join {1} to watch {2}'s stream?{3}"
+msgstr "Ти вже в {0}. Залишити його і приєднатися {1}, щоб дивитися {2} 's потік? {3}"
+
+msgid "You're already in {0}. Leave it and join {1}?{2}"
+msgstr "Ви вже в {0}. Залиште його і приєднайте {1}? {2}"
+
+msgid "You're here alone. Stay as long as you like; others can join later."
+msgstr "Ви тут самотні. Проживання до тих пір, поки вам не сподобалося; інші можуть приєднатися пізніше."
+
+msgid "You're in the preview"
+msgstr "Ви в попередньому перегляді"
+
+msgid "You're timed out in this server until {}."
+msgstr "У цьому сервері до {}."
+
+msgid "YOU'VE BEEN INVITED TO JOIN A SERVER"
+msgstr "ВИ БУДУТЬ ЗНАЙДАТИСЯ ДО ЗАБЕЗПЕЧЕННЯ"
+
+msgid "YOU'VE BEEN INVITED, BUT"
+msgstr "ВАМ БУЛО ВИСТАВКУ, АЛЕ"
+
+msgid "Your desktop doesn't offer Yapfast global shortcuts"
+msgstr "Ваш робочий стіл не пропонує FastCord глобальних скорочень"
+
+msgid "Your desktop draws the window's title bar and buttons. Off, Yapfast draws its own."
+msgstr "На робочому столі виводиться панель заголовків вікон і гудзики. Від, FastCord малює власне."
+
+msgid "Your Discord account keeps this setting, so it's the same in Discord's apps."
+msgstr "Ваш обліковий запис Discord зберігає цю налаштування, тому це те ж саме в додатках Discord 's."
+
+msgid "Your display name style, server tag, profile effect and avatar decoration are on your profile card, under Edit Profile."
+msgstr "Ваш стиль ім'я дисплея, тег сервера, ефект профілю та прикраса аватара знаходяться на вашій карті профілю, під Редагувати профіль."
+
+msgid "Your display name, pronouns, avatar, banner and bio."
+msgstr "Ваше ім'я дисплея, проноуни, аватар, банер і біо."
+
+msgid "Your Matrix notification rules decide"
+msgstr "Ваші правила повідомлення Matrix вирішують"
+
+msgid "Your microphone's volume still applies after. A boost goes past what the microphone can reach, so loud sounds clip."
+msgstr "Після того, як ваш мікрофон все ще діє. Прискорюється, що мікрофон може досягти, так гучні звуки кліпу."
+
+msgid "Your own font"
+msgstr "Ваш власний шрифт"
+
+msgid "your package manager"
+msgstr "Менеджер по пакету"
+
+msgid "Your roles on this Discord server don't let you join this channel."
+msgstr "Ваші ролі на цьому сервері Discord не дозволяють приєднатися до цього каналу."
+
+msgid "Your sound volumes and Do Not Disturb still apply."
+msgstr "Ваші звукові об’єми і не турбують все ще."
+
+msgid "Your system blurs what's behind the window, as strongly as it blurs its own."
+msgstr "Ваша система відкидає, що за вікном, так само, як вона відчувала себе."
+
+msgid "Your system doesn't support blur behind windows, so this is tint only."
+msgstr "Ваша система не підтримує розмиття за вікнами, тому це лише розфарбовування."
+
+msgid "Your theme lays messages out its own way, so they keep its layout."
+msgstr "Ваша тема виводить повідомлення самостійно, тому вони зберігають свій макет."
+
+msgid "Your wishlist is private: only you can see it."
+msgstr "Ваш список бажань є приватним: тільки ви можете побачити його."
+
+msgid "Zoom in"
+msgstr "Зомбі в"
+
+msgid "Zoom out"
+msgstr "ЗАМОВИТИ"
+
+msgid "{0} and {1} are"
+msgstr "{0} і {1} є"
+
+msgid "{0} here. {1}"
+msgstr "{0} тут. {1}"
+
+msgid "{0} hr {1} min"
+msgstr "{0} р {1} хв"
+
+msgid "{0} of {1} available"
+msgstr "{0} від {1}"
+
+msgid "{0} reacted by {1}"
+msgstr "{0} реагував {1}"
+
+msgid "{0} since {1}"
+msgstr "{0} з {1}"
+
+msgid "{0} since {1} on {2}"
+msgstr "{0} з {1} на {2}"
+
+msgid "{0}, {1} and {2} are"
+msgstr "{0}, {1} та {2}"
+
+msgid "{0}, {1} and {2} others are"
+msgstr "{0}, {1} та {2} інші"
+
+msgid "{0}, {1}, and {2}"
+msgstr "{0}, {1}, і {2}"
+
+msgid "{0}, {1}, {2}, and {3}"
+msgstr "{0}, {1}, {2}, і {3}"
+
+msgid "{0}/{1} Boosts"
+msgstr "{0} / {1} Боости"
+
+msgid "{0}:{1}:{2} elapsed"
+msgstr "{0}: {1}: {2} клаптяв"
+
+msgid "{n} account"
+msgid_plural "{n} accounts"
+msgstr[0] "{n} рахунок"
+msgstr[1] "{n} акаунти"
+msgstr[2] "{n} акаунти"
+
+msgid "{n} Boost"
+msgid_plural "{n} Boosts"
+msgstr[0] "{n} Боост"
+msgstr[1] "{n} Боости"
+msgstr[2] "{n} Боости"
+
+msgid "{n} channel"
+msgid_plural "{n} channels"
+msgstr[0] "{n} канал"
+msgstr[1] "{n} канали"
+msgstr[2] "{n} канали"
+
+msgid "{n} day"
+msgid_plural "{n} days"
+msgstr[0] "{n} день"
+msgstr[1] "{n} днів"
+msgstr[2] "{n} днів"
+
+msgid "{n} day ago"
+msgid_plural "{n} days ago"
+msgstr[0] "{n} день тому"
+msgstr[1] "{n} днів тому"
+msgstr[2] "{n} днів тому"
+
+msgid "{n} hour"
+msgid_plural "{n} hours"
+msgstr[0] "{n} час"
+msgstr[1] "{n} час"
+msgstr[2] "{n} час"
+
+msgid "{n} hr ago"
+msgid_plural "{n} hrs ago"
+msgstr[0] "{n} hr назад"
+msgstr[1] "{n} hrs назад"
+msgstr[2] "{n} hrs назад"
+
+msgid "{n} Item"
+msgid_plural "{n} Items"
+msgstr[0] "{n} Товар"
+msgstr[1] "{n} Предмети"
+msgstr[2] "{n} Предмети"
+
+msgid "{n} joined thread"
+msgid_plural "{n} joined threads"
+msgstr[0] "{n} приєдналася нитка"
+msgstr[1] "{n} приєдналися нитки"
+msgstr[2] "{n} приєдналися нитки"
+
+msgid "{n} Member"
+msgid_plural "{n} Members"
+msgstr[0] "{n} Учасник"
+msgstr[1] "{n} Учасники"
+msgstr[2] "{n} Учасники"
+
+msgid "{n} member"
+msgid_plural "{n} members"
+msgstr[0] "{n} р"
+msgstr[1] "{n} членів"
+msgstr[2] "{n} членів"
+
+msgid "{n} Message"
+msgid_plural "{n} Messages"
+msgstr[0] "{n} Повідомлення"
+msgstr[1] "{n} Повідомлення"
+msgstr[2] "{n} Повідомлення"
+
+msgid "{n} min ago"
+msgid_plural "{n} mins ago"
+msgstr[0] "{n} хв назад"
+msgstr[1] "{n} хвилин тому"
+msgstr[2] "{n} хвилин тому"
+
+msgid "{n} minute"
+msgid_plural "{n} minutes"
+msgstr[0] "{n} хвилини"
+msgstr[1] "{n} хвилин"
+msgstr[2] "{n} хвилин"
+
+msgid "{n} month ago"
+msgid_plural "{n} months ago"
+msgstr[0] "{n} місяців тому"
+msgstr[1] "{n} місяців тому"
+msgstr[2] "{n} місяців тому"
+
+msgid "{n} more Boost to reach {0}."
+msgid_plural "{n} more Boosts to reach {0}."
+msgstr[0] "{n} більше Boost до {0} р."
+msgstr[1] "{n} більше Boosts для досягнення {0}."
+msgstr[2] "{n} більше Boosts для досягнення {0}."
+
+msgid "{n} Mutual Friend"
+msgid_plural "{n} Mutual Friends"
+msgstr[0] "{n} Мутуальний Друг"
+msgstr[1] "{n} Мутуальні друзі"
+msgstr[2] "{n} Мутуальні друзі"
+
+msgid "{n} Mutual Server"
+msgid_plural "{n} Mutual Servers"
+msgstr[0] "{n} Мутуальний сервер"
+msgstr[1] "{n} Mutual Сервери"
+msgstr[2] "{n} Mutual Сервери"
+
+msgid "{n} other"
+msgid_plural "{n} others"
+msgstr[0] "{n} Інше"
+msgstr[1] "{n} інші"
+msgstr[2] "{n} інші"
+
+msgid "{n} other active thread"
+msgid_plural "{n} other active threads"
+msgstr[0] "{n} іншої активної нитки"
+msgstr[1] "{n} інші активні нитки"
+msgstr[2] "{n} інші активні нитки"
+
+msgid "{n} Result"
+msgid_plural "{n} Results"
+msgstr[0] "{n} Результат"
+msgstr[1] "{n} Результати"
+msgstr[2] "{n} Результати"
+
+msgid "{n} second"
+msgid_plural "{n} seconds"
+msgstr[0] "{n} другий"
+msgstr[1] "{n} секунд"
+msgstr[2] "{n} секунд"
+
+msgid "{n} Slot"
+msgid_plural "{n} Slots"
+msgstr[0] "{n} Слот"
+msgstr[1] "{n} Слоти"
+msgstr[2] "{n} Слоти"
+
+msgid "{n} slot available"
+msgid_plural "{n} slots available"
+msgstr[0] "{n} слот доступний"
+msgstr[1] "{n} слоти доступні"
+msgstr[2] "{n} слоти доступні"
+
+msgid "{n} vote"
+msgid_plural "{n} votes"
+msgstr[0] "{n} голос"
+msgstr[1] "{n} голосів"
+msgstr[2] "{n} голосів"
+
+msgid "{n} week"
+msgid_plural "{n} weeks"
+msgstr[0] "{n} тиждень"
+msgstr[1] "{n} тижнів"
+msgstr[2] "{n} тижнів"
+
+msgid "{n} year ago"
+msgid_plural "{n} years ago"
+msgstr[0] "{n} рік назад"
+msgstr[1] "{n} роки тому"
+msgstr[2] "{n} роки тому"
+
+msgid "{} \"typing...\" while you write. Others still show here when they type."
+msgstr "{} \"підписання...\" при натисканні. Інші ще показують тут, коли вони типу."
+
+msgid "{} (not connected)"
+msgstr "{} (не підключено)"
+
+msgid "{} (unavailable in a Discord outage)"
+msgstr "{} (недоступно в проходженні Discord)"
+
+msgid "{} calling"
+msgstr "{} викл"
+
+msgid "{} calling you."
+msgstr "{} викликати вас."
+
+msgid "{} copy"
+msgstr "{} копія"
+
+msgid "{} Device"
+msgstr "{} Пристрої"
+
+msgid "{} doesn't have any activity to share here"
+msgstr "{} не має ніякої активності, щоб поділитися тут"
+
+msgid "{} doesn't match the sum the release published."
+msgstr "{} не відповідає сумі опублікованого релізу."
+
+msgid "{} Events"
+msgstr "{} Події"
+
+msgid "{} fps"
+msgstr "{} fps"
+
+msgid "{} hr"
+msgstr "{} р"
+
+msgid "{} in the call."
+msgstr "{} у дзвінку."
+
+msgid "{} is"
+msgstr "{} р"
+
+msgid "{} is thinking…"
+msgstr "{} - мислення..."
+
+msgid "{} left"
+msgstr "{} лівий"
+
+msgid "{} MB. Yapfast restarts when it's done."
+msgstr "{} MB. FastCord перезавантажує, коли це зроблено."
+
+msgid "{} Member"
+msgstr "{} Учасник"
+
+msgid "{} Members"
+msgstr "{} Учасники"
+
+msgid "{} members"
+msgstr "{} членів"
+
+msgid "{} min"
+msgstr "{} хв"
+
+msgid "{} new message"
+msgstr "{} нове повідомлення"
+
+msgid "{} Online"
+msgstr "{} Інтернет"
+
+msgid "{} Only the server owner can change this setting if they have 2FA enabled."
+msgstr "{} Тільки власник сервера може змінити цю установку, якщо у них є 2FA включений."
+
+msgid "{} people"
+msgstr "{} осіб"
+
+msgid "{} The channel stays here when empty."
+msgstr "{} Канал залишається тут, коли порожній."
+
+msgid "{} To change this setting, first enable 2FA on your account."
+msgstr "{} Для зміни цієї налаштування спочатку ввімкніть 2FA на свій рахунок."
+
+msgid "{} tracks this week"
+msgstr "{} треки на цьому тижні"
+
+msgid "{} updates this copy."
+msgstr "{} оновлення цієї копії."
+
+msgid "{} Volume"
+msgstr "{} Об'єм"
+
+msgid "{} wants to message you"
+msgstr "{} хоче повідомлення вам"
+
+msgid "{} which messages notify: usually DMs and mentions."
+msgstr "{} повідомлень, які вказують на: зазвичай DM і згадки."
+
+msgid "{} · End-to-end encrypted"
+msgstr "{} · Зашифрований End-to-end"
+
+msgid "{} · Preview unavailable"
+msgstr "{} · Попередній перегляд 0"
+
+msgid "{} · Sample"
+msgstr "{} · Приклад"
+
+msgid "{} · Secure connection"
+msgstr "{} · Надійне підключення"
+
+msgid "{} • applies to all server members"
+msgstr "{} • застосовується до всіх користувачів сервера"
+
+msgid "{}'s screen"
+msgstr "{} 's екран"
+
+msgid "{}'s Stream"
+msgstr "{} 's Потік"
+
+msgid "{}d left"
+msgstr "{} д лівий"
+
+msgid "{}h left"
+msgstr "{} г лівий"
+
+msgid "{}m left"
+msgstr "{} м лівий"
+
+msgid "{}mo ago"
+msgstr "{} мо назад"
+
+msgid "{}s ago"
+msgstr "{} s назад"
+
+msgid "{}w ago"
+msgstr "{} w назад"
+
+msgid "·  Poll closed"
+msgstr "· Замкнено"
+
+msgid "• enter to"
+msgstr "• вводити"
+
+msgctxt "12-hour time"
+msgid "{time} {period}"
+msgstr "{time} {period}"
+
+msgctxt "long date"
+msgid "{day} {month} {year}"
+msgstr "{day} {month} {year}"
+
+msgctxt "long date"
+msgid "{month} {day}, {year}"
+msgstr "{month} {day}, {year}"
+
+msgctxt "long date"
+msgid "{year}-{month}-{day}"
+msgstr "{year}-{month}-{day}"
+
+msgctxt "month"
+msgid "April"
+msgstr "Квітень"
+
+msgctxt "month"
+msgid "August"
+msgstr "Серпень"
+
+msgctxt "month"
+msgid "December"
+msgstr "Грудень"
+
+msgctxt "month"
+msgid "February"
+msgstr "Лютий"
+
+msgctxt "month"
+msgid "January"
+msgstr "Січень"
+
+msgctxt "month"
+msgid "July"
+msgstr "Липня"
+
+msgctxt "month"
+msgid "June"
+msgstr "Червень"
+
+msgctxt "month"
+msgid "March"
+msgstr "Березень"
+
+msgctxt "month"
+msgid "May"
+msgstr "Травень"
+
+msgctxt "month"
+msgid "November"
+msgstr "Листопад"
+
+msgctxt "month"
+msgid "October"
+msgstr "Жовтень"
+
+msgctxt "month"
+msgid "September"
+msgstr "Вересень"
+
+msgctxt "period"
+msgid "AM"
+msgstr "AM"
+
+msgctxt "period"
+msgid "PM"
+msgstr "PM"
+
+msgctxt "short date"
+msgid "{day}/{month}/{year}"
+msgstr "{day}/{month}/{year}"
+
+msgctxt "short date"
+msgid "{month}/{day}/{year}"
+msgstr "{month}/{day}/{year}"
+
+msgctxt "short date"
+msgid "{year}-{month}-{day}"
+msgstr "{year}-{month}-{day}"
+
+msgctxt "window look"
+msgid "Clear"
+msgstr "Прозорий"

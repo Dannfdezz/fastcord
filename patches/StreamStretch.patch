@@ -1,0 +1,76 @@
+diff --git a/crates/yapfast-iced/src/video.rs b/crates/yapfast-iced/src/video.rs
+--- a/crates/yapfast-iced/src/video.rs
++++ b/crates/yapfast-iced/src/video.rs
+@@ -670,6 +670,46 @@
+     })
+ }
+ 
++/// Stretch only received landscape streams narrower than 16:9, and only
++/// if their viewport is wider. Respect normal cameras, previews and portrait video.
++fn should_stretch_stream(key: &str, width: f32, height: f32, tile_width: f32, tile_height: f32) -> bool {
++    if !key.starts_with("stream:") || width < height || height <= 0.0 || tile_height <= 0.0 {
++        return false;
++    }
++    let source = width / height;
++    let viewport = tile_width / tile_height;
++    source < 16.0 / 9.0 - 0.02 && viewport > source + 0.02
++}
++
++fn stretch_remote_stream(key: &str, width: f32, height: f32, tile_width: f32, tile_height: f32) -> bool {
++    static ENABLED: std::sync::OnceLock<bool> = std::sync::OnceLock::new();
++    let enabled = *ENABLED.get_or_init(|| {
++        std::env::var("YAPFAST_STRETCH_STREAMS").map_or(true, |v| v != "0")
++    });
++    enabled && should_stretch_stream(key, width, height, tile_width, tile_height)
++}
++
++#[cfg(test)]
++mod stream_stretch_tests {
++    use super::should_stretch_stream;
++
++    #[test]
++    fn stretches_narrow_remote_landscape_streams() {
++        for (w, h) in [(1280.0, 960.0), (1440.0, 1080.0), (1280.0, 1024.0), (1720.0, 1080.0)] {
++            assert!(should_stretch_stream("stream:123", w, h, 1920.0, 1080.0));
++        }
++    }
++
++    #[test]
++    fn preserves_ordinary_video_and_narrow_viewports() {
++        assert!(!should_stretch_stream("stream:123", 1920.0, 1080.0, 2560.0, 1080.0));
++        assert!(!should_stretch_stream("stream:123", 720.0, 1280.0, 1920.0, 1080.0));
++        assert!(!should_stretch_stream("stream:123", 1280.0, 960.0, 800.0, 600.0));
++        assert!(!should_stretch_stream("123", 1280.0, 960.0, 1920.0, 1080.0));
++        assert!(!should_stretch_stream("own-screen", 1280.0, 960.0, 1920.0, 1080.0));
++    }
++}
++
+ impl<M> Widget<M, Theme, Renderer> for Video {
+     fn size(&self) -> Size<Length> {
+         Size::new(Length::Fill, Length::Fill)
+@@ -726,13 +766,18 @@
+         }
+         // Whole pixels: the frame was made at a whole size, so one to one
+         // stays one to one.
+-        let (drawn_width, drawn_height) = ((width * scale).round(), (height * scale).round());
+-        let x = (tile.x * pixels + (tile_width - drawn_width) / 2.0).round() / pixels;
+-        let y = (tile.y * pixels + (tile_height - drawn_height) / 2.0).round() / pixels;
+-        let picture = Rectangle::new(
+-            iced::Point::new(x, y),
+-            Size::new(drawn_width / pixels, drawn_height / pixels),
+-        );
++        let picture = if stretch_remote_stream(&self.key, width, height, tile_width, tile_height) {
++            // Fill the viewport without cropping: the renderer scales X and Y independently.
++            tile
++        } else {
++            let (drawn_width, drawn_height) = ((width * scale).round(), (height * scale).round());
++            let x = (tile.x * pixels + (tile_width - drawn_width) / 2.0).round() / pixels;
++            let y = (tile.y * pixels + (tile_height - drawn_height) / 2.0).round() / pixels;
++            Rectangle::new(
++                iced::Point::new(x, y),
++                Size::new(drawn_width / pixels, drawn_height / pixels),
++            )
++        };
+         // Closer, the part of it inside the tile.
+         let (picture, visible) = if self.zoom.zoomed() {
+             let picture = self.zoom.bounds(picture, tile);

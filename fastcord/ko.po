@@ -1,0 +1,7753 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: yapfast\n"
+"Language: ko\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid " (up to 4K)"
+msgstr " (최대 4K)"
+
+msgid " added someone to the group."
+msgstr " 그룹에 누군가를 추가했습니다."
+
+msgid " added someone to the thread."
+msgstr " 스레드에 누군가를 추가했습니다."
+
+msgid " added {} to the group."
+msgstr " 추가 {} 그룹에."
+
+msgid " added {} to the thread."
+msgstr " 추가 {} 스레드에."
+
+msgid " and works once"
+msgstr " 한 번에 작동"
+
+msgid " and works {n} time"
+msgid_plural " and works {n} times"
+msgstr[0] " 그리고 작품 {n} 시간"
+
+msgid " changed the channel name: {}"
+msgstr " 채널 이름을 변경: {}"
+
+msgid " changed the group icon. [Edit Group](<{}>)"
+msgstr " 그룹 아이콘 변경. [Edit Group](< {} >)"
+
+msgid " changed the group name: {}. [Edit Group](<{}>)"
+msgstr " 그룹명 변경: {}. [Edit Group](< {} >)"
+
+msgid " changed the post title: {}"
+msgstr " 게시물 제목 변경: {}"
+
+msgid " left the group."
+msgstr " 그룹을 떠났다."
+
+msgid " left the thread."
+msgstr " 스레드를 왼쪽."
+
+msgid " pinned {} to this channel. See all {}."
+msgstr " pinned {} 에 이 채널. 참조 모든 {}."
+
+msgid " removed the custom group name. [Edit Group](<{}>)"
+msgstr " 사용자 정의 그룹 이름을 제거. [Edit Group](< {} >)"
+
+msgid " removed {} from the group."
+msgstr " 제거 {} 에서 그룹."
+
+msgid " removed {} from the thread."
+msgstr " 스레드에서 {} 제거."
+
+msgid " to bypass this confirmation entirely."
+msgstr " 이 확인을 완전히 우회합니다."
+
+msgid " You may sound robotic if your packet loss rate is over 10%."
+msgstr " 소포 손실 비율이 10% 이상인 경우 로봇을 소리낼 수 있습니다."
+
+msgid " You'll join muted."
+msgstr " 당신은 뮤트에 가입 할 수 있습니다."
+
+msgid " {n} colour in the file isn't a colour, so it uses the base theme's."
+msgid_plural " {n} colours in the file aren't colours, so it uses the base theme's."
+msgstr[0] " {n} 색상의 파일은 색상이 아니며 기본 테마를 사용합니다."
+
+msgid "(edited)"
+msgstr "(편집)"
+
+msgid "+  Add Connection"
+msgstr "+ 연결 추가"
+
+msgid "+10 sticker slots (15 total)"
+msgstr "+10 스티커 슬롯 (15 총)"
+
+msgid "+100 emoji slots (250 total)"
+msgstr "+100 이모티콘 슬롯 (250 총)"
+
+msgid "+15 sticker slots (30 total)"
+msgstr "+15 스티커 슬롯 (30 총)"
+
+msgid "+30 sticker slots (60 total)"
+msgstr "+30 스티커 슬롯 (60 총)"
+
+msgid "+50 emoji slots (100 total)"
+msgstr "+50 이모티콘 슬롯 (100 총)"
+
+msgid "+50 emoji slots (150 total)"
+msgstr "+50 이모티콘 슬롯 (150 총)"
+
+msgid "1 day"
+msgstr "1 일"
+
+msgid "1 Event"
+msgstr "1 이벤트"
+
+msgid "1 hour"
+msgstr "1시간"
+
+msgid "1 hr"
+msgstr "1시간"
+
+msgid "1 minute"
+msgstr "1 분"
+
+msgid "1 week"
+msgstr "1 주일"
+
+msgid "100 MB upload limit for all members"
+msgstr "모든 회원에 대한 100 MB 업로드 제한"
+
+msgid "100k+ Messages"
+msgstr "100k+ 메시지"
+
+msgid "1080p 60 fps streams"
+msgstr "1080p 60 fps 스트림"
+
+msgid "12 hours"
+msgstr "12시간"
+
+msgid "12 hr"
+msgstr "12 시간"
+
+msgid "12-hour"
+msgstr "12시간"
+
+msgid "128 Kbps audio quality"
+msgstr "128 Kbps 오디오 품질"
+
+msgid "15 minutes"
+msgstr "15 분"
+
+msgid "1m ago"
+msgstr "1 개월 전"
+
+msgid "2 hours"
+msgstr "2시간"
+
+msgid "2 weeks"
+msgstr "2 주"
+
+msgid "24 hours"
+msgstr "24시간"
+
+msgid "24-hour"
+msgstr "24 시간"
+
+msgid "256 Kbps audio quality"
+msgstr "256 Kbps 오디오 품질"
+
+msgid "3 days"
+msgstr "3 일"
+
+msgid "30 min"
+msgstr "30분"
+
+msgid "30 minutes"
+msgstr "30 분"
+
+msgid "384 Kbps audio quality"
+msgstr "384 Kbps 오디오 품질"
+
+msgid "4 hours"
+msgstr "4시간"
+
+msgid "5 minutes"
+msgstr "5 분"
+
+msgid "50 MB upload limit for all members"
+msgstr "모든 회원에게 50 MB 업로드 제한"
+
+msgid "50+ Messages"
+msgstr "50+ 메시지"
+
+msgid "6 hours"
+msgstr "6시간"
+
+msgid "6 hr"
+msgstr "6 시간"
+
+msgid "6-digit code"
+msgstr "6자리 코드"
+
+msgid "7 days"
+msgstr "7 일"
+
+msgid "720p 60 fps streams"
+msgstr "720p 60 fps 스트림"
+
+msgid "8 hours"
+msgstr "8시간"
+
+msgid "8Bit"
+msgstr "8Bit"
+
+msgid "< 1m left"
+msgstr "< 1m 왼쪽"
+
+msgid "<1 day ago"
+msgstr "<1일 전"
+
+msgid ">1y ago"
+msgstr ">1일 전"
+
+msgid ">30d ago"
+msgstr ">30일 전"
+
+msgid "@ Off"
+msgstr "@ 오프"
+
+msgid "@ On"
+msgstr "@ 온"
+
+msgid "@you:matrix.org"
+msgstr "@you:matrix.org"
+
+msgid "A call's sound and video don't go through it. Use only a proxy you trust. socks5h:// lets the proxy look up Discord's addresses, where your network's lookups are blocked."
+msgstr "통화의 소리와 비디오는 그것을 통해 이동하지 않습니다. 당신이 신뢰하는 프록시 만 사용합니다. socks5h://은 프록시가 Discord 's 주소를 찾습니다, 네트워크의 검색이 차단되는 곳."
+
+msgid "A card, \"{}\", hidden while link previews are off."
+msgstr "카드, \" {} \", 숨겨진 동안 링크 미리보기가 꺼집니다."
+
+msgid "A card, hidden while link previews are off."
+msgstr "링크 미리보기가 꺼져있는 동안 숨겨진 카드."
+
+msgid "A copy of {}, with its settings and permissions, in the same category."
+msgstr "{} 의 사본, 설정 및 권한과 같은 범주."
+
+msgid "A display name can be up to {} characters."
+msgstr "표시 이름은 {} 문자까지 할 수 있습니다."
+
+msgid "A gem by the name of each member boosting their Discord server, in the member list."
+msgstr "각 회원의 이름으로 보석은 회원 목록에서 Discord 서버를 밀어."
+
+msgid "A light line along the top and left, and a soft shadow inside the edges, as themes' glass has."
+msgstr "상단과 왼쪽, 가장자리 안쪽에 부드러운 그림자, 테마의 유리가 있습니다."
+
+msgid "A mention"
+msgstr "이름 *"
+
+msgid "A message"
+msgstr "이름 *"
+
+msgid "a message"
+msgstr "이름 *"
+
+msgid "A name, avatar, banner and bio for one server."
+msgstr "이름, 아바타, 배너 및 바이오 한 서버."
+
+msgid "A new code is generated when people join or leave this call. Compare it with the others in the call: everyone sees the same numbers."
+msgstr "새로운 코드는 사람들이 가입하거나이 전화를 떠날 때 생성됩니다. 전화의 다른 사람들과 비교하십시오. 모든 사람이 동일한 번호를 볼 수 있습니다."
+
+msgid "A nickname can be up to {} characters."
+msgstr "별명은 {} 문자까지 가능합니다."
+
+msgid "A role icon can't be animated."
+msgstr "역할 아이콘은 애니메이션이 될 수 없습니다."
+
+msgid "A short delay keeps the end of a word from being cut off."
+msgstr "짧은 지연은 컷에서 단어의 끝을 유지."
+
+msgid "A sound that's gone"
+msgstr "갔다는 소리"
+
+msgid "A theme's fade or dissolve when you change channel or server, at Full."
+msgstr "전체 채널 또는 서버를 변경할 때 테마의 퇴색 또는 용해."
+
+msgid "About"
+msgstr "제품정보"
+
+msgid "ABOUT ME"
+msgstr "내 계정"
+
+msgid "About me"
+msgstr "내 계정"
+
+msgid "Accent"
+msgstr "제품정보"
+
+msgid "Accept"
+msgstr "이름 *"
+
+msgid "Accept Friend Request"
+msgstr "자주 묻는 질문"
+
+msgid "Accept friend request"
+msgstr "자주 묻는 질문"
+
+msgid "Accept Request"
+msgstr "자주 묻는 질문"
+
+msgid "Accept to reply. Ignoring removes it without telling them."
+msgstr "대답을 받아들이십시오. 나는 그(것)들을 말하지 않고 그것을 제거합니다."
+
+msgid "Accessibility"
+msgstr "관련 상품"
+
+msgid "Account"
+msgstr "계좌정보"
+
+msgid "Accounts linked to your Discord account, such as Steam, Spotify or GitHub."
+msgstr "Steam, Spotify 또는 GitHub와 같은 Discord 계정과 관련된 계정."
+
+msgid "Acrylic (strong)"
+msgstr "아크릴 (강한)"
+
+msgid "Active account"
+msgstr "활동 계정"
+
+msgid "ACTIVE INVITE LINKS"
+msgstr "ACTIVE INVITE 링크"
+
+msgid "ACTIVE NOW"
+msgstr "지금 ACTIVE"
+
+msgid "Active Now"
+msgstr "현재 위치"
+
+msgid "Activities"
+msgstr "【특전】"
+
+msgid "Activity"
+msgstr "(주)태영"
+
+msgid "Activity joining"
+msgstr "활동 가입"
+
+msgid "Activity — {}"
+msgstr "활동 — {}"
+
+msgid "Add"
+msgstr "추가"
+
+msgid "Add a friend"
+msgstr "친구를 추가"
+
+msgid "Add a Keybind"
+msgstr "Keybind 추가"
+
+msgid "Add a new connection"
+msgstr "새로운 연결 추가"
+
+msgid "Add a role or member"
+msgstr "역할 또는 회원 추가"
+
+msgid "Add a theme from a URL"
+msgstr "URL에서 테마를 추가"
+
+msgid "Add an account"
+msgstr "계정 추가"
+
+msgid "Add an emoji"
+msgstr "이모티콘 추가"
+
+msgid "Add an optional message..."
+msgstr "옵션 메시지 추가..."
+
+msgid "Add another answer"
+msgstr "다른 답변 추가"
+
+msgid "Add Bot"
+msgstr "봇 추가"
+
+msgid "Add date"
+msgstr "자주 묻는 질문"
+
+msgid "Add Friend"
+msgstr "친구 추가"
+
+msgid "Add friend"
+msgstr "친구 추가"
+
+msgid "Add friend nickname"
+msgstr "친구 별명 추가"
+
+msgid "Add friends to DM"
+msgstr "친구를 DM에 추가"
+
+msgid "Add friends to the group"
+msgstr "친구를 그룹에 추가"
+
+msgid "Add from URL"
+msgstr "URL에서 추가"
+
+msgid "Add game"
+msgstr "게임 추가"
+
+msgid "Add Members"
+msgstr "회원 가입"
+
+msgid "Add members"
+msgstr "회원 가입"
+
+msgid "Add note"
+msgstr "더 많은 정보"
+
+msgid "Add pronouns"
+msgstr "Pronouns 추가"
+
+msgid "Add reaction"
+msgstr "반응 추가"
+
+msgid "Add Reactions"
+msgstr "Reactions 추가"
+
+msgid "Add someone with their Discord username."
+msgstr "Discord 사용자 이름과 함께 누군가를 추가하십시오."
+
+msgid "Add tags"
+msgstr "태그 추가"
+
+msgid "Add to channel list"
+msgstr "채널 목록에 추가"
+
+msgid "Add to Favorites"
+msgstr "즐겨찾기에 추가"
+
+msgid "Add to Group"
+msgstr "그룹에 추가"
+
+msgid "ADD TO SERVER"
+msgstr "SERVER에 추가"
+
+msgid "Add up to {} custom emojis that anyone can use in this server. Animated GIF emojis may be used by members with Discord Nitro. Emoji names must be at least 2 characters long and can only contain alphanumeric characters and underscores. Emoji must be under 256 KB in size."
+msgstr "이 서버에 사용할 수있는 {} 사용자 정의 이모티콘을 추가합니다. 애니메이션 GIF 이모티콘은 회원이 Discord Nitro 으로 사용할 수 있습니다. Emoji 이름은 적어도 2 문자가되어야하며 알파벳 문자와 밑줄만 포함 할 수 있습니다. Emoji는 크기에서 256 KB 미만이어야합니다."
+
+msgid "Add up to {} games"
+msgstr "최대 {} 게임 추가"
+
+msgid "Add your pronouns"
+msgstr "당신의 pronouns 추가"
+
+msgid "Add:"
+msgstr "추가:"
+
+msgid "Adding more from Yapfast is coming soon."
+msgstr "FastCord 에서 더 많은 추가가 곧 출시됩니다."
+
+msgid "Adding..."
+msgstr "더 보기..."
+
+msgid "Adjust each sound"
+msgstr "각 소리를 조정하십시오"
+
+msgid "Adjust the size of the chat font."
+msgstr "채팅 글꼴의 크기를 조정합니다."
+
+msgid "Adjust the spacing between message groups."
+msgstr "메시지 그룹 사이에 간격을 조정합니다."
+
+msgid "Administrator"
+msgstr "관련 기사"
+
+msgid "ADMINS"
+msgstr "제품정보"
+
+msgid "Advanced"
+msgstr "고급"
+
+msgid "ADVANCED PERMISSIONS"
+msgstr "책임의 한계"
+
+msgid "Advanced Permissions"
+msgstr "고급 권한"
+
+msgid "After 10 minutes without using Yapfast, as in Discord."
+msgstr "FastCord 를 사용하지 않고 10 분 후에, Discord 에서."
+
+msgid "Age-Restricted Channel"
+msgstr "연령 제한 채널"
+
+msgid "All"
+msgstr "전체"
+
+msgid "All Actions"
+msgstr "모든 활동"
+
+msgid "All Friends"
+msgstr "모든 친구"
+
+msgid "All Messages"
+msgstr "모든 메시지"
+
+msgid "All messages"
+msgstr "모든 메시지"
+
+msgid "All messages will be filtered for sensitive image-based media."
+msgstr "모든 메시지는 민감한 이미지 기반 미디어에 필터링됩니다."
+
+msgid "All Participants Are Popped Out"
+msgstr "모든 참가자는 Popped 아웃"
+
+msgid "All servers"
+msgstr "모든 서버"
+
+msgid "All Users"
+msgstr "모든 사용자"
+
+msgid "All your friends are here already."
+msgstr "모든 친구는 여기에 이미 있습니다."
+
+msgid "Allow anyone to @mention this role"
+msgstr "이 역할 @mention에 누군가를 허용"
+
+msgid "Allow DMs from other members in this server"
+msgstr "이 서버의 다른 구성원에서 DM을 허용"
+
+msgid "Allow members to change this server's name, switch regions, view all invites, add apps to this server and create and update AutoMod rules."
+msgstr "이 서버의 이름을 변경할 수 있습니다, 스위치 지구, 모든 초대를보기,이 서버에 앱을 추가하고 AutoMod 규칙을 업데이트."
+
+msgid "Allow members to create invite-only threads in these channels."
+msgstr "이 채널의 초대 전용 스레드를 만들 수 있습니다."
+
+msgid "Allow members to create invite-only threads in this channel."
+msgstr "이 채널의 초대 전용 스레드를 만들 수 있습니다."
+
+msgid "Allow members to create invite-only threads."
+msgstr "회원이 초대 전용 스레드를 만들 수 있습니다."
+
+msgid "Allow members to create threads that everyone in a channel can view."
+msgstr "채널에서 모든 사람이 볼 수 있는 스레드를 만들 수 있습니다."
+
+msgid "Allow members to create threads that everyone in these channels can view."
+msgstr "이 채널에서 모든 사람이 볼 수 있는 스레드를 만들 수 있습니다."
+
+msgid "Allow members to create threads that everyone in this channel can view."
+msgstr "이 채널에서 모든 사람이 볼 수 있는 스레드를 만들 수 있습니다."
+
+msgid "Allow members to send messages and create posts in these channels."
+msgstr "회원이 메시지를 보내고 이 채널에서 게시물을 만들 수 있습니다."
+
+msgid "Allow members to send messages in text channels and create posts in forum channels."
+msgstr "회원이 텍스트 채널에서 메시지를 보내고 포럼 채널에 게시물을 생성 할 수 있습니다."
+
+msgid "Allow members to send messages in threads and in posts on forum channels."
+msgstr "회원이 스레드에서 메시지를 보내고 포럼 채널에 게시물을 보낼 수 있습니다."
+
+msgid "Allow members to send messages in threads and posts under these channels."
+msgstr "이 채널에서 스레드 및 게시물에 메시지를 보낼 수 있도록 구성원을 허용."
+
+msgid "Allow members to send messages in threads under this channel."
+msgstr "이 채널에서 스레드에 메시지를 보낼 수 있도록 구성원을 허용."
+
+msgid "Allow Multiple Answers"
+msgstr "여러 답변을 허용"
+
+msgid "Allow multiple windows"
+msgstr "여러 창을 허용"
+
+msgid "Allow requests to speak in Stage channels. Stage moderators manually approve or deny each request."
+msgstr "단계 채널에서 대화할 수 있는 요청을 허용하십시오. 단계 모더레이터는 수동으로 접근하거나 각 요청을 거부합니다."
+
+msgid "Allow users to join your activity in this server."
+msgstr "사용자가 이 서버에 참여할 수 있습니다."
+
+msgid "Allows apps that members have added to their account to post messages in these channels. When disabled, the messages will be private."
+msgstr "회원이 이 채널에서 메시지를 게시하기 위해 계정에 추가 된 앱을 허용합니다. 비활성화 할 때 메시지는 개인이 될 것입니다."
+
+msgid "Allows apps that members have added to their account to post messages in this channel. When disabled, the messages will be private."
+msgstr "회원이 이 채널에서 메시지를 게시하기 위해 계정에 추가 된 앱을 허용합니다. 비활성화 할 때 메시지는 개인이 될 것입니다."
+
+msgid "Allows apps that members have added to their account to post messages. When disabled, the messages will be private."
+msgstr "회원이 메시지를 게시 할 계정에 추가 한 앱을 허용합니다. 비활성화되면 메시지가 개인이 될 것입니다."
+
+msgid "Allows links that members share to show embedded content in text channels."
+msgstr "회원이 텍스트 채널에 임베디드 콘텐츠를 표시하도록 링크를 허용한다."
+
+msgid "Allows links that members share to show embedded content in these channels."
+msgstr "이 채널의 임베디드 콘텐츠를 보여주기 위해 회원 공유를 허용한다."
+
+msgid "Allows links that members share to show embedded content in this channel."
+msgstr "이 채널에서 임베디드 콘텐츠를 표시 할 수있는 링크가 허용됩니다."
+
+msgid "Allows members to add custom emoji, stickers, and sounds in this server."
+msgstr "사용자 정의 이모티콘, 스티커 및이 서버에 소리를 추가 할 수 있습니다."
+
+msgid "Allows members to add new emoji reactions to a message in these channels. If this permission is disabled, members can still react using any existing reactions on a message."
+msgstr "이 채널의 메시지에 새로운 이모티콘 반응을 추가 할 수 있습니다. 이 권한이 비활성화되면 회원은 여전히 메시지에 기존의 반응을 사용하여 반응 할 수 있습니다."
+
+msgid "Allows members to add new emoji reactions to a message in this channel and send reactions in voice channels. If this permission is disabled, members can still react using any existing reactions on a message."
+msgstr "이 채널의 메시지에 새로운 이모티콘 반응을 추가하고 음성 채널에서 반응을 보낼 수 있습니다. 이 권한이 비활성화되면 회원은 여전히 메시지에 기존의 반응을 사용하여 반응 할 수 있습니다."
+
+msgid "Allows members to add new emoji reactions to a message in this channel. If this permission is disabled, members can still react using any existing reactions on a message."
+msgstr "이 채널에서 메시지에 새로운 이모티콘 반응을 추가 할 수 있습니다. 이 권한이 비활성화되면 회원은 여전히 메시지에 기존의 반응을 사용하여 반응 할 수 있습니다."
+
+msgid "Allows members to add new emoji reactions to a message. If this permission is disabled, members can still react using any existing reactions on a message."
+msgstr "회원은 메시지에 새로운 이모티콘 반응을 추가 할 수 있습니다. 이 권한이 비활성화되면 회원은 여전히 메시지에 기존의 반응을 사용하여 반응 할 수 있습니다."
+
+msgid "Allows members to be more easily heard in these voice channels. When activated, the volume of others without this permission will be automatically lowered. Priority Speaker is activated by using the Push to Talk (Priority) keybind."
+msgstr "이 음성 채널에서 더 쉽게 듣는 구성원을 허용한다. 활성화되면,이 권한없이 다른 사람들의 볼륨은 자동으로 낮출 것이다. 우선 스피커는 푸시를 사용하여 활성화됩니다 Talk (Priority) keybind."
+
+msgid "Allows members to be more easily heard in this voice channel. When activated, the volume of others without this permission will be automatically lowered. Priority Speaker is activated by using the Push to Talk (Priority) keybind."
+msgstr "이 음성 채널에서 더 쉽게 듣는 구성원을 허용한다. 활성화되면,이 권한이없는 다른 사람의 볼륨은 자동으로 낮출 것이다. 우선 스피커는 Push to Talk (Priority) keybind를 사용하여 활성화됩니다."
+
+msgid "Allows members to be more easily heard in voice channels. When activated, the volume of others without this permission will be automatically lowered."
+msgstr "회원이 음성 채널에서 쉽게 듣는 것을 허용하십시오. 활성화될 때, 이 허가 없이 다른 사람의 양은 자동적으로 낮출 것입니다."
+
+msgid "Allows members to change the nicknames of other members."
+msgstr "다른 회원의 별명을 변경할 수 있습니다."
+
+msgid "Allows members to change their own nickname, a custom name for just this server."
+msgstr "회원이 자신의 별명을 변경할 수 있도록, 이 서버에 대한 사용자 이름."
+
+msgid "Allows members to change these channels’ name, description, and text / voice settings. They can also delete these channels."
+msgstr "이 채널의 이름, 설명 및 텍스트 / 음성 설정을 변경할 수 있습니다. 또한이 채널을 삭제할 수도 있습니다."
+
+msgid "Allows members to change these channels’ permissions."
+msgstr "이 채널의 권한을 변경할 수 있습니다."
+
+msgid "Allows members to change this channel’s name, description, and text settings. They can also delete the channel."
+msgstr "이 채널의 이름, 설명 및 텍스트 설정을 변경할 수 있습니다. 또한 채널을 삭제할 수도 있습니다."
+
+msgid "Allows members to change this channel’s name, description, and voice settings. They can also delete the channel."
+msgstr "이 채널의 이름, 설명 및 음성 설정을 변경할 수 있습니다. 또한 채널을 삭제할 수도 있습니다."
+
+msgid "Allows members to change this channel’s permissions."
+msgstr "이 채널의 권한을 변경할 수 있는 구성원을 허용한다."
+
+msgid "Allows members to create and edit voice channel status."
+msgstr "구성원이 음성 채널 상태를 만들고 편집할 수 있습니다."
+
+msgid "Allows members to create events in these channels."
+msgstr "이 채널에서 이벤트를 만들 수 있습니다."
+
+msgid "Allows members to create events in this channel."
+msgstr "이 채널에서 이벤트를 만들 수 있습니다."
+
+msgid "Allows members to create events."
+msgstr "회원이 이벤트를 만들 수 있습니다."
+
+msgid "Allows members to create new roles and edit or delete roles lower than their highest role. Also allows members to change permissions of individual channels that they have access to."
+msgstr "회원이 새로운 역할을 만들고 편집하거나 가장 높은 역할보다 낮은 역할을 삭제할 수 있습니다. 또한 구성원은 액세스 할 수있는 개별 채널의 권한을 변경할 수 있습니다."
+
+msgid "Allows members to create polls in these channels."
+msgstr "이 채널에서 설문 조사를 만들 수 있습니다."
+
+msgid "Allows members to create polls in this channel."
+msgstr "이 채널에서 설문 조사를 만들 수 있습니다."
+
+msgid "Allows members to create polls."
+msgstr "회원이 투표를 만들 수 있습니다."
+
+msgid "Allows members to create, edit, or delete channels."
+msgstr "구성원이 생성, 편집 또는 삭제 채널을 허용한다."
+
+msgid "Allows members to create, edit, or delete webhooks in these channels, which can post messages from other apps or sites."
+msgstr "회원이 다른 앱이나 사이트에서 메시지를 게시할 수 있는 이 채널에서 webhooks를 만들거나 편집하거나 삭제할 수 있습니다."
+
+msgid "Allows members to create, edit, or delete webhooks in this channel, which can post messages from other apps or sites."
+msgstr "구성원이 다른 앱이나 사이트에서 메시지를 게시 할 수있는이 채널에서 웹훅을 만들거나 편집하거나 삭제할 수 있습니다."
+
+msgid "Allows members to create, edit, or delete webhooks, which can post messages from other apps or sites into this server."
+msgstr "회원이 생성, 편집, 삭제하거나 webhooks를 삭제할 수 있습니다. 다른 앱이나 사이트에서 이 서버로 메시지를 게시할 수 있습니다."
+
+msgid "Allows members to deafen other members in these voice channels, which means they won’t be able to speak or hear others."
+msgstr "이 음성 채널에서 다른 구성원을 deafen 할 수 있습니다. 즉, 그들은 다른 사람을 말할 수 없거나 듣지 못합니다."
+
+msgid "Allows members to deafen other members in this voice channel, which means they won’t be able to speak or hear others."
+msgstr "이 음성 채널에서 다른 구성원을 deafen 할 수 있습니다. 즉, 그들은 다른 사람을 말할 수 없거나 듣지 못합니다."
+
+msgid "Allows members to deafen other members in voice channels, which means they won’t be able to speak or hear others."
+msgstr "음성 채널의 다른 구성원을 deafen 할 수 있습니다. 즉, 그들은 다른 사람을 말할 수 없거나 듣지 못합니다."
+
+msgid "Allows members to delete or remove embeds from messages by other members in these channels."
+msgstr "회원이 삭제하거나 이 채널의 다른 멤버로 메시지에서 embed를 제거 할 수 있습니다."
+
+msgid "Allows members to delete or remove embeds from messages by other members in this channel."
+msgstr "회원을 삭제하거나 이 채널의 다른 회원에 의해 메시지에서 embed를 제거 할 수 있습니다."
+
+msgid "Allows members to delete or remove embeds from messages by other members."
+msgstr "회원을 삭제하거나 다른 회원으로 메시지에서 embed를 제거 할 수 있습니다."
+
+msgid "Allows members to disconnect or move other members between voice channels that the member with this permission has access to."
+msgstr "회원은 이 권한을 가진 회원이 액세스할 수 있도록 음성 채널 간의 다른 구성원을 차단하거나 이동할 수 있습니다."
+
+msgid "Allows members to disconnect other members from these channels. They will also be able to move somebody into other channels that they have this permission in."
+msgstr "이 채널에서 다른 구성원을 분리 할 수 있습니다. 그들은 또한이 권한을 가지고있는 다른 채널로 누군가를 이동할 수있을 것입니다."
+
+msgid "Allows members to disconnect other members from this channel. They will also be able to move somebody into other channels that they have this permission in."
+msgstr "이 채널에서 다른 구성원을 분리 할 수 있습니다. 그들은 또한이 권한을 가지고있는 다른 채널로 누군가를 이동할 수있을 것입니다."
+
+msgid "Allows members to edit and cancel events in these channels."
+msgstr "이 채널에서 이벤트를 편집하고 취소 할 수 있습니다."
+
+msgid "Allows members to edit and cancel events in this channel."
+msgstr "이 채널에서 이벤트를 편집하고 취소 할 수 있습니다."
+
+msgid "Allows members to edit and cancel events."
+msgstr "회원이 행사를 편집하고 취소할 수 있습니다."
+
+msgid "Allows members to edit or remove custom emoji, stickers, and sounds in this server."
+msgstr "회원은 사용자 정의 이모티콘, 스티커 및이 서버에 소리를 편집하거나 제거 할 수 있습니다."
+
+msgid "Allows members to invite new people to this server via a direct invite link to these channels."
+msgstr "이 서버에 새로운 사람들을 초대 할 수 있도록 구성원이 채널에 직접 초대 링크를 통해."
+
+msgid "Allows members to invite new people to this server via a direct invite link to this channel."
+msgstr "이 채널에 직접 초대 링크를 통해 새로운 사람들을 초대 할 수 있습니다."
+
+msgid "Allows members to invite new people to this server via a direct invite link to this channel. The recipient will automatically join the voice channel if they have permission to connect."
+msgstr "이 채널에 직접 초대 링크를 통해 새로운 사람들을 초대 할 수 있습니다. 수신자는 연결 권한을 가지고있는 경우 음성 채널에 자동으로 가입됩니다."
+
+msgid "Allows members to invite new people to this server."
+msgstr "구성원이 서버에 새로운 사람들을 초대 할 수 있습니다."
+
+msgid "Allows members to join these voice channels and hear others."
+msgstr "이 목소리 채널에 가입하고 다른 사람들을들을 수 있습니다."
+
+msgid "Allows members to join these voice channels and hear others. Disabling this and the View Channel permissions for @everyone will make these channels private."
+msgstr "이 목소리 채널에 가입하고 다른 사람들을들을 수 있습니다. @everyone의 이 채널 권한을 비활성화하면이 채널 개인을 만들 수 있습니다."
+
+msgid "Allows members to join this voice channel and hear others."
+msgstr "이 음성 채널에 가입하고 다른 사람들을들을 수 있습니다."
+
+msgid "Allows members to join this voice channel and hear others. Disabling this and the View Channel permissions for @everyone will make this channel private."
+msgstr "이 음성 채널에 가입하고 다른 사람들을들을 수 있습니다. @everyone의 View Channel 권한을 비활성화하면이 채널 개인을 만들 수 있습니다."
+
+msgid "Allows members to join voice channels and hear others."
+msgstr "회원들은 음성 채널에 가입하고 다른 사람들을들을 수 있습니다."
+
+msgid "Allows members to mute other members in these voice channels for everyone."
+msgstr "회원은 이 목소리 채널의 다른 구성원을 모두 수용 할 수 있습니다."
+
+msgid "Allows members to mute other members in this voice channel for everyone."
+msgstr "회원들은 이 목소리 채널에서 다른 구성원들을 모두 수용할 수 있습니다."
+
+msgid "Allows members to mute other members in voice channels for everyone."
+msgstr "회원이 음성 채널에서 다른 구성원을 모두 수용 할 수 있습니다."
+
+msgid "Allows members to permanently ban and delete the message history of other members from this server."
+msgstr "회원이 영구적으로 금지하고 이 서버에서 다른 회원의 메시지 내역을 삭제할 수 있습니다."
+
+msgid "Allows members to pin or unpin any message in these channels."
+msgstr "이 채널에서 모든 메시지를 핀 또는 언핀 할 수 있습니다."
+
+msgid "Allows members to pin or unpin any message in this channel."
+msgstr "이 채널의 모든 메시지를 핀 또는 unpin에 구성원을 허용한다."
+
+msgid "Allows members to pin or unpin any message."
+msgstr "회원이 핀 또는 unpin에 메시지를 허용한다."
+
+msgid "Allows members to read previous messages sent in channels. If this permission is disabled, members only see messages sent when they are online. This does not fully apply to threads and forum posts."
+msgstr "채널에 전송 된 이전 메시지를 읽을 수 있습니다. 이 권한이 비활성화되면 회원은 온라인 때 보내진 메시지를 볼 수 있습니다. 이것은 스레드와 포럼 게시물에 완전히 적용되지 않습니다."
+
+msgid "Allows members to read previous messages sent in these channels. If this permission is disabled, members only see messages sent when they are online."
+msgstr "이 채널에서 보낸 이전 메시지를 읽을 수 있습니다. 이 권한이 비활성화되면 회원은 온라인 때 전송 된 메시지를 볼 수 있습니다."
+
+msgid "Allows members to read previous messages sent in this channel. If this permission is disabled, members only see messages sent when they are online."
+msgstr "이 채널에서 보낸 이전 메시지를 읽을 수 있는 회원이 허용됩니다. 이 권한이 비활성화되면, 회원은 온라인 때 전송된 메시지를 볼 수 있습니다."
+
+msgid "Allows members to rename, delete, close, and turn on slow mode for threads and posts in these channels. They can also view private threads."
+msgstr "회원이 이름, 삭제, 닫기 및 스레드의 느린 모드를 켜고 이러한 채널의 게시물을 설정할 수 있습니다. 또한 개인 스레드를 볼 수 있습니다."
+
+msgid "Allows members to rename, delete, close, and turn on slow mode for threads and posts. They can also view private threads."
+msgstr "회원이 이름, 삭제, 닫기를 변경하고 스레드와 게시물의 느린 모드를 켜십시오. 그들은 또한 개인 스레드를 볼 수 있습니다."
+
+msgid "Allows members to rename, delete, close, and turn on slow mode for threads in this channel. They can also view private threads."
+msgstr "회원이 이름, 삭제, 닫기를 변경하고, 이 채널의 스레드에 대한 느린 모드를 켜십시오. 그들은 또한 개인 스레드를 볼 수 있습니다."
+
+msgid "Allows members to send messages in these channels without being affected by slowmode."
+msgstr "이 채널에서 메시지를 보낼 수 있습니다 느린 모드에 의해 영향을받지 않고."
+
+msgid "Allows members to send messages in this channel without being affected by slowmode."
+msgstr "이 채널에서 메시지를 보낼 수 있습니다. Slowmode에 영향을받지 않고."
+
+msgid "Allows members to send messages in this channel."
+msgstr "이 채널에서 메시지를 보낼 수 있는 구성원을 허용한다."
+
+msgid "Allows members to send messages without being affected by slowmode."
+msgstr "느린 모드로 영향을받지 않고 메시지를 보낼 수 있습니다."
+
+msgid "Allows members to send sounds from server soundboard in these voice channels."
+msgstr "이 음성 채널에서 서버 사운드 보드에서 소리를 보낼 수 있습니다."
+
+msgid "Allows members to send sounds from server soundboard in this voice channel."
+msgstr "이 음성 채널에서 서버 사운드 보드에서 소리를 보낼 수 있습니다."
+
+msgid "Allows members to send sounds from server soundboard."
+msgstr "서버 soundboard에서 소리를 보낼 수 있는 구성원을 허용한다."
+
+msgid "Allows members to send text-to-speech messages by starting a message with /tts. These messages can be heard by anyone focused on the channel."
+msgstr "/tts로 메시지를 시작해서 텍스트를 전송할 수 있습니다. 이 메시지는 채널에 초점을 맞추는 사람이 들릴 수 있습니다."
+
+msgid "Allows members to send text-to-speech messages in these channels by starting a message with /tts. These messages can be heard by anyone focused on that channel."
+msgstr "/tts로 메시지를 시작해서 이 채널에서 text-to-speech 메시지를 보낼 수 있습니다. 이 메시지는 해당 채널에 초점을 맞춘 사람이 들릴 수 있습니다."
+
+msgid "Allows members to send text-to-speech messages in this channel by starting a message with /tts. These messages can be heard by anyone focused on this channel."
+msgstr "/tts로 메시지를 시작해서 이 채널에서 text-to-speech 메시지를 보낼 수 있습니다. 이 메시지는 이 채널에 초점을 맞춘 사람이 들릴 수 있습니다."
+
+msgid "Allows members to send voice messages in these channels. Requires the \"Attach Files\" permission as well."
+msgstr "이 채널에서 음성 메시지를 보낼 수 있습니다. \"Attach Files\" 권한뿐만 아니라 필요."
+
+msgid "Allows members to send voice messages in this channel. Requires the \"Attach Files\" permission as well."
+msgstr "이 채널에서 음성 메시지를 보낼 수 있습니다. \"Attach Files\" 권한뿐만 아니라 필요."
+
+msgid "Allows members to send voice messages."
+msgstr "회원이 음성 메시지를 보낼 수 있습니다."
+
+msgid "Allows members to share their video, screen share, or stream a game in these voice channels."
+msgstr "이 음성 채널에서 비디오, 스크린 공유 또는 게임을 공유 할 수 있습니다."
+
+msgid "Allows members to share their video, screen share, or stream a game in this server."
+msgstr "구성원이 비디오, 스크린 공유를 공유하거나이 서버에서 게임을 스트리밍 할 수 있습니다."
+
+msgid "Allows members to share their video, screen share, or stream a game in this voice channel."
+msgstr "회원이 비디오, 스크린 공유를 공유하거나 이 음성 채널에서 게임을 스트리밍 할 수 있습니다."
+
+msgid "Allows members to speak in these voice channels by simply talking. If this permission is disabled, members are required to use Push-to-talk. Good for controlling background noise or noisy members."
+msgstr "이 음성 채널에서 단순히 얘기를 할 수 있습니다. 이 권한이 비활성화되면 회원은 Push-to-talk을 사용해야합니다. 배경 소음 또는 noisy 구성원을 제어하는 것이 좋습니다."
+
+msgid "Allows members to speak in this voice channel by simply talking. If this permission is disabled, members are required to use Push-to-talk. Good for controlling background noise or noisy members."
+msgstr "이 음성 채널에서 단순히 이야기 할 수 있습니다. 이 권한이 비활성화되면 회원은 Push-to-talk을 사용해야합니다. 배경 소음 또는 noisy 구성원을 제어하는 것이 좋습니다."
+
+msgid "Allows members to speak in voice channels by simply talking. If this permission is disabled, members are required to use Push-to-talk. Good for controlling background noise or noisy members."
+msgstr "단순히 얘기로 음성 채널에서 대화를 할 수 있습니다. 이 권한이 비활성화되면 회원은 Push-to-talk을 사용해야합니다. 배경 소음 또는 noisy 구성원을 제어하는 것이 좋습니다."
+
+msgid "Allows members to talk in these voice channels. If this permission is disabled, members are default muted until somebody with the “Mute Members” permission un-mutes them."
+msgstr "이 음성 채널에서 대화 할 수 있습니다. 이 권한이 비활성화되면 회원은 \"Mute Member\" 권한을 가진 사람까지 기본적으로 뮤트됩니다."
+
+msgid "Allows members to talk in this voice channel. If this permission is disabled, members are default muted until somebody with the “Mute Members” permission un-mutes them."
+msgstr "이 음성 채널에서 회담 할 수 있습니다. 이 권한이 비활성화되면 회원은 \"Mute Member\" 권한을 가진 사람까지 기본적으로 무서워집니다."
+
+msgid "Allows members to talk in voice channels. If this permission is disabled, members are default muted until somebody with the “Mute Members” permission un-mutes them."
+msgstr "음성 채널에서 대화할 수 있습니다. 이 권한이 비활성화되면 회원은 \"Mute Member\" 권한을 가진 사람까지 기본적으로 뮤트됩니다."
+
+msgid "Allows members to upload files or media in text channels."
+msgstr "회원은 파일 또는 미디어를 텍스트 채널에서 업로드 할 수 있습니다."
+
+msgid "Allows members to upload files or media in these channels."
+msgstr "이 채널에서 파일 또는 미디어를 업로드 할 수 있습니다."
+
+msgid "Allows members to upload files or media in this channel."
+msgstr "이 채널에서 파일 또는 미디어를 업로드 할 수 있습니다."
+
+msgid "Allows members to use @everyone (everyone in the server) or @here (only online members in that channel). They can also @mention all roles, even if the role’s “Allow anyone to mention this role” permission is disabled."
+msgstr "@everyone (서버에서 모두) 또는 @here (그 채널에서만 온라인 회원)를 사용할 수 있습니다. 그들은 또한 @mention 모든 역할을 할 수 있습니다, 심지어 역할의 \"이 역할 언급 누구든지\"사용 허가가 비활성화됩니다."
+
+msgid "Allows members to use @everyone or @here (only online members) in these channels. They can also @mention all roles in these channels, even if the role’s “Allow anyone to mention this role” permission is disabled."
+msgstr "이 채널에서 @everyone 또는 @here (만 온라인 회원)를 사용할 수 있습니다. 그들은 또한이 채널의 모든 역할을 @mention 할 수 있습니다, 심지어 역할의 \"모든 사람이이 역할 언급\"사용 허가가 비활성화됩니다."
+
+msgid "Allows members to use @everyone or @here (only online members) in this channel. They can also @mention all roles in this channel, even if the role’s “Allow anyone to mention this role” permission is disabled."
+msgstr "이 채널에서 @everyone 또는 @here (만 온라인 회원)를 사용할 수 있습니다. 그들은 또한 @mention이 채널의 모든 역할을 할 수 있습니다, 심지어 역할 \"이 역할 언급하는 모든 사람이 누구\"사용 허가가 비활성화됩니다."
+
+msgid "Allows members to use Activities in these channels."
+msgstr "이 채널에서 활동을 사용할 수 있도록 구성원을 허용합니다."
+
+msgid "Allows members to use Activities in this channel."
+msgstr "이 채널에서 활동을 사용할 수 있도록 구성원을 허용합니다."
+
+msgid "Allows members to use Activities."
+msgstr "회원이 활동에 사용할 수 있도록 허용합니다."
+
+msgid "Allows members to use commands from applications in these channels, including slash commands and context menu commands."
+msgstr "Slash 명령과 context 메뉴 명령을 포함하여 이러한 채널의 응용 프로그램에서 명령을 사용할 수 있습니다."
+
+msgid "Allows members to use commands from applications in this channel, including slash commands and context menu commands."
+msgstr "이 채널의 응용 프로그램에서 명령을 사용할 수 있도록, 슬래시 명령 및 컨텍스트 메뉴 명령을 포함."
+
+msgid "Allows members to use commands from applications, including slash commands and context menu commands."
+msgstr "Slash 명령과 context 메뉴 명령을 포함하여 애플리케이션에서 명령을 사용할 수 있습니다."
+
+msgid "Allows members to use emoji from other servers in these channels, if they’re a Discord Nitro member."
+msgstr "이 채널의 다른 서버에서 이모티콘을 사용할 수 있도록 구성원이 Discord Nitro 회원입니다."
+
+msgid "Allows members to use emoji from other servers in this channel, if they’re a Discord Nitro member."
+msgstr "이 채널의 다른 서버에서 이모티콘을 사용할 수 있도록 구성원이 Discord Nitro 회원입니다."
+
+msgid "Allows members to use emoji from other servers, if they’re a Discord Nitro member."
+msgstr "다른 서버에서 이모티콘을 사용할 수 있습니다. Discord Nitro 회원이면 됩니다."
+
+msgid "Allows members to use sounds from other servers, if they're a Discord Nitro member."
+msgstr "회원이 다른 서버에서 소리를 사용할 수 있도록 허용, 그들은 Discord Nitro 회원입니다."
+
+msgid "Allows members to use stickers from other servers in these channels, if they’re a Discord Nitro member."
+msgstr "이 채널의 다른 서버에서 스티커를 사용할 수 있도록 구성원이 Discord Nitro 회원입니다."
+
+msgid "Allows members to use stickers from other servers in this channel, if they’re a Discord Nitro member."
+msgstr "이 채널의 다른 서버에서 스티커를 사용할 수 있도록 구성원이 Discord Nitro 회원입니다."
+
+msgid "Allows members to use stickers from other servers, if they’re a Discord Nitro member."
+msgstr "다른 서버에서 스티커를 사용할 수 있는 구성원을 허용하면 Discord Nitro 회원이 됩니다."
+
+msgid "Allows members to view a record of who made which changes in this server."
+msgstr "이 서버에서 변경한 사람의 기록을 볼 수 있습니다."
+
+msgid "Allows members to view channels by default (excluding private channels)."
+msgstr "기본적으로 채널을 볼 수 있습니다 (개인 채널 제외)."
+
+msgid "Allows members to view Server Insights, which shows data on community growth, engagement, and more. This will allow them to see certain data about channel activity, even for channels they cannot access."
+msgstr "Server Insights를 볼 수 있습니다. 커뮤니티 성장, 참여 및 더 많은 데이터를 보여줍니다. 채널 활동에 대한 특정 데이터를 볼 수 있으므로 채널에 액세스 할 수 없습니다."
+
+msgid "Allows members to view these channels by default."
+msgstr "이 채널을 기본으로 볼 수 있도록 멤버를 허용한다."
+
+msgid "Allows members to view these channels by default. Disabling this for @everyone will make text channels private. Disabling this and the Connect permission for @everyone will make voice channels private."
+msgstr "이 채널을 기본으로 볼 수 있도록 멤버를 허용한다. @everyone이 텍스트 채널을 개인화합니다. @everyone에 대한이 및 연결 권한을 해제하면 음성 채널을 개인화 할 수 있습니다."
+
+msgid "Allows members to view this channel by default."
+msgstr "이 채널을 기본으로 볼 수 있도록 멤버를 허용한다."
+
+msgid "Allows members to view this channel by default. Disabling this and the Connect permission for @everyone will make this channel private."
+msgstr "이 채널을 기본으로 볼 수 있는 권한을 부여합니다. @everyone의 Connect 권한을 비활성화하면 이 채널을 개인적으로 만들 수 있습니다."
+
+msgid "Allows members to view this channel by default. Disabling this for @everyone will make this channel private."
+msgstr "이 채널을 기본으로 볼 수 있습니다. @everyone에 대한 이것을 비활성화하면이 채널을 개인화 할 수 있습니다."
+
+msgid "Always"
+msgstr "(주)"
+
+msgid "An animated icon unlocks at boost level 1."
+msgstr "애니메이션 아이콘은 부스트 레벨 1에서 잠금 해제됩니다."
+
+msgid "and {} more"
+msgstr "그리고 {} 더"
+
+msgid "Animals & nature"
+msgstr "동물 및 자연"
+
+msgid "Animate decorations and nameplates"
+msgstr "Animate 훈장과 명찰"
+
+msgid "Animate emoji"
+msgstr "이모티콘"
+
+msgid "Animate GIFs"
+msgstr "애니 GIF"
+
+msgid "Animate other images"
+msgstr "다른 이미지"
+
+msgid "Animate stickers"
+msgstr "Animate 스티커"
+
+msgid "Animated Emoji"
+msgstr "애니메이션 Emoji"
+
+msgid "Animated server banner"
+msgstr "Animated 서버 배너"
+
+msgid "Animated server icon"
+msgstr "Animated 서버 아이콘"
+
+msgid "ANSWERS"
+msgstr "아스워즈"
+
+msgid "Any changes you made will be lost if you exit now."
+msgstr "당신이 만든 모든 변경은 지금 종료하면 손실됩니다."
+
+msgid "APP"
+msgstr "신청하기"
+
+msgid "App language"
+msgstr "앱 언어"
+
+msgid "Appearance"
+msgstr "디스플레이"
+
+msgid "AppImages are for Linux."
+msgstr "AppImages는 Linux용입니다."
+
+msgid "Application icon"
+msgstr "신청 아이콘"
+
+msgid "Applied theme"
+msgstr "적용된 테마"
+
+msgid "Apply"
+msgstr "제품정보"
+
+msgid "Apply Filters"
+msgstr "필터 적용"
+
+msgid "Apply, update or remove the themes you have."
+msgstr "응용 프로그램, 업데이트 또는 테마를 제거하십시오."
+
+msgid "APPS"
+msgstr "신청하기"
+
+msgid "Apps"
+msgstr "팟캐스트"
+
+msgid "Apps and bots allowed to use your Discord account."
+msgstr "앱 및 봇은 Discord 계정을 사용할 수 있습니다."
+
+msgid "Apps Permissions"
+msgstr "앱 권한"
+
+msgid "Are you sure you want to delete the {} role? This action cannot be undone."
+msgstr "{} 역할을 삭제하시겠습니까? 이 작업은 undone이 될 수 없습니다."
+
+msgid "Are you sure you want to delete this message?"
+msgstr "이 메시지를 삭제하시겠습니까?"
+
+msgid "Are you sure you want to delete {} permissions? This action cannot be undone."
+msgstr "{} 권한을 삭제하시겠습니까? 이 작업은 undone이 될 수 없습니다."
+
+msgid "Are you sure you want to delete {}? This action cannot be undone."
+msgstr "{} 를 삭제하고 싶으신가요? 이 작업은 undone이 될 수 없습니다."
+
+msgid "Are you sure you want to delete {}? This cannot be undone."
+msgstr "{} 을 삭제하고 싶으신가요? 이것은 undone이 될 수 없습니다."
+
+msgid "Are you sure you want to go?"
+msgstr "가고 싶은가?"
+
+msgid "Are you sure you want to leave {}? You won't be able to rejoin this group unless you are re-invited."
+msgstr "{} 를 떠나고 싶으신가요? 이 그룹을 다시 열 수 없습니다."
+
+msgid "Are you sure you want to leave {}? You won't be able to rejoin this server unless you are re-invited."
+msgstr "{} 을 떠나고 싶으신가요? 다시 초대된 경우 이 서버에 재조합할 수 없습니다."
+
+msgid "Are you sure?"
+msgstr "당신은 확실합니까?"
+
+msgid "As Discord's \"Find or start a conversation\" does."
+msgstr "Discord 의 \"그림 또는 대화 시작\"으로."
+
+msgid "Ask for a new invite"
+msgstr "자주 묻는 질문"
+
+msgid "Attach Files"
+msgstr "첨부 파일"
+
+msgid "Attach files"
+msgstr "첨부 파일"
+
+msgid "Audio"
+msgstr "(주)아이디"
+
+msgid "Audit Log"
+msgstr "감사 로그"
+
+msgid "Authorized apps"
+msgstr "인증된 앱"
+
+msgid "Authorized on {}"
+msgstr "{} 에 허가"
+
+msgid "Auto"
+msgstr "제품정보"
+
+msgid "Auto follows your system's time format."
+msgstr "Auto는 시스템의 시간 형식을 따릅니다."
+
+msgid "Automatic"
+msgstr "제품정보"
+
+msgid "Automatically move members to this channel and mute them when they have been idle for longer than the inactive timeout. This does not affect browsers."
+msgstr "이 채널에 자동으로 회원을 이동하고 비활성 타임 아웃보다 더 이상 유휴되었을 때 그들을 막습니다. 이것은 브라우저에 영향을 미치지 않습니다."
+
+msgid "Automatically open Yapfast when your computer starts up"
+msgstr "자동 오픈 FastCord 컴퓨터가 시작될 때"
+
+msgid "AutoMod Block Message"
+msgstr "AutoMod 블록 메시지"
+
+msgid "Avatar"
+msgstr "아바타"
+
+msgid "Avatar & Decoration"
+msgstr "아바타 & 훈장"
+
+msgid "Average ping:"
+msgstr "평균 ping:"
+
+msgid "Back"
+msgstr "뒤로"
+
+msgid "Back and Forward, where you are, the Inbox and Help, as Discord's app shows them."
+msgstr "뒤와 앞으로, 어디, Inbox 및 도움, Discord 's 앱이 보여줍니다."
+
+msgid "Back to editing"
+msgstr "편집하기"
+
+msgid "Back to sign in"
+msgstr "로그인하기"
+
+msgid "Backup code"
+msgstr "백업 코드"
+
+msgid "Ban"
+msgstr "ᄋᄋ"
+
+msgid "Ban Member"
+msgstr "Ban 회원"
+
+msgid "Ban Members"
+msgstr "Ban 회원"
+
+msgid "Ban Reason"
+msgstr "반 리슨"
+
+msgid "Ban {}"
+msgstr "밴 {}"
+
+msgid "Ban {}?"
+msgstr "반 {}?"
+
+msgid "Banner"
+msgstr "(주)대영"
+
+msgid "Banner color"
+msgstr "배너 색상"
+
+msgid "Bans"
+msgstr "뚱 베어"
+
+msgid "Bans by default are by account and IP.\nA user can circumvent an IP ban by using a proxy.\nBan circumvention can be made very hard by enabling phone verification in Safety Setup."
+msgstr "Bans by default are by account and IP. 사용자가 프록시를 사용하여 IP 금지를 강제 할 수 있습니다. Ban circumvention can be made very hard by enable phone Verified in Safety Setup."
+
+msgid "Before a call connects, sends a few small packets to the voice server, then waits, as Discord Drover does. Joining a call takes the wait longer."
+msgstr "호출이 연결되기 전에, 음성 서버에 몇 개의 작은 패킷을 보내고, 그 후 대기, Discord Drover 역할을합니다. 전화에 가입하면 더 이상 기다리십시오."
+
+msgid "Before searching, we need to index this server. Give us a bit."
+msgstr "검색하기 전에, 우리는이 서버를 색인해야합니다. 우리에게 비트를주십시오."
+
+msgid "Before you can talk here..."
+msgstr "당신이 여기에 말할 수 전에..."
+
+msgid "Bio"
+msgstr "(주)바이오"
+
+msgid "Bitrate"
+msgstr "비트레이트"
+
+msgid "Block"
+msgstr "팟캐스트"
+
+msgid "Block {}?"
+msgstr "블록 {}?"
+
+msgid "Blocked"
+msgstr "관련 기사"
+
+msgid "Blocked accounts"
+msgstr "블록 계정"
+
+msgid "Blocked message."
+msgstr "차단된 메시지."
+
+msgid "Blocked user"
+msgstr "사용자 정의"
+
+msgid "Blocked — {}"
+msgstr "뚫린 — {}"
+
+msgid "Blocking {} also removes them as a friend. Their messages show collapsed, and they can't message you."
+msgstr "Blocking {} 또한 친구로 제거. 그들의 메시지는 붕괴, 그들은 당신을 메시지를 할 수 없습니다."
+
+msgid "Blurred"
+msgstr "팟캐스트"
+
+msgid "blurred"
+msgstr "맹렬한"
+
+msgid "Board"
+msgstr "(주)"
+
+msgid "Boost Goal"
+msgstr "Ღ♥ღ❤Boostღ♥ღ"
+
+msgid "Boost Perks"
+msgstr "부스트 퍼크"
+
+msgid "BOOSTER"
+msgstr "BOOSTER 소개"
+
+msgid "BOT"
+msgstr "BOT"
+
+msgid "Bot Invite"
+msgstr "봇 Invite"
+
+msgid "Browse"
+msgstr "팟캐스트"
+
+msgid "Browse Channels"
+msgstr "비밀번호"
+
+msgid "Browse channels"
+msgstr "검색 채널"
+
+msgid "Browse the Marketplace"
+msgstr "마켓플레이스"
+
+msgid "Browse themes"
+msgstr "검색하기"
+
+msgid "Browse themes people made and install one."
+msgstr "테마를 찾아서 한 것을 설치하십시오."
+
+msgid "Bulk Delete Messages"
+msgstr "대량 삭제 메시지"
+
+msgid "By making a category private, only select members and roles will be able to view this category. Linked channels in this category will automatically match to this setting."
+msgstr "카테고리 개인을 만들기 위해, 만 선택 회원과 역할이 범주를 볼 수있을 것입니다. 이 카테고리의 링크 된 채널은 자동으로이 설정에 일치합니다."
+
+msgid "By making a channel private, only select members and roles will be able to view this channel."
+msgstr "채널 개인을 만들기 위해, 만 선택 회원과 역할은이 채널을 볼 수있을 것입니다."
+
+msgid "By making a channel private, only select members and roles will have access to view or connect to this channel."
+msgstr "채널 개인을 만들기 위해, 만 선택 회원과 역할은이 채널에 접속하거나 연결 할 수 있습니다."
+
+msgid "Bypass Slowmode"
+msgstr "우회 slowmode"
+
+msgid "Call in progress."
+msgstr "진행 중."
+
+msgid "Call tones and sounds for messages, voice and streams play on the speakers chosen for calls."
+msgstr "메시지, 음성 및 스트림에 대한 통화 톤과 소리는 전화를 위해 선택된 스피커에서 재생합니다."
+
+msgid "Calling {}..."
+msgstr "전화 {}..."
+
+msgid "Calling..."
+msgstr "전화..."
+
+msgid "Camera"
+msgstr "(주)"
+
+msgid "Camera preview"
+msgstr "카메라 미리보기"
+
+msgid "CAMERAS"
+msgstr "(주)포터"
+
+msgid "Cancel"
+msgstr "취소"
+
+msgid "cancel"
+msgstr "취소"
+
+msgid "Cancel AutoMod Rule"
+msgstr "취소 AutoMod 규칙"
+
+msgid "Cancel Event"
+msgstr "자주 묻는 질문"
+
+msgid "Cancel friend request"
+msgstr "자주 묻는 질문"
+
+msgid "Cancel reply"
+msgstr "자주 묻는 질문"
+
+msgid "Cards for links, videos and bots under messages. Linked pictures still show."
+msgstr "링크, 동영상 및 봇에 대한 카드는 메시지 아래. 링크 된 사진은 여전히 보여줍니다."
+
+msgid "Careful — you have unsaved changes!"
+msgstr "Careful — 당신은 변경되지 않았습니다!"
+
+msgid "category"
+msgstr "1 년 전"
+
+msgid "CATEGORY NAME"
+msgstr "CATEGORY 이름"
+
+msgid "Category Settings"
+msgstr "범주 설정"
+
+msgid "Change Avatar"
+msgstr "아바타의 변화"
+
+msgid "Change Banner"
+msgstr "변경 배너"
+
+msgid "Change custom status"
+msgstr "주문 상태 변경"
+
+msgid "Change Display Name Style"
+msgstr "변경 표시 이름 스타일"
+
+msgid "Change friend nickname"
+msgstr "변화 친구 별명"
+
+msgid "Change Nickname"
+msgstr "Nickname 변경"
+
+msgid "Change nickname"
+msgstr "별명 변경"
+
+msgid "Change Server Icon"
+msgstr "서버 Icon 변경"
+
+msgid "Change the appearance of chat messages."
+msgstr "채팅 메시지의 외관을 변경합니다."
+
+msgid "Change your Discord username."
+msgstr "Discord 사용자의 변경."
+
+msgid "Change your nickname"
+msgstr "당신의 별명을 바꾸기"
+
+msgid "Change your username"
+msgstr "사용자 이름"
+
+msgid "Change {}'s nickname"
+msgstr "{} 의 별명 변경"
+
+msgid "Changes apply immediately"
+msgstr "변경은 즉시 적용"
+
+msgid "Channel"
+msgstr "팟캐스트"
+
+msgid "channel"
+msgstr "채널:"
+
+msgid "CHANNEL NAME"
+msgstr "채널 이름"
+
+msgid "Channel Permissions"
+msgstr "채널 Permissions"
+
+msgid "Channel settings"
+msgstr "채널 설정"
+
+msgid "CHANNEL TOPIC"
+msgstr "차니엘 TOPIC"
+
+msgid "CHANNEL TYPE"
+msgstr "CHANNEL 유형"
+
+msgid "CHANNELS"
+msgstr "언어: 한국어"
+
+msgid "Channels you read in Yapfast show as read in the Discord apps too."
+msgstr "FastCord 쇼에서 읽을 수 있습니다. Discord 앱도 읽습니다."
+
+msgid "Chat message display"
+msgstr "채팅 메시지 표시"
+
+msgid "Check again"
+msgstr "자주 묻는 질문"
+
+msgid "Check for updates"
+msgstr "자주 묻는 질문"
+
+msgid "Check now"
+msgstr "더 보기"
+
+msgid "Check that it's connected, or choose another."
+msgstr "연결되거나 다른 것을 선택하십시오."
+
+msgid "Check your email: we sent you a verification code. Enter it here to verify you’re really you."
+msgstr "이메일 확인: 우리는 당신에게 검증 코드를 보냈습니다. 여기에 입력하여 정말 당신을 확인합니다."
+
+msgid "Check your speakers, or choose others."
+msgstr "스피커를 확인하거나 다른 사람을 선택하십시오."
+
+msgid "Checking for updates…"
+msgstr "업데이트에 대해..."
+
+msgid "Checking the token..."
+msgstr "토큰을 확인..."
+
+msgid "Checking the update…"
+msgstr "자주 묻는 질문"
+
+msgid "Checks for new versions every 6 hours."
+msgstr "6시간마다 새 버전에 대한 체크."
+
+msgid "Choose"
+msgstr "제품 정보"
+
+msgid "Choose 1 game"
+msgstr "1개의 게임을 선택하십시오"
+
+msgid "Choose a custom sound"
+msgstr "사용자 정의 사운드를 선택하십시오"
+
+msgid "Choose a DM or server channel to write a message."
+msgstr "DM 또는 서버 채널을 선택하여 메시지를 작성합니다."
+
+msgid "Choose a file"
+msgstr "파일 선택"
+
+msgid "Choose a server"
+msgstr "서버 선택"
+
+msgid "Choose a server to change your nickname, avatar, banner and About Me there. What you leave alone stays as your main profile has it."
+msgstr "서버가 별명을 변경하려면, 아바타, 배너 및 내에 대해. 당신은 당신의 주요 프로파일로 혼자 체류하는 것은 그것을 가지고."
+
+msgid "Choose all that apply."
+msgstr "모든 것을 선택하십시오."
+
+msgid "Choose an entrance sound"
+msgstr "입구 소리를 선택하십시오"
+
+msgid "Choose an icon"
+msgstr "아이콘을 선택하세요"
+
+msgid "Choose files"
+msgstr "파일 선택"
+
+msgid "Choose font files"
+msgstr "글꼴 파일 선택"
+
+msgid "Choose from detected games"
+msgstr "감지 된 게임에서 선택"
+
+msgid "Choose how to confirm it's you."
+msgstr "그것을 확인하는 방법을 선택하십시오."
+
+msgid "Choose if server members can share image-based media detected by Discord's sensitive content filters. This setting will apply to channels that are not age-restricted."
+msgstr "서버 구성원이 Discord 의 민감한 콘텐츠 필터에 의해 감지 된 이미지 기반 미디어를 공유 할 수 있는지 선택하십시오. 이 설정은 연령 제한되지 않은 채널에 적용됩니다."
+
+msgid "Choose Image"
+msgstr "이미지 선택"
+
+msgid "Choose its TTF, OTF, TTC or WOFF files, every weight and italic you have. WOFF2 isn't supported."
+msgstr "TTF, OTF, TTC 또는 WOFF 파일, 모든 무게 및 italic을 선택하십시오. WOFF2는 지원되지 않습니다."
+
+msgid "Choose one."
+msgstr "하나 선택."
+
+msgid "Choose Role Icon"
+msgstr "롤 아이콘 선택"
+
+msgid "Choose what to share"
+msgstr "공유하기"
+
+msgid "Chosen device"
+msgstr "Chosen 장치"
+
+msgid "Clear"
+msgstr "뚱 베어"
+
+msgid "clear"
+msgstr "뚱 베어"
+
+msgid "CLEAR AFTER"
+msgstr "빠른 시작"
+
+msgid "Clear permissions"
+msgstr "자주 묻는 질문"
+
+msgid "Clear search"
+msgstr "자주 묻는 질문"
+
+msgid "Clear status"
+msgstr "취소 상태"
+
+msgid "Click a sticker to send it."
+msgstr "스티커를 클릭해서 보내주세요."
+
+msgid "Click one to show it, or its pencil to edit it."
+msgstr "그것을 보여주기 위해 하나, 또는 그것의 연필 그것을 편집합니다."
+
+msgid "Click to add a note"
+msgstr "자주 묻는 질문"
+
+msgid "Click to copy"
+msgstr "자주 묻는 질문"
+
+msgid "Click to see what's new."
+msgstr "새로운 것을 볼 수 있습니다."
+
+msgid "Clicks, hovers, menus and send. Only while Yapfast is in front, never in Do Not Disturb."
+msgstr "클릭, 대화, 메뉴 및 보내. 만 동안 FastCord 는 전면에, 절대 하지 못합니다."
+
+msgid "Close"
+msgstr "닫기"
+
+msgid "Close all folders"
+msgstr "모든 폴더 닫기"
+
+msgid "Close DM"
+msgstr "닫기 DM"
+
+msgid "Close post"
+msgstr "닫기 게시물"
+
+msgid "Close search"
+msgstr "자주 묻는 질문"
+
+msgid "Close Settings"
+msgstr "닫기 설정"
+
+msgid "Close thread"
+msgstr "닫기 스레드"
+
+msgid "Close to tray"
+msgstr "옷장에 닫기"
+
+msgid "Close {}"
+msgstr "닫다 {}"
+
+msgid "Closing the window keeps Yapfast running in the system tray, with any call."
+msgstr "종료 창 유지 FastCord 시스템 트레이에서 실행, 어떤 호출."
+
+msgid "Collapse"
+msgstr "뚱 베어"
+
+msgid "Collapse long messages"
+msgstr "긴 메시지"
+
+msgid "Colour"
+msgstr "색깔: 회색"
+
+msgid "Colours and effects don't show in servers, and may look different across Discord."
+msgstr "색상과 효과는 서버에서 표시되지 않으며 Discord 를 통해 다른 것을 볼 수 있습니다."
+
+msgid "Colours, fonts, shapes and spacing only: no theme animation, effect or motion."
+msgstr "색상, 글꼴, 모양 및 간격: 테마 애니메이션, 효과 또는 모션이 없습니다."
+
+msgid "Compact"
+msgstr "제품정보"
+
+msgid "Compact puts each message on one line: the time, the name, then the text. A theme that lays messages out its own way keeps its layout."
+msgstr "컴팩트 한 한 한 한 한 줄에 각 메시지를 넣어: 시간, 이름, 다음 텍스트. 자신의 방법을 설정 하는 테마는 레이아웃을 유지."
+
+msgid "Complete"
+msgstr "지원하다"
+
+msgid "Confirm"
+msgstr "이름 *"
+
+msgid "Confirm on your phone"
+msgstr "휴대폰에서 확인"
+
+msgid "Confirming..."
+msgstr "이름 *"
+
+msgid "Connect"
+msgstr "관련 링크"
+
+msgid "Connect your accounts to share your in-game status and activity. You're in control of what you share."
+msgstr "게임 상태와 활동을 공유하기 위해 계정을 연결하십시오. 공유하는 것을 제어하고 있습니다."
+
+msgid "Connect your accounts to unlock special Discord integrations"
+msgstr "특별한 Discord 통합을 잠금 해제 계정에 연결"
+
+msgid "Connected Apps"
+msgstr "Connected 앱"
+
+msgid "Connected on another client"
+msgstr "다른 클라이언트에 연결"
+
+msgid "Connecting to {}'s stream..."
+msgstr "{} 의 스트림에 연결..."
+
+msgid "Connecting..."
+msgstr "연결..."
+
+msgid "Connection"
+msgstr "* 이름 *"
+
+msgid "Connection lost"
+msgstr "연결 손실"
+
+msgid "Connections"
+msgstr "연결하기"
+
+msgid "Constant bitrate"
+msgstr "일정한 bitrate"
+
+msgid "Context Menu"
+msgstr "Context 메뉴"
+
+msgid "Copied"
+msgstr "뚱 베어"
+
+msgid "Copied the theme to the clipboard."
+msgstr "클립보드에 테마를 복사했습니다."
+
+msgid "Copy"
+msgstr "복사"
+
+msgid "Copy diagnostics"
+msgstr "복사 진단"
+
+msgid "Copy ID"
+msgstr "복사 ID"
+
+msgid "Copy Image"
+msgstr "복사 이미지"
+
+msgid "Copy Link"
+msgstr "링크 복사"
+
+msgid "Copy link"
+msgstr "관련 링크"
+
+msgid "Copy Message ID"
+msgstr "복사 메시지 ID"
+
+msgid "Copy Message Link"
+msgstr "본문 바로가기"
+
+msgid "Copy selection"
+msgstr "본문 바로가기"
+
+msgid "Copy text"
+msgstr "본문 바로가기"
+
+msgid "Copy thread ID"
+msgstr "복사 실 ID"
+
+msgid "Copy User ID"
+msgstr "사용자 ID 복사"
+
+msgid "Copy version"
+msgstr "복사 버전"
+
+msgid "Could not clear the log: {}"
+msgstr "로그를 취소 할 수 없습니다: {}"
+
+msgid "Could not read the log: {}"
+msgstr "로그를 읽을 수 없습니다: {}"
+
+msgid "Could not start your camera."
+msgstr "카메라를 시작할 수 없습니다."
+
+msgid "Couldn't check for updates: {}"
+msgstr "업데이트 할 수 없습니다: {}"
+
+msgid "Couldn't load earlier messages. Retry"
+msgstr "이전 메시지를로드 할 수 없습니다. Retry"
+
+msgid "Couldn't load newer messages. Retry"
+msgstr "더 새로운 메시지를로드 할 수 없습니다. Retry"
+
+msgid "Couldn't load the board."
+msgstr "널을 적재하지 않을 수 있었습니다."
+
+msgid "Couldn't load the wishlist."
+msgstr "위시리스트를로드하지 못했습니다."
+
+msgid "Couldn't play the sound. {}"
+msgstr "소리를 재생할 수 없습니다. {}"
+
+msgid "Couldn't read the file: {}"
+msgstr "파일을 읽지 못했습니다: {}"
+
+msgid "Couldn't read the selected file. {}"
+msgstr "선택한 파일을 읽지 못했습니다. {}"
+
+msgid "Couldn't remove the sound. {}"
+msgstr "소리를 제거 할 수 없습니다. {}"
+
+msgid "Couldn't save the sound. {}"
+msgstr "소리를 저장할 수 없습니다. {}"
+
+msgid "Couldn't save the theme file: {}"
+msgstr "테마 파일을 저장할 수 없습니다: {}"
+
+msgid "Couldn't update: {}"
+msgstr "업데이트 수 없습니다: {}"
+
+msgid "Couldn’t load available voice regions."
+msgstr "사용할 수 없는 음성 지역을 적재할 수 없습니다."
+
+msgid "Couldn’t load regions"
+msgstr "적재할 수 없습니다"
+
+msgid "Create"
+msgstr "제품정보"
+
+msgid "Create a Poll"
+msgstr "회사 소개"
+
+msgid "Create a Server"
+msgstr "서버 만들기"
+
+msgid "Create a theme"
+msgstr "테마 만들기"
+
+msgid "Create an invite link anyone can use to join, or invite friends directly."
+msgstr "누구나 참여하거나 친구를 직접 초대할 수 있는 초대 링크 만들기."
+
+msgid "Create AutoMod Rule"
+msgstr "AutoMod 규칙 만들기"
+
+msgid "Create category"
+msgstr "회사 소개"
+
+msgid "Create Channel"
+msgstr "채널 생성"
+
+msgid "Create channel"
+msgstr "채널 생성"
+
+msgid "Create Channel Permissions"
+msgstr "Channel Permissions 만들기"
+
+msgid "Create Customization Question"
+msgstr "사용자 정의 문제 만들기"
+
+msgid "Create Emoji"
+msgstr "Emoji 만들기"
+
+msgid "Create Event"
+msgstr "이벤트 만들기"
+
+msgid "Create Events"
+msgstr "회사연혁"
+
+msgid "Create Expressions"
+msgstr "회사 소개"
+
+msgid "Create Group DM"
+msgstr "그룹 DM 만들기"
+
+msgid "Create Integration"
+msgstr "통합 만들기"
+
+msgid "Create Invite"
+msgstr "Invite 만들기"
+
+msgid "Create invite"
+msgstr "회사 소개"
+
+msgid "Create Invite Link"
+msgstr "Invite Link 만들기"
+
+msgid "Create Onboarding"
+msgstr "Onboarding 만들기"
+
+msgid "Create Poll"
+msgstr "회사 소개"
+
+msgid "Create Polls"
+msgstr "회사 소개"
+
+msgid "Create Private Threads"
+msgstr "개인 스레드 만들기"
+
+msgid "Create Public Threads"
+msgstr "공공 스레드 생성"
+
+msgid "Create Role"
+msgstr "역할 만들기"
+
+msgid "Create Server Guide"
+msgstr "Server Guide를 만듭니다"
+
+msgid "Create Soundboard Sound"
+msgstr "Soundboard 사운드 만들기"
+
+msgid "Create Sticker"
+msgstr "스티커 만들기"
+
+msgid "Create text channel"
+msgstr "텍스트 채널을 만들"
+
+msgid "Create Thread"
+msgstr "스레드 만들기"
+
+msgid "Create voice channel"
+msgstr "음성 채널 생성"
+
+msgid "Create Voice Channel Status"
+msgstr "Voice Channel 상태 생성"
+
+msgid "Create Webhook"
+msgstr "Webhook 만들기"
+
+msgid "Create {}"
+msgstr "만들기 {}"
+
+msgid "Creating server..."
+msgstr "서버 만들기..."
+
+msgid "Creating..."
+msgstr "...에서"
+
+msgid "Credentials are stored in the OS credential store."
+msgstr "Credentials는 OS credential 상점에서 저장됩니다."
+
+msgid "Current activity"
+msgstr "현재 활동"
+
+msgid "CURRENT PASSWORD"
+msgstr "현재 위치"
+
+msgid "Current: {}"
+msgstr "현재: {}"
+
+msgid "Custom"
+msgstr "제품 정보"
+
+msgid "Custom games"
+msgstr "사용자 정의 게임"
+
+msgid "Custom invite link"
+msgstr "주문 초대 링크"
+
+msgid "Custom keybinds"
+msgstr "주문 keybinds"
+
+msgid "Custom role icons"
+msgstr "사용자 정의 역할 아이콘"
+
+msgid "Custom server invite background"
+msgstr "사용자 정의 서버 초대 배경"
+
+msgid "Custom sound set"
+msgstr "사용자 정의 사운드 세트"
+
+msgid "Custom status"
+msgstr "주문 상태"
+
+msgid "Custom themes"
+msgstr "사용자 정의 테마"
+
+msgid "Customize"
+msgstr "사용자 정의"
+
+msgid "Customize how your server appears in invite links and, if enabled, in Server Discovery and Announcement Channel messages."
+msgstr "서버가 초대 링크에서 어떻게 나타나는지, 활성화된 경우, Server Discovery 및 알림 채널 메시지."
+
+msgid "Customize your profile for every server, from avatar decorations to bios. Only with Nitro."
+msgstr "모든 서버에 대한 프로필을 사용자 정의, avatar 장식에서 바이오스. 만 Nitro."
+
+msgid "Customize Your Server"
+msgstr "사용자 정의"
+
+msgid "Cut"
+msgstr "뚱 베어"
+
+msgid "Dark"
+msgstr "한국어 (Korean)"
+
+msgid "Date and time"
+msgstr "일시 및 시간"
+
+msgid "Date format"
+msgstr "날짜 형식"
+
+msgid "Date Posted"
+msgstr "이름 *"
+
+msgid "dates, author type, and more"
+msgstr "날짜, 저자 유형 및 더 많은 것"
+
+msgid "Day/Month/Year"
+msgstr "일/월/년"
+
+msgid "Deafen"
+msgstr "팟캐스트"
+
+msgid "Deafen Members"
+msgstr "Deafen 회원"
+
+msgid "Deafened"
+msgstr "관련 제품"
+
+msgid "Deafening"
+msgstr "관련 상품"
+
+msgid "Deauthorize"
+msgstr "관련 기사"
+
+msgid "Deauthorize Application"
+msgstr "Deauthorize 신청"
+
+msgid "Deauthorizing..."
+msgstr "탈라..."
+
+msgid "Decline"
+msgstr "12월호"
+
+msgid "DeepFilterNet"
+msgstr "DeepFilterNet"
+
+msgid "DeepFilterNet also takes out typing and other sudden noise. RNNoise uses less processing. Off sends your microphone as it is, for a quiet room. A call going on switches straight away."
+msgstr "DeepFilterNet 또한 타이핑 및 기타 갑작스런 잡음을 취합니다. RNNoise 은 덜 프로세싱을 사용합니다. 오프는 조용한 방에 마이크를 보냅니다. 스위치가 곧 나오는 전화입니다."
+
+msgid "Default"
+msgstr "기본 정보"
+
+msgid "Default ({})"
+msgstr "과태 ({})"
+
+msgid "Default keybinds"
+msgstr "기본 keybinds"
+
+msgid "DEFAULT NOTIFICATION SETTINGS"
+msgstr "DEFAULT 통지 설정"
+
+msgid "Default Permissions"
+msgstr "기본 권한"
+
+msgid "Del"
+msgstr "로드 중..."
+
+msgid "Delete"
+msgstr "삭제"
+
+msgid "Delete '{}'"
+msgstr "' {} ' 삭제"
+
+msgid "Delete Category"
+msgstr "관련 분류"
+
+msgid "Delete category"
+msgstr "관련 기사"
+
+msgid "Delete Channel"
+msgstr "삭제 된 채널"
+
+msgid "Delete channel"
+msgstr "삭제 된 채널"
+
+msgid "Delete Channel Permissions"
+msgstr "채널 권한 삭제"
+
+msgid "Delete Customization Question"
+msgstr "Customization 문제 삭제"
+
+msgid "Delete Emoji"
+msgstr "Emoji 삭제"
+
+msgid "Delete Integration"
+msgstr "통합 삭제"
+
+msgid "Delete Invite"
+msgstr "Invite 삭제"
+
+msgid "Delete it for good"
+msgstr "좋은 것"
+
+msgid "Delete Message"
+msgstr "자주 묻는 질문"
+
+msgid "Delete message"
+msgstr "메시지 삭제"
+
+msgid "delete message"
+msgstr "메시지 삭제"
+
+msgid "Delete Messages"
+msgstr "메시지 삭제"
+
+msgid "Delete Permission Settings"
+msgstr "삭제 권한 설정"
+
+msgid "Delete post"
+msgstr "자주 묻는 질문"
+
+msgid "Delete Role"
+msgstr "역할 삭제"
+
+msgid "Delete Server"
+msgstr "서버 삭제"
+
+msgid "Delete Soundboard Sound"
+msgstr "Soundboard 사운드 삭제"
+
+msgid "Delete Sticker"
+msgstr "스티커 삭제"
+
+msgid "DELETE THEIR MESSAGES FROM"
+msgstr "의 이IR 마사지"
+
+msgid "Delete theme"
+msgstr "테마 삭제"
+
+msgid "Delete Thread"
+msgstr "스레드 삭제"
+
+msgid "Delete thread"
+msgstr "스레드 삭제"
+
+msgid "Delete Voice Channel Status"
+msgstr "Voice Channel 상태 삭제"
+
+msgid "Delete Webhook"
+msgstr "Webhook 삭제"
+
+msgid "Delete {}"
+msgstr "삭제 {}"
+
+msgid "Deleting..."
+msgstr "관련 기사"
+
+msgid "DESCRIPTION"
+msgstr "제품 설명"
+
+msgid "Descriptions are optional but must be more than 1 character."
+msgstr "설명은 선택적이지만 1 개 이상의 문자가 있어야합니다."
+
+msgid "Desktop notifications"
+msgstr "데스크탑 알림"
+
+msgid "Desktop notifications are off."
+msgstr "데스크톱 알림이 꺼집니다."
+
+msgid "Developer"
+msgstr "팟캐스트"
+
+msgid "Developer Mode"
+msgstr "개발자 모드"
+
+msgid "Development build"
+msgstr "개발 구축"
+
+msgid "Devices"
+msgstr "제품정보"
+
+msgid "Didn’t receive a code or it expired? Resend it."
+msgstr "코드를 받지 않거나 만료되었습니까? 그것을 말하십시오."
+
+msgid "Direct message"
+msgstr "자주 묻는 질문"
+
+msgid "Direct Messages"
+msgstr "다이렉트 메시지"
+
+msgid "Direct messages"
+msgstr "다이렉트 메시지"
+
+msgid "Disable Video"
+msgstr "Disable 비디오"
+
+msgid "Discard"
+msgstr "팟캐스트"
+
+msgid "Discard unsaved changes?"
+msgstr "Unsaved가 변경되지 않습니까?"
+
+msgid "Disconnect"
+msgstr "연결하기"
+
+msgid "Disconnect Member"
+msgstr "연결 회원"
+
+msgid "Discord and Matrix show"
+msgstr "Discord 및 Matrix 쇼"
+
+msgid "Discord asks for a captcha first. Solve it in your browser."
+msgstr "Discord 는 captcha를 먼저 요청합니다. 브라우저에서 해결하십시오."
+
+msgid "Discord is disconnected. Yapfast is reconnecting."
+msgstr "Discord 는 분리되어 있습니다. FastCord 은 재연결입니다."
+
+msgid "Discord is sending a code to your phone."
+msgstr "Discord 는 휴대폰에 코드를 전송하고 있습니다."
+
+msgid "Discord keeps it for all your devices."
+msgstr "Discord 는 모든 기기에 보관합니다."
+
+msgid "Discord no longer trusts this link. Remove it and link the account again."
+msgstr "Discord 이 링크를 더 이상 신뢰하지 않습니다. 제거하고 계정을 다시 연결하십시오."
+
+msgid "Discord shows"
+msgstr "Discord 쇼"
+
+msgid "Discord thinks {} may be spam"
+msgstr "Discord 생각 {} 스팸이 될 수 있습니다"
+
+msgid "Discord token"
+msgstr "Discord 토큰"
+
+msgid "Discord voice and its level aren't available on this system yet."
+msgstr "Discord 목소리와 그 수준은 아직이 시스템에 사용할 수 없습니다."
+
+msgid "Discord's own app sends the channel's bitrate, 64 kbps unless the server changes it, and at most 384 kbps on a server with three boosts, which is as far as this goes."
+msgstr "Discord 's own app sends the channel's bitrate, 서버가 변경하지 않는 64 kbps, 그리고 3 개의 부스트와 서버에서 대부분의 384 kbps, 이는이 간다."
+
+msgid "discord:// links from other apps and shortcuts open here instead of Discord."
+msgstr "discord:// 다른 앱과 단축키에서 링크가 Discord 대신 여기에 열립니다."
+
+msgid "Discover"
+msgstr "제품정보"
+
+msgid "Dismiss"
+msgstr "뚱 베어"
+
+msgid "Dismiss message"
+msgstr "메시지 삭제"
+
+msgid "Display"
+msgstr "제품정보"
+
+msgid "Display name"
+msgstr "표시 이름"
+
+msgid "Display Name Style"
+msgstr "전시 이름 작풍"
+
+msgid "Display on profile"
+msgstr "본문 바로가기"
+
+msgid "Display role members separately from online members"
+msgstr "온라인 회원과 별도로 표시 역할 회원"
+
+msgid "Display {} as your status"
+msgstr "표시 {} 당신의 상태로"
+
+msgid "Do Not Disturb"
+msgstr "방해 금지"
+
+msgid "Do not filter"
+msgstr "필터 없음"
+
+msgid "Don't ask again"
+msgstr "자주 묻는 질문"
+
+msgid "Don't delete any"
+msgstr "삭제하지 마십시오"
+
+msgid "Don't show again"
+msgstr "다시 표시하지 마십시오"
+
+msgid "Done"
+msgstr "완료"
+
+msgid "Downloading"
+msgstr "다운로드"
+
+msgid "Downloading {}%"
+msgstr "다운로드 {}%"
+
+msgid "Draw all of Yapfast in your own font. Code and emoji keep their fonts."
+msgstr "자신의 폰트에서 FastCord 의 모든 그리기. 코드와 이모티콘은 글꼴을 유지합니다."
+
+msgid "Draw role colour gradients"
+msgstr "Draw 역할 색깔 gradients"
+
+msgid "Draw text glow"
+msgstr "Draw 텍스트 glow"
+
+msgid "Drop-down lists and scroll bars draw dark to match."
+msgstr "드롭다운 목록과 스크롤 바는 어둡게 일치합니다."
+
+msgid "Duplicate channel"
+msgstr "Duplicate 채널"
+
+msgid "Duplicate Role"
+msgstr "Duplicate 역할"
+
+msgid "DURATION"
+msgstr "팟캐스트"
+
+msgid "e.g.: Airhorn"
+msgstr "e.g.: 에어호른"
+
+msgid "e.g.: cat hug"
+msgstr "e.g.: 고양이 hug"
+
+msgid "Each as #rgb, #rrggbb or #rrggbbaa, or picked from its swatch. The window shows a change as you make it."
+msgstr "#rgb, #rrggbb 또는 #rrggbba 또는 swatch에서 선택할 수 있습니다. 창은 당신이 그것을 만들 때 변경을 보여줍니다."
+
+msgid "Each Discord server's notification settings and your Matrix notification rules decide"
+msgstr "각 Discord 서버의 알림 설정 및 Matrix 알림 규칙 결정"
+
+msgid "Each Discord server's notification settings decide"
+msgstr "각 Discord 서버의 알림 설정 결정"
+
+msgid "Each is numbered in its corner."
+msgstr "각각은 구석에 번호가 있습니다."
+
+msgid "Each sound"
+msgstr "각 소리"
+
+msgid "Earlier messages"
+msgstr "Earlier 메시지"
+
+msgid "Edit"
+msgstr "편집"
+
+msgid "Edit category"
+msgstr "관련 기사"
+
+msgid "Edit channel"
+msgstr "편집 채널"
+
+msgid "Edit Group"
+msgstr "편집 그룹"
+
+msgid "Edit group"
+msgstr "편집 그룹"
+
+msgid "Edit Group Icon"
+msgstr "편집 그룹 Icon"
+
+msgid "Edit keybind"
+msgstr "Keybind 편집"
+
+msgid "Edit message"
+msgstr "본문 바로가기"
+
+msgid "Edit post"
+msgstr "게시물 편집"
+
+msgid "Edit Profile"
+msgstr "회사 소개"
+
+msgid "Edit profile"
+msgstr "관련 기사"
+
+msgid "Edit Role — {}"
+msgstr "역할 편집 — {}"
+
+msgid "Edit server profile"
+msgstr "서버 프로파일"
+
+msgid "Edit Sound"
+msgstr "사운드 편집"
+
+msgid "Edit Sticker"
+msgstr "스티커 편집"
+
+msgid "Edit tags"
+msgstr "편집 태그"
+
+msgid "Edit thread"
+msgstr "스레드 편집"
+
+msgid "Edit {}"
+msgstr "편집 {}"
+
+msgid "Education"
+msgstr "교육과정"
+
+msgid "Effect"
+msgstr "(주)디지"
+
+msgid "Effect on"
+msgstr "관련 제품"
+
+msgid "Either way, your phone gets notifications while you're away."
+msgstr "어느 방법, 휴대 전화가 알림을 받으면."
+
+msgid "Embed Links"
+msgstr "Embed 링크"
+
+msgid "Emoji"
+msgstr "이모티콘"
+
+msgid "EMOJI MATCHING :{}"
+msgstr "에모지 마칭: {}"
+
+msgid "Enable Invites"
+msgstr "Invites 사용"
+
+msgid "Enable Reduced Motion"
+msgstr "Enable Reduced 운동"
+
+msgid "Encode streams with the GPU"
+msgstr "GPU와 인코딩 스트림"
+
+msgid "End Poll Now"
+msgstr "지금 투표"
+
+msgid "End Stage"
+msgstr "끝 단계"
+
+msgid "End the poll now? This will close it immediately and reveal the results."
+msgstr "지금 설문 조사를 종료합니까? 이것은 즉시 닫고 결과를 밝혀줍니다."
+
+msgid "End-to-end encrypted"
+msgstr "암호화된 엔드 투 엔드"
+
+msgid "Engaged in suspected spam activity"
+msgstr "의심스러운 스팸 활동에 참여"
+
+msgid "Engagement"
+msgstr "관련 기사"
+
+msgid "Enhanced live preview quality"
+msgstr "향상된 라이브 미리보기 품질"
+
+msgid "Enjoy this moment. Then jump in when you're ready."
+msgstr "이 순간을 즐기십시오. 그런 다음 준비 할 때 점프하십시오."
+
+msgid "Enter a message to start the conversation!"
+msgstr "대화를 시작하려면 메시지를 입력하십시오!"
+
+msgid "Enter a message..."
+msgstr "자주 묻는 질문"
+
+msgid "Enter a new username and your existing password."
+msgstr "새로운 사용자 이름과 기존 암호를 입력합니다."
+
+msgid "Enter a username"
+msgstr "사용자 이름"
+
+msgid "Enter an executable and a name of up to 128 characters, without line breaks."
+msgstr "행이 끊지 않고 128자까지 실행할 수 있는 이름을 입력합니다."
+
+msgid "Enter an executable or a name, without line breaks."
+msgstr "행이 끊지 않고 실행 가능한 이름을 입력합니다."
+
+msgid "Enter one of your 8-digit backup codes. Each works only once."
+msgstr "8 자리 백업 코드 중 하나를 입력하십시오. 각 작업은 한 번만 작동합니다."
+
+msgid "ENTER SERVER NAME"
+msgstr "ENTER SERVER 이름"
+
+msgid "Enter the 6-digit code Discord sent to {}."
+msgstr "입력 6자리 코드 Discord 보낸 사람 {}."
+
+msgid "Enter the 6-digit code from your authenticator app."
+msgstr "정통 앱에서 6자리 코드를 입력하십시오."
+
+msgid "Enter your password."
+msgstr "비밀번호를 입력하세요."
+
+msgid "Entertainment"
+msgstr "(주)태영"
+
+msgid "Entrance sound"
+msgstr "입구 소리"
+
+msgid "Entrance sounds play to everyone as you join a voice channel. They need Nitro."
+msgstr "입구는 목소리 채널에 가입으로 모든 사람에게 소리를 들을 수 있습니다. 그들은 Nitro 를 필요로 합니다."
+
+msgid "ESC"
+msgstr "ESC"
+
+msgid "escape to"
+msgstr "으로 이동"
+
+msgid "Est. {}"
+msgstr "에. {}"
+
+msgid "Even out your voice"
+msgstr "당신의 목소리를"
+
+msgid "Event volume"
+msgstr "이벤트 볼륨"
+
+msgid "Events"
+msgstr "- 연혁"
+
+msgid "Events Permissions"
+msgstr "이벤트 Permissions"
+
+msgid "EVERY COLOUR"
+msgstr "모든 COLOUR"
+
+msgid "Everyone in this channel"
+msgstr "이 채널에서 모두"
+
+msgid "Everyone in this server sees it. Leave it empty to go by your name."
+msgstr "이 서버의 모든 것은 그것을 볼 수 있습니다. 이름에 의해 갈 빈다."
+
+msgid "Everyone in this server sees it. Leave it empty to reset it to their name."
+msgstr "이 서버의 모든 것은 그것을 볼 수 있습니다. 그들의 이름을 재설정하기 위해 빈번하게하십시오."
+
+msgid "Everyone online here"
+msgstr "모두 여기에"
+
+msgid "Everything an installed theme has: every animation, at the rate it asks for."
+msgstr "모든 설치 테마가 있습니다: 모든 애니메이션, 비율에 그것은 요청합니다."
+
+msgid "ex. True"
+msgstr "전. 진실"
+
+msgid "Executable name or full path"
+msgstr "실행 가능한 이름 또는 전체 경로"
+
+msgid "Executable, full path or name shown after Playing"
+msgstr "재생 후 실행 가능한, 전체 경로 또는 이름"
+
+msgid "Exit"
+msgstr "오시는 길"
+
+msgid "Exit full screen"
+msgstr "전체 화면 종료"
+
+msgid "Expand"
+msgstr "지원하다"
+
+msgid "Experience"
+msgstr "(주)아이엔"
+
+msgid "EXPIRE AFTER"
+msgstr "전후원"
+
+msgid "EXPIRES"
+msgstr "회사연혁"
+
+msgid "expires in 30 minutes"
+msgstr "30 분 동안 만료됩니다"
+
+msgid "expires in a day"
+msgstr "하루의 만료"
+
+msgid "expires in an hour"
+msgstr "1 시간 동안 만료"
+
+msgid "expires in {n} day"
+msgid_plural "expires in {n} days"
+msgstr[0] "만료 {n} 일"
+
+msgid "expires in {n} hour"
+msgid_plural "expires in {n} hours"
+msgstr[0] "만료 {n} 시간"
+
+msgid "Explore communities"
+msgstr "지역 사회"
+
+msgid "Explore local preview"
+msgstr "로컬 미리보기"
+
+msgid "Export"
+msgstr "수출입"
+
+msgid "Export theme"
+msgstr "수출 테마"
+
+msgid "Exported to {}."
+msgstr "{} 에 수출하는."
+
+msgid "EXPRESSION"
+msgstr "엑세스"
+
+msgid "Favorites"
+msgstr "이름 *"
+
+msgid "Feature Item on Home"
+msgstr "홈에 특징 품목"
+
+msgid "Felt piano"
+msgstr "펠트 피아노"
+
+msgid "FILE"
+msgstr "파일 형식"
+
+msgid "File should be APNG, JPG, PNG or GIF (512 KB max)"
+msgstr "파일은 APNG, JPG, PNG 또는 GIF (최대 512 KB)이어야 합니다"
+
+msgid "Filter"
+msgstr "제품정보"
+
+msgid "Filter by Action"
+msgstr "필터 로 Action"
+
+msgid "Filter by User"
+msgstr "사용자별 필터"
+
+msgid "Filter messages from all members"
+msgstr "모든 회원의 필터 메시지"
+
+msgid "Filter messages from server members without roles"
+msgstr "역할없이 서버 구성원의 필터 메시지"
+
+msgid "Filter messages from server members you may not know."
+msgstr "서버 회원의 필터 메시지가 알 수 없습니다."
+
+msgid "Filters"
+msgstr "필터링"
+
+msgid "Find a conversation"
+msgstr "자주 묻는 질문"
+
+msgid "Find a friend"
+msgstr "친구 찾기"
+
+msgid "Find a friend, or type a Matrix id"
+msgstr "친구 찾기, 또는 입력 Matrix ID"
+
+msgid "Find an emoji"
+msgstr "이모티콘 찾기"
+
+msgid "Find Invite"
+msgstr "Invite 찾기"
+
+msgid "Find one in the Marketplace, add one from its GitHub repository, or make your own in Create."
+msgstr "마켓플레이스에서 하나를 찾아서 GitHub 저장소에서 하나 추가하거나 Create에서 직접 만들 수 있습니다."
+
+msgid "Find or start a conversation"
+msgstr "대화 찾기"
+
+msgid "Find the perfect sticker"
+msgstr "완벽한 스티커 찾기"
+
+msgid "Fine noise in the frost, as on frosted glass."
+msgstr "서리의 정밀한 소음, 서리 유리에."
+
+msgid "Finish"
+msgstr "제품 정보"
+
+msgid "Finish linking {} in your browser, signed in to Discord there. It shows here once Discord has it."
+msgstr "브라우저에서 {} 를 연결 한 후 Discord 에 서명했습니다. 그것은 여기 Discord 이 그것을 한 번 보여줍니다."
+
+msgid "Finish this server's onboarding questions to customize your channels and roles."
+msgstr "이 서버의 onboarding 질문을 완료하여 채널과 역할을 사용자 정의합니다."
+
+msgid "Flags"
+msgstr "언어: 한국어"
+
+msgid "Flash the taskbar"
+msgstr "작업 표시를 Flash"
+
+msgid "Flute"
+msgstr "팟캐스트"
+
+msgid "Fold down"
+msgstr "뚱 베어"
+
+msgid "Follow"
+msgstr "이름 *"
+
+msgid "Follow category"
+msgstr "자주 묻는 질문"
+
+msgid "Follow post"
+msgstr "자주 묻는 질문"
+
+msgid "Follow the theme"
+msgstr "테마를 따르십시오"
+
+msgid "Following"
+msgstr "이름 *"
+
+msgid "Font"
+msgstr "(주)태원"
+
+msgid "Font smoothing"
+msgstr "관련 링크"
+
+msgid "Font smoothing changes when Yapfast restarts. Restarting leaves any call."
+msgstr "글꼴 매끄럽게 변경 FastCord 재시작. 모든 통화를 다시 시작."
+
+msgid "Fonts"
+msgstr "이름 *"
+
+msgid "Food & drink"
+msgstr "음식 & 음료"
+
+msgid "For 1 hour"
+msgstr "1 시간 동안"
+
+msgid "For 15 minutes"
+msgstr "15 분"
+
+msgid "For a bare or echoey room that makes your voice sound far away."
+msgstr "당신의 목소리가 멀리 소리를 내는 벌거벗은 또는 에코이 방을 위해."
+
+msgid "For a mic you process with EasyEffects and the like. Turns off echo cancellation, noise suppression, automatic gain, evening out your voice and the voice gate, so voice activity sends all the time. Push to talk still works."
+msgstr "EasyEffects와 같은 mic를 위해. echo 취소, 소음 억제, 자동 이득, 당신의 목소리 및 음성 게이트에서 저녁, 그래서 음성 활동은 모든 시간을 보냅니다. 아직도 작동을 말하는 푸시."
+
+msgid "For a mic you process with Equalizer APO and the like. Turns off echo cancellation, noise suppression, automatic gain, evening out your voice and the voice gate, so voice activity sends all the time. Push to talk still works. Turning it on also lets Windows' effects run, which Equalizer APO needs."
+msgstr "Equalizer APO와 같은 mic를 위해. echo 취소, 소음 억제, 자동 이득, 당신의 목소리 및 음성 문을 밖으로 저녁, 그래서 음성 활동은 모든 시간을 보냅니다. 아직도 작동을 말하는 푸시. 또한 Equalizer APO가 필요로하는 Windows의 효력 달리기 위하여 그것을 돌리십시오."
+
+msgid "For Discord's messages, pictures, captchas and the connections calls start with."
+msgstr "Discord 의 메시지, 사진, captchas 및 연결 통화 시작을 위해."
+
+msgid "For new messages while Yapfast isn't in front. Clicking one opens the conversation."
+msgstr "FastCord 가 프론트에없는 새로운 메시지를 위해. 한 번의 클릭 대화를 엽니다."
+
+msgid "for {} d"
+msgstr "에 대한 {} d"
+
+msgid "For {} hours"
+msgstr "{} 시간 동안"
+
+msgid "for {} hr"
+msgstr "{} 시간 동안"
+
+msgid "for {} min"
+msgstr "{} 분"
+
+msgid "For {} minutes"
+msgstr "{} 분"
+
+msgid "Forward"
+msgstr "(주)"
+
+msgid "Forward To"
+msgstr "제품 정보"
+
+msgid "Forwarded"
+msgstr "의논하기"
+
+msgid "Frame rate"
+msgstr "프레임 속도"
+
+msgid "Free Slots"
+msgstr "무료 슬롯"
+
+msgid "Frequently Used"
+msgstr "자주 묻는 질문"
+
+msgid "Friend Request Sent"
+msgstr "친구 요청 보내기"
+
+msgid "Friend requests and messages from people you don't know show up here."
+msgstr "친구 요청과 메시지는 사람들이 여기에 표시하지 못합니다."
+
+msgid "Friends"
+msgstr "친구"
+
+msgid "Friends Since"
+msgstr "감사합니다"
+
+msgid "From clipboard"
+msgstr "클립보드에서"
+
+msgid "From file"
+msgstr "파일에서"
+
+msgid "Frost"
+msgstr "팟캐스트"
+
+msgid "Frost each pane"
+msgstr "서리 각 pane"
+
+msgid "Frosted glass"
+msgstr "서리 유리"
+
+msgid "frosted glass"
+msgstr "서리 유리"
+
+msgid "Full"
+msgstr "뚱 베어"
+
+msgid "Full screen"
+msgstr "전체 화면"
+
+msgid "Full takes out the most noise, but can cut off giggles and breathy laughs. Medium and Light leave a little of the room's sound in, which can sound more natural, and let a little more noise through."
+msgstr "풀은 대부분의 소음을 제거하지만, giggles 및 호흡 웃음을 차단 할 수 있습니다. 중간과 빛은 더 자연스러운 소리를 할 수있는 방의 소리를 약간두고 약간 더 많은 소음을 냅니다."
+
+msgid "Gallery View"
+msgstr "갤러리 뷰"
+
+msgid "Game Activity"
+msgstr "게임 활동"
+
+msgid "Gaming"
+msgstr "(주)크래프트"
+
+msgid "General Category Permissions"
+msgstr "일반 범주 권한"
+
+msgid "General Channel Permissions"
+msgstr "일반 채널 권한"
+
+msgid "General Server Permissions"
+msgstr "일반 서버 권한"
+
+msgid "Generate a new link"
+msgstr "새로운 링크를 생성"
+
+msgid "Get the newest features before release. Expect some bugs."
+msgstr "출시 전에 최신 기능을 얻으십시오. 일부 버그를 기대하십시오."
+
+msgid "Get the party started by uploading a sound"
+msgstr "소리를 업로드하여 시작된 파티"
+
+msgid "Get the party started by uploading an emoji"
+msgstr "Emoji를 업로드하여 파티를 시작하십시오"
+
+msgid "Getting a code..."
+msgstr "코드 받기..."
+
+msgid "Gg"
+msgstr "Gg"
+
+msgid "GIFs"
+msgstr "GIFs"
+
+msgid "Give it a name."
+msgstr "이름에 게."
+
+msgid "Give the role a name."
+msgstr "이름의 역할을 합니다."
+
+msgid "Give your new server a personality with a name and an icon. You can always change it later."
+msgstr "새로운 서버를 이름을 가진 개성과 아이콘을 제공하십시오. 나중에 변경할 수 있습니다."
+
+msgid "Glass edges"
+msgstr "유리 가장자리"
+
+msgid "Glow"
+msgstr "이름 *"
+
+msgid "Go back"
+msgstr "바로가기"
+
+msgid "Go back to vote"
+msgstr "투표로 돌아가기"
+
+msgid "Go Live"
+msgstr "바로가기"
+
+msgid "Go to Server"
+msgstr "서버로 이동"
+
+msgid "Go to server"
+msgstr "서버로 이동"
+
+msgid "Go to Settings"
+msgstr "설정으로 이동"
+
+msgid "Got It"
+msgstr "뚱 베어"
+
+msgid "GPU encoding is unavailable for this stream. Using H.264 on the CPU."
+msgstr "GPU 인코딩은이 스트림에 사용할 수 없습니다. CPU에서 H.264 를 사용하십시오."
+
+msgid "GPU rendering failed to start, so Yapfast is using software rendering."
+msgstr "GPU 렌더링 시작 실패, 그래서 FastCord 소프트웨어 렌더링을 사용."
+
+msgid "Gradient"
+msgstr "뚱 베어"
+
+msgid "Grain"
+msgstr "기타 제품"
+
+msgid "Grayscale"
+msgstr "회색 가늠자"
+
+msgid "Grayscale smooths letter edges with shades of gray. Subpixel uses the display's color channels for sharper edges. None turns smoothing off."
+msgstr "Grayscale는 회색의 그늘을 가진 편지 가장자리를 매끄럽습니다. Subpixel는 예리한 가장자리를 위한 전시의 색깔 수로를 이용합니다. 끄럽게 하지 마십시오."
+
+msgid "Grid View"
+msgstr "그리드 뷰"
+
+msgid "group"
+msgstr "이름 *"
+
+msgid "Gummy"
+msgstr "Gummy"
+
+msgid "Happening now"
+msgstr "지금 신청하기"
+
+msgid "Hardware acceleration. Off, Yapfast draws on the processor, which uses about half the memory."
+msgstr "하드웨어 가속. 끄기, FastCord 는 프로세서에 그릴, 이는 약 절반 메모리를 사용합니다."
+
+msgid "Headbang"
+msgstr "Headbang"
+
+msgid "Heavy animations stay still, the rest run at up to 30 frames a second and pause while Yapfast isn't focused."
+msgstr "무거운 애니메이션은 여전히 유지, 나머지는 최대 30 프레임에서 두 번째 및 일시 중지 동안 FastCord 집중 하지 않습니다."
+
+msgid "Help"
+msgstr "지원하다"
+
+msgid "here's a link "
+msgstr "여기 링크입니다 "
+
+msgid "Hidden by streamer mode"
+msgstr "스트리머 모드에 의해 숨겨진"
+
+msgid "Hide Activity Cards"
+msgstr "숨기기 활동 카드"
+
+msgid "Hide cursor when sharing"
+msgstr "공유할 때 cursor 숨기기"
+
+msgid "Hide member list"
+msgstr "회원 목록"
+
+msgid "Hide Members"
+msgstr "자주 묻는 질문"
+
+msgid "Hide messages from people you blocked"
+msgstr "차단된 사람들로부터 메시지 숨기기"
+
+msgid "Hide muted channels"
+msgstr "숨겨지은 채널"
+
+msgid "Hide post guidelines"
+msgstr "자주 묻는 질문"
+
+msgid "Hide preview"
+msgstr "Hide 미리보기"
+
+msgid "Hide profile"
+msgstr "관련 상품"
+
+msgid "Hide Styles"
+msgstr "장편"
+
+msgid "Hide Voice Channels"
+msgstr "Hide Voice 채널"
+
+msgid "High"
+msgstr "주요특징"
+
+msgid "Higher quality"
+msgstr "높은 품질"
+
+msgid "Highest"
+msgstr "가장 핫한"
+
+msgid "Hints to your router that voice packets are high priority."
+msgstr "음성 패킷이 높은 우선 순위인 라우터에 힌트."
+
+msgid "Hold Alt over a channel or DM to see its newest messages without opening it."
+msgstr "채널 또는 DM을 통해 Alt를 잡고 새로운 메시지를 열지 않고."
+
+msgid "Hold shift when clearing embeds to skip this modal."
+msgstr "이 modal을 건너 뛰기 위해 embeds를 clearing 할 때 Shift를 붙듭니다."
+
+msgid "HOMESERVER"
+msgstr "홈스커버"
+
+msgid "How far the mouse wheel or touchpad moves lists and message fields."
+msgstr "마우스 휠 또는 터치패드가 목록과 메시지 필드를 이동합니다."
+
+msgid "How letter edges are smoothed. Changes take effect after restarting Yapfast."
+msgstr "편지 가장자리가 부드럽게되는 방법. FastCord 를 재시작한 후에 효력을 변화하십시오."
+
+msgid "How long your microphone keeps sending after you let go of the key."
+msgstr "마이크가 키로 이동 한 후 전송하는 방법."
+
+msgid "How loud calls play."
+msgstr "큰 통화 놀이 방법."
+
+msgid "How loud calls send your microphone."
+msgstr "마이크를 보내는 방법."
+
+msgid "How loud soundboard sounds play in calls, yours and everyone else's."
+msgstr "소리가 울리는 소리는 전화, 너의 것 및 다른 사람에서 놀고."
+
+msgid "How loud sounds for messages, voice and streams play."
+msgstr "메시지, 음성 및 스트림 재생에 대 한 큰 소리."
+
+msgid "How loud the theme's interface sounds play."
+msgstr "테마의 인터페이스가 재생되는 방법."
+
+msgid "How much data your voice takes. Yapfast sends 128 kbps unless changed."
+msgstr "음성을 전송하는 방법. FastCord 는 변경하지 않는 128kbps를 보냅니다."
+
+msgid "How much of an installed theme runs: every animation, the light ones, or none."
+msgstr "설치된 테마가 실행되는 방법: 모든 생기, 빛 하나, 또는 아무도."
+
+msgid "How much of the noise it takes out."
+msgstr "몇 가지 소음이 나옵니다."
+
+msgid "How much of your desktop shows through the window's background."
+msgstr "창의 배경을 통해 데스크탑 쇼의 얼마나 많은."
+
+msgid "How much of your desktop shows through the window's background. Text, menus and popouts stay solid. 0% is the solid window."
+msgstr "창의 배경을 통해 데스크탑 쇼의 얼마나 많은. 텍스트, 메뉴 및 팝업은 고체 유지. 0%는 견고한 창입니다."
+
+msgid "How much Yapfast writes to its log."
+msgstr "얼마나 많은 FastCord 는 로그에 쓰기."
+
+msgid "I acknowledge that by transferring ownership of this server to {}, it officially belongs to them."
+msgstr "나는이 서버의 소유권을 {} 로 전송하여 공식적으로 그에 속한다."
+
+msgid "I have read and agree to the rules"
+msgstr "나는 규칙에 읽고 동의합니다"
+
+msgid "ICON"
+msgstr "ICON 소개"
+
+msgid "Icons"
+msgstr "아이콘"
+
+msgid "Icons from Solar by 480 Design (CC BY 4.0), many of them adapted, and from Lucide (ISC)."
+msgstr "태양의 아이콘 480 디자인 (CC BY 4.0), 그 중 많은 적응, 루시드 (ISC)에서."
+
+msgid "Idle"
+msgstr "아이들"
+
+msgid "Ignore"
+msgstr "Ignore에 대하여"
+
+msgid "Ignore Request"
+msgstr "Ignore 요청"
+
+msgid "Ignored accounts"
+msgstr "Ignored 계정"
+
+msgid "Ignored message."
+msgstr "메시지가 나옵니다."
+
+msgid "Ignored user"
+msgstr "사용자 ID"
+
+msgid "IMAGE"
+msgstr "제품정보"
+
+msgid "Images"
+msgstr "의 이미지"
+
+msgid "Import"
+msgstr "제품정보"
+
+msgid "Import theme"
+msgstr "수입 테마"
+
+msgid "Imported {}."
+msgstr "수입 {}."
+
+msgid "In a Voice Channel"
+msgstr "음성 채널에서"
+
+msgid "In order to change this setting, you must have 2FA enabled on your account."
+msgstr "이 설정을 변경하려면 계정에서 2FA를 활성화해야합니다."
+
+msgid "In voice"
+msgstr "본문 바로가기"
+
+msgid "In voice for {}"
+msgstr "{} 의 목소리"
+
+msgid "In {}"
+msgstr "에서 {}"
+
+msgid "INACTIVE CHANNEL"
+msgstr "INACTIVE 채널"
+
+msgid "Inbox"
+msgstr "Inbox 소개"
+
+msgid "Include nightly builds"
+msgstr "밤새 빌드 포함"
+
+msgid "Include seconds in message timestamps."
+msgstr "메시지 타임스탬프에 몇 초 포함."
+
+msgid "Incoming call"
+msgstr "자주 묻는 질문"
+
+msgid "Incoming call."
+msgstr "자주 묻는 질문"
+
+msgid "Indexing"
+msgstr "관련 상품"
+
+msgid "Input"
+msgstr "제품정보"
+
+msgid "INPUT LEVEL"
+msgstr "INPUT 레벨"
+
+msgid "Input mode"
+msgstr "입력 모드"
+
+msgid "Input options"
+msgstr "입력 옵션"
+
+msgid "Input sensitivity"
+msgstr "입력 감도"
+
+msgid "Install a theme from its GitHub repository."
+msgstr "GitHub 저장소에서 테마를 설치합니다."
+
+msgid "Install updates automatically"
+msgstr "자동 업데이트"
+
+msgid "INSTALLED"
+msgstr "INSTALLED에"
+
+msgid "Installed"
+msgstr "설치하기"
+
+msgid "Installed themes"
+msgstr "설치 된 테마"
+
+msgid "Installers are for Windows."
+msgstr "설치자는 Windows에 있습니다."
+
+msgid "INTEGRATION"
+msgstr "회사연혁"
+
+msgid "Integration"
+msgstr "관련 링크"
+
+msgid "Integrations"
+msgstr "연결하기"
+
+msgid "Interface sound volume"
+msgstr "공용영역 음량"
+
+msgid "Interface sounds"
+msgstr "공용영역 소리"
+
+msgid "Invalid Invite"
+msgstr "잘못된 Invite"
+
+msgid "Invisible"
+msgstr "오프라인 표시"
+
+msgid "INVITE CODE"
+msgstr "INVITE 코드"
+
+msgid "Invite friends to {}"
+msgstr "친구 에 {}"
+
+msgid "INVITE LINK"
+msgstr "INVITE 링크"
+
+msgid "Invite people"
+msgstr "Invite 사람들"
+
+msgid "Invite to channel"
+msgstr "채널에 Invite"
+
+msgid "Invite to server"
+msgstr "서버로 변환"
+
+msgid "Invite to Voice"
+msgstr "Invite로 Voice"
+
+msgid "INVITER"
+msgstr "계정 정보"
+
+msgid "Invites"
+msgstr "제품정보"
+
+msgid "It holds whatever Performance is set to."
+msgstr "모든 성능이 설정되는 것을 보유하고 있습니다."
+
+msgid "It takes almost no processor time and looks better at low bitrates. Off, or without one, Yapfast encodes on the processor."
+msgstr "그것은 거의 프로세서 시간이 걸리지 않으며 낮은 비트레이트에서 더 잘 보입니다. 하나없이, FastCord 프로세서에 인코딩."
+
+msgid "It's quiet for now..."
+msgstr "그것은 지금에 대한 조용한..."
+
+msgid "Its unread messages aren't here anymore."
+msgstr "읽지 않은 메시지가 더 이상 없습니다."
+
+msgid "I’m sure, use a backup code"
+msgstr "나는 확실하다, 백업 코드를 사용"
+
+msgid "Jellybean"
+msgstr "Jellybean"
+
+msgid "Join"
+msgstr "계정 만들기"
+
+msgid "Join a Server"
+msgstr "서버 가입"
+
+msgid "Join and hang out."
+msgstr "가입하고 실행합니다."
+
+msgid "Join call"
+msgstr "자주 묻는 질문"
+
+msgid "Join calls deafened"
+msgstr "호출 deafened"
+
+msgid "Join calls muted"
+msgstr "가입하기 muted"
+
+msgid "Join calls undeafened"
+msgstr "자주 묻는 질문"
+
+msgid "Join calls unmuted"
+msgstr "호출 unmuted"
+
+msgid "Join in Browser"
+msgstr "브라우저에서"
+
+msgid "JOIN METHOD"
+msgstr "METHOD 소개"
+
+msgid "Join muted and hang out."
+msgstr "뮤트를 가입하고 실행하십시오."
+
+msgid "Join the call"
+msgstr "자주 묻는 질문"
+
+msgid "Join thread"
+msgstr "스레드에"
+
+msgid "Join Voice"
+msgstr "음성 채널 참가"
+
+msgid "Join voice"
+msgstr "음성 채널 참가"
+
+msgid "Join Voice Call"
+msgstr "Voice Call에 가입"
+
+msgid "Join {0} to watch {1}'s stream?"
+msgstr "{0} 에 가입하여 {1} 의 스트림을 볼 수 있습니까?"
+
+msgid "Joined"
+msgstr "이름 *"
+
+msgid "JOINED DISCORD"
+msgstr "관련 상품"
+
+msgid "Joined Discord (Newest first)"
+msgstr "가입 Discord (최신 첫 번째)"
+
+msgid "Joined Discord (Oldest first)"
+msgstr "가입 Discord (이전 첫 번째)"
+
+msgid "Joining voice..."
+msgstr "음성 채팅"
+
+msgid "Joining..."
+msgstr "참여하기"
+
+msgid "Journal"
+msgstr "학회소개"
+
+msgid "Jump"
+msgstr "뚱 베어"
+
+msgid "Jump to present"
+msgstr "현재 위치"
+
+msgid "Just looking?"
+msgstr "그냥 찾고?"
+
+msgid "Just now"
+msgstr "뚱 베어"
+
+msgid "just now"
+msgstr "뚱 베어"
+
+msgid "just started"
+msgstr "시작하기"
+
+msgid "Keep"
+msgstr "뚱 베어"
+
+msgid "Keep Current Permissions"
+msgstr "현재 권한 유지"
+
+msgid "Keep Editing"
+msgstr "관련 기사"
+
+msgid "Keep it in a file"
+msgstr "파일에서 유지"
+
+msgid "Keeps your mouse pointer out of shared screens and windows. Applies to your next stream."
+msgstr "공유 화면과 창에서 마우스 포인터를 유지하십시오. 다음 스트림에 적용됩니다."
+
+msgid "Keeps your voice steady as you lean towards the microphone or away from it."
+msgstr "마이크를 향해 기울이면 목소리가 그대로 유지하거나 그 안에."
+
+msgid "Keybinds"
+msgstr "키빈드"
+
+msgid "Keybinds mute, deafen or talk from any app. Add one, choose what it does, and record its keys."
+msgstr "Keybinds mute, deafen 또는 어떤 응용 프로그램에서 이야기. 하나 추가, 그것이 무엇을 선택, 그리고 그것의 키를 기록."
+
+msgid "Kick"
+msgstr "뚱 베어"
+
+msgid "Kick Member"
+msgstr "Kick 회원"
+
+msgid "Kick Members"
+msgstr "Kick 회원"
+
+msgid "Kick will remove other members from this server. Kicked members will be able to rejoin if they have another invite. If the server enables Member Requirements, this permission enables the ability to approve or reject members who request to join."
+msgstr "Kick은 이 서버에서 다른 구성원을 제거 할 것입니다. Kicked 회원은 다른 초대를 가지고있는 경우 레조인이 될 수 있습니다. 서버가 회원 요구 사항을 활성화하면,이 권한은 가입을 요청하는 구성원을 승인하거나 거부 할 수 있습니다."
+
+msgid "Kick {}"
+msgstr "꼬인 {}"
+
+msgid "Kick {}?"
+msgstr "킥 {}?"
+
+msgid "Kick, Approve, and Reject Members"
+msgstr "Kick, Approve 및 회원 거부"
+
+msgid "Language"
+msgstr "언어"
+
+msgid "Language & Time"
+msgstr "언어 및 시간"
+
+msgid "Last active {}"
+msgstr "마지막 활동 {}"
+
+msgid "Last ping:"
+msgstr "마지막 ping:"
+
+msgid "Last {weekday} at {time}"
+msgstr "마지막 {weekday} 에 {time}"
+
+msgid "Leave '{}'"
+msgstr "' {} '에 게시됨"
+
+msgid "Leave group"
+msgstr "그룹 여행"
+
+msgid "Leave server"
+msgstr "서버 삭제"
+
+msgid "Leave this account on this device."
+msgstr "이 장치에서이 계정을 삭제합니다."
+
+msgid "Leave thread"
+msgstr "제품 소개"
+
+msgid "Leave voice"
+msgstr "음성 채널 나가기"
+
+msgid "Leave without notifying other members"
+msgstr "다른 회원을 밝히지 않고"
+
+msgid "Leave {}"
+msgstr "남겨두기 {}"
+
+msgid "Leaves them out entirely, rather than showing a line you can open."
+msgstr "완전히 떠나, 오히려 당신이 열 수 있는 선을 보여주는 것보다."
+
+msgid "Leaving voice..."
+msgstr "Leaving 성..."
+
+msgid "Leaving Yapfast"
+msgstr "야릇한 FastCord"
+
+msgid "Less"
+msgstr "뚱 베어"
+
+msgid "less than a minute"
+msgstr "1분 미만"
+
+msgid "Let everyone know how to use this channel!"
+msgstr "이 채널을 사용하는 방법을 알 수 있습니다!"
+
+msgid "Let others see when you're typing"
+msgstr "다른 사람이 입력 할 때 볼"
+
+msgid "Let the theme style people's profiles and media"
+msgstr "테마 스타일 사람들의 프로필과 미디어를하자"
+
+msgid "Let Windows process your microphone"
+msgstr "Windows가 마이크를 처리하자"
+
+msgid "Let's check"
+msgstr "확인하자"
+
+msgid "Level 1"
+msgstr "레벨 1"
+
+msgid "Level 2"
+msgstr "레벨 2"
+
+msgid "Level 3"
+msgstr "레벨 3"
+
+msgid "Level {0} - {1} of {2} available"
+msgstr "레벨 {0} - {1} 의 {2} 사용 가능"
+
+msgid "Level {}"
+msgstr "수평 {}"
+
+msgid "Light"
+msgstr "제품 정보"
+
+msgid "Link"
+msgstr "팟캐스트"
+
+msgid "Link a Discord account first."
+msgstr "먼저 Discord 계정을 연결하십시오."
+
+msgid "Link again"
+msgstr "다시 링크"
+
+msgid "Link your Discord account to see its servers and DMs in Yapfast, and join its calls. The login stays on this computer."
+msgstr "Discord 계정을 연결하여 서버와 DM을 FastCord 으로 보고 통화에 가입하십시오. 로그인은이 컴퓨터에서 유지됩니다."
+
+msgid "Link your Discord account with your phone."
+msgstr "귀하의 전화 Discord 계정을 연결하십시오."
+
+msgid "Linked Channel"
+msgstr "링크드 채널"
+
+msgid "Linking {}. Tap Log in on your phone to finish."
+msgstr "연결 {}. 완료하기 위해 휴대 전화에 로그를 탭합니다."
+
+msgid "Links"
+msgstr "(주)"
+
+msgid "List View"
+msgstr "회사연혁"
+
+msgid "Listening"
+msgstr "팟캐스트"
+
+msgid "Lists the first eight people in your call at the sidebar's foot."
+msgstr "사이드바의 발에 전화에서 첫 8 명을 나열합니다."
+
+msgid "LIVE"
+msgstr "Ღ♥Ღ"
+
+msgid "Live"
+msgstr "뚱 베어"
+
+msgid "Load More"
+msgstr "더 보기"
+
+msgid "Load more servers"
+msgstr "더 많은 서버를로드"
+
+msgid "Loading conversation..."
+msgstr "로딩..."
+
+msgid "Loading discoverable servers..."
+msgstr "추적 가능한 서버..."
+
+msgid "Loading earlier messages..."
+msgstr "이전 메시지 로딩..."
+
+msgid "Loading members..."
+msgstr "로딩..."
+
+msgid "Loading more unreads..."
+msgstr "더 많은 읽지 않은..."
+
+msgid "Loading newer messages..."
+msgstr "새 메시지 로딩..."
+
+msgid "Loading pinned messages..."
+msgstr "배송 핀 메시지..."
+
+msgid "Loading posts..."
+msgstr "로딩중..."
+
+msgid "Loading public servers..."
+msgstr "공공 서버로드..."
+
+msgid "Loading server onboarding..."
+msgstr "로딩 서버..."
+
+msgid "Loading sounds..."
+msgstr "적재 소리..."
+
+msgid "Loading the board..."
+msgstr "게시판을 로딩..."
+
+msgid "Loading the full image..."
+msgstr "전체 이미지를 로딩..."
+
+msgid "Loading the profile..."
+msgstr "관련 기사"
+
+msgid "Loading the wishlist..."
+msgstr "위시리스트 로딩..."
+
+msgid "Loading threads..."
+msgstr "적재 실..."
+
+msgid "Loading your profile in this server..."
+msgstr "이 서버에서 프로필을 로딩..."
+
+msgid "Loading your profile..."
+msgstr "당신의 프로파일을로드..."
+
+msgid "Loading..."
+msgstr "로드 중..."
+
+msgid "Loading…"
+msgstr "로드 중..."
+
+msgid "Local only"
+msgstr "지역 한정"
+
+msgid "Local preview: sample data. Nothing leaves this computer."
+msgstr "Local Preview: 샘플 데이터. 이 컴퓨터를 나타낸다."
+
+msgid "Log"
+msgstr "로그인하기"
+
+msgid "Log level"
+msgstr "로그 레벨"
+
+msgid "Login"
+msgstr "로그인"
+
+msgid "Long messages and code show their first lines, with Show more to see the rest."
+msgstr "긴 메시지와 코드는 첫 번째 줄을 표시하고, 더 많은 것을 보여 나머지를 볼 수 있습니다."
+
+msgid "Longer slowmode"
+msgstr "더 느린 모드"
+
+msgid "Look and feel"
+msgstr "찾아가기"
+
+msgid "Looking for accounts you've blocked or ignored?"
+msgstr "차단되거나 무시된 계정들을 찾고 계십니까?"
+
+msgid "Looking up the invite..."
+msgstr "초대를 찾고..."
+
+msgid "Looks like this profile is still a work in progress - send them a message to say hi!"
+msgstr "이 프로필과 같은 것은 여전히 진행중인 작업입니다 - 그들에게 메시지를 보내라"
+
+msgid "Low"
+msgstr "이름 *"
+
+msgid "Main Profile"
+msgstr "회사연혁"
+
+msgid "Main profile"
+msgstr "관련 상품"
+
+msgid "Mainframe"
+msgstr "Mainframe"
+
+msgid "Make a selection"
+msgstr "자주 묻는 질문"
+
+msgid "Make a theme of your own"
+msgstr "당신의 자신의 테마를 만드십시오"
+
+msgid "Make a theme of your own from a colour or a picture."
+msgstr "색깔 또는 그림에서 당신의 자신의 주제를 만드십시오."
+
+msgid "Make Group Owner"
+msgstr "그룹 소유권"
+
+msgid "Make unique profiles for each server"
+msgstr "각 서버에 대한 고유한 프로필 만들기"
+
+msgid "Making a link..."
+msgstr "링크 만들기..."
+
+msgid "Manage Accounts"
+msgstr "계정 관리"
+
+msgid "Manage Channel"
+msgstr "채널 관리"
+
+msgid "Manage Channels"
+msgstr "채널 관리"
+
+msgid "Manage Events"
+msgstr "자주 묻는 질문"
+
+msgid "Manage Expressions"
+msgstr "자주 묻는 질문"
+
+msgid "Manage Members ({})"
+msgstr "회원 관리 ({})"
+
+msgid "Manage Messages"
+msgstr "자주 묻는 질문"
+
+msgid "Manage Nicknames"
+msgstr "Nicknames 관리"
+
+msgid "Manage Permissions"
+msgstr "Permissions 관리"
+
+msgid "Manage Privacy"
+msgstr "자주 묻는 질문"
+
+msgid "Manage Roles"
+msgstr "역할 관리"
+
+msgid "Manage Server"
+msgstr "Server 관리"
+
+msgid "Manage Threads"
+msgstr "스레드 관리"
+
+msgid "Manage Threads and Posts"
+msgstr "스레드 및 게시물 관리"
+
+msgid "Manage Webhooks"
+msgstr "Webhooks 관리"
+
+msgid "Manual Verification"
+msgstr "수동 검증"
+
+msgid "Manual Verification ({})"
+msgstr "매뉴얼 검증 ({})"
+
+msgid "Mark All as Read"
+msgstr "모두 읽기"
+
+msgid "Mark all as read?"
+msgstr "모두 읽기로 표시?"
+
+msgid "Mark As Read"
+msgstr "읽음으로 표"
+
+msgid "Mark as read"
+msgstr "읽기로 표시"
+
+msgid "Mark folder as read"
+msgstr "읽음으로 표 폴더"
+
+msgid "Mark messages read on Discord"
+msgstr "표시 메시지 Discord 에 읽음"
+
+msgid "Mark Unread"
+msgstr "마크 Unread"
+
+msgid "Mark {} as a spoiler"
+msgstr "마크 {} 스포일러로"
+
+msgid "Marketplace"
+msgstr "팟캐스트"
+
+msgid "MATRIX ID"
+msgstr "MATRIX ID를"
+
+msgid "Matrix shows"
+msgstr "Matrix 쇼"
+
+msgid "MAX NUMBER OF USES"
+msgstr "최대 사용량"
+
+msgid "Maximum {} places at once."
+msgstr "한 번에 최대 {} 장소."
+
+msgid "Maybe spam"
+msgstr "아마 스팸"
+
+msgid "Medieval"
+msgstr "의료정보"
+
+msgid "Medium"
+msgstr "주요 특징"
+
+msgid "Mellow Rhodes"
+msgstr "멜로 로드"
+
+msgid "Member"
+msgstr "이름 *"
+
+msgid "MEMBER SINCE"
+msgstr "회원 혜택"
+
+msgid "Member Since"
+msgstr "회원 가입"
+
+msgid "Member Since (Newest first)"
+msgstr "회원 가입 (최신 첫 번째)"
+
+msgid "Member Since (Oldest first)"
+msgstr "회원 가입 (최초)"
+
+msgid "Member since {}"
+msgstr "회원 가입일 {}"
+
+msgid "MEMBERS"
+msgstr "회원 혜택"
+
+msgid "Members"
+msgstr "이름 *"
+
+msgid "Members cannot be manually added or removed from this role"
+msgstr "회원이 이 역할에서 수동으로 추가하거나 제거 할 수 없습니다"
+
+msgid "Members of the server must meet the following criteria before they can send messages in text channels or initiate a direct message conversation. If a member has an assigned role and server onboarding is not enabled, this does not apply. We recommend setting a verification level for a Community Server."
+msgstr "서버의 구성원은 텍스트 채널에서 메시지를 보내거나 직접 메시지 대화를 시작하기 전에 다음과 같은 기준을 충족해야합니다. 회원이 할당 된 역할과 서버 내장이 활성화되지 않은 경우, 이 적용되지 않습니다. 우리는 커뮤니티 서버의 검증 수준을 설정하는 것이 좋습니다."
+
+msgid "Members of the server must meet the following criteria before they can send messages. If a member has an assigned role and server onboarding is not enabled, this does not apply."
+msgstr "서버의 구성원은 메시지를 보낼 수 있기 전에 다음 기준을 충족해야합니다. 회원이 할당 된 역할과 서버 온보드가 활성화되지 않은 경우, 이 적용되지 않습니다."
+
+msgid "members of {}"
+msgstr "회원 의 {}"
+
+msgid "Members use the color of the highest role they have on the roles list."
+msgstr "회원은 역할 목록에 있는 가장 높은 역할의 색상을 사용합니다."
+
+msgid "Members use the color of the highest role they have on this list. Drag roles to reorder them."
+msgstr "회원은이 목록에서 가장 높은 역할의 색상을 사용합니다. 그들을 다시 주문하기 위해 드래그 역할."
+
+msgid "Members will be restricted to sending one message and creating one thread per this interval, unless they have Bypass Slowmode, Manage Channel or Manage Messages permissions."
+msgstr "회원은 한 개의 메시지를 보내고이 간격 당 하나의 스레드를 생성하는 데 제한됩니다. 그들은 Bypass Slowmode, Manage Channel 또는 Messages 권한을 관리합니다."
+
+msgid "Members with this permission will have every permission and will also bypass all channel specific permissions or restrictions (for example, these members would get access to all private channels)."
+msgstr "이 권한을 가진 회원은 모든 권한이 있으며 모든 채널 특정 권한을 우회하거나 제한 (예를 들어,이 회원은 모든 개인 채널에 액세스 할 수 있습니다)."
+
+msgid "Membership Permissions"
+msgstr "회원 권한"
+
+msgid "Mention"
+msgstr "이름 *"
+
+msgid "Mention @everyone, @here, and All Roles"
+msgstr "Mention @everyone, @here 및 모든 역할"
+
+msgid "Mention people you reply to"
+msgstr "당신이 대답하는 Mention 사람들"
+
+msgid "Mention the person you reply to"
+msgstr "당신이 대답하는 사람을 언급"
+
+msgid "MENTIONS"
+msgstr "학회소개"
+
+msgid "Mentions"
+msgstr "이름 *"
+
+msgid "Menus"
+msgstr "메뉴보기"
+
+msgid "Menus offer Copy ID for servers, channels and people."
+msgstr "메뉴는 서버, 채널 및 사람들을위한 복사 ID를 제공합니다."
+
+msgid "Message"
+msgstr "이름 *"
+
+msgid "Message #{}"
+msgstr "메시지 # {}"
+
+msgid "Message @{}"
+msgstr "메시지 @ {}"
+
+msgid "Message requests"
+msgstr "메시지 요청"
+
+msgid "Message {}"
+msgstr "글 {}"
+
+msgid "Messages"
+msgstr "이름 *"
+
+msgid "Messages from server members without a role will be filtered for sensitive image-based media."
+msgstr "역할없이 서버 구성원의 메시지는 민감한 이미지 기반 미디어에 필터링됩니다."
+
+msgid "Messages will not be filtered for sensitive image-based media."
+msgstr "Messages는 민감한 이미지 기반 미디어에 필터링되지 않습니다."
+
+msgid "Messages, names, channels and what you type use Yapfast's own font in every theme."
+msgstr "메시지, 이름, 채널 및 당신이 입력 하는 것은 FastCord 모든 테마의 자신의 글꼴."
+
+msgid "Mic test"
+msgstr "Mic 시험"
+
+msgid "Mica (light)"
+msgstr "미카 (빛)"
+
+msgid "Mica Alt"
+msgstr "Mica Alt"
+
+msgid "Microphone"
+msgstr "마이크"
+
+msgid "Microphone boost"
+msgstr "마이크 부스트"
+
+msgid "Microphone volume"
+msgstr "마이크 볼륨"
+
+msgid "MODERATION"
+msgstr "관련 기사"
+
+msgid "MODERATORS"
+msgstr "관련 기사"
+
+msgid "Moderators must have two-factor authentication enabled to ban, kick, or timeout members and delete messages."
+msgstr "Moderators는 금지, 킥, 또는 타임 아웃 회원 및 삭제 메시지에 두 가지 요소 인증이 있어야합니다."
+
+msgid "Modern"
+msgstr "담당자: Ms"
+
+msgid "Monkey Bars"
+msgstr "원숭이 바"
+
+msgid "Month/Day/Year"
+msgstr "월/일/년"
+
+msgid "More"
+msgstr "더 보기"
+
+msgid "More actions"
+msgstr "더 많은 작업"
+
+msgid "More channels with mentions"
+msgstr "더 많은 채널을 가진 언급"
+
+msgid "More Options"
+msgstr "더 많은 옵션"
+
+msgid "More options"
+msgstr "더 많은 옵션"
+
+msgid "Most played: {}h"
+msgstr "가장 많이 연주: {} H"
+
+msgid "Motion"
+msgstr "(주)"
+
+msgid "Move Channel"
+msgstr "이동 채널"
+
+msgid "Move Down"
+msgstr "맨 위로"
+
+msgid "Move Member"
+msgstr "회사연혁"
+
+msgid "Move Members"
+msgstr "회원 가입"
+
+msgid "Move Role"
+msgstr "역할 이동"
+
+msgid "Move to"
+msgstr "이동하기"
+
+msgid "Move Up"
+msgstr "맨 위로"
+
+msgid "Moving pictures"
+msgstr "이동하는 그림"
+
+msgid "Multi-Factor Authentication"
+msgstr "Multi-Factor 인증"
+
+msgid "Music"
+msgstr "₢ 킹"
+
+msgid "Must also be a member of this server for longer than 10 minutes."
+msgstr "또한 10 분 이상이 서버의 구성원이어야합니다."
+
+msgid "Must also be registered on Discord for longer than 5 minutes."
+msgstr "5 분 이상 Discord 에 등록해야합니다."
+
+msgid "Must have a verified email on their Discord account."
+msgstr "Discord 계정에서 확인된 이메일이 있어야 합니다."
+
+msgid "Must have a verified phone on their Discord account."
+msgstr "Discord 계정에서 확인된 전화가 있어야 합니다."
+
+msgid "Mute"
+msgstr "음소거"
+
+msgid "Mute category"
+msgstr "Mute 범주"
+
+msgid "Mute channel"
+msgstr "Mute 채널"
+
+msgid "Mute folder"
+msgstr "Mute 폴더"
+
+msgid "Mute Members"
+msgstr "Mute 회원"
+
+msgid "Mute post"
+msgstr "Mute 포스트"
+
+msgid "Mute server"
+msgstr "Mute 서버"
+
+msgid "Mute Soundboard"
+msgstr "Mute 사운드 보드"
+
+msgid "Mute Stream"
+msgstr "Mute 스트림"
+
+msgid "Mute thread"
+msgstr "Mute 스레드"
+
+msgid "Mute, deafen or talk from any app."
+msgstr "Mute, deafen 또는 어떤 앱에서 이야기."
+
+msgid "Muted"
+msgstr "팟캐스트"
+
+msgid "Muted until {}"
+msgstr "험악한 까지 {}"
+
+msgid "Muted. Nothing you say is sent."
+msgstr "Muted. 당신이 말한 것은 보내지 않습니다."
+
+msgid "Muting"
+msgstr "팟캐스트"
+
+msgid "Mutual Friends"
+msgstr "Mutual 친구"
+
+msgid "Mutual Servers"
+msgstr "Mutual 서버"
+
+msgid "My Account"
+msgstr "내 계정"
+
+msgid "My own"
+msgstr "내 아들"
+
+msgid "My theme"
+msgstr "내 테마"
+
+msgid "NAME"
+msgstr "이름 *"
+
+msgid "Name a game by its executable, a file name or a full path (Browse finds one), and what to show after Playing. These come before the games Yapfast knows, but a game's Rich Presence comes first."
+msgstr "Executable, 파일 이름 또는 전체 경로에 의해 게임을 이름을 지정 (하나를 찾을 수), 재생 후 표시 하는 것. 이 전에 게임 FastCord 알고, 하지만 게임의 Rich Presence는 먼저 온다."
+
+msgid "Nameplate"
+msgstr "이름판"
+
+msgid "Neon"
+msgstr "이름 *"
+
+msgid "Network"
+msgstr "(주)"
+
+msgid "Never"
+msgstr "이름 *"
+
+msgid "never expires"
+msgstr "결코 만료되지 않음"
+
+msgid "Never show"
+msgstr "더 보기"
+
+msgid "Never show as a game"
+msgstr "게임으로 표시하지 마십시오"
+
+msgid "NEW"
+msgstr "₢ 킹"
+
+msgid "New"
+msgstr "의 새로운"
+
+msgid "New Category"
+msgstr "새로운 범주"
+
+msgid "New Group DM"
+msgstr "새로운 그룹 DM"
+
+msgid "New Kalimba"
+msgstr "새로운 Kalimba"
+
+msgid "New message"
+msgstr "새 메시지"
+
+msgid "New Post"
+msgstr "새로운 게시물"
+
+msgid "New theme"
+msgstr "새로운 테마"
+
+msgid "New Thread"
+msgstr "새로운 스레드"
+
+msgid "Newer messages"
+msgstr "새로운 메시지"
+
+msgid "Next"
+msgstr "다음"
+
+msgid "Nickname"
+msgstr "이름 *"
+
+msgid "Nickname for {}"
+msgstr "{} 의 별명"
+
+msgid "Nightly"
+msgstr "Ღ♥ღ"
+
+msgid "NO ACTIVE INVITE LINKS"
+msgstr "ACTIVE INVITE 링크 없음"
+
+msgid "No apps match your search."
+msgstr "앱이 검색에 일치하지 않습니다."
+
+msgid "No banner"
+msgstr "배너 없음"
+
+msgid "No Bans"
+msgstr "반도 없음"
+
+msgid "No blocked account matches that."
+msgstr "차단된 계정이 일치하지 않습니다."
+
+msgid "No camera found. Connect one and try again."
+msgstr "카메라가 발견되지 않았습니다. 하나를 연결하고 다시 시도하십시오."
+
+msgid "No camera found. Connect one, then refresh."
+msgstr "카메라가 없습니다. 연결 한 다음 새로 고침합니다."
+
+msgid "No channel's name matches that."
+msgstr "채널의 이름 일치는 없습니다."
+
+msgid "No channels in this server that you can see."
+msgstr "볼 수 있는 이 서버에서 채널이 없습니다."
+
+msgid "No Connections"
+msgstr "연결 없음"
+
+msgid "No conversations match."
+msgstr "대화 없음."
+
+msgid "No direct messages yet. Existing DMs appear here after syncing."
+msgstr "직접 메시지가 아직 없습니다. 기존 DM은 동기화 후 여기에 나타납니다."
+
+msgid "No Emoji"
+msgstr "이모티콘"
+
+msgid "No emoji match \"{}\"."
+msgstr "이모티콘 일치 없음 \" {} \"."
+
+msgid "No favorite GIFs match your search."
+msgstr "좋아하는 GIF는 검색에 일치하지 않습니다."
+
+msgid "No Favorites yet. Right-click a Discord channel or DM to add one."
+msgstr "아직 마음에 드는 것은 없습니다. Discord 채널 또는 DM을 마우스 오른쪽 단추로 클릭하여 하나를 추가하십시오."
+
+msgid "No friend's name matches that."
+msgstr "친구의 이름 일치는 없습니다."
+
+msgid "No friends match."
+msgstr "친구가 일치하지 않습니다."
+
+msgid "No friends yet"
+msgstr "아직 친구 없음"
+
+msgid "No game detected right now"
+msgstr "게임이 지금 감지되지 않음"
+
+msgid "No GIFs match your search."
+msgstr "GIF는 검색에 일치하지 않습니다."
+
+msgid "No image"
+msgstr "이미지 없음"
+
+msgid "No Inactive Channel"
+msgstr "Inactive 채널 없음"
+
+msgid "No Keybind Set"
+msgstr "Keybind 세트 없음"
+
+msgid "No keybind set"
+msgstr "Keybind 세트 없음"
+
+msgid "No keyring is running"
+msgstr "열쇠가 뛰기 없음"
+
+msgid "No Level"
+msgstr "레벨 없음"
+
+msgid "No limit"
+msgstr "제한 없음"
+
+msgid "No Logs Yet"
+msgstr "로그인 Yet"
+
+msgid "No matching conversations."
+msgstr "일치하는 대화 없음."
+
+msgid "No matching options."
+msgstr "일치하는 옵션 없음."
+
+msgid "No members match these search results."
+msgstr "회원이 검색 결과 일치하지 않습니다."
+
+msgid "No members were found."
+msgstr "회원이 없습니다."
+
+msgid "No microphone found. Connect one, then refresh."
+msgstr "마이크가 없습니다. 연결 한 다음 새로 고침합니다."
+
+msgid "No microphones found. Connect one, then reopen this menu."
+msgstr "마이크가 없습니다. 연결 한 다음이 메뉴를 다시 열 수 있습니다."
+
+msgid "No Mutual Friends"
+msgstr "Mutual 친구 없음"
+
+msgid "No mutual friends yet - perfect time to make a new connection"
+msgstr "아직 상호 친구 없음 - 새로운 연결을 만들기에 완벽한 시간"
+
+msgid "No Mutual Servers"
+msgstr "Mutual 서버 없음"
+
+msgid "No one else has joined yet."
+msgstr "아직 가입하지 않았습니다."
+
+msgid "No one found."
+msgstr "아무도 찾을 수 없습니다."
+
+msgid "No one found. For Matrix, type a full id such as @name:example.org."
+msgstr "아무도 찾을 수 없습니다 Matrix, type a full id such as @name:example.org."
+
+msgid "No permissions found"
+msgstr "자주 묻는 질문"
+
+msgid "No posts match the selected tags."
+msgstr "선택된 태그와 일치하는 게시물이 없습니다."
+
+msgid "No reason provided"
+msgstr "제공된 이유"
+
+msgid "No recent messages"
+msgstr "최근 메시지"
+
+msgid "No regions available"
+msgstr "지역 없음"
+
+msgid "No requests"
+msgstr "없음 요청"
+
+msgid "No Results"
+msgstr "결과 없음"
+
+msgid "No results"
+msgstr "결과 없음"
+
+msgid "No results found"
+msgstr "결과 없음"
+
+msgid "No roles"
+msgstr "이름 *"
+
+msgid "No Server Tag"
+msgstr "서버 태그 없음"
+
+msgid "No servers in common"
+msgstr "일반적인 서버 없음"
+
+msgid "No servers matched your search."
+msgstr "서버가 검색을 일치하지 않습니다."
+
+msgid "No settings match \"{}\"."
+msgstr "설정 일치 없음 \" {} \"."
+
+msgid "no slots available"
+msgstr "사용할 수 없음"
+
+msgid "No Sounds"
+msgstr "소리 없음"
+
+msgid "No speakers found. Connect one, then reopen this menu."
+msgstr "스피커가 없습니다. 연결 한 다음이 메뉴를 다시 엽니다."
+
+msgid "No speakers found. Connect some, then refresh."
+msgstr "어떤 스피커가 발견되지 않았습니다. 몇 가지를 연결하고 새로 고침하십시오."
+
+msgid "No stickers match your search."
+msgstr "스티커가 당신의 검색에 일치하지 않습니다."
+
+msgid "No System Messages"
+msgstr "시스템 메시지 없음"
+
+msgid "No system tray is running, so closing the window quits Yapfast."
+msgstr "시스템 트레이가 실행되지 않습니다, 그래서 창을 종료 FastCord."
+
+msgid "No themes yet"
+msgstr "아직 테마 없음"
+
+msgid "No upcoming events"
+msgstr "다가오는 행사"
+
+msgid "Nobody else is in the call yet."
+msgstr "다른 사람은 아직 전화에 없습니다."
+
+msgid "NOISE SUPPRESSION"
+msgstr "NOISE 소개"
+
+msgid "Noise suppression"
+msgstr "소음 억제"
+
+msgid "Noise suppression is off."
+msgstr "소음 억제는 떨어져 있습니다."
+
+msgid "Noise suppression strength"
+msgstr "소음 억제 힘"
+
+msgid "None"
+msgstr "이름 *"
+
+msgid "None found"
+msgstr "없음 발견"
+
+msgid "None of your friends are around right now."
+msgstr "친구의 아무도는 지금 바로 주변에 있습니다."
+
+msgid "Not a colour"
+msgstr "색상 없음"
+
+msgid "Not all members are shown, use Search to find specific members"
+msgstr "모든 회원은 표시되지 않습니다. 특정 회원을 찾는 검색"
+
+msgid "Not available yet."
+msgstr "아직 사용할 수 없습니다."
+
+msgid "Not in stage channels. A server's own sound comes before the one for all servers. Choosing one needs Nitro."
+msgstr "단계 채널에 없습니다. 서버의 자체 사운드는 모든 서버에 대해 먼저 온다. 하나 필요 Nitro 를 선택."
+
+msgid "Not sending"
+msgstr "견적 요청"
+
+msgid "Not sent yet. Yapfast sends it when the connection returns."
+msgstr "아직 보내지 않아. FastCord 는 연결이 반환될 때 그것을 보냅니다."
+
+msgid "Not sent."
+msgstr "견적 요청"
+
+msgid "Not sent. The server refused this message."
+msgstr "전송되지 않습니다. 서버는이 메시지를 거부합니다."
+
+msgid "Not set"
+msgstr "설정하기"
+
+msgid "Note"
+msgstr "* 이름 *"
+
+msgid "Note (only visible to you)"
+msgstr "참고 (만 볼 수 있습니다)"
+
+msgid "Note on {}"
+msgstr "참고 {}"
+
+msgid "Note: Members with the \"Mention @everyone, @here, and All Roles\" permission will always be able to ping this role."
+msgstr "참고: \"Mention @everyone, @here 및 모든 역할\" 권한을 가진 회원은 항상이 역할을 핑 할 수 있습니다."
+
+msgid "Nothing"
+msgstr "이름 *"
+
+msgid "Nothing goes by that name."
+msgstr "그 이름에 의해 아무것도 간다."
+
+msgid "Nothing going on right now."
+msgstr "지금 바로 가기."
+
+msgid "Nothing on the board yet."
+msgstr "아직 보드에 아무것도."
+
+msgid "Nothing on their wishlist."
+msgstr "그들의 소원에 아무것도."
+
+msgid "Nothing on your board yet."
+msgstr "널에 아무것도 아직 없습니다."
+
+msgid "Nothing on your wishlist yet."
+msgstr "당신의 위시리스트에 아직 없습니다."
+
+msgid "Nothing to complete right now."
+msgstr "지금 완료할 수 없습니다."
+
+msgid "Notification Settings"
+msgstr "알림 설정"
+
+msgid "Notification settings"
+msgstr "알림 설정"
+
+msgid "Notification settings, muted"
+msgstr "알림 설정, muted"
+
+msgid "Notification sounds"
+msgstr "알림 소리"
+
+msgid "Notifications"
+msgstr "알림"
+
+msgid "Notifications disabled"
+msgstr "알림 사용"
+
+msgid "Number keys for quick reactions"
+msgstr "빠른 반응을 위한 수 열쇠"
+
+msgid "Objects"
+msgstr "기타 제품"
+
+msgid "Off"
+msgstr "기타 제품"
+
+msgid "Off shows only who wrote and where, for a screen others can see."
+msgstr "썼고 여기서는 스크린을 위해 다른 사람이 볼 수 있습니다."
+
+msgid "Off while your microphone goes out raw or in stereo. See Advanced, below."
+msgstr "마이크가 원시 또는 스테레오에서 나옵니다. 아래에서 고급을 참조하십시오."
+
+msgid "Off while your microphone goes out raw or in stereo: voice activity sends all the time."
+msgstr "마이크가 원시 또는 스테레오에서 이동하면서: 음성 활동은 모든 시간을 보냅니다."
+
+msgid "Off, a channel shows at once."
+msgstr "떨어져, 한 번에 수로 쇼."
+
+msgid "Off, a menu's lists open and fold at once."
+msgstr "메뉴의 목록이 열리고 한 번에 접습니다."
+
+msgid "Off, a slim bar keeps only the window's buttons, and the Inbox and Help go to the channel's header."
+msgstr "오프, 슬림 바는 창의 버튼만 유지, Inbox 및 채널의 헤더에 이동."
+
+msgid "Off, everyone's pictures, colours and profiles show as they made them."
+msgstr "떨어져, 모두의 그림, 색깔 및 단면도는 그들이 그(것)들을 한 대로 보여줍니다."
+
+msgid "Off, it brings the open window forward."
+msgstr "떨어져, 그것은 열린 창을 앞으로 가져옵니다."
+
+msgid "Off, neither their pictures nor their levels are asked for."
+msgstr "떨어져, 그들의 그림과 그들의 수준은 요청되지 않습니다."
+
+msgid "Off, only the Activity heading stays, and its eye shows them again."
+msgstr "떨어져, 활동 두는 체재만, 그리고 그것의 눈은 그(것)들을 다시 보여줍니다."
+
+msgid "Off, text keeps its shadow and outline and takes less drawing."
+msgstr "떨어져서, 텍스트는 그림자 및 개요를 유지하고 덜 그림을 걸립니다."
+
+msgid "Off, the desktop's title bar alone, and the Inbox and Help in the channel's header."
+msgstr "오프, 데스크탑의 타이틀 바 혼자, 그리고 Inbox 및 채널의 헤더에 대한 도움말."
+
+msgid "Off, the Inbox and Help go to the channel's header."
+msgstr "떨어져, Inbox 및 도움은 수로의 우두머리에 갑니다."
+
+msgid "Off, the name keeps the role's first colour."
+msgstr "오프, 이름은 역할의 첫 번째 색상을 유지합니다."
+
+msgid "Off, the top keeps the card's own colour and no banner is asked for."
+msgstr "오프, 상단은 카드의 자신의 색상을 유지하고 배너는 요청되지 않습니다."
+
+msgid "Off, the tray icon has its own choice."
+msgstr "Off, 트레이 아이콘은 자신의 선택이 있습니다."
+
+msgid "Off, you join muted and unmute when you're ready."
+msgstr "떨어져, 당신은 당신이 준비 할 때 뮤트와 unmute 가입."
+
+msgid "OFFICIAL"
+msgstr "(주)"
+
+msgid "Official Discord Message"
+msgstr "공식 Discord 메시지"
+
+msgid "Offline"
+msgstr "오프라인"
+
+msgid "Offline, sync paused"
+msgstr "Offline, 동기화 일시 중지"
+
+msgid "Okay"
+msgstr "이름 *"
+
+msgid "OLDER POSTS"
+msgstr "OLDER 포스터"
+
+msgid "OLDER THREADS"
+msgstr "OLDER 스레드"
+
+msgid "on @{}"
+msgstr "에 @ {}"
+
+msgid "On hover"
+msgstr "에 hover"
+
+msgid "Once moderators begin moderating, you can moderate the moderation here."
+msgstr "일단 모더레이터가 시작되면, 당신은 여기에서 모멘트를 온건 할 수 있습니다."
+
+msgid "Online"
+msgstr "온라인"
+
+msgid "Only @mentions"
+msgstr "만 @mentions"
+
+msgid "Only people you invite and moderators can see"
+msgstr "당신이 초대하고 모더레이터 만 볼 수 있습니다"
+
+msgid "Only people you invite and moderators can see. You can invite new people by @mentioning them."
+msgstr "초대하고 모더레이터를 볼 수 있습니다. @mentioning으로 새로운 사람들을 초대 할 수 있습니다."
+
+msgid "Only visible to you"
+msgstr "너에게만 볼 수 있는"
+
+msgid "Only you and the others in this call can hear you. Nobody else, not even Discord, can listen in."
+msgstr "이 전화의 다른 사람은 당신을들을 수 있습니다. 다른 사람이, 심지어 Discord, 듣을 수 있습니다."
+
+msgid "Only you can see this ·"
+msgstr "이것을 볼 수 있습니다만 ·"
+
+msgid "Only you see the nickname you give a friend. Leave it empty to remove it."
+msgstr "당신이 친구에게주는 별명을 볼 수 있습니다. 그것을 제거하기 위해 빈을 두십시오."
+
+msgid "Only you see your note, in Discord too."
+msgstr "만 Discord 에서 메모를 볼 수 있습니다."
+
+msgid "OP"
+msgstr "OP"
+
+msgid "Open"
+msgstr "열기"
+
+msgid "Open beside"
+msgstr "기타 시설"
+
+msgid "Open chat"
+msgstr "채팅 열기"
+
+msgid "Open Discord links in Yapfast"
+msgstr "Discord 링크를 엽니 다 FastCord"
+
+msgid "Open GIF picker"
+msgstr "열린 GIF Picker"
+
+msgid "Open in Discord"
+msgstr "오픈 Discord"
+
+msgid "Open in full view"
+msgstr "전체보기"
+
+msgid "Open it again"
+msgstr "다시 시작"
+
+msgid "Open Link"
+msgstr "링크 열기"
+
+msgid "Open Server"
+msgstr "서버 열기"
+
+msgid "Open Soundboard"
+msgstr "Soundboard를 여십시오"
+
+msgid "Open sticker picker"
+msgstr "열린 스티커 Picker"
+
+msgid "Open the captcha again"
+msgstr "Captcha를 다시 엽니 다"
+
+msgid "Open the Inbox by pressing CMD+I, and mark your top message as read with CMD+Shift+E."
+msgstr "CMD+I를 눌러 Inbox를 열고, CMD+Shift+E로 읽는 것처럼 상단 메시지를 표시하십시오."
+
+msgid "Open the Inbox by pressing CTRL+I, and mark your top message as read with CTRL+Shift+E."
+msgstr "CTRL+I를 눌러서 Inbox를 열고, CTRL+Shift+E로 읽는 것과 같이 당신의 최고 메시지를 표시하십시오."
+
+msgid "Open to read their message"
+msgstr "자주 묻는 질문"
+
+msgid "Open Voice"
+msgstr "본문 바로가기"
+
+msgid "Open Yapfast"
+msgstr "열다 FastCord"
+
+msgid "Optional emoji"
+msgstr "선택적인 이모티콘"
+
+msgid "Original message was deleted"
+msgstr "원래 메시지가 삭제되었습니다"
+
+msgid "Other people's profiles"
+msgstr "다른 사람의 프로필"
+
+msgid "Other sounds are sent when they're 18 dB louder still. The bar is your microphone after noise suppression and at its volume, as Yapfast hears it to decide."
+msgstr "다른 소리는 그들이 아직도 18 dB 확고한 때 보내집니다. 막대기는 소음 억제 후에 당신의 마이크이고 그것의 양에, FastCord 가 결정하기 위하여 그것을 듣습니다."
+
+msgid "Others still show here when they type."
+msgstr "다른 사람들은 아직도 여기에서 그들이 유형 때 보여줍니다."
+
+msgid "Outbound packet loss rate:"
+msgstr "Outbound 소포 손실 비율:"
+
+msgid "Outgoing call"
+msgstr "자주 묻는 질문"
+
+msgid "Output"
+msgstr "(주)"
+
+msgid "Output options"
+msgstr "산출 선택권"
+
+msgid "Overview"
+msgstr "(주)대진"
+
+msgid "Page {0} of {1}"
+msgstr "페이지 {0} 의 {1}"
+
+msgid "Partnered or Verified servers must reach out to the Community team for ownership transfer requests. However, our Partner and Verified Server Programs are currently paused and not able to handle any requests."
+msgstr "파트너 또는 검증된 서버는 소유권 전송 요청에 대한 커뮤니티 팀에 도달해야합니다. 그러나, 우리의 파트너 및 검증 된 서버 프로그램은 현재 일시적으로 사용되며 어떤 요청을 처리 할 수 없습니다."
+
+msgid "PASSWORD"
+msgstr "비밀번호"
+
+msgid "Password"
+msgstr "비밀번호"
+
+msgid "Past what your microphone can reach, so loud sounds clip."
+msgstr "마이크가 도달 할 수 있는지, 그래서 큰 소리 클립."
+
+msgid "Paste"
+msgstr "뚱 베어"
+
+msgid "Paste an invite link or code to join a server you were invited to."
+msgstr "초대 링크 또는 코드를 붙여넣기 서버에 초대되었습니다."
+
+msgid "Pause"
+msgstr "팟캐스트"
+
+msgid "Pause DMs"
+msgstr "일시적인 DM"
+
+msgid "Pause Invites"
+msgstr "Pause 소개"
+
+msgid "Peek at channels"
+msgstr "채널에서 Peek"
+
+msgid "Peeking doesn't mark it read."
+msgstr "Peeking은 표시하지 않습니다."
+
+msgid "Pending"
+msgstr "뚱 베어"
+
+msgid "PEOPLE"
+msgstr "이름 *"
+
+msgid "People & body"
+msgstr "사람들 & 몸"
+
+msgid "Per-server Profiles"
+msgstr "Per-server 프로필"
+
+msgid "Per-server profiles"
+msgstr "Per-server 프로파일"
+
+msgid "Performance"
+msgstr "(주)에이치"
+
+msgid "Performance and motion"
+msgstr "성과 및 동의"
+
+msgid "Permissions"
+msgstr "제출하기"
+
+msgid "Permissions not synced with category: "
+msgstr "권한은 범주와 동기화되지 않습니다: "
+
+msgid "Permissions synced with category: "
+msgstr "범주와 동기화 된 권한: "
+
+msgid "Permissions: {n} permission enabled"
+msgid_plural "Permissions: {n} permissions enabled"
+msgstr[0] "허가: {n} 사용 가능"
+
+msgid "Pick a colour or a picture and Yapfast works out the rest, keeping text readable. Then shape it: message style, corners, fonts, glass. It's saved with your themes, and Export makes it a package you can share."
+msgstr "색상 또는 사진을 선택하고 FastCord 는 나머지 작업을 수행하고 텍스트를 읽을 수 있습니다. 그런 다음 모양: 메시지 스타일, 코너, 글꼴, 유리. 그것은 테마로 저장되며 수출은 당신이 공유 할 수있는 패키지를 만듭니다."
+
+msgid "Pick an emoji for your message."
+msgstr "메시지에 대한 이모티콘을 선택합니다."
+
+msgid "Pick an emoji for your status."
+msgstr "당신의 상태를 위해 이모티콘을 선택합니다."
+
+msgid "Pick an emoji to react with."
+msgstr "이모티콘을 선택하여 반응합니다."
+
+msgid "Picked in the system's dialog"
+msgstr "시스템의 대화 상자에서 선택"
+
+msgid "Pictures"
+msgstr "팟캐스트"
+
+msgid "Pin"
+msgstr "핀 핀"
+
+msgid "Pin channel to top"
+msgstr "Pin 수로에 정상"
+
+msgid "Pin Message"
+msgstr "Pin 메시지"
+
+msgid "Pin message"
+msgstr "Pin 메시지"
+
+msgid "Pin Messages"
+msgstr "Pin 메시지"
+
+msgid "PINNED CHANNELS"
+msgstr "PINNED 채널"
+
+msgid "Pinned Messages"
+msgstr "Pinned 메시지"
+
+msgid "Pinned messages"
+msgstr "Pinned 메시지"
+
+msgid "pinned messages"
+msgstr "핀 메시지"
+
+msgid "Pins"
+msgstr "핀"
+
+msgid "Play"
+msgstr "뚱 베어"
+
+msgid "Play animations"
+msgstr "애니메이션"
+
+msgid "Play profile effects"
+msgstr "프로필 효과"
+
+msgid "Play sound files of your own. Choose Custom in a sound's menu to pick its file."
+msgstr "자신의 사운드 파일을 재생합니다. 파일을 선택하기 위해 소리 메뉴에서 사용자 정의를 선택하십시오."
+
+msgid "Playing"
+msgstr "뚱 베어"
+
+msgid "Playing back your beautiful voice"
+msgstr "아름다운 목소리를 뒤로"
+
+msgid "Plays to everyone in a voice channel or DM call as you join it."
+msgstr "음성 채널 또는 DM 통화에서 모든 사람에게 재생합니다."
+
+msgid "Plays your voice back to you, with your noise suppression and volumes."
+msgstr "당신의 목소리를 당신에게, 당신의 소음 억제 및 볼륨으로 재생합니다."
+
+msgid "Please check that you've selected the right input device."
+msgstr "올바른 입력 장치를 선택했는지 확인하십시오."
+
+msgid "Please only use numbers, letters, underscores _ , or periods."
+msgstr "숫자, 문자, 밑줄만 사용하세요 _, 또는 기간."
+
+msgid "Plugins"
+msgstr "플러그인"
+
+msgid "Poll closed"
+msgstr "연락처"
+
+msgid "Pop"
+msgstr "팟캐스트"
+
+msgid "Pop Out Stream"
+msgstr "팝업레이어 알림"
+
+msgid "Pop Out User"
+msgstr "팝업 열기"
+
+msgid "Pop Out Video"
+msgstr "Pop 아웃 비디오"
+
+msgid "Post"
+msgstr "이름 *"
+
+msgid "post"
+msgstr "이름 *"
+
+msgid "Post Guidelines"
+msgstr "관련 기사"
+
+msgid "POST TITLE"
+msgstr "POST 제목"
+
+msgid "Posting..."
+msgstr "...에..."
+
+msgid "Pre-release"
+msgstr "공지사항"
+
+msgid "Preparing…"
+msgstr "지원하다..."
+
+msgid "Press a key..."
+msgstr "키 입력..."
+
+msgid "Press Enter to choose a file for {}"
+msgstr "{} 파일을 선택하려면 Enter 키를 누릅니다"
+
+msgid "Press Enter to run /{}"
+msgstr "프레스 입력 실행 / {}"
+
+msgid "Press the keys to hold while you talk, together. Escape stops without changing it."
+msgstr "당신이 이야기하고, 함께 잡고있는 동안 키를 누르십시오. 그것을 바꾸지 않고 탈출하십시오."
+
+msgid "Pretty sure you don't want to do this"
+msgstr "당신이 이것을 할 필요가 없습니다"
+
+msgid "PREVIEW"
+msgstr "제품정보"
+
+msgid "Preview"
+msgstr "팟캐스트"
+
+msgid "Preview formatting"
+msgstr "미리보기 형식"
+
+msgid "Preview unavailable"
+msgstr "미리보기 unavailable"
+
+msgid "Preview voice"
+msgstr "미리보기 음성"
+
+msgid "Preview {}"
+msgstr "미리보기 {}"
+
+msgid "Previous"
+msgstr "이름 *"
+
+msgid "PREVIOUS CHANNELS"
+msgstr "우수한 챔프"
+
+msgid "Primary"
+msgstr "1 주 전"
+
+msgid "Priority Speaker"
+msgstr "우선권 스피커"
+
+msgid "Prism"
+msgstr "팟캐스트"
+
+msgid "Privacy"
+msgstr "(주)디지날"
+
+msgid "Privacy and sync"
+msgstr "개인정보 및 동기화"
+
+msgid "Privacy Policy"
+msgstr "관련 기사"
+
+msgid "Privacy settings"
+msgstr "개인 정보 보호 설정"
+
+msgid "Private Category"
+msgstr "개인 정보 보호"
+
+msgid "Private Channel"
+msgstr "개인 채널"
+
+msgid "Private Profile"
+msgstr "개인 프로필"
+
+msgid "Private Server"
+msgstr "개인 서버"
+
+msgid "Private Thread"
+msgstr "개인 실"
+
+msgid "Processing..."
+msgstr "기타..."
+
+msgid "Profile"
+msgstr "제품정보"
+
+msgid "Profile Effect & Frame"
+msgstr "단면도 효력 & 구조"
+
+msgid "Profile theme"
+msgstr "회사 소개"
+
+msgid "Profiles"
+msgstr "회사연혁"
+
+msgid "Prompt members to reply to welcome messages with a sticker."
+msgstr "Prompt 회원은 스티커와 함께 메시지를 환영합니다."
+
+msgid "Pronouns"
+msgstr "Pronouns의 장점"
+
+msgid "Pronouns can be up to {} characters."
+msgstr "Pronouns는 최대 {} 개의 문자가 될 수 있습니다."
+
+msgid "Protip:"
+msgstr "프로팁:"
+
+msgid "Protip: "
+msgstr "프로팁: "
+
+msgid "Proxy"
+msgstr "Proxy를"
+
+msgid "Prune Members"
+msgstr "Prune 회원"
+
+msgid "Push to talk"
+msgstr "자주 묻는 질문"
+
+msgid "Push to talk activate"
+msgstr "채팅하기"
+
+msgid "Push to talk deactivate"
+msgstr "Deactivate에 대해 이야기하기"
+
+msgid "Push to talk is on, but no keybind is set, so your microphone sends nothing."
+msgstr "대화에 푸시가 켜져 있지만 keybind는 설정되지 않습니다. 그래서 마이크는 아무것도 보낼 수 없습니다."
+
+msgid "Push to talk keybind"
+msgstr "Keybind를 말하는 푸시"
+
+msgid "Push to talk release delay"
+msgstr "푸시 to talk release 지연"
+
+msgid "Quality of Service high packet priority"
+msgstr "서비스 높은 패킷 우선 순위의 품질"
+
+msgid "Quality preset for the GPU encoder"
+msgstr "GPU 인코더에 대한 품질 사전 설정"
+
+msgid "QUESTION"
+msgstr "견적 요청"
+
+msgid "Question {0} of {1}"
+msgstr "문제 {0} 의 {1}"
+
+msgid "Quit"
+msgstr "팟캐스트"
+
+msgid "Quit from the tray icon's menu."
+msgstr "트레이 아이콘 메뉴에서 고요."
+
+msgid "Raises a quiet microphone before anything else hears it."
+msgstr "다른 모든 것의 앞에 조용한 마이크를 올립니다."
+
+msgid "Raw microphone"
+msgstr "마이크로폰"
+
+msgid "React to post"
+msgstr "게시물에 대한 React"
+
+msgid "Reactions"
+msgstr "관련 기사"
+
+msgid "Read Message History"
+msgstr "읽음 Message History"
+
+msgid "Readable text"
+msgstr "본문 바로가기"
+
+msgid "Reading"
+msgstr "(주)아이디"
+
+msgid "Reading audio file..."
+msgstr "오디오 파일 읽기..."
+
+msgid "Reading picture..."
+msgstr "그림 읽기..."
+
+msgid "Reading the picture..."
+msgstr "그림 읽기..."
+
+msgid "Reading..."
+msgstr "읽기..."
+
+msgid "Ready to start a call?"
+msgstr "전화를 시작하려면?"
+
+msgid "Reason (optional)"
+msgstr "Reason (선택 사항)"
+
+msgid "Recent activity"
+msgstr "최근 활동"
+
+msgid "Recent Members"
+msgstr "최근 회원"
+
+msgid "Recently Active"
+msgstr "최근 활동"
+
+msgid "Reconnect"
+msgstr "연결하기"
+
+msgid "Reconnect asks Discord to try again now."
+msgstr "다시 시도 Discord 을 요청합니다."
+
+msgid "Reconnecting voice..."
+msgstr "음성을 연결..."
+
+msgid "Record"
+msgstr "(주)"
+
+msgid "Record keybind"
+msgstr "기록 keybind"
+
+msgid "Record voice message"
+msgstr "기록 음성 메시지"
+
+msgid "Records both channels of your microphone or audio interface and sends them apart."
+msgstr "마이크 또는 오디오 인터페이스의 채널을 모두 기록하고 그 부분을 보냅니다."
+
+msgid "Recover"
+msgstr "읽기"
+
+msgid "Recovery key"
+msgstr "복구 키"
+
+msgid "Reduce motion"
+msgstr "감소 모션"
+
+msgid "Reduced motion follows whether your desktop turns its animations off."
+msgstr "흡진된 모션은 바탕 화면이 애니메이션을 끄는지 여부를 따릅니다."
+
+msgid "Reduces animations, hover effects and other moving effects."
+msgstr "애니메이션, hover 효과 및 기타 이동 효과를 감소시킵니다."
+
+msgid "Refresh devices"
+msgstr "새로 고침 장치"
+
+msgid "REGION OVERRIDE"
+msgstr "OVERRIDE의 특징"
+
+msgid "Region:"
+msgstr "지역:"
+
+msgid "RELATED EMOJI"
+msgstr "EMOJI 소개"
+
+msgid "Remove"
+msgstr "기타 제품"
+
+msgid "Remove All Embeds"
+msgstr "모든 Embeds 제거"
+
+msgid "Remove answer"
+msgstr "자주 묻는 질문"
+
+msgid "Remove Avatar"
+msgstr "Avatar 제거"
+
+msgid "Remove Background"
+msgstr "배경을 제거"
+
+msgid "Remove Banner"
+msgstr "배너를 제거"
+
+msgid "Remove Friend"
+msgstr "친구를 제거"
+
+msgid "Remove friend"
+msgstr "친구를 제거"
+
+msgid "Remove from channel list"
+msgstr "채널 목록에서 제거"
+
+msgid "Remove from Favorites"
+msgstr "즐겨찾기에서 제거"
+
+msgid "Remove From Group"
+msgstr "그룹에서 제거"
+
+msgid "Remove From Top"
+msgstr "맨 위로"
+
+msgid "Remove Icon"
+msgstr "Icon 제거"
+
+msgid "Remove Item from Home"
+msgstr "홈에서 아이템을 제거"
+
+msgid "Remove Keybind"
+msgstr "Keybind를 제거"
+
+msgid "Remove member"
+msgstr "회사 소개"
+
+msgid "Remove Reaction"
+msgstr "Reaction 제거"
+
+msgid "Remove timeout"
+msgstr "Timeout 제거"
+
+msgid "Remove tracking from links you send"
+msgstr "자주 묻는 질문"
+
+msgid "Remove uploaded file"
+msgstr "관련 파일"
+
+msgid "Remove Vote"
+msgstr "Vote를 제거"
+
+msgid "Remove {0} from role {1}?"
+msgstr "{1} 에서 {0} 제거?"
+
+msgid "Remove {}"
+msgstr "제거 {}"
+
+msgid "Remove {} as a friend?"
+msgstr "친구로 {} 를 제거?"
+
+msgid "Render with the GPU"
+msgstr "GPU로 렌더링"
+
+msgid "Reopen post"
+msgstr "관련 게시물"
+
+msgid "Reopen thread"
+msgstr "Reopen 스레드"
+
+msgid "Reopen {}"
+msgstr "재개 {}"
+
+msgid "Replace"
+msgstr "기타 제품"
+
+msgid "Replace server previews in closed folders with a single coloured icon."
+msgstr "단일 색 아이콘을 사용하여 닫힌 폴더에 서버 미리보기를 대체합니다."
+
+msgid "Reply"
+msgstr "이름 *"
+
+msgid "Replying to {0}: {1}"
+msgstr "응답 {0}: {1}"
+
+msgid "Request to Speak"
+msgstr "자주 묻는 질문"
+
+msgid "Requests"
+msgstr "제품정보"
+
+msgid "REQUESTS — {}"
+msgstr "비용 — {}"
+
+msgid "Require 2FA for moderator actions"
+msgstr "모더레이터 작업을 위한 2FA 필요"
+
+msgid "Required. Choose at least one."
+msgstr "필수. 적어도 하나를 선택하십시오."
+
+msgid "Required. Choose one."
+msgstr "필수. 하나를 선택하십시오."
+
+msgid "Resend Code"
+msgstr "관련 상품"
+
+msgid "Reset"
+msgstr "지원하다"
+
+msgid "Reset Avatar"
+msgstr "Avatar를 재설정"
+
+msgid "Reset Banner"
+msgstr "재설정 배너"
+
+msgid "Reset to default"
+msgstr "기본값으로 재설정"
+
+msgid "Resolution"
+msgstr "해상도"
+
+msgid "RESOLVING INVITE"
+msgstr "RESOLVING 소개"
+
+msgid "Restart Yapfast"
+msgstr "재시작 FastCord"
+
+msgid "Restarting…"
+msgstr "재시작..."
+
+msgid "Restore"
+msgstr "관련 상품"
+
+msgid "Retry"
+msgstr "다시 시도"
+
+msgid "Retry saved session"
+msgstr "Retry 저장된 세션"
+
+msgid "Return to Yapfast"
+msgstr "반환에 FastCord"
+
+msgid "Revert"
+msgstr "지원하다"
+
+msgid "Revoke Ban"
+msgstr "반려동물"
+
+msgid "Revoking..."
+msgstr "관련 기사"
+
+msgid "RNNoise"
+msgstr "RNNoise"
+
+msgid "ROLE COLOR"
+msgstr "ROLE 색깔"
+
+msgid "ROLE ICON"
+msgstr "ROLE 아이콘"
+
+msgid "Role icons must be under 256 KB."
+msgstr "역할 아이콘은 256KB 이하이어야 합니다."
+
+msgid "Role is locked because it is a higher rank than your highest role."
+msgstr "역할은 가장 높은 역할보다 높은 순위이기 때문에 잠겨있다."
+
+msgid "Role is locked because it is your highest ranked role. Please ask a higher rank or Server Owner for help."
+msgstr "역할은 가장 높은 등급의 역할이기 때문에 잠겨 있습니다. 도움을위한 더 높은 순위 또는 서버 소유자에게 문의하십시오."
+
+msgid "ROLE NAME"
+msgstr "ROLE 이름"
+
+msgid "Role/Member"
+msgstr "역할/멤버"
+
+msgid "ROLES"
+msgstr "뚱 베어"
+
+msgid "Roles"
+msgstr "제품정보"
+
+msgid "ROLES – {}"
+msgstr "ROLES – {} 년"
+
+msgid "ROLES/MEMBERS"
+msgstr "ROLES/미터"
+
+msgid "Runs the effects Windows and your sound driver add to the microphone."
+msgstr "효과 Windows 및 사운드 드라이버가 마이크에 추가됩니다."
+
+msgid "Safety Setup"
+msgstr "안전 설정"
+
+msgid "Sakura"
+msgstr "Sakura"
+
+msgid "Save"
+msgstr "저장"
+
+msgid "save"
+msgstr "저장"
+
+msgid "Save attachment"
+msgstr "저장 첨부 파일"
+
+msgid "Save Changes"
+msgstr "변경사항 저장"
+
+msgid "Save game"
+msgstr "게임 저장"
+
+msgid "Save Image"
+msgstr "저장 이미지"
+
+msgid "Save or cancel the theme being edited first."
+msgstr "먼저 편집 된 테마를 저장하거나 취소합니다."
+
+msgid "Save Video"
+msgstr "동영상 저장"
+
+msgid "Save {}"
+msgstr "저장 {}"
+
+msgid "Saving..."
+msgstr "저장..."
+
+msgid "Scan it with the Discord app"
+msgstr "Discord 앱으로 스캔"
+
+msgid "Scanned"
+msgstr "분류되지 않음"
+
+msgid "Science & Tech"
+msgstr "과학 & 기술"
+
+msgid "SCREEN"
+msgstr "사이트맵"
+
+msgid "Screen or window"
+msgstr "스크린 또는 창"
+
+msgid "Screen sharing uses the graphics card's video encoder."
+msgstr "화면 공유는 그래픽 카드의 비디오 인코더를 사용합니다."
+
+msgid "SCREENS"
+msgstr "제품정보"
+
+msgid "Scroll speed"
+msgstr "스크롤 속도"
+
+msgid "Search"
+msgstr "검색"
+
+msgid "Search Bans by User Id or Username"
+msgstr "사용자 ID 또는 사용자 이름에 의해 금지 검색"
+
+msgid "Search by username or id"
+msgstr "사용자 이름 또는 ID로 검색"
+
+msgid "Search channels"
+msgstr "검색 채널"
+
+msgid "Search DMs with the quick switcher"
+msgstr "빠른 스위처와 DM 검색"
+
+msgid "Search Favorites"
+msgstr "관련 기사"
+
+msgid "Search for Thread Name"
+msgstr "Thread Name에 대한 검색"
+
+msgid "Search installed apps"
+msgstr "앱 설치"
+
+msgid "Search Klipy"
+msgstr "검색 Klipy"
+
+msgid "Search Members"
+msgstr "회원정보"
+
+msgid "Search members"
+msgstr "회원정보"
+
+msgid "Search mutual friends"
+msgstr "상호 친구 찾기"
+
+msgid "Search permissions"
+msgstr "자주 묻는 질문"
+
+msgid "Search posts"
+msgstr "게시물 검색"
+
+msgid "Search Results"
+msgstr "검색 결과"
+
+msgid "Search results"
+msgstr "검색 결과"
+
+msgid "Search Roles"
+msgstr "역할 검색"
+
+msgid "Search settings"
+msgstr "검색 설정"
+
+msgid "Search {}"
+msgstr "조회 수 {}"
+
+msgid "Searching..."
+msgstr "수..."
+
+msgid "Searching…"
+msgstr "수..."
+
+msgid "Secret Service is unavailable. Credentials are in a private file readable by your Linux user."
+msgstr "비밀 서비스는 사용할 수 없습니다. Credentials는 Linux 사용자가 읽을 수있는 개인 파일에 있습니다."
+
+msgid "Secure connection"
+msgstr "보안 연결"
+
+msgid "Security Actions"
+msgstr "보안 활동"
+
+msgid "See Thread"
+msgstr "스레드 보기"
+
+msgid "See what your camera shows before a call does."
+msgstr "전화 전에 카메라가 보여지는 것을보십시오."
+
+msgid "See {} more"
+msgstr "참조 {} 더"
+
+msgid "See-through"
+msgstr "정보 수집"
+
+msgid "See-through window"
+msgstr "창을 통한"
+
+msgid "Select All"
+msgstr "모두 보기"
+
+msgid "Select Friends"
+msgstr "자주 묻는 질문"
+
+msgid "Select one answer"
+msgstr "1개의 대답을 선택하십시오"
+
+msgid "Select one or more answers"
+msgstr "하나 이상의 답변을 선택하십시오"
+
+msgid "Select up to 30 members to add to role {}"
+msgstr "최대 30명의 회원을 선택하여 역할 {} 에 추가"
+
+msgid "Select up to 5 tags"
+msgstr "최대 5개의 태그 선택"
+
+msgid "Select where you want to share this message."
+msgstr "이 메시지를 공유하고 싶은 곳을 선택하십시오."
+
+msgid "Send"
+msgstr "보내기"
+
+msgid "Send ({})"
+msgstr "보내기 ({})"
+
+msgid "Send a message when someone boosts this server."
+msgstr "누군가가 이 서버를 밀어 때 메시지를 보냅니다."
+
+msgid "Send a random welcome message when someone joins this server."
+msgstr "이 서버에 가입할 때 임의의 환영 메시지를 보냅니다."
+
+msgid "Send Friend Request"
+msgstr "친구 요청 보내기"
+
+msgid "Send helpful tips for server setup."
+msgstr "서버 설정에 유용한 팁을 보냅니다."
+
+msgid "Send Messages"
+msgstr "메시지 보내기"
+
+msgid "Send Messages and Create Posts"
+msgstr "메시지 및 게시물 만들기"
+
+msgid "Send Messages in Threads"
+msgstr "스레드에 메시지 보내기"
+
+msgid "Send Messages in Threads and Posts"
+msgstr "스레드 및 게시물에 메시지 보내기"
+
+msgid "Send packets before joining a call"
+msgstr "호출에 가입하기 전에 패킷을 전송"
+
+msgid "Send request"
+msgstr "제품 설명"
+
+msgid "Send someone a friend request on Discord with their username."
+msgstr "사용자 이름과 함께 Discord 에 대한 친구 요청 보내기."
+
+msgid "Send Text-to-Speech Messages"
+msgstr "Text-to-Speech 메시지 보내기"
+
+msgid "Send TTS Messages"
+msgstr "TTS 메시지 보내기"
+
+msgid "Send Voice Messages"
+msgstr "음성 메시지 보내기"
+
+msgid "Sending"
+msgstr "이름 *"
+
+msgid "Sending is locked until this device is verified."
+msgstr "전송은이 장치가 확인 될 때까지 잠겨있다."
+
+msgid "Sending..."
+msgstr "이름 *"
+
+msgid "Sends your microphone as it comes, for a mic you already process yourself."
+msgstr "마이크를 옵니다. 마이크를 이미 처리할 수 있습니다."
+
+msgid "SENSITIVE CONTENT FILTERS"
+msgstr "SENSITIVE 컨텐트 필터"
+
+msgid "Sent excessive DMs to non-friend server members in last 24 hrs"
+msgstr "과도한 DM을 24 hrs의 비 친구 서버 멤버로 전송"
+
+msgid "Sent you a friend request"
+msgstr "친구 요청을 전송"
+
+msgid "Sent you a friend request and a message"
+msgstr "친구 요청과 메시지를 전송"
+
+msgid "Sent {} a friend request."
+msgstr "{} 를 친구 요청합니다."
+
+msgid "SENT — {}"
+msgstr "센트 — {}"
+
+msgid "SERVER"
+msgstr "서버"
+
+msgid "Server"
+msgstr "서버"
+
+msgid "server"
+msgstr "서버"
+
+msgid "Server avatar"
+msgstr "서버 avatar"
+
+msgid "Server Ban List"
+msgstr "Server Ban 목록"
+
+msgid "Server banner"
+msgstr "서버 배너"
+
+msgid "SERVER BANNER BACKGROUND"
+msgstr "SERVER BANNER 백그라운드"
+
+msgid "Server Boost"
+msgstr "서버 Boost"
+
+msgid "Server boosting since {}"
+msgstr "{} 이후의 서버 부스트"
+
+msgid "Server Boosts"
+msgstr "서버 Boosts"
+
+msgid "Server deafen"
+msgstr "서버 deafen"
+
+msgid "Server Discovery"
+msgstr "서버 디스커버리"
+
+msgid "SERVER INVITE BACKGROUND"
+msgstr "SERVER 백워드"
+
+msgid "Server Members"
+msgstr "Server 회원"
+
+msgid "Server mute"
+msgstr "서버 mute"
+
+msgid "SERVER NAME"
+msgstr "이름 *"
+
+msgid "Server name"
+msgstr "Server 이름"
+
+msgid "Server nickname"
+msgstr "서버 별명"
+
+msgid "Server Profile"
+msgstr "Server 프로파일"
+
+msgid "Server settings"
+msgstr "서버 설정"
+
+msgid "Server Tag"
+msgstr "서버 태그"
+
+msgid "Server Template"
+msgstr "서버 템플릿"
+
+msgid "Servers"
+msgstr "서버들"
+
+msgid "Servers who reach Boosting Level 1 and above get unique invite embeds with custom Server Invite Backgrounds. The recommended minimum size is 1920x1080 and recommended aspect ratio is 16:9."
+msgstr "레벨 1 이상에 도달하는 서버는 사용자 정의 서버 Invite 배경과 함께 독특한 초대를받습니다. 권장 최소 크기는 1920x1080이며 권장 측면 비율은 16: 9입니다."
+
+msgid "Set a custom status"
+msgstr "사용자 정의 상태를 설정"
+
+msgid "Set how loud each one is, as a share of the event volume. 0% turns a sound off."
+msgstr "이벤트 볼륨의 공유로 각 것이 얼마나 큰지 설정하십시오. 0%는 소리를 꺼냅니다."
+
+msgid "Set up a keyring"
+msgstr "키링 설정"
+
+msgid "Set Voice Channel Status"
+msgstr "Voice Channel 상태 설정"
+
+msgid "Settings"
+msgstr "설정"
+
+msgid "Share my activity"
+msgstr "내 활동"
+
+msgid "Share the game you play"
+msgstr "게임을 공유"
+
+msgid "Share your screen"
+msgstr "화면 공유"
+
+msgid "Sharing"
+msgstr "공유하기"
+
+msgid "Sharper, at twice the CPU"
+msgstr "샤프러, CPU의 두 배에"
+
+msgid "Shortcuts"
+msgstr "퀵메뉴"
+
+msgid "Shorter slowmode"
+msgstr "더 느린 모드"
+
+msgid "Show"
+msgstr "(주)"
+
+msgid "Show Activity Cards"
+msgstr "활동 카드보기"
+
+msgid "Show activity cards"
+msgstr "활동 카드보기"
+
+msgid "Show All"
+msgstr "모두보기"
+
+msgid "Show all channels"
+msgstr "모든 채널보기"
+
+msgid "Show avatar decorations"
+msgstr "Avatar 장식보기"
+
+msgid "Show badges"
+msgstr "배지 표시"
+
+msgid "Show boost gems"
+msgstr "쇼 부스트 보석"
+
+msgid "Show boost goal"
+msgstr "쇼 부스트 목표"
+
+msgid "Show Boost progress bar"
+msgstr "Boost 진행 표시 줄"
+
+msgid "Show channels you can't access"
+msgstr "채널을 표시할 수 없습니다"
+
+msgid "Show connections on profile cards"
+msgstr "프로필 카드에 연결하기"
+
+msgid "Show desktop notifications"
+msgstr "데스크톱 알림 표시"
+
+msgid "Show Discord's bar"
+msgstr "쇼 Discord 's 바"
+
+msgid "Show Discord's bar in it"
+msgstr "Discord 의 막대기를 표시하십시오"
+
+msgid "Show Discord's bar under it"
+msgstr "Discord 의 막대기를 표시하십시오"
+
+msgid "Show it"
+msgstr "더 보기"
+
+msgid "Show less"
+msgstr "더 보기"
+
+msgid "Show link previews"
+msgstr "링크를 표시"
+
+msgid "Show me as idle when I'm away"
+msgstr "나는 떨어져 있을 때 idle로 나를 보여주기"
+
+msgid "Show member list"
+msgstr "회원 목록"
+
+msgid "Show Members"
+msgstr "회사연혁"
+
+msgid "Show more"
+msgstr "더 보기"
+
+msgid "Show My Own Camera"
+msgstr "내 자신의 카메라 표시"
+
+msgid "Show name styles"
+msgstr "이름 스타일 보기"
+
+msgid "Show nameplates"
+msgstr "이름판보기"
+
+msgid "Show Non-Video Participants"
+msgstr "Non-Video 참가자를 표시하십시오"
+
+msgid "Show post guidelines"
+msgstr "공지사항"
+
+msgid "Show profile"
+msgstr "회사연혁"
+
+msgid "Show profile backgrounds"
+msgstr "프로필 배경보기"
+
+msgid "Show profile frames"
+msgstr "회사 소개"
+
+msgid "Show results"
+msgstr "결과보기"
+
+msgid "Show seconds"
+msgstr "표시 초"
+
+msgid "Show server tags"
+msgstr "서버 태그"
+
+msgid "Show Styles"
+msgstr "쇼 스타일"
+
+msgid "Show the code"
+msgstr "코드 보기"
+
+msgid "Show user avatars"
+msgstr "사용자 avatars보기"
+
+msgid "Show voice channel"
+msgstr "음성 채널 표시"
+
+msgid "Show what messages say"
+msgstr "메시지 표시"
+
+msgid "Show who's in the call under Voice Connected"
+msgstr "Voice Connected의 호출에서 누구인지 보여줍니다"
+
+msgid "Showing"
+msgstr "(주)"
+
+msgid "Showing {} member"
+msgstr "전시 {} 회원"
+
+msgid "Showing {} members"
+msgstr "전시 {} 회원"
+
+msgid "Showing {}, an installed theme. Choose one above, or manage it in Themes."
+msgstr "{}, 설치 된 테마를 표시합니다. 위에 하나를 선택하거나 테마에 관리하십시오."
+
+msgid "Shows your own stream's preview at its resolution and frame rate."
+msgstr "자신의 스트림의 미리보기를 해상도와 프레임 속도에 표시합니다."
+
+msgid "Sidebar and member list"
+msgstr "Sidebar 및 회원 목록"
+
+msgid "Sign in"
+msgstr "로그인"
+
+msgid "Sign in to Yapfast"
+msgstr "FastCord에 로그인"
+
+msgid "Sign in with your Matrix password. Single sign-on isn't available yet."
+msgstr "Matrix 암호로 로그인하십시오. 단일 서명은 아직 사용할 수 없습니다."
+
+msgid "Sign out"
+msgstr "로그아웃"
+
+msgid "Sign out of Yapfast"
+msgstr "서명 중 FastCord"
+
+msgid "SIGNALS"
+msgstr "제품정보"
+
+msgid "Signs Yapfast out of Discord on this computer."
+msgstr "이 컴퓨터에서 Discord 중 FastCord 를 서명합니다."
+
+msgid "Skip"
+msgstr "팟캐스트"
+
+msgid "Skip this version"
+msgstr "이 버전 건너뛰기"
+
+msgid "Slide submenus open"
+msgstr "슬라이드 submenus 오픈"
+
+msgid "Slow down! Are you sure?"
+msgstr "느리게! 당신은 확실합니까?"
+
+msgid "SLOWMODE"
+msgstr "뚱 베어"
+
+msgid "Small avatars before names in the Compact message display."
+msgstr "컴팩트 메시지 디스플레이의 이름 앞에 작은 avatars."
+
+msgid "Smileys & emotion"
+msgstr "스마일즈 & 감정"
+
+msgid "So you can see them from anywhere in the app."
+msgstr "앱에서 어디에서 볼 수 있습니다."
+
+msgid "Soft marimba"
+msgstr "소프트 marimba"
+
+msgid "Solid"
+msgstr "담당자: Mr. Li"
+
+msgid "Solve the captcha in your browser"
+msgstr "브라우저에서 captcha를 해결"
+
+msgid "Some networks that block calls let them through after a few small packets."
+msgstr "몇 개의 작은 패킷을 통해 전화를 차단하는 일부 네트워크."
+
+msgid "Some programs Yapfast takes for games aren't. Name one by its executable, a file name or a full path (Browse finds one), or by the name shown after Playing, and it isn't shown as the game you play."
+msgstr "일부 프로그램 FastCord 게임에 대 한 걸립니다. 이름 하나 그것의 실행, 파일 이름 또는 전체 경로 (하나를 찾을 수 있습니다), 또는 이름을 재생 후 표시, 그리고 그것은 당신이 게임으로 표시 되지 않습니다.."
+
+msgid "Some routers or internet service providers may misbehave when this is set. Takes effect when you rejoin the call."
+msgstr "일부 라우터 또는 인터넷 서비스 제공 업체가 설정 될 때 잘못 될 수 있습니다. 전화를 다시 열 때 효과를 가져 가라."
+
+msgid "someone"
+msgstr "이름 *"
+
+msgid "Someone joins the call"
+msgstr "누군가가 전화에 가입"
+
+msgid "Someone leaves the call"
+msgstr "자주 묻는 질문"
+
+msgid "Someone starts streaming"
+msgstr "누군가가 스트리밍 시작"
+
+msgid "Someone starts watching a stream"
+msgstr "누군가가 스트림을보고 시작"
+
+msgid "Someone stops streaming"
+msgstr "누군가 스트리밍을 중지"
+
+msgid "Someone stops watching a stream"
+msgstr "누군가는 스트림을보고"
+
+msgid "Sort"
+msgstr "(주)"
+
+msgid "Sort & View"
+msgstr "정렬 및 보기"
+
+msgid "SORT BY"
+msgstr "다운로드"
+
+msgid "SOUND NAME"
+msgstr "이름 *"
+
+msgid "Sound set"
+msgstr "소리 세트"
+
+msgid "SOUND VOLUME"
+msgstr "음량 전압"
+
+msgid "Soundboard"
+msgstr "사운드 보드"
+
+msgid "Soundboard disabled when deafened"
+msgstr "Deafened 할 때 soundboard 비활성화"
+
+msgid "Soundboard disabled when server muted"
+msgstr "서버가 muted 때 Soundboard 비활성화"
+
+msgid "Soundboard disabled when suppressed"
+msgstr "억제될 때 Soundboard 비활성화"
+
+msgid "Soundboard volume"
+msgstr "Soundboard 양"
+
+msgid "Sounds"
+msgstr "팟캐스트"
+
+msgid "Source"
+msgstr "(주)"
+
+msgid "Space between message groups"
+msgstr "메시지 그룹 간의 공간"
+
+msgid "SPAM — {}"
+msgstr "스팸 — {}"
+
+msgid "Speak"
+msgstr "이름 *"
+
+msgid "Speaker volume"
+msgstr "스피커 볼륨"
+
+msgid "Speakers"
+msgstr "회사연혁"
+
+msgid "Speaking"
+msgstr "이름 *"
+
+msgid "Speaking is restricted in this channel"
+msgstr "이 채널에서 말하기가 제한됩니다"
+
+msgid "Speaking restricted"
+msgstr "자주 묻는 질문"
+
+msgid "Spends the whole bitrate on every moment, quiet ones too, rather than on average."
+msgstr "모든 순간에 전체 비트 레이트를 지출, 조용한 것은 너무, 오히려 평균보다."
+
+msgid "SPOILER"
+msgstr "SPOILER 소개"
+
+msgid "Stable"
+msgstr "제품 정보"
+
+msgid "Stage Channel Permissions"
+msgstr "단계 채널 권한"
+
+msgid "Start"
+msgstr "시작하다"
+
+msgid "Start a search with @ for people, # for text channels, ! for voice channels or * for servers."
+msgstr "@로 검색을 시작 사람들, # 텍스트 채널에 대한,! 음성 채널 또는 * 서버를 위해."
+
+msgid "Start Call"
+msgstr "시작 통화"
+
+msgid "Start call"
+msgstr "자주 묻는 질문"
+
+msgid "START FROM"
+msgstr "시작하다"
+
+msgid "Start Stage"
+msgstr "시작 단계"
+
+msgid "Start Video Call"
+msgstr "Video Call 시작하기"
+
+msgid "Start Voice Call"
+msgstr "음성 통화 시작"
+
+msgid "Start watching multiple streams"
+msgstr "여러 스트림을 시청하기"
+
+msgid "Start Yapfast in the background, out of your way."
+msgstr "시작 FastCord 배경에서, 당신의 방법."
+
+msgid "Start Yapfast minimized"
+msgstr "FastCord 를 최소화"
+
+msgid "Started by "
+msgstr "에 의해 "
+
+msgid "Starting and closing"
+msgstr "시작 및 닫기"
+
+msgid "Starting camera..."
+msgstr "카메라 시작..."
+
+msgid "Starting the conversation..."
+msgstr "대화 시작..."
+
+msgid "Starting Yapfast while it runs opens another Yapfast, with its own window and tray icon."
+msgstr "시작 FastCord 그 동안 실행은 다른 FastCord, 자신의 창과 트레이 아이콘과 함께."
+
+msgid "Starting your camera..."
+msgstr "당신의 카메라를 시작..."
+
+msgid "Starting your stream..."
+msgstr "당신의 스트림을 시작..."
+
+msgid "Stay focused on a conversation with a thread - a temporary text channel."
+msgstr "스레드와 대화에 초점을 맞추고 - 임시 텍스트 채널."
+
+msgid "Stay On Top"
+msgstr "맨 위로"
+
+msgid "Stereo microphone"
+msgstr "스테레오 마이크"
+
+msgid "STICKER NAME"
+msgstr "STICKER 이름"
+
+msgid "Sticker: {}"
+msgstr "스티커: {}"
+
+msgid "Stickers"
+msgstr "제품 정보"
+
+msgid "Stickers can be static (JPG, PNG) or animated (APNG, GIF). Stickers must be exactly 320 x 320 pixels and no larger than 512 KB. We will automatically resize static JPG, PNG and animated GIF stickers for you."
+msgstr "스티커는 정적 (JPG, PNG) 또는 애니메이션 (APNG, GIF) 일 수 있습니다. 스티커는 정확히 320 x 320 픽셀이며 512 KB보다 크지 않아야합니다. 우리는 자동으로 정적 JPG, PNG 및 애니메이션 GIF 스티커를 크기를 조정할 것입니다."
+
+msgid "Stills themes' animations and effects, and GIFs, emoji and stickers. Accessibility has it too."
+msgstr "여전히 테마의 애니메이션과 효과, GIF, 이모티콘 및 스티커. 접근성도 있습니다."
+
+msgid "Stop"
+msgstr "뚱 베어"
+
+msgid "Stop covering {}"
+msgstr "덮음 {}"
+
+msgid "Stop ignoring"
+msgstr "관련 기사"
+
+msgid "Stop recording"
+msgstr "관련 기사"
+
+msgid "Stop sharing"
+msgstr "공유 중지"
+
+msgid "Stop testing"
+msgstr "정지 테스트"
+
+msgid "Stop video"
+msgstr "관련 동영상"
+
+msgid "Stop watching"
+msgstr "자위 행위를 하는"
+
+msgid "Stream"
+msgstr "방송"
+
+msgid "Stream Settings"
+msgstr "방송 설정"
+
+msgid "Stream volume"
+msgstr "스트림 볼륨"
+
+msgid "Streamer Mode"
+msgstr "Streamer 형태"
+
+msgid "Streaming to {0} · {1} watching"
+msgstr "스트리밍에 {0} · {1} 시청"
+
+msgid "Streaming to {}"
+msgstr "스트리밍에 {}"
+
+msgid "Student Hub"
+msgstr "학생 허브"
+
+msgid "Submenus"
+msgstr "팟캐스트"
+
+msgid "Submit"
+msgstr "제출하기"
+
+msgid "Submitting..."
+msgstr "제출..."
+
+msgid "Submitting…"
+msgstr "제출..."
+
+msgid "Subpixel"
+msgstr "서브픽셀"
+
+msgid "Such as avatars and profile banners."
+msgstr "Avatars 및 프로필 배너와 같은."
+
+msgid "Such as their own noise suppression. Off, Yapfast skips them, as they can muffle your voice on top of Yapfast's. Turn it on if your microphone sounds worse without them, as some laptop microphones can."
+msgstr "그들의 자신의 소음 억제와 같은. 끄기, FastCord 는 그들이 FastCord 의 정상에 당신의 목소리를 섞을 수 있기 때문에 그들을 건너 뛸 수 있습니다. 마이크가 그들 없이 악화되는 경우에 그것을 켜십시오, 몇몇 노트북 마이크는 할 수 있습니다."
+
+msgid "Suppress @everyone and @here"
+msgstr "@everyone와 @here를 압축"
+
+msgid "Suppress all role @mentions"
+msgstr "모든 역할 @mentions"
+
+msgid "Surprise Me"
+msgstr "놀람 나"
+
+msgid "Switch"
+msgstr "기타 제품"
+
+msgid "Switch Accounts"
+msgstr "계정 전환"
+
+msgid "Switch channel"
+msgstr "스위치 채널"
+
+msgid "Switch voice channel"
+msgstr "Switch 음성 채널"
+
+msgid "Switch voice channel?"
+msgstr "음성 채널을 전환?"
+
+msgid "Symbols"
+msgstr "계정 만들기"
+
+msgid "Sync Now"
+msgstr "지금 동기화"
+
+msgid "Sync Permissions"
+msgstr "Sync 권한"
+
+msgid "Sync permissions?"
+msgstr "Sync 권한?"
+
+msgid "Sync with computer setting"
+msgstr "컴퓨터 설정과 동기화"
+
+msgid "System"
+msgstr "회사연혁"
+
+msgid "System default"
+msgstr "시스템 기본"
+
+msgid "System language"
+msgstr "시스템 언어"
+
+msgid "SYSTEM MESSAGES CHANNEL"
+msgstr "시스템의 장점"
+
+msgid "TAGS"
+msgstr "태그:"
+
+msgid "TAGS (REQUIRED)"
+msgstr "태그 (필수)"
+
+msgid "Take out your room's echo"
+msgstr "방의 에코를 꺼내"
+
+msgid "Takes background noise out of your microphone."
+msgstr "마이크에서 배경 잡음을 가져 가라."
+
+msgid "Takes out tags like utm_source and fbclid, and share ids from YouTube, Spotify and X."
+msgstr "Utm_source 및 fbclid와 같은 태그를 꺼내 YouTube, Spotify 및 X에서 ids를 공유합니다."
+
+msgid "Tell everyone a bit about yourself"
+msgstr "자신에 대한 모든 비트를 말해"
+
+msgid "Tell people what your server is about."
+msgstr "서버가 무엇인지 말해줍니다."
+
+msgid "Tell this server a bit about yourself"
+msgstr "이 서버에 대해 조금 말하십시오"
+
+msgid "Tempo"
+msgstr "팟캐스트"
+
+msgid "Temporarily stop new direct messages from being sent between members in your server. Friends can still DM each other, moderators can still DM members, and your Apps can still DM members."
+msgstr "Temporarily는 서버에서 구성원 사이에 전송되는 새로운 직접 메시지를 중지합니다. 친구는 여전히 DM 회원이 될 수 있으며, 앱은 여전히 DM 회원이 될 수 있습니다."
+
+msgid "Temporarily stop new members from joining this server via invite or vanity links."
+msgstr "Temporarily는 초대 또는 허영 링크를 통해이 서버에 가입하여 새로운 회원을 중지합니다."
+
+msgid "Terms of Service"
+msgstr "이용 약관"
+
+msgid "Test video"
+msgstr "시험 영상"
+
+msgid "Text"
+msgstr "이름 *"
+
+msgid "Text after Playing (up to 128 characters)"
+msgstr "재생 후 텍스트 (최대 128 문자)"
+
+msgid "Text Channel Permissions"
+msgstr "텍스트 채널 권한"
+
+msgid "TEXT CHANNELS"
+msgstr "TEXT 채널"
+
+msgid "Text size in chat"
+msgstr "채팅의 텍스트 크기"
+
+msgid "Text, menus and popouts stay solid."
+msgstr "텍스트, 메뉴 및 팝업은 고체를 유지합니다."
+
+msgid "The accounts people link, such as Steam or GitHub, on the card as on the full profile."
+msgstr "계정 사람들은 Steam 또는 GitHub와 같은 전체 프로필에 카드에 연결됩니다."
+
+msgid "The animations some people put over their profile cards."
+msgstr "애니메이션 일부 사람들은 프로필 카드를 넣었습니다."
+
+msgid "The AppImage has no folder."
+msgstr "AppImage에는 폴더가 없습니다."
+
+msgid "The AppImage's own path isn't known."
+msgstr "AppImage의 자체 경로가 알려져 있지 않습니다."
+
+msgid "The application did not respond"
+msgstr "신청은 응답하지 않았다"
+
+msgid "The badges Discord lists on a profile, and the levels its tooltips show."
+msgstr "배지 Discord 는 프로파일에 목록, 그리고 그것의 tooltips 쇼 수준."
+
+msgid "The banner picture at the top of a profile card, and its colour."
+msgstr "프로필 카드의 상단에 배너 그림, 그리고 그것의 색상."
+
+msgid "The bio can be up to {} characters."
+msgstr "생물은 {} 문자까지 일 수 있습니다."
+
+msgid "The bitrate follows what Discord estimates your connection carries. Fast motion at a low bitrate looks blocky to viewers."
+msgstr "비트레이트는 Discord 가 연결 운반을 추정하는 것을 의미합니다. 낮은 비트레이트의 빠른 움직임은 뷰어에 블로디를 보입니다."
+
+msgid "The box over the DM list opens the quick switcher instead of filtering the list."
+msgstr "DM 목록의 상자는 목록 필터링 대신 빠른 스위처를 엽니 다."
+
+msgid "The call stays connected while you browse other conversations."
+msgstr "다른 대화를 검색하면서 통화가 연결됩니다."
+
+msgid "The clipboard holds no text."
+msgstr "클립보드에는 텍스트가 없습니다."
+
+msgid "The colours that run across a name with a gradient or holographic role colour."
+msgstr "Gradient 또는 holographic 역할 색깔을 가진 이름을 맞댄 달리는 색깔."
+
+msgid "The Discord token is stored in a file on this computer that only your user can read."
+msgstr "Discord 토큰은 사용자가 읽을 수있는이 컴퓨터의 파일에 저장됩니다."
+
+msgid "The Discord token is stored in the OS credential store."
+msgstr "Discord 토큰은 OS credential 저장소에 저장됩니다."
+
+msgid "The download of {} couldn't be verified, so it wasn't installed."
+msgstr "{} 의 다운로드가 확인되지 않았으므로 설치되지 않았습니다."
+
+msgid "The fonts and colours people give their display names."
+msgstr "폰트와 색상 사람들은 자신의 디스플레이 이름을 줄."
+
+msgid "The frames some people put around their profile cards."
+msgstr "프레임 일부 사람들은 프로필 카드 주위에 넣어."
+
+msgid "The frost's light wash over the blur."
+msgstr "서리의 빛은 흐릅니다."
+
+msgid "The instrument Yapfast's sounds play on."
+msgstr "악기 FastCord 의 소리가 켜져 있습니다."
+
+msgid "The keys you hold while you talk."
+msgstr "당신이 이야기하는 동안 키를 보유합니다."
+
+msgid "The last hour"
+msgstr "마지막 시간"
+
+msgid "The last {} days"
+msgstr "마지막 {} 일"
+
+msgid "The last {} hours"
+msgstr "마지막 {} 시간"
+
+msgid "The level meter isn't available on this system yet."
+msgstr "레벨 미터는 아직이 시스템에 사용할 수 없습니다."
+
+msgid "The line and emoji under your name."
+msgstr "이름 아래 선과 이모티콘."
+
+msgid "The links still go to the same page."
+msgstr "링크는 여전히 같은 페이지로 이동합니다."
+
+msgid "The log is empty."
+msgstr "로그가 비어 있습니다."
+
+msgid "The message you added will not be sent to slowmode channel: {}."
+msgstr "추가된 메시지는 slowmode 채널로 전송되지 않습니다: {}."
+
+msgid "The message you added will not be sent to slowmode channels: {}."
+msgstr "추가된 메시지는 slowmode 채널로 전송되지 않습니다: {}."
+
+msgid "the Microsoft Store"
+msgstr "Microsoft 스토어"
+
+msgid "The new version didn't pass its start-up check."
+msgstr "새로운 버전은 시작 체크를 통과하지 않았습니다."
+
+msgid "The new version wouldn't start: {}."
+msgstr "새로운 버전은 시작되지 않을 것입니다: {}."
+
+msgid "The new version's start-up check took too long."
+msgstr "새로운 버전의 시작 체크가 너무 오래 걸렸다."
+
+msgid "The order of the day, month and year."
+msgstr "일, 월 및 년의 순서."
+
+msgid "the other channel"
+msgstr "다른 채널"
+
+msgid "The pictures around people's avatars."
+msgstr "사람들의 아바타 주위에 그림."
+
+msgid "The pictures behind people's rows in the member list and on your account card."
+msgstr "회원 목록과 계정 카드에 있는 사람들의 행 뒤에 그림."
+
+msgid "The recommended minimum size is 960x540 and recommended aspect ratio is 16:9."
+msgstr "권장 최소 크기는 960x540이며 권장 측면 비율은 16: 9입니다."
+
+msgid "The release's signature doesn't check out, so nothing was installed."
+msgstr "릴리스의 서명은 체크 아웃하지 않습니다, 그래서 아무것도 설치되지 않았습니다."
+
+msgid "The release's signature is for another release, so nothing was installed."
+msgstr "릴리스의 서명은 또 다른 출시를 위해, 그래서 아무것도 설치되지 않았습니다."
+
+msgid "The release's sums are too large to be right."
+msgstr "출시의 합계는 너무 크다."
+
+msgid "The release's sums aren't text."
+msgstr "이 릴리스의 요약은 텍스트가 아닙니다."
+
+msgid "The selected file {}."
+msgstr "선택한 파일 {}."
+
+msgid "The server has limited who can see this profile."
+msgstr "서버는 이 프로파일을 볼 수 있는 제한이 있습니다."
+
+msgid "The server list and channels, and the conversation, are each their own sheet of glass. Off, the whole window is one."
+msgstr "서버 목록과 수로 및 대화는 각각 유리의 자신의 장입니다. 떨어져, 전체적인 창은 하나입니다."
+
+msgid "The server's boost progress bar over its channels."
+msgstr "서버의 증가 진행 막대는 채널을 통해."
+
+msgid "The soft edge a theme puts round text."
+msgstr "부드러운 가장자리 테마는 둥근 텍스트를 넣어."
+
+msgid "The tag and its badge beside people's names."
+msgstr "태그와 그 배지 옆에 사람들의 이름."
+
+msgid "The theme's art, colours and layout stay."
+msgstr "테마 예술, 색상 및 레이아웃 숙박."
+
+msgid "The theme's sounds for messages, mentions and calls, in place of Yapfast's."
+msgstr "테마는 메시지, 언급 및 통화에 대한 소리, FastCord 의 자리에서."
+
+msgid "The update stopped partway."
+msgstr "업데이트는 partway를 중단했습니다."
+
+msgid "The update's path has a character the installer can't be started with."
+msgstr "업데이트의 경로에는 installer가 시작될 수 없습니다."
+
+msgid "The window can be see-through only while the GPU draws it. Turn on GPU rendering in Advanced."
+msgstr "이 창은 GPU가 그립니다만 볼 수 있습니다. 고급에서 GPU 렌더링을 켜십시오."
+
+msgid "The window can't be see-through on Windows yet."
+msgstr "창문은 아직 Windows에서 볼 수 없습니다."
+
+msgid "The window's title counts mentions and DMs waiting either way."
+msgstr "창의 제목은 언급하고 DMs는 어느 방법을 기다리고 있습니다."
+
+msgid "THEIR NICKNAME"
+msgstr "THEIR 이름"
+
+msgid "Theme"
+msgstr "(주)아이디"
+
+msgid "Theme & Banner"
+msgstr "테마 & 배너"
+
+msgid "Theme marketplace"
+msgstr "테마 시장"
+
+msgid "Theme options"
+msgstr "테마 옵션"
+
+msgid "Themes"
+msgstr "테마"
+
+msgid "Themes restyle Yapfast: its colours, fonts, shapes, art and sounds. A theme is data, never code, and you see what one changes before it's installed."
+msgstr "테마 restyle FastCord: 그것의 색상, 글꼴, 모양, 예술과 소리. 테마는 자료, 결코 코드이며, 설치하기 전에 하나의 변경 사항을 볼 수 있습니다."
+
+msgid "THEMES THAT COULDN'T BE OPENED"
+msgstr "COULDN'T가 열리면"
+
+msgid "Themes' animations stay still, and animated images stop playing."
+msgstr "테마의 애니메이션은 여전히 유지, 애니메이션 이미지는 재생 중지."
+
+msgid "There are no channels to browse."
+msgstr "검색할 수 없는 채널이 없습니다."
+
+msgid "There are no messages in this thread yet."
+msgstr "이 스레드에 메시지가 없습니다."
+
+msgid "There are no posts yet."
+msgstr "아직 게시물이 없습니다."
+
+msgid "There are no recent messages in this thread."
+msgstr "이 스레드의 최근 메시지가 없습니다."
+
+msgid "There are no threads."
+msgstr "스레드가 없습니다."
+
+msgid "There's no AppImage for this version yet."
+msgstr "이 버전의 AppImage가 아직 없습니다."
+
+msgid "There's no download for your system yet."
+msgstr "아직 시스템에 대한 다운로드가 없습니다."
+
+msgid "There's no Windows installer for this version yet."
+msgstr "이 버전의 Windows 설치가 아직 없습니다."
+
+msgid "These are accounts from other platforms. Connecting them here can unlock new features on Discord, like the ability to share what you're currently listening to, get paid safely and securely, and more."
+msgstr "이들은 다른 플랫폼에서 계정입니다. 여기에 연결하면 Discord 의 새로운 기능을 잠금 해제 할 수 있습니다. 현재 듣는 것을 공유 할 수있는 능력과 같은, 안전하고 안전하게 지불하고 더 많은 것을 얻을."
+
+msgid "These include third-party services you've given permission to access your Discord account. You can review what each app can do and revoke access anytime."
+msgstr "이에는 Discord 계정에 액세스 권한을 부여받은 타사 서비스가 포함되어 있습니다. 각 앱이 언제든 액세스할 수 있는지 검토 할 수 있습니다."
+
+msgid "They appear locked. Server admins hid them on purpose."
+msgstr "그들은 잠겨 나타납니다. 서버 관리자는 목적을 숨깁니다."
+
+msgid "They get notified of your reply. Switch it for one reply with @ On on the reply bar."
+msgstr "그들은 당신의 대답의 통일을 얻습니다. 응답 막대기에 @를 가진 1개의 대답을 위해 그것을 전환하십시오."
+
+msgid "They play when pointed at, as in Discord. Off, they hold still."
+msgstr "그들은 Discord 으로 지적 할 때 재생합니다. 떨어져, 그들은 여전히 잡아."
+
+msgid "They stay installed, but Yapfast won't use files it can't check."
+msgstr "그들은 설치하지만 FastCord 는 파일을 사용할 수 없습니다."
+
+msgid "They'll land in {}."
+msgstr "그들은 {} 에 착륙 할 것입니다."
+
+msgid "Thinking co-op after nine, if people are up for it."
+msgstr "9 후 CO-op를 생각하면 사람들이 그것을 위해 위로됩니다."
+
+msgid "This action will remove the link between your Discord account and {}"
+msgstr "이 작업은 Discord 계정과 {} 사이의 링크를 제거합니다"
+
+msgid "This channel doesn't have any pinned messages yet."
+msgstr "이 채널은 아직 핀 메시지가 없습니다."
+
+msgid "This channel is unencrypted. Yapfast only joins encrypted voice channels."
+msgstr "이 채널은 암호화되지 않습니다. FastCord 만 암호화 된 음성 채널에 가입합니다."
+
+msgid "This conversation doesn't have any pinned messages yet."
+msgstr "이 대화는 아직 핀 메시지가 없습니다."
+
+msgid "This copy can't update itself. Get the new version from the release page."
+msgstr "이 복사는 자체를 업데이트 할 수 없습니다. 릴리스 페이지에서 새 버전을 가져옵니다."
+
+msgid "This device"
+msgstr "이 장치"
+
+msgid "This form has a part Yapfast can't fill yet. Use it in Discord."
+msgstr "이 양식에는 FastCord 가 아직 채울 수 없습니다. Discord 에서 사용하십시오."
+
+msgid "This group has no room for more."
+msgstr "이 그룹은 더 많은 방이 없습니다."
+
+msgid "This is a dangerous permission to grant."
+msgstr "이것은 교부금에 위험한 권한입니다."
+
+msgid "This is Awkward"
+msgstr "이것은 Awkward입니다"
+
+msgid "This is the beginning of this server."
+msgstr "이 서버의 시작입니다."
+
+msgid "This is the beginning of your messages with {}."
+msgstr "이것은 당신의 메시지의 시작입니다 {}."
+
+msgid "This is the channel we send system event messages to. These can be turned off at any time."
+msgstr "이것은 우리가 시스템 이벤트 메시지를 보낼 수있는 채널입니다. 이들은 언제든지 꺼낼 수 있습니다."
+
+msgid "This is the start of #{}."
+msgstr "이것은 # {} 의 시작입니다."
+
+msgid "This is the start of #{}. No messages here yet."
+msgstr "이것은 # {} 의 시작입니다. 아직 메시지가 없습니다."
+
+msgid "This is the start of the #{} channel."
+msgstr "이것은 # {} 채널의 시작입니다."
+
+msgid "This is the start of the {} thread."
+msgstr "이것은 {} 스레드의 시작입니다."
+
+msgid "This is the start of the {} thread. No messages here yet."
+msgstr "이것은 {} 스레드의 시작입니다. 아직 메시지가 없습니다."
+
+msgid "This is the start of {}."
+msgstr "이것은 {} 의 시작입니다."
+
+msgid "This link goes to"
+msgstr "이 링크가 간다"
+
+msgid "This link {0}{1}."
+msgstr "이 링크 {0} {1}."
+
+msgid "This one only shows in Discord for now."
+msgstr "이 사람은 지금 Discord 에서 보여줍니다."
+
+msgid "This option is not available for Community Servers."
+msgstr "이 옵션은 Community Servers에서 사용할 수 없습니다."
+
+msgid "This progress bar will display in your channel list, attached to your server name (or server banner if you have one set)."
+msgstr "이 진행 표시 줄은 서버 이름에 첨부된 채널 목록에서 표시됩니다 (또는 서버 배너가 하나 세트가있는 경우)."
+
+msgid "This release doesn't publish SHA256SUMS.txt."
+msgstr "This release doesn't publish SHA256SUMS.txt."
+
+msgid "This release isn't signed, so it can't be installed from here."
+msgstr "이 릴리스는 서명되지 않습니다, 그래서 여기에 설치 될 수 없습니다."
+
+msgid "This role is automatically managed by an integration."
+msgstr "이 역할은 통합에 의해 자동으로 관리됩니다."
+
+msgid "This role is automatically managed by Discord for Server Boosting. It cannot be manually assigned to members or deleted."
+msgstr "이 역할은 Server Boosting을 위해 Discord 에 의해 자동으로 관리됩니다. 그것은 수동으로 회원 또는 삭제 될 수 없습니다."
+
+msgid "This server does not have any open emoji slots!"
+msgstr "이 서버는 오픈 이모티콘 슬롯이 없습니다!"
+
+msgid "This server has every boost perk."
+msgstr "이 서버는 각 부스트 perk가 있습니다."
+
+msgid "This setting has been automatically disabled because of your Reduced Motion setting."
+msgstr "이 설정은 자동으로 감소된 모션 설정 때문에 비활성화되었습니다."
+
+msgid "This theme doesn't set a window look, so yours shows."
+msgstr "이 테마는 창을 놓지 않습니다, 그래서 너의 쇼."
+
+msgid "This theme keeps the window solid. Choose My own to set your own."
+msgstr "이 테마는 창을 단단히 유지. 내 자신을 설정하기 위해 선택하십시오."
+
+msgid "This theme makes the window {0}% see-through, {1}. Choose My own to set your own."
+msgstr "이 테마는 윈도우 {0}% 보행, {1}. 내 자신을 설정하기 위해 선택합니다."
+
+msgid "This will determine whether members who have not explicitly set their notification settings receive a notification for every message sent in this server or not."
+msgstr "이 웹 사이트는 귀하가 웹 사이트를 탐색하는 동안 귀하의 경험을 향상시키기 위해 쿠키를 사용합니다. 이 쿠키들 중에서 필요에 따라 분류 된 쿠키는 웹 사이트의 기본적인 기능을 수행하는 데 필수적이므로 브라우저에 저장됩니다. 이러한 쿠키 중 일부를 선택 해제하면 검색 환경에 영향을 미칠 수 있습니다."
+
+msgid "This will mark all your unmuted channels as read. Are you sure you want to continue?"
+msgstr "이것은 모든 unmuted 채널을 읽을 것입니다. 당신은 계속하고 싶은가?"
+
+msgid "This will remove all embeds on this message for everyone."
+msgstr "이 메시지를 나눔으로써 All embeds on this message for all 서포트 해 주세요."
+
+msgid "This will transfer ownership of {0} to {1}. This cannot be undone!"
+msgstr "이것은 {0} 에서 {1} 로 소유권을 전송합니다. 이것은 undone이 될 수 없습니다!"
+
+msgid "This wishlist is private."
+msgstr "이 위시리스트는 개인입니다."
+
+msgid "thread"
+msgstr "제품정보"
+
+msgid "THREAD NAME"
+msgstr "상세 정보"
+
+msgid "THREAD NAME (OPTIONAL)"
+msgstr "THREAD 이름 (선택 사항)"
+
+msgid "Threads"
+msgstr "제품정보"
+
+msgid "Time format"
+msgstr "시간 형식"
+
+msgid "Time out"
+msgstr "시간 아웃"
+
+msgid "Time out {}"
+msgstr "시각적인 {}"
+
+msgid "Time to impress them with your taste...drop an invite link to your favorite server"
+msgstr "당신의 취향에 감동하는 시간...drop 좋아하는 서버에 초대 링크"
+
+msgid "Timed out for {}"
+msgstr "에 대해 읽다 {}"
+
+msgid "Timeout Members"
+msgstr "회원 가입"
+
+msgid "TITLE"
+msgstr "팟캐스트"
+
+msgid "Title"
+msgstr "이름 *"
+
+msgid "Title bar"
+msgstr "제목 바"
+
+msgid "To change this setting, first enable 2FA on your account."
+msgstr "이 설정을 변경하려면 먼저 계정에서 2FA를 활성화하십시오."
+
+msgid "To hide avatars, go to Accessibility and select Compact under Chat Message Display."
+msgstr "Avatars를 숨기려면 Accessibility로 이동하고 Chat Message Display에서 Compact를 선택하십시오."
+
+msgid "Today"
+msgstr "(주)"
+
+msgid "Today at {time}"
+msgstr "오늘 {time}"
+
+msgid "TOKEN"
+msgstr "토큰 정보"
+
+msgid "Tomorrow at {time}"
+msgstr "내일 에 {time}"
+
+msgid "Too long by {}"
+msgstr "너무 오래 된 {}"
+
+msgid "Toon"
+msgstr "뚱 베어"
+
+msgid "Transfer Group Ownership"
+msgstr "Transfer 그룹 소유권"
+
+msgid "Transfer Ownership"
+msgstr "회사연혁"
+
+msgid "Transfer ownership of this group to {}?"
+msgstr "이 그룹의 소유권을 {} 로 전송합니까?"
+
+msgid "Transferring..."
+msgstr "관련 기사"
+
+msgid "Transitions between channels"
+msgstr "채널간의 전환"
+
+msgid "Transparency"
+msgstr "투명성(Transparency)"
+
+msgid "Travel & places"
+msgstr "여행 및 장소"
+
+msgid "Tray icon"
+msgstr "트레이 아이콘"
+
+msgid "Trending GIFs"
+msgstr "동향 GIF"
+
+msgid "Try again"
+msgstr "다시 시도"
+
+msgid "Try sending a new invite"
+msgstr "새로운 초대를 보내세요"
+
+msgid "Try the layout with sample conversations. Nothing leaves this computer."
+msgstr "샘플 대화와 레이아웃을보십시오. 이 컴퓨터를 나타낸다."
+
+msgid "Turn off camera"
+msgstr "카메라를 끄"
+
+msgid "Turn off noise suppression"
+msgstr "소음 억제를 차단하십시오"
+
+msgid "Turn off theme"
+msgstr "테마를 끄"
+
+msgid "Turn on camera"
+msgstr "카메라 켜기"
+
+msgid "Turn on noise suppression"
+msgstr "소음 억제를 켜십시오"
+
+msgid "Turn on your microphone when you join a call"
+msgstr "휴대폰에 접속할 때 마이크를 켜십시오"
+
+msgid "Turning it off gives them back to the app that had them."
+msgstr "그것을 끄는 것은 그들에게 그(것)들을 가지고 있는 앱으로 돌아갑니다."
+
+msgid "Twitch (Integration)"
+msgstr "Twitch (등록)"
+
+msgid "Type a name to find people you know on Discord, or a full Matrix id such as @name:example.org."
+msgstr "당신이 알고있는 사람들을 찾는 이름을 입력 Discord, 또는 전체 Matrix id such as @name:example.org."
+
+msgid "Type a name to find people you know on Discord."
+msgstr "Discord 에 대해 알고있는 사람들을 찾는 이름을 입력합니다."
+
+msgid "Type or paste an emoji"
+msgstr "유형 또는 이모티콘을 풀"
+
+msgid "Type the name of a friend"
+msgstr "친구의 이름을 입력"
+
+msgid "Type your answer"
+msgstr "자주 묻는 질문"
+
+msgid "Unable to add filter"
+msgstr "필터를 추가 할 수 없음"
+
+msgid "Unable to load server profile"
+msgstr "서버 프로파일을로드 할 수 없습니다"
+
+msgid "Unavailable"
+msgstr "이용안내"
+
+msgid "Unban Member"
+msgstr "Unban 회원"
+
+msgid "Unblock"
+msgstr "차단을 해제"
+
+msgid "Undeafen"
+msgstr "팟캐스트"
+
+msgid "Undeafening"
+msgstr "뚱 베어"
+
+msgid "Unencrypted room. Reading only in this build."
+msgstr "Unencrypted room. 이 건물에서만 읽기."
+
+msgid "Unfollow channel category"
+msgstr "Unfollow 채널"
+
+msgid "Unfollow post"
+msgstr "자주 묻는 질문"
+
+msgid "Unignore"
+msgstr "팟캐스트"
+
+msgid "Unknown"
+msgstr "이름 *"
+
+msgid "Unknown key"
+msgstr "잘 알려진 키"
+
+msgid "Unknown Server"
+msgstr "Unknown 서버"
+
+msgid "Unlink"
+msgstr "관련 상품"
+
+msgid "Unlink Discord"
+msgstr "립 없음 Discord"
+
+msgid "Unlink {}"
+msgstr "립 없음 {}"
+
+msgid "Unlock with Nitro"
+msgstr "잠금 해제 Nitro"
+
+msgid "Unlocked"
+msgstr "자주 묻는 질문"
+
+msgid "Unlocks at Level 2"
+msgstr "레벨 2에서 잠금 해제"
+
+msgid "Unlocks at Level {}"
+msgstr "수평 {} 에서 잠금 해제"
+
+msgid "Unmute"
+msgstr "음소거 해제"
+
+msgid "Unmute category"
+msgstr "관련 분류"
+
+msgid "Unmute channel"
+msgstr "무제한 채널"
+
+msgid "Unmute folder"
+msgstr "폴더 삭제"
+
+msgid "Unmute post"
+msgstr "자주 묻는 질문"
+
+msgid "Unmute server"
+msgstr "서버 없음"
+
+msgid "Unmute thread"
+msgstr "웜 실"
+
+msgid "Unmuting"
+msgstr "팟캐스트"
+
+msgid "Unpin"
+msgstr "팟캐스트"
+
+msgid "Unpin channel"
+msgstr "Unpin 채널"
+
+msgid "Unpin Message"
+msgstr "Unpin 메시지"
+
+msgid "Unpin message"
+msgstr "Unpin 메시지"
+
+msgid "Unread messages"
+msgstr "메시지가 없습니다"
+
+msgid "Unreads"
+msgstr "읽기"
+
+msgid "Unrestricted"
+msgstr "제한 없음"
+
+msgid "Until I turn it back on"
+msgstr "나는 그것을 켜기까지"
+
+msgid "Until it ends, {} can read the server but can't send messages, react, or join voice. The reason goes in the server's audit log."
+msgstr "종료까지, {} 는 서버를 읽을 수 있지만 메시지를 보낼 수 없습니다, 반응, 또는 음성에 가입. 이유는 서버의 감사 로그에서 간다."
+
+msgid "Up to {}"
+msgstr "최대 {}"
+
+msgid "Update"
+msgstr "(주)디지날"
+
+msgid "Update and restart"
+msgstr "업데이트 및 재시작"
+
+msgid "Update AutoMod Rule"
+msgstr "업데이트 AutoMod 규칙"
+
+msgid "Update available · {}"
+msgstr "업데이트 가능 · {}"
+
+msgid "Update Channel"
+msgstr "업데이트 채널"
+
+msgid "Update Channel Permissions"
+msgstr "업데이트 채널 권한"
+
+msgid "Update checks are turned off."
+msgstr "업데이트 체크가 꺼져 있습니다."
+
+msgid "Update Command Permissions"
+msgstr "명령 권한 업데이트"
+
+msgid "Update Customization Question"
+msgstr "주문화 문제 업데이트"
+
+msgid "Update Emoji"
+msgstr "Emoji의 업데이트"
+
+msgid "Update Event"
+msgstr "업데이트 이벤트"
+
+msgid "Update Integration"
+msgstr "업데이트 통합"
+
+msgid "Update Invite"
+msgstr "Invite 업데이트"
+
+msgid "Update Member"
+msgstr "회원정보"
+
+msgid "Update Member Roles"
+msgstr "회원 역할 업데이트"
+
+msgid "Update Onboarding"
+msgstr "Onboarding 업데이트"
+
+msgid "Update Role"
+msgstr "역할 업데이트"
+
+msgid "Update Server"
+msgstr "Server 업데이트"
+
+msgid "Update Server Guide"
+msgstr "Server Guide 업데이트"
+
+msgid "Update Soundboard Sound"
+msgstr "Soundboard 사운드 업데이트"
+
+msgid "Update Stage"
+msgstr "업데이트 단계"
+
+msgid "Update Sticker"
+msgstr "업데이트 스티커"
+
+msgid "Update Thread"
+msgstr "업데이트 스레드"
+
+msgid "Update Webhook"
+msgstr "웹훅 업데이트"
+
+msgid "Updates"
+msgstr "(주)"
+
+msgid "Upgrade Nitro"
+msgstr "업그레이드 Nitro"
+
+msgid "Upload"
+msgstr "기타 제품"
+
+msgid "Upload a File"
+msgstr "파일 업로드"
+
+msgid "Upload a Sound"
+msgstr "사운드 업로드"
+
+msgid "Upload an image under 256 KB or use an emoji. We recommend at least 64x64 pixels. Members will see the icon for their highest role if they have multiple roles."
+msgstr "256 KB 이하의 이미지를 업로드하거나 이모티콘을 사용하십시오. 우리는 적어도 64x64 픽셀을 권장합니다. 회원은 여러 역할이있는 경우 가장 높은 역할을 상징합니다."
+
+msgid "Upload Background"
+msgstr "관련 기사"
+
+msgid "Upload Emoji"
+msgstr "Emoji 다운로드"
+
+msgid "Upload Icon"
+msgstr "Icon을 업로드"
+
+msgid "Upload Invite Background"
+msgstr "Invite 배경"
+
+msgid "Upload Server Banner"
+msgstr "Server 배너 업로드"
+
+msgid "Upload Server Icon"
+msgstr "서버 Icon 업로드"
+
+msgid "Upload Sound"
+msgstr "사운드 업로드"
+
+msgid "Upload Sticker"
+msgstr "스티커 업로드"
+
+msgid "Upload to "
+msgstr "관련 기사 "
+
+msgid "UPLOADED BY"
+msgstr "업데이트"
+
+msgid "Uploaded file"
+msgstr "관련 파일"
+
+msgid "Uploading..."
+msgstr "관련 기사"
+
+msgid "Uploading... {}%"
+msgstr "업로드... {}%"
+
+msgid "Use a backup code"
+msgstr "백업 코드 사용"
+
+msgid "Use a code sent to your phone"
+msgstr "휴대폰에 전송된 코드를 사용"
+
+msgid "Use a passkey or security key"
+msgstr "Passkey 또는 보안 키 사용"
+
+msgid "Use a token"
+msgstr "토큰 사용"
+
+msgid "Use Activities"
+msgstr "사용 활동"
+
+msgid "Use Application Commands"
+msgstr "Application 명령 사용"
+
+msgid "Use category default"
+msgstr "사용 범주 기본값"
+
+msgid "Use channel default"
+msgstr "사용 채널 기본값"
+
+msgid "Use Emoji"
+msgstr "Emoji 사용"
+
+msgid "Use External Apps"
+msgstr "외부 앱 사용"
+
+msgid "Use External Emoji"
+msgstr "외부 Emoji 사용"
+
+msgid "Use External Sounds"
+msgstr "외부 소리 사용"
+
+msgid "Use External Stickers"
+msgstr "외부 스티커 사용"
+
+msgid "Use permissions to customize who can do what in this category."
+msgstr "이 카테고리에서 무엇을 할 수 있는지 사용자 정의 권한을 사용합니다."
+
+msgid "Use permissions to customize who can do what in this channel."
+msgstr "이 채널에서 무엇을 할 수 있는지 사용자 정의 권한을 사용합니다."
+
+msgid "Use plain folder icons"
+msgstr "일반 폴더 아이콘 사용"
+
+msgid "Use roles to group your server members and assign permissions."
+msgstr "서버 구성원 및 할당 권한을 그룹에 역할."
+
+msgid "Use server default"
+msgstr "서버 기본값 사용"
+
+msgid "Use Soundboard"
+msgstr "Soundboard 사용"
+
+msgid "Use the application icon in the tray"
+msgstr "트레이에서 애플리케이션 아이콘을 사용하십시오"
+
+msgid "Use the system title bar"
+msgstr "시스템 제목 표시 줄 사용"
+
+msgid "Use Voice Activity"
+msgstr "음성 활동"
+
+msgid "Use your authenticator app"
+msgstr "Authenticator 앱 사용"
+
+msgid "Use your existing Matrix account."
+msgstr "기존 Matrix 계정을 사용하십시오."
+
+msgid "Use your password"
+msgstr "비밀번호"
+
+msgid "used"
+msgstr "제품 정보"
+
+msgid "User can't talk in server until they change their member name"
+msgstr "사용자는 회원명을 변경할 때까지 서버에서 대화할 수 없습니다"
+
+msgid "User Settings"
+msgstr "사용자 설정"
+
+msgid "User volume"
+msgstr "사용자 볼륨"
+
+msgid "USERNAME"
+msgstr "사용자 이름"
+
+msgid "Username"
+msgstr "사용자 이름"
+
+msgid "Users will need to confirm they are of over legal age to view the content in this channel. Age-restricted channels are exempt from the explicit content filter."
+msgstr "사용자는이 채널에서 콘텐츠를 볼 수있는 법적 연령 이상이어야합니다. 연령 제한 채널은 명시된 내용 필터에서 면제됩니다."
+
+msgid "Users with the \"Pin Messages\" permission can pin a message from its context menu."
+msgstr "\"Pin Messages\" 권한을 가진 사용자는 컨텍스트 메뉴에서 메시지를 핀으로 할 수 있습니다."
+
+msgid "USES"
+msgstr "제품정보"
+
+msgid "Uses a little more processing, and your voice goes out 10 ms later."
+msgstr "좀 더 많은 처리를 사용하고, 당신의 목소리는 나중에 10 ms를 나갑니다."
+
+msgid "Uses about {} KB of upload a second, and a weak connection may drop more of it."
+msgstr "약 {} KB의 업로드를 두 번째로 사용하고, 약한 연결은 더 많은 것을 떨어질 수 있습니다."
+
+msgid "Uses more resources and applies to the next stream."
+msgstr "더 많은 리소스를 사용 하 고 다음 스트림에 적용."
+
+msgid "Vampyre"
+msgstr "Vampyre"
+
+msgid "VERIFICATION CODE"
+msgstr "인증 코드"
+
+msgid "Verification code sent."
+msgstr "Verification 코드 전송."
+
+msgid "VERIFICATION LEVEL"
+msgstr "VERIFICATION 레벨"
+
+msgid "Verify this device to send messages"
+msgstr "이 장치를 검증하여 메시지 보내기"
+
+msgid "Verify with something else"
+msgstr "다른 무언가로 검증"
+
+msgid "Video"
+msgstr "(주)디지"
+
+msgid "Video and streams"
+msgstr "비디오 및 스트림"
+
+msgid "View"
+msgstr "(주)더보기"
+
+msgid "View All Activity"
+msgstr "모든 활동 보기"
+
+msgid "View all unreads ›"
+msgstr "모든 읽지 않은 메시지보기 ›"
+
+msgid "VIEW AS"
+msgstr "VIEW AS 정보"
+
+msgid "View Audit Log"
+msgstr "공지사항"
+
+msgid "View Channel"
+msgstr "보기 채널"
+
+msgid "View Channels"
+msgstr "채널 보기"
+
+msgid "View Friend Requests"
+msgstr "Friend 요청 보기"
+
+msgid "View full bio"
+msgstr "전체 생물보기"
+
+msgid "View Full Profile"
+msgstr "전체 프로필 보기"
+
+msgid "View original message to interact"
+msgstr "자주 묻는 질문"
+
+msgid "View Reactions"
+msgstr "Reactions 보기"
+
+msgid "View release"
+msgstr "공지사항"
+
+msgid "View Server Icon"
+msgstr "서버 Icon 보기"
+
+msgid "View Server Insights"
+msgstr "Server Insights 보기"
+
+msgid "View Server Subscription Insights"
+msgstr "Server 구독 Insights 보기"
+
+msgid "View Thread"
+msgstr "스레드보기"
+
+msgid "Visit site"
+msgstr "사이트 맵"
+
+msgid "Visual density"
+msgstr "시각적인 조밀도"
+
+msgid "Voice"
+msgstr "(주)아이디"
+
+msgid "Voice & Video"
+msgstr "음성 및 비디오"
+
+msgid "Voice & Video Settings"
+msgstr "음성 및 비디오 설정"
+
+msgid "Voice activity"
+msgstr "음성 활동"
+
+msgid "Voice activity sends when you speak. Push to talk sends while you hold a key."
+msgstr "음성 활동은 당신이 말할 때 보냅니다. 당신이 열쇠를 붙들고 있는 동안 말하는 것을 강요하십시오."
+
+msgid "Voice Channel Chat Permissions"
+msgstr "음성 채널 채팅 권한"
+
+msgid "Voice Channel Permissions"
+msgstr "음성 채널 권한"
+
+msgid "VOICE CHANNELS"
+msgstr "VOICE 휠"
+
+msgid "Voice connected"
+msgstr "연결되는 음성"
+
+msgid "Voice disconnected"
+msgstr "음성 분리"
+
+msgid "Voice Privacy Code"
+msgstr "Voice 개인 정보 보호 정책"
+
+msgid "Voice processing"
+msgstr "음성 처리"
+
+msgid "Voice Settings"
+msgstr "음성 설정"
+
+msgid "Voice stays connected while you browse other conversations."
+msgstr "다른 대화를 검색하는 동안 연결되는 음성 체재."
+
+msgid "Vote"
+msgstr "팟캐스트"
+
+msgid "Votes"
+msgstr "팟캐스트"
+
+msgid "Waiting for stream..."
+msgstr "흐름에 대 한 대기..."
+
+msgid "Waiting for {}'s picture..."
+msgstr "대기 {} 's 그림..."
+
+msgid "Want to filter out search results from bots?"
+msgstr "봇에서 검색 결과를 필터링하려면?"
+
+msgid "Wants to message you"
+msgstr "자주 묻는 질문"
+
+msgid "Watch"
+msgstr "(주)"
+
+msgid "Watch Stream"
+msgstr "방송 보기"
+
+msgid "Watch stream"
+msgstr "방송 보기"
+
+msgid "Watch stream?"
+msgstr "스트림을 시청?"
+
+msgid "Watching"
+msgstr "관련 기사"
+
+msgid "Watching: {}"
+msgstr "시청: {}"
+
+msgid "WAV, Ogg, Opus and MP3 files can be up to 1 MiB, with a 4-second limit for events and a 6-second limit for call tones."
+msgstr "WAV, Ogg, Opus 및 MP3 파일은 이벤트에 대한 4 초 제한과 6 초 제한으로 최대 1 MiB가 될 수 있습니다."
+
+msgid "Wave"
+msgstr "파기방법"
+
+msgid "We broke something. Come back later."
+msgstr "우리는 무언가를 끊었습니다. 나중에 다시 오십시오."
+
+msgid "We recommend an image of at least 512x512."
+msgstr "우리는 적어도 512x512의 이미지를 추천합니다."
+
+msgid "We searched far and wide. Unfortunately, no results were found."
+msgstr "우리는 멀리 검색하고 넓은. 불행히도, 결과가 발견되지 않았습니다."
+
+msgid "Wear headphones, or it echoes."
+msgstr "착용 헤드폰, 또는 echoes."
+
+msgid "Website"
+msgstr "웹 사이트"
+
+msgid "Welcome to"
+msgstr "제품정보"
+
+msgid "Welcome to #{}"
+msgstr "환영합니다 # {}"
+
+msgid "Welcome to #{}!"
+msgstr "# {} 에 오신 것을 환영합니다!"
+
+msgid "We’ve paused this preview to save your resources."
+msgstr "우리는이 미리보기를 일시 중지했습니다."
+
+msgid "what happened to all the beans"
+msgstr "모든 콩에 무슨 일이 있었는지"
+
+msgid "What people in the server are playing, above its member list."
+msgstr "서버의 사람들이 재생되고, 회원 목록 위."
+
+msgid "What question do you want to ask?"
+msgstr "당신이 묻는 질문은 무엇입니까?"
+
+msgid "What's happening?"
+msgstr "무슨 일이 있었습니까?"
+
+msgid "WHAT'S NEW IN {}"
+msgstr "새로운 기능 {}"
+
+msgid "When a friend starts an activity — like playing a game or hanging out on voice — we'll show it here!"
+msgstr "친구가 활동을 시작했을 때 - 게임을 연주하거나 목소리에 걸린 것처럼 - 우리는 여기에 보여줄 것입니다!"
+
+msgid "When GIFs, stickers, emoji and other moving pictures play."
+msgstr "GIF, 스티커, 이모티콘 및 기타 이동하는 그림 놀이 때."
+
+msgid "When you put a user in timeout they will not be able to send messages in chat, reply within threads, react to messages, or speak in voice or Stage channels."
+msgstr "Timeout에서 사용자를 넣을 때 채팅에 메시지를 보낼 수 없습니다, 스레드 내에서 회신, 메시지에 반응, 또는 음성 또는 단계 채널에서 대화."
+
+msgid "Whenever someone mentions you it will be saved here for 7 days."
+msgstr "누군가가 7 일 동안 여기에 저장됩니다 언급 할 때."
+
+msgid "Where would you like to go?"
+msgstr "어디 갈까?"
+
+msgid "Where your login is kept"
+msgstr "로그인이 유지되는 곳"
+
+msgid "Whether a row's submenu opens beside the menu or folds down inside it."
+msgstr "행의 submenu가 메뉴 옆에 열거나 그 안에 접어 낸다."
+
+msgid "Which helps when you write apps that use the Discord API."
+msgstr "Discord API를 사용하는 앱을 쓸 때 어떤 도움을 줍니다."
+
+msgid "While Yapfast is focused"
+msgstr "FastCord 가 집중된 동안"
+
+msgid "Whispers and shouts still come through as they are."
+msgstr "Whispers와 소리는 여전히 그들로 옵니다."
+
+msgid "Window"
+msgstr "(주)"
+
+msgid "WINDOWS"
+msgstr "계정 만들기"
+
+msgid "Wishlist"
+msgstr "Wishlist의 특징"
+
+msgid "With a message's menu open, 1 to 4 add the four reactions at its top."
+msgstr "메시지 메뉴가 열립니다. 1 ~ 4는 4 개의 반응을 상단에 추가합니다."
+
+msgid "With a notification, until you come back to Yapfast."
+msgstr "알림을 통해 FastCord 로 돌아올 때까지."
+
+msgid "with {}"
+msgstr "와 {}"
+
+msgid "Would you like to sync {0} permissions with {1}?"
+msgstr "{0} 권한을 {1} 으로 동기화하고 싶습니까?"
+
+msgid "Write a reply"
+msgstr "자주 묻는 질문"
+
+msgid "Write your answer..."
+msgstr "당신의 대답을 읽으십시오..."
+
+msgid "Yapfast can't fill this part yet."
+msgstr "FastCord 이 부분을 아직 채울 수 없습니다."
+
+msgid "Yapfast can't play your voice back."
+msgstr "FastCord 는 목소리를 다시 재생할 수 없습니다."
+
+msgid "Yapfast can't read this microphone."
+msgstr "FastCord 이 마이크를 읽을 수 없습니다."
+
+msgid "Yapfast can't read this microphone. Check that it's connected, or choose another."
+msgstr "FastCord 는 이 마이크를 읽을 수 없습니다. 연결되었거나 다른 것을 선택하십시오."
+
+msgid "Yapfast can't show this part of the message yet."
+msgstr "FastCord 는 아직 메시지의이 부분을 표시 할 수 없습니다."
+
+msgid "Yapfast can't watch keys in other apps on this system yet"
+msgstr "FastCord 는 이 시스템에 다른 앱에서 키를 볼 수 없습니다"
+
+msgid "Yapfast can't write to its own folder."
+msgstr "FastCord 는 자체 폴더에 쓸 수 없습니다."
+
+msgid "Yapfast can't write to the AppImage's folder."
+msgstr "FastCord 는 AppImage의 폴더에 쓸 수 없습니다."
+
+msgid "Yapfast couldn't watch keys in other apps"
+msgstr "FastCord 다른 앱에서 키를 볼 수 없습니다"
+
+msgid "Yapfast doesn't open when your computer starts."
+msgstr "FastCord 는 컴퓨터가 시작될 때 열리지 않습니다."
+
+msgid "Yapfast has no folder."
+msgstr "FastCord 에는 폴더가 없습니다."
+
+msgid "Yapfast hasn't seen anyone with this role yet."
+msgstr "FastCord 이 역할은 아직 볼 수 없습니다."
+
+msgid "Yapfast is offline"
+msgstr "FastCord 은 오프라인"
+
+msgid "Yapfast isn't detecting any input from your mic."
+msgstr "FastCord 는 mic에서 어떤 입력을 검출하지 않습니다."
+
+msgid "Yapfast keeps your login in the system keyring, and none is running. It can keep it in a file that only your user can read instead."
+msgstr "FastCord 는 시스템 키링에 로그인을 유지하고, 아무도 실행되지 않습니다. 그것은 사용자가 대신 읽을 수있는 파일에서 유지할 수 있습니다."
+
+msgid "Yapfast looks for games among the programs running, and on Linux takes the Rich Presence games send."
+msgstr "FastCord 는 실행중인 프로그램 중 게임을 봅니다. Linux에서 Rich Presence 게임이 전송됩니다."
+
+msgid "Yapfast lost the X server's keys"
+msgstr "FastCord 는 X 서버의 열쇠를 잃었습니다"
+
+msgid "Yapfast sends your microphone only while you hold a key."
+msgstr "FastCord 는 마이크를 키에 붙인 동안만 보냅니다."
+
+msgid "Yapfast sends your voice when it hears you speak."
+msgstr "FastCord 는 당신이 말할 때 목소리를 보냅니다."
+
+msgid "Yapfast sends your voice when it's louder than the handle."
+msgstr "FastCord 는 핸들보다 확고한 목소리를 보냅니다."
+
+msgid "Yapfast switches to the GPU when it restarts. Restarting leaves any call."
+msgstr "FastCord 스위치를 GPU로 재시작합니다. 모든 통화를 다시 시작하십시오."
+
+msgid "Yapfast switches to the processor when it restarts. Restarting leaves any call."
+msgstr "FastCord 스위치를 프로세서로 재시작합니다. 모든 통화를 다시 시작하십시오."
+
+msgid "Yapfast theme"
+msgstr "FastCord 테마"
+
+msgid "Yapfast {} is available"
+msgstr "FastCord {} 은 유효합니다"
+
+msgid "Yapfast {} is available."
+msgstr "FastCord {} 을 사용할 수 있습니다."
+
+msgid "Yapfast's voice processing hears one channel, so stereo goes out raw. Others hear stereo in Discord's desktop app and Yapfast. The browser and phones may play it as mono."
+msgstr "FastCord 의 음성 처리는 1개의 수로를 듣습니다, 그래서 입체 음향은 익힙니다. 다른 사람은 Discord 의 탁상용 app 및 FastCord 에 있는 입체 음향을 듣습니다. 브라우저와 전화는 단청으로 그것을 할지도 모릅니다."
+
+msgid "Year-Month-Day"
+msgstr "월-일"
+
+msgid "Yesterday at {time}"
+msgstr "1 년 전 {time}"
+
+msgid "You can add comments before uploading."
+msgstr "업로드하기 전에 코멘트를 추가 할 수 있습니다."
+
+msgid "You can add friends with their Discord username."
+msgstr "Discord 사용자 이름과 친구를 추가할 수 있습니다."
+
+msgid "You can add {n} more friend."
+msgid_plural "You can add {n} more friends."
+msgstr[0] "{n} 더 많은 친구를 추가 할 수 있습니다."
+
+msgid "You can hold down shift when clicking "
+msgstr "클릭 할 때 이동을 열 수 있습니다 "
+
+msgid "You can use markdown and links if you'd like."
+msgstr "당신은 당신이 좋아한다면 markdown 및 링크를 사용할 수 있습니다."
+
+msgid "You can't change your nickname in this server."
+msgstr "이 서버에서 별명을 변경할 수 없습니다."
+
+msgid "You cannot clear permissions because it would remove one or more permissions from you."
+msgstr "당신은 당신이에서 하나 이상의 권한을 제거하기 때문에 허가를 취소 할 수 없습니다."
+
+msgid "You cannot deny this permission to {} because it will deny it to you as well. Allow another role or yourself before trying again."
+msgstr "이 권한을 {} 로 구할 수 없습니다. 그것은 당신을 구할 것입니다. 다시 시도하기 전에 다른 역할 또는 자신을 허용하십시오."
+
+msgid "You cannot modify this permission because none of your roles have it."
+msgstr "이 권한을 수정할 수 없습니다."
+
+msgid "You cannot modify this permission because removing it would remove it from you."
+msgstr "제거하기 때문에이 권한을 수정할 수 없습니다."
+
+msgid "You didn't enter the server name correctly"
+msgstr "서버 이름을 올바르게 입력하지 않았습니다"
+
+msgid "You do not have permission to send messages in this channel."
+msgstr "이 채널에서 메시지를 보낼 권한이 없습니다."
+
+msgid "You don't have any activity here"
+msgstr "당신은 여기에 어떤 활동이 없습니다"
+
+msgid "You don't have any friends in common"
+msgstr "당신은 일반적인 친구가 없습니다"
+
+msgid "You don't have any servers in common"
+msgstr "당신은 일반에있는 모든 서버가 없습니다"
+
+msgid "You have reached the maximum length for a search query."
+msgstr "검색 쿼리의 최대 길이에 도달했습니다."
+
+msgid "You have unsaved changes. Are you sure you want to discard them?"
+msgstr "당신은 변화가 없습니다. 당신은 그들을 쫓고 싶습니까?"
+
+msgid "You haven't added any custom keybinds yet."
+msgstr "사용자 정의 keybinds를 아직 추가하지 않았습니다."
+
+msgid "You haven't authorized any apps."
+msgstr "어떤 앱을 승인하지 않았습니다."
+
+msgid "You haven't banned anybody...\nbut if and when you must, do not hesitate!"
+msgstr "당신은 어떤 사람이 금지하지 않았다... 그러나 만약 당신이해야 할 때, 주저하지 마십시오!"
+
+msgid "You haven't blocked anyone."
+msgstr "누군가를 막지 못했습니다."
+
+msgid "You installed Yapfast with {}, so update it there."
+msgstr "당신은 FastCord 를 {} 로 설치, 그래서 그것을 업데이트."
+
+msgid "You made it through everything!"
+msgstr "당신은 모든 것을 통해 만들었습니다!"
+
+msgid "You may notice delayed audio at 250 ms or higher. If the problem persists, disconnect and try again.{}"
+msgstr "250m 이상의 오디오를 지연시킬 수 있습니다. 문제가 발생하면 차단되고 다시 시도하십시오. {}"
+
+msgid "You must complete a few more steps before you can talk in this server."
+msgstr "이 서버에서 대화할 수 있는 몇 가지 단계를 완료해야 합니다."
+
+msgid "You must unfollow this category to add or remove specific channels."
+msgstr "이 범주를 따르거나 특정 채널을 제거해야합니다."
+
+msgid "You sent a friend request"
+msgstr "친구 요청을 보냈습니다"
+
+msgid "YOU SENT AN INVITE TO JOIN A SERVER"
+msgstr "당신 SENT AN INVITE 에 가입 A SERVER"
+
+msgid "YOU SENT AN INVITE, BUT"
+msgstr "당신은 INVITE, BUT에 남아 있습니다"
+
+msgid "You skipped {}. We'll tell you about the next one."
+msgstr "당신은 {} 를 건너 뛸 수 있습니다. 우리는 다음 것에 대해 알려 드리겠습니다."
+
+msgid "You will no longer be able to access features of the \"{}\" connection on your Discord account. You will also be removed from servers that require it."
+msgstr "더 이상 \" {} \"의 기능에 액세스 할 수 없습니다. Discord 계정에 연결. 당신은 또한 그것을 요구하는 서버에서 제거됩니다."
+
+msgid "You won't get message notifications."
+msgstr "메시지 알림이 없습니다."
+
+msgid "You'll appear offline."
+msgstr "오프라인으로 나타날 것입니다."
+
+msgid "You'll be muted and deafened in your call while you test."
+msgstr "당신은 당신이 시험하는 동안 당신의 통화에서 뮤트 및 deafened 될 것입니다."
+
+msgid "You'll need to send {} a friend request to be friends again."
+msgstr "친구가 되려면 {} 를 보내야 합니다."
+
+msgid "You're all caught up!"
+msgstr "모두 잡았다!"
+
+msgid "You're already in this server."
+msgstr "이 서버에 이미 있습니다."
+
+msgid "You're already in {0}. Leave it and join {1} to watch {2}'s stream?{3}"
+msgstr "이미 있습니다 {0}. 그것을 두고 가입하십시오 {1} 으로 watch {2}'s 스트림?{3}"
+
+msgid "You're already in {0}. Leave it and join {1}?{2}"
+msgstr "당신은 이미 {0}. 그것을 남겨주고 {1} 에 가입? {2}"
+
+msgid "You're here alone. Stay as long as you like; others can join later."
+msgstr "당신은 여기 혼자있다. 당신이 좋아 한대로 유지; 다른 사람은 나중에 가입 할 수 있습니다."
+
+msgid "You're in the preview"
+msgstr "당신은 미리보기에"
+
+msgid "You're running a build from source, so there's nothing to update."
+msgstr "소스에서 빌드를 실행하고 있으므로 업데이트 할 것은 없습니다."
+
+msgid "You're timed out in this server until {}."
+msgstr "이 서버에서 {} 까지 시간이 지남에 따라 달라집니다."
+
+msgid "You're up to date."
+msgstr "날짜까지입니다."
+
+msgid "You're viewing older messages"
+msgstr "오래된 메시지를 보시려면"
+
+msgid "YOU'VE BEEN INVITED TO JOIN A SERVER"
+msgstr "여러분의 관심에 감사드립니다"
+
+msgid "You've been invited to join a server"
+msgstr "서버에 초대되었습니다"
+
+msgid "YOU'VE BEEN INVITED, BUT"
+msgstr "당신은 INVITED, BUT를 가지고 있습니다"
+
+msgid "Your desktop doesn't offer Yapfast global shortcuts"
+msgstr "데스크탑은 FastCord 글로벌 단축키를 제공하지 않습니다"
+
+msgid "Your desktop draws the window's title bar and buttons. Off, Yapfast draws its own."
+msgstr "바탕 화면은 창의 제목 막대와 버튼을 그릴 수 있습니다. 끄기, FastCord 는 그 자체를 그립니다."
+
+msgid "Your Discord account keeps this setting, so it's the same in Discord's apps."
+msgstr "Discord 계정이 설정을 유지하므로 Discord 의 앱과 동일합니다."
+
+msgid "Your display name style, server tag, profile effect and avatar decoration are on your profile card, under Edit Profile."
+msgstr "당신의 전시 이름 작풍, 서버 꼬리표, 단면도 효력 및 avatar 훈장은 편집 단면도의 밑에 당신의 단면도 카드에, 있습니다."
+
+msgid "Your display name, pronouns, avatar, banner and bio."
+msgstr "디스플레이 이름, pronouns, avatar, 배너 및 바이오."
+
+msgid "Your Matrix notification rules decide"
+msgstr "Matrix 알림 규칙이 결정됩니다"
+
+msgid "Your microphone's volume still applies after. A boost goes past what the microphone can reach, so loud sounds clip."
+msgstr "마이크의 볼륨은 여전히 적용된다. 부스트는 마이크가 도달 할 수 있는지, 그래서 큰 소리 클립을 과거 간다."
+
+msgid "Your own font"
+msgstr "당신의 자신의 글꼴"
+
+msgid "your package manager"
+msgstr "당신의 포장 매니저"
+
+msgid "Your perfect GIF is in another castle. Try the suggested keywords below!"
+msgstr "당신의 완벽한 GIF는 다른 성에 있습니다. 아래의 제안 된 키워드를보십시오!"
+
+msgid "Your profile in {}"
+msgstr "귀하의 프로필 {}"
+
+msgid "Your roles on this Discord server don't let you join this channel."
+msgstr "이 Discord 서버의 역할은이 채널에 가입 할 수 없습니다."
+
+msgid "Your screen"
+msgstr "당신의 화면"
+
+msgid "Your sound volumes and Do Not Disturb still apply."
+msgstr "당신의 음량 및 여전히 적용되지 않습니다."
+
+msgid "Your stream is still running!"
+msgstr "당신의 스트림은 여전히 실행됩니다!"
+
+msgid "Your system blurs what's behind the window, as strongly as it blurs its own."
+msgstr "시스템 blurs 무엇 뒤에 창, 그것으로 강력 하 게 그것의 자신의."
+
+msgid "Your system doesn't support blur behind windows, so this is tint only."
+msgstr "당신의 시스템은 창문 뒤에 흐림을 지원하지 않습니다, 그래서 이것은 단지 주석입니다."
+
+msgid "Your theme lays messages out its own way, so they keep its layout."
+msgstr "당신의 테마는 자신의 방법을 메시지, 그래서 그들은 그것의 레이아웃을 유지."
+
+msgid "YOUR THEMES"
+msgstr "당신의 주제"
+
+msgid "Your Widgets"
+msgstr "당신의 위젯"
+
+msgid "Your wishlist is private: only you can see it."
+msgstr "귀하의 소원 목록은 개인입니다: 만 볼 수 있습니다."
+
+msgid "YouTube (Integration)"
+msgstr "YouTube (등록)"
+
+msgid "Zoom in"
+msgstr "줌에서"
+
+msgid "Zoom out"
+msgstr "줌 아웃"
+
+msgid "{0} and {1}"
+msgstr "{0} 및 {1}"
+
+msgid "{0} and {1} are"
+msgstr "{0} 및 {1} 은"
+
+msgid "{0} here. {1}"
+msgstr "{0} 여기. {1}"
+
+msgid "{0} hr {1} min"
+msgstr "{0} hr {1} 분"
+
+msgid "{0} of {1}"
+msgstr "{0} 의 {1}"
+
+msgid "{0} of {1} available"
+msgstr "{0} 의 {1} 사용할 수"
+
+msgid "{0} of {1} slot available"
+msgstr "{1} 슬롯의 {0} 사용 가능"
+
+msgid "{0} of {1} slots available"
+msgstr "{1} 슬롯의 {0} 사용 가능"
+
+msgid "{0} online, {1} members"
+msgstr "{0} 온라인, {1} 이름 *"
+
+msgid "{0} reacted by {1}"
+msgstr "{0} 에 의해 반응 {1}"
+
+msgid "{0} since {1}"
+msgstr "{0} 이후 {1}"
+
+msgid "{0} since {1} on {2}"
+msgstr "{0} 이후 {1} 에 {2}"
+
+msgid "{0}, {1} and {2} are"
+msgstr "{0}, {1} 및 {2} 는 입니다"
+
+msgid "{0}, {1} and {2} others are"
+msgstr "{0}, {1} 및 {2} 다른 사람은 입니다"
+
+msgid "{0}, {1}, and {2}"
+msgstr "{0}, {1}, 및 {2}"
+
+msgid "{0}, {1}, {2}, and {3}"
+msgstr "{0}, {1}, {2} 및 {3}"
+
+msgid "{0}/{1} Boosts"
+msgstr "{0} / {1} 부스트"
+
+msgid "{0}:{1}:{2} elapsed"
+msgstr "{0}: {1}: {2} 탈출"
+
+msgid "{day} at {time}"
+msgstr "{day} 에서 {time}"
+
+msgid "{n} account"
+msgid_plural "{n} accounts"
+msgstr[0] "{n} 계정"
+
+msgid "{n} Boost"
+msgid_plural "{n} Boosts"
+msgstr[0] "{n} 부스트"
+
+msgid "{n} channel"
+msgid_plural "{n} channels"
+msgstr[0] "{n} 채널"
+
+msgid "{n} day"
+msgid_plural "{n} days"
+msgstr[0] "{n} 일"
+
+msgid "{n} day ago"
+msgid_plural "{n} days ago"
+msgstr[0] "{n} 일 전"
+
+msgid "{n} hour"
+msgid_plural "{n} hours"
+msgstr[0] "{n} 시간"
+
+msgid "{n} hr ago"
+msgid_plural "{n} hrs ago"
+msgstr[0] "{n} hr 전"
+
+msgid "{n} Item"
+msgid_plural "{n} Items"
+msgstr[0] "{n} 항목"
+
+msgid "{n} joined thread"
+msgid_plural "{n} joined threads"
+msgstr[0] "{n} 나사에 합류"
+
+msgid "{n} Member"
+msgid_plural "{n} Members"
+msgstr[0] "{n} 회원"
+
+msgid "{n} member"
+msgid_plural "{n} members"
+msgstr[0] "{n} 회원"
+
+msgid "{n} Message"
+msgid_plural "{n} Messages"
+msgstr[0] "{n} 메시지"
+
+msgid "{n} min ago"
+msgid_plural "{n} mins ago"
+msgstr[0] "{n} 분 전"
+
+msgid "{n} minute"
+msgid_plural "{n} minutes"
+msgstr[0] "{n} 분"
+
+msgid "{n} month ago"
+msgid_plural "{n} months ago"
+msgstr[0] "{n} 개월 전"
+
+msgid "{n} more Boost to reach {0}."
+msgid_plural "{n} more Boosts to reach {0}."
+msgstr[0] "{n} 더 많은 부스트에 도달 {0}."
+
+msgid "{n} Mutual Friend"
+msgid_plural "{n} Mutual Friends"
+msgstr[0] "{n} 상호 친구"
+
+msgid "{n} Mutual Server"
+msgid_plural "{n} Mutual Servers"
+msgstr[0] "{n} 상호 서버"
+
+msgid "{n} other"
+msgid_plural "{n} others"
+msgstr[0] "{n} 다른"
+
+msgid "{n} other active thread"
+msgid_plural "{n} other active threads"
+msgstr[0] "{n} 다른 활성 스레드"
+
+msgid "{n} Result"
+msgid_plural "{n} Results"
+msgstr[0] "{n} 결과"
+
+msgid "{n} second"
+msgid_plural "{n} seconds"
+msgstr[0] "{n} 초"
+
+msgid "{n} Slot"
+msgid_plural "{n} Slots"
+msgstr[0] "{n} 슬롯"
+
+msgid "{n} slot available"
+msgid_plural "{n} slots available"
+msgstr[0] "{n} 슬롯 사용 가능"
+
+msgid "{n} vote"
+msgid_plural "{n} votes"
+msgstr[0] "{n} 투표"
+
+msgid "{n} week"
+msgid_plural "{n} weeks"
+msgstr[0] "{n} 주"
+
+msgid "{n} year ago"
+msgid_plural "{n} years ago"
+msgstr[0] "{n} 년 전"
+
+msgid "{weekday} at {time}"
+msgstr "{weekday} 에서 {time}"
+
+msgid "{} \"typing...\" while you write. Others still show here when they type."
+msgstr "{} \"typing...\" 당신이 쓰는 동안. 다른 사람들은 여전히 그들이 유형 때 여기에 보여줍니다."
+
+msgid "{} (not connected)"
+msgstr "{} (연결되지 않음)"
+
+msgid "{} (unavailable in a Discord outage)"
+msgstr "{} (Discord 아웃리지에서 사용 가능)"
+
+msgid "{} Boosts"
+msgstr "{} 부스트"
+
+msgid "{} calling"
+msgstr "{} 통화"
+
+msgid "{} calling you."
+msgstr "{} 통화."
+
+msgid "{} can join again with a new invite. The reason goes in the server's audit log."
+msgstr "{} 는 새로운 초대로 다시 참여할 수 있습니다. 이 이유는 서버의 감사 로그에 있습니다."
+
+msgid "{} can't join again until unbanned. The reason goes in the server's audit log."
+msgstr "{} 는 다시 한번 가입 할 수 없습니다. 이 이유는 서버의 감사 로그에 간다."
+
+msgid "{} copy"
+msgstr "{} 사본"
+
+msgid "{} Device"
+msgstr "{} 장치"
+
+msgid "{} doesn't have any activity to share here"
+msgstr "{} 는 여기에 공유 할 수있는 활동이 없습니다"
+
+msgid "{} doesn't match the sum the release published."
+msgstr "{} 는 발표된 금액과 일치하지 않습니다."
+
+msgid "{} Events"
+msgstr "{} 행사"
+
+msgid "{} fps"
+msgstr "{} fps"
+
+msgid "{} hr"
+msgstr "{} 시간"
+
+msgid "{} in the call."
+msgstr "전화 {}."
+
+msgid "{} is"
+msgstr "{} 은"
+
+msgid "{} is thinking…"
+msgstr "{} 생각..."
+
+msgid "{} left"
+msgstr "{} 왼쪽"
+
+msgid "{} MB. Yapfast restarts when it's done."
+msgstr "{} MB. FastCord 이 완료되면 재시작합니다."
+
+msgid "{} Member"
+msgstr "{} 회원"
+
+msgid "{} Members"
+msgstr "{} 회원"
+
+msgid "{} members"
+msgstr "{} 회원"
+
+msgid "{} min"
+msgstr "{} 분"
+
+msgid "{} new message"
+msgstr "{} 새로운 메시지"
+
+msgid "{} new messages"
+msgstr "{} 새로운 메시지"
+
+msgid "{} Online"
+msgstr "{} 온라인"
+
+msgid "{} Only the server owner can change this setting if they have 2FA enabled."
+msgstr "{} 서버 소유자 만 2FA를 사용할 경우이 설정을 변경할 수 있습니다."
+
+msgid "{} People"
+msgstr "{} 사람들"
+
+msgid "{} people"
+msgstr "{} 사람들"
+
+msgid "{} The channel stays here when empty."
+msgstr "{} 채널이 빈 때 여기에 머물."
+
+msgid "{} To change this setting, first enable 2FA on your account."
+msgstr "{} 이 설정을 변경하려면 먼저 계정에서 2FA를 활성화하십시오."
+
+msgid "{} tracks this week"
+msgstr "{} 트랙 이번 주"
+
+msgid "{} updates this copy."
+msgstr "{} 이 복사본 업데이트."
+
+msgid "{} Volume"
+msgstr "{} 볼륨"
+
+msgid "{} wants to message you"
+msgstr "{} 메시지를 원한다"
+
+msgid "{} which messages notify: usually DMs and mentions."
+msgstr "{} 메시지 알림: 보통 DM 및 언급."
+
+msgid "{} · End-to-end encrypted"
+msgstr "{} · 암호화 종료"
+
+msgid "{} · Preview unavailable"
+msgstr "{} · 미리보기 사용 가능"
+
+msgid "{} · Sample"
+msgstr "{} · 샘플"
+
+msgid "{} · Secure connection"
+msgstr "{} · 보안 연결"
+
+msgid "{} • applies to all server members"
+msgstr "{} • 모든 서버 구성원에 적용"
+
+msgid "{}'s screen"
+msgstr "{} 의 스크린"
+
+msgid "{}'s Stream"
+msgstr "{} 의 스트림"
+
+msgid "{}d ago"
+msgstr "{} 달전"
+
+msgid "{}d left"
+msgstr "{} d 왼쪽"
+
+msgid "{}h ago"
+msgstr "{} H 전"
+
+msgid "{}h left"
+msgstr "{} h 왼쪽"
+
+msgid "{}m ago"
+msgstr "{} m 전"
+
+msgid "{}m left"
+msgstr "{} m 왼쪽"
+
+msgid "{}mo ago"
+msgstr "{} 개월 전"
+
+msgid "{}s ago"
+msgstr "{} s 전"
+
+msgid "{}w ago"
+msgstr "{} w 전"
+
+msgid "·  Poll closed"
+msgstr "· 오염"
+
+msgid "• enter to"
+msgstr "• 입력"
+
+msgctxt "12-hour time"
+msgid "{time} {period}"
+msgstr "{time} {period}"
+
+msgctxt "long date"
+msgid "{day} {month} {year}"
+msgstr "{day} {month} {year}"
+
+msgctxt "long date"
+msgid "{month} {day}, {year}"
+msgstr "{month} {day}, {year}"
+
+msgctxt "long date"
+msgid "{year}-{month}-{day}"
+msgstr "{year}-{month}-{day}"
+
+msgctxt "month"
+msgid "April"
+msgstr "4월 4일"
+
+msgctxt "month"
+msgid "August"
+msgstr "8 월"
+
+msgctxt "month"
+msgid "December"
+msgstr "12 월"
+
+msgctxt "month"
+msgid "February"
+msgstr "2월 2일"
+
+msgctxt "month"
+msgid "January"
+msgstr "1월 1일"
+
+msgctxt "month"
+msgid "July"
+msgstr "7 월"
+
+msgctxt "month"
+msgid "June"
+msgstr "6월 6일"
+
+msgctxt "month"
+msgid "March"
+msgstr "3월 3일"
+
+msgctxt "month"
+msgid "May"
+msgstr "5 월"
+
+msgctxt "month"
+msgid "November"
+msgstr "11 월"
+
+msgctxt "month"
+msgid "October"
+msgstr "10월"
+
+msgctxt "month"
+msgid "September"
+msgstr "9월 9일"
+
+msgctxt "period"
+msgid "AM"
+msgstr "AM"
+
+msgctxt "period"
+msgid "PM"
+msgstr "PM"
+
+msgctxt "short date"
+msgid "{day}/{month}/{year}"
+msgstr "{day}/{month}/{year}"
+
+msgctxt "short date"
+msgid "{month}/{day}/{year}"
+msgstr "{month}/{day}/{year}"
+
+msgctxt "short date"
+msgid "{year}-{month}-{day}"
+msgstr "{year}-{month}-{day}"
+
+msgctxt "weekday"
+msgid "Friday"
+msgstr "월~금"
+
+msgctxt "weekday"
+msgid "Monday"
+msgstr "월~금"
+
+msgctxt "weekday"
+msgid "Saturday"
+msgstr "(주)"
+
+msgctxt "weekday"
+msgid "Sunday"
+msgstr "(주)"
+
+msgctxt "weekday"
+msgid "Thursday"
+msgstr "담당자: Ms"
+
+msgctxt "weekday"
+msgid "Tuesday"
+msgstr "(주)"
+
+msgctxt "weekday"
+msgid "Wednesday"
+msgstr "ᄋᄋ"
+
+msgctxt "window look"
+msgid "Clear"
+msgstr "뚱 베어"
