@@ -831,3 +831,48 @@ edit(share_ui, "        let (hint, quality) = if ctx.layout.voice.gpu_encoding.u
             .on_enter(event(ShareEvent::Side(None))),
         );
         let (hint, quality) = if ctx.layout.voice.gpu_encoding.unwrap_or(true) {""")
+
+# Independent event mutes survive changing sound sets, volume and files.
+edit("layout.rs","    pub custom_sound_set: Option<bool>,", """    pub custom_sound_set: Option<bool>,
+    pub(crate) muted_alerts: BTreeSet<SoundSlot>,""")
+edit("layout.rs","        use yapfast_core::sounds::gain;", """        if self.muted_alerts.contains(&SoundSlot::of_sound(sound)) { return 0.0; }
+        use yapfast_core::sounds::gain;""")
+edit("layout.rs","        ring::set_custom(Tone::ALL.map(|tone| {", """        ring::set_custom(Tone::ALL.map(|tone| {
+            if self.muted_alerts.contains(&custom_sounds::ring_slot(tone)) {
+                return Some(std::sync::Arc::<[i16]>::from(vec![0_i16; 48000]));
+            }""")
+sounds_ui = "settings/pages/sounds.rs"
+edit(sounds_ui,"    Enable(bool),","    ToggleAlert(SoundSlot),\n    Enable(bool),")
+edit(sounds_ui,"            Event::Enable(on) => {", """            Event::ToggleAlert(slot) => {
+                files.menu = None;
+                files.ring_preview = None;
+                let muted = &mut cx.layout.voice.muted_alerts;
+                if !muted.remove(&slot) { muted.insert(slot); }
+                cx.keep("muted_alerts", &cx.layout.voice.muted_alerts);
+                if matches!(slot, SoundSlot::Ring | SoundSlot::Ringback) {
+                    cx.layout.voice.apply_rings();
+                }
+            }
+            Event::Enable(on) => {""")
+edit(sounds_ui,"                            cx.layout.voice.custom_sounds.insert(slot, samples);", """                            if !cx.layout.voice.uses_custom_sounds() {
+                                cx.layout.voice.custom_sounds = custom_sounds::load(cx.client.root());
+                                cx.layout.voice.custom_sound_set = Some(true);
+                                cx.keep("custom_sound_set", true);
+                                cx.layout.voice.apply_rings();
+                            }
+                            cx.layout.voice.custom_sounds.insert(slot, samples);""")
+edit(sounds_ui,"        if custom || voice.adjust_each_sound {","        {")
+edit(sounds_ui,"            if custom {\n                for (slot, name)", "            {\n                for (slot, name)")
+edit(sounds_ui,"                    text(name).size(15).color(theme.text).into()", "                    text(tr(name)).size(15).color(theme.text).into()")
+edit(sounds_ui,"""        if !voice.uses_custom_sounds() {
+            return form::beside(label, play);
+        }""","""        let muted = voice.muted_alerts.contains(&slot);
+        let toggle = action(look.theme,
+            if muted { tr("Enable alert") } else { tr("Mute alert") },
+            Kind::Plain, Some(message(Event::ToggleAlert(slot)))).small();""")
+edit(sounds_ui,"        let actions = actions.push(source).push(play);","        let actions = actions.push(source).push(toggle).push(play);")
+edit(sounds_ui,"        let row = if page_width < 370.0 {","        let row = if page_width < 620.0 || voice.adjust_each_sound {")
+for code in ["es-ES","es-419"]:
+    with (Path("assets/translations")/code/"LC_MESSAGES/yapfast-ui.po").open("a") as out:
+        out.write('\nmsgid "Mute alert"\nmsgstr "Silenciar"\n\nmsgid "Enable alert"\nmsgstr "Activar"\n')
+edit(sounds_ui,"slider(name, value, 100,", "slider(tr(name), value, 100,")

@@ -69,3 +69,7 @@ fn window_order() {
     }
 }
 """)
+
+sound_page = (ui/'settings/pages/sounds.rs').read_text()
+assert 'Event::ToggleAlert(slot)' in sound_page and 'if custom || voice.adjust_each_sound' not in sound_page
+assert 'muted_alerts.contains(&SoundSlot::of_sound(sound))' in (ui/'layout.rs').read_text()

@@ -191,6 +191,8 @@ jobs:
           with zipfile.ZipFile(source) as archive:
               share = next(p for p in archive.namelist() if p.endswith("crates/yapfast-iced/src/call/popups/share.rs"))
               assert b"ShareEvent::HideCursor" in archive.read(share)
+              sounds = next(p for p in archive.namelist() if p.endswith("crates/yapfast-iced/src/settings/pages/sounds.rs"))
+              assert b"Event::ToggleAlert" in archive.read(sounds)
               catalogs = [p for p in archive.namelist() if p.endswith("/LC_MESSAGES/yapfast-ui.po")]
               assert len(catalogs) == 18
               es = next(p for p in archive.namelist() if p.endswith("assets/translations/es-ES/LC_MESSAGES/yapfast-ui.po"))
@@ -320,6 +322,6 @@ jobs:
         run: |
           set -euo pipefail
           tag="v${FASTCORD_VERSION}"
-          gh release create "$tag" release/* --target "$GITHUB_SHA" --draft --title "FastCord $tag" --notes "El cursor del monitor se deja en manos de Windows. Nueva casilla para ocultarlo al compartir pantalla. Vista en segundo plano desde tu transmisión, la miniatura y el menú de voz propio. Ajuste de pantalla completa en Windows y desconexión al recibir la salida del canal. Se conservan el estirado y las preferencias."
+          gh release create "$tag" release/* --target "$GITHUB_SHA" --draft --title "FastCord $tag" --notes "Ajustes de sonido para 14 avisos y dos tonos de llamada. Elige un archivo, restaura el predeterminado o silencia cada evento por separado. El cursor del monitor se deja en manos de Windows. Nueva casilla para ocultarlo al compartir pantalla. Vista en segundo plano desde tu transmisión, la miniatura y el menú de voz propio. Ajuste de pantalla completa en Windows y desconexión al recibir la salida del canal. Se conservan el estirado y las preferencias."
           gh api -X PUT "repos/$GH_REPO/contents/updates/keys/$tag.pub" -f branch=main -f message="Record update key for $tag [skip ci]" -f content="$(base64 -w0 "$RUNNER_TEMP/update.pub")" --silent
           gh release edit "$tag" --draft=false --latest
