@@ -67,7 +67,7 @@ change(root+'updates.rs','nightlies: prefs.update_nightlies,','nightlies: false,
 change(root+'updates.rs','        announce_update(app, updates.offered(&choices));','''        let shown = updates.shown(&choices);
         if app.layout.prefs.fastcord_auto_install && !app.layout.prefs.fastcord_checks_disabled
             && shown.status == UpdateStatus::Available && shown.can_install
-            && !app.client.state().voice.active() && !updates.installing() {
+            && !updates.installing() {
             updates.install(&choices);
         } else {
             announce_update(app, updates.offered(&choices));
