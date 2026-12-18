@@ -1097,3 +1097,116 @@ edit(call_ui, """    if ready && !app.call.ready {
     }
     if fresh {
         let unmuted = app.layout.unmute_on_join.unwrap_or(true);""")
+
+# Server-member moderation must resolve against the clicked voice room, not
+# the currently selected text channel (which may be in another server).
+members = core/"application/members.rs"
+edit(members, "                self.voice_moderation(room, user, me, &mut choices);", """                self.voice_moderation(room, user, me, &mut choices);
+                if !me && self.state.discord_online {
+                    self.server_member_moderation(room, user, &mut choices);
+                }""")
+edit(members, """        if self.may_moderate(place, user, Permission::Moderate) && !self.is_admin(place, user) {
+            choices.push(if self.timed_out(place, user) {
+                MenuChoice::RemoveTimeout
+            } else {
+                MenuChoice::Timeout
+            });
+        }
+        if self.may_moderate(place, user, Permission::Kick) {
+            choices.push(MenuChoice::Kick);
+        }
+        if self.may_moderate(place, user, Permission::Ban) {
+            choices.push(MenuChoice::Ban);
+        }""", """        self.server_member_moderation(place, user, &mut choices);""")
+edit(members, '    #[cfg(feature = "discord")]\n    fn voice_mutes(', '''    #[cfg(feature = "discord")]
+    fn server_member_moderation(&self, place: &str, user: &str, choices: &mut Vec<MenuChoice>) {
+        if self.may_moderate(place, user, Permission::Moderate) && !self.is_admin(place, user) {
+            choices.push(if self.timed_out(place, user) {
+                MenuChoice::RemoveTimeout
+            } else {
+                MenuChoice::Timeout
+            });
+        }
+        if self.may_moderate(place, user, Permission::Kick) {
+            choices.push(MenuChoice::Kick);
+        }
+        if self.may_moderate(place, user, Permission::Ban) {
+            choices.push(MenuChoice::Ban);
+        }
+    }
+
+    #[cfg(feature = "discord")]
+    fn voice_mutes(''')
+person_menu = "call/popups/person.rs"
+edit(person_menu, "    application::MenuChoice,", "    application::{Action, MenuChoice, PersonAsk},")
+edit(person_menu, """    let choices = if stream {
+        Vec::new()
+    } else {
+        core.voice_person_choices(&room, &person)
+    };""", """    let choices = if stream {
+        core.voice_person_choices(&room, &person).into_iter()
+            .filter(|choice| matches!(choice, C::Timeout | C::RemoveTimeout | C::Kick | C::Ban))
+            .collect()
+    } else {
+        core.voice_person_choices(&room, &person)
+    };""")
+edit(person_menu, "/// A row of someone's voice menu: a checkbox's new state, or what the", """fn voice_member_action(room: &str, user: &str, choice: MenuChoice) -> Option<Action> {
+    let ask = match choice {
+        MenuChoice::Timeout => PersonAsk::Timeout,
+        MenuChoice::Kick => PersonAsk::Kick,
+        MenuChoice::Ban => PersonAsk::Ban,
+        MenuChoice::RemoveTimeout => return Some(Action::ChangeMember {
+            place: room.to_owned(),
+            user: user.to_owned(),
+            change: MemberChange::Timeout { until_ms: None, reason: String::new() },
+        }),
+        _ => return None,
+    };
+    Some(Action::AskMember { place: room.to_owned(), user: user.to_owned(), ask })
+}
+
+/// A row of someone's voice menu: a checkbox's new state, or what the""")
+edit(person_menu, """    use yapfast_core::application::Action;
+    let keep =""", """    if let Some(action) = voice_member_action(&room, &user, choice) {
+        app.client.dispatch(action);
+        return app.sync();
+    }
+    let keep =""")
+# Extend the real upstream permission fixture; the role overlay is present
+# in full builds but not the lightweight extracted regression harness.
+member_tests = core/"application/members/tests.rs"
+edit(member_tests, """            DisableVideo,
+            MoveTo,
+            ServerMute,
+            ServerDeafen,
+            Disconnect,
+            CopyId
+        ]
+    );
+    // Her own""", """            DisableVideo,
+            Roles,
+            MoveTo,
+            ServerMute,
+            ServerDeafen,
+            Disconnect,
+            Timeout,
+            Kick,
+            Ban,
+            CopyId
+        ]
+    );
+    // Her own""")
+edit(member_tests, "        [Profile, MoveTo, ServerMute, ServerDeafen, CopyId]", "        [Profile, Roles, MoveTo, ServerMute, ServerDeafen, CopyId]")
+edit(member_tests, "    assert!(dave.contains(&LocalMute));", """    assert!(dave.contains(&LocalMute));
+    for action in [Timeout, RemoveTimeout, Kick, Ban] {
+        assert!(!dave.contains(&action));
+        assert!(!app.voice_person_choices(LOUNGE, "1").contains(&action));
+    }
+    let mut switched = staff();
+    switched.dispatch(Action::Navigate(Navigation::DirectMessages));
+    assert!(switched.voice_person_choices(LOUNGE, "4").contains(&Ban));
+    switched.dispatch(Action::AskMember {
+        place: LOUNGE.into(), user: "4".into(), ask: PersonAsk::Ban,
+    });
+    let dialog = switched.state.person_dialog.as_ref().unwrap();
+    assert_eq!(dialog.server.as_deref(), Some(SERVER));""")

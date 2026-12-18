@@ -123,3 +123,8 @@ fn self_audio_is_saved_before_reset() {
 
 with Path('checks/src/lib.rs').open('a') as out:
     out.write(rust)
+
+# Test server moderation policy and voice-room action routing.
+import runpy
+with Path('checks/src/lib.rs').open('a') as out:
+    out.write(runpy.run_path(str(Path(__file__).with_name('moderation.py')))["source"]())

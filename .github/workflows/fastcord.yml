@@ -163,6 +163,12 @@ jobs:
           PY
           rustc --edition=2024 --test /tmp/fastcord-mic-tests.rs -o /tmp/fastcord-mic-tests
           /tmp/fastcord-mic-tests
+      - name: Test voice moderation permissions and routing (Rust)
+        working-directory: upstream
+        run: |
+          python3 ../tests/moderation.py /tmp/fastcord-voice-moderation.rs
+          rustc --edition=2024 --test /tmp/fastcord-voice-moderation.rs -o /tmp/fastcord-voice-moderation
+          /tmp/fastcord-voice-moderation
       - uses: cachix/install-nix-action@382a9ed9481c7c1f94f68b72ef105b3417c73877
         with:
           github_access_token: ${{ github.token }}
@@ -375,6 +381,6 @@ jobs:
         run: |
           set -euo pipefail
           tag="v${FASTCORD_VERSION}"
-          gh release create "$tag" release/* --target "$GITHUB_SHA" --draft --title "FastCord $tag" --notes "Corrección del micrófono al salir, reconectar o cambiar de llamada: conserva el mute y el ensordecimiento anteriores. Se mantienen los sonidos personalizados, la vista en segundo plano, el estirado y las mejoras de captura del cursor."
+          gh release create "$tag" release/* --target "$GITHUB_SHA" --draft --title "FastCord $tag" --notes "Menú de voz: aislar, retirar aislamiento, expulsar y banear según tus permisos. Corrección del micrófono al salir, reconectar o cambiar de llamada: conserva el mute y el ensordecimiento anteriores. Se mantienen los sonidos personalizados, la vista en segundo plano, el estirado y las mejoras de captura del cursor."
           gh api -X PUT "repos/$GH_REPO/contents/updates/keys/$tag.pub" -f branch=main -f message="Record update key for $tag [skip ci]" -f content="$(base64 -w0 "$RUNNER_TEMP/update.pub")" --silent
           gh release edit "$tag" --draft=false --latest
