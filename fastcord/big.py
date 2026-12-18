@@ -876,3 +876,114 @@ for code in ["es-ES","es-419"]:
     with (Path("assets/translations")/code/"LC_MESSAGES/yapfast-ui.po").open("a") as out:
         out.write('\nmsgid "Mute alert"\nmsgstr "Silenciar"\n\nmsgid "Enable alert"\nmsgstr "Activar"\n')
 edit(sounds_ui,"slider(name, value, 100,", "slider(tr(name), value, 100,")
+
+# Windows: capture clean pixels and use the OS visibility flag on each frame.
+header = Path("vendor/webrtc-sys/include/livekit/desktop_capturer.h")
+edit(header, "#include <memory>", "#include <memory>\n#include <vector>")
+edit(header, "  bool select_source(uint64_t id) const { return capturer->SelectSource(id); }", """  bool select_source(uint64_t id) const {
+    if (!capturer->SelectSource(id)) return false;
+    selected_source = id;
+    return true;
+  }
+  mutable uint64_t selected_source = 0;
+  bool follow_pointer = false;
+  bool capture_window = false;""")
+edit(header,"  const uint8_t* data() const { return frame->data(); }", """  const uint8_t* data() const { return pixels.empty() ? frame->data() : pixels.data(); }
+  void draw_visible_pointer(uint64_t selected, bool window);
+  std::vector<uint8_t> pixels;""")
+edit(desktop_cpp,"  // Windows Capture owns cursor visibility, including borderless games.", "  // Windows frames are requested without an embedded pointer.")
+edit(desktop_cpp,"""  webrtc_options.set_prefer_cursor_embedded(options.include_cursor &&
+                                            !compose_cursor);""","""#ifdef _WIN64
+  webrtc_options.set_prefer_cursor_embedded(false);
+#else
+  webrtc_options.set_prefer_cursor_embedded(options.include_cursor &&
+                                            !compose_cursor);
+#endif""")
+edit(desktop_cpp,"  return std::make_unique<DesktopCapturer>(std::move(capturer));","""  auto result = std::make_unique<DesktopCapturer>(std::move(capturer));
+  result->follow_pointer = options.include_cursor;
+  result->capture_window = options.source_type == SourceType::Window;
+  return result;""")
+edit(desktop_cpp,"""    (*callback)->on_capture_result(
+        ret_result, std::make_unique<DesktopFrame>(std::move(frame)));""","""    auto output = std::make_unique<DesktopFrame>(std::move(frame));
+#ifdef _WIN64
+    if (follow_pointer && ret_result == CaptureResult::Success)
+      output->draw_visible_pointer(selected_source, capture_window);
+#endif
+    (*callback)->on_capture_result(ret_result, std::move(output));""")
+edit(desktop_cpp, "using SourceList =", """#ifdef _WIN64
+#include <windows.h>
+#include <cstring>
+#endif
+using SourceList =""")
+edit(desktop_cpp, "void DesktopCapturer::start(", """#ifdef _WIN64
+void DesktopFrame::draw_visible_pointer(uint64_t selected, bool window) {
+  CURSORINFO cursor{};
+  cursor.cbSize = sizeof(cursor);
+  if (!frame || !GetCursorInfo(&cursor) || cursor.flags != CURSOR_SHOWING ||
+      !cursor.hCursor || width() <= 0 || height() <= 0 || stride() <= 0 ||
+      size_t(width()) * 4 > size_t(stride()) || !frame->data()) return;
+  POINT origin{left() + GetSystemMetrics(SM_XVIRTUALSCREEN),
+               top() + GetSystemMetrics(SM_YVIRTUALSCREEN)};
+  if (window) {
+    HWND hwnd = reinterpret_cast<HWND>(selected);
+    RECT bounds{};
+    if (!hwnd || !GetWindowRect(hwnd, &bounds)) return;
+    origin = {bounds.left, bounds.top};
+    RECT client{};
+    if (GetClientRect(hwnd, &client) && client.right == width() &&
+        client.bottom == height()) {
+      origin = {0, 0};
+      if (!ClientToScreen(hwnd, &origin)) return;
+    }
+  }
+  const int px = cursor.ptScreenPos.x - origin.x;
+  const int py = cursor.ptScreenPos.y - origin.y;
+  if (px < 0 || py < 0 || px >= width() || py >= height()) return;
+  ICONINFO icon{};
+  if (!GetIconInfo(cursor.hCursor, &icon)) return;
+  BITMAP shape{};
+  const bool valid = GetObjectW(icon.hbmColor ? icon.hbmColor : icon.hbmMask,
+                                sizeof(shape), &shape) != 0;
+  if (icon.hbmMask) DeleteObject(icon.hbmMask);
+  if (icon.hbmColor) DeleteObject(icon.hbmColor);
+  const int w = shape.bmWidth, h = shape.bmHeight / (icon.hbmColor ? 1 : 2);
+  if (!valid || w <= 0 || h <= 0 || w > 512 || h > 512 ||
+      icon.xHotspot >= unsigned(w) || icon.yHotspot >= unsigned(h)) return;
+  int x = px - int(icon.xHotspot), y = py - int(icon.yHotspot);
+  int x0 = x < 0 ? 0 : x, y0 = y < 0 ? 0 : y;
+  int x1 = x+w > width() ? width() : x+w;
+  int y1 = y+h > height() ? height() : y+h;
+  BITMAPINFO info{};
+  info.bmiHeader.biSize = sizeof(BITMAPINFOHEADER);
+  info.bmiHeader.biWidth = w;
+  info.bmiHeader.biHeight = -h;
+  info.bmiHeader.biPlanes = 1;
+  info.bmiHeader.biBitCount = 32;
+  HDC dc = CreateCompatibleDC(nullptr);
+  if (!dc) return;
+  void* bits = nullptr;
+  HBITMAP image = CreateDIBSection(dc, &info, DIB_RGB_COLORS, &bits, nullptr, 0);
+  HGDIOBJ old = image ? SelectObject(dc, image) : nullptr;
+  if (old && bits) {
+    auto tile = [&](int row) { return static_cast<uint8_t*>(bits) + ((row-y)*w+x0-x)*4; };
+    auto offset = [&](int row) { return size_t(row)*stride()+size_t(x0)*4; };
+    for (int row=y0; row<y1; ++row)
+      std::memcpy(tile(row), frame->data()+offset(row), (x1-x0)*4);
+    if (DrawIconEx(dc, 0, 0, cursor.hCursor, w, h, 0, nullptr, DI_NORMAL)) {
+      GdiFlush();
+      // Keep WebRTC's reusable frame pristine to avoid cursor trails.
+      pixels.resize(size_t(stride()) * height());
+      for (int row=0; row<height(); ++row)
+        std::memcpy(pixels.data()+size_t(row)*stride(),
+                    frame->data()+size_t(row)*stride(), size_t(width())*4);
+      for (int row=y0; row<y1; ++row)
+        std::memcpy(pixels.data()+offset(row), tile(row), (x1-x0)*4);
+    }
+    SelectObject(dc, old);
+  }
+  if (image) DeleteObject(image);
+  DeleteDC(dc);
+}
+#endif
+
+void DesktopCapturer::start(""")
