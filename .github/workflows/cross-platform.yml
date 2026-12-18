@@ -1,0 +1,64 @@
+name: FastCord cross-platform experimental builds
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/cross-platform.yml'
+permissions:
+  contents: read
+jobs:
+  linux:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: yapfast/yapfast
+          ref: f7db7de244d9ca040517ae5795d03ea5fa268ff9
+          path: upstream
+      - uses: cachix/install-nix-action@v31
+      - name: Apply FastCord changes
+        working-directory: upstream
+        run: |
+          git apply --check ../patches/StreamStretch.patch
+          git apply ../patches/StreamStretch.patch
+          python3 ../fastcord/prepare.py
+          python3 ../fastcord/updater.py
+          python3 ../fastcord/big.py
+          git add -f .
+          git diff --check
+      - name: Build Linux AppImage (experimental)
+        working-directory: upstream
+        run: scripts/build-appimage
+      - name: Upload Linux artifact
+        if: success()
+        uses: actions/upload-artifact@v4
+        with:
+          name: FastCord-Linux-experimental
+          path: upstream/target/dist/linux/*.AppImage
+          if-no-files-found: error
+  macos:
+    runs-on: macos-15
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: yapfast/yapfast
+          ref: f7db7de244d9ca040517ae5795d03ea5fa268ff9
+          path: upstream
+      - name: Check macOS compatibility and upstream prerequisites
+        working-directory: upstream
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          import json
+          files = [Path('Cargo.toml'),Path('scripts/build-appimage'),Path('scripts/build-windows')]
+          assert all(p.exists() for p in files)
+          print('macOS packaging is not provided by pinned upstream.')
+          print('Native capture, voice, tray, and packaging must be ported and tested.')
+          PY
+          cargo metadata --locked --no-deps --format-version 1 > /tmp/fastcord-macos-metadata.json
+          python3 -c 'import json; d=json.load(open("/tmp/fastcord-macos-metadata.json")); print("Workspace packages:",len(d["packages"]))'
