@@ -13,6 +13,12 @@ assert 'Event::TileMenu(room.clone(), user.clone(), crate::call::Focus::OwnScree
 assert 'Layer::FullCall => crate::call::update(self, crate::call::Event::Full(false))' in (ui/'app/layers.rs').read_text()
 assert 'session == server.session_id' in (core/'discord_voice.rs').read_text()
 assert 'Vista en segundo plano' in Path('assets/translations/es-ES/LC_MESSAGES/yapfast-ui.po').read_text()
+voice = (core/'discord_voice.rs').read_text()
+for marker in ['Live::VoiceRemoved { guild: removed', 'Some(reason) = endings.recv()']:
+    branch = voice[voice.index(marker):][:650]
+    assert branch.index('closed.disconnected();') < branch.index('snapshots.send_replace(closed);')
+assert 'if !removed_by_server {\n        state.phase = Phase::Leaving;' in voice
+assert 'ShareEvent::HideCursor' in (ui/'call/popups/share.rs').read_text()
 Path('checks/src').mkdir(parents=True,exist_ok=True)
 Path('checks/Cargo.toml').write_text('[package]\nname="checks"\nversion="0.1.0"\nedition="2024"\n[dependencies]\nserde_json="1"\n[workspace]\n')
 Path('checks/src/lib.rs').write_text("""

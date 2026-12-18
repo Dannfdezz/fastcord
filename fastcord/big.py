@@ -750,11 +750,26 @@ edit(live_events, "                (_, Some(_)) if !here =>", """               
                     }]
                 }
                 (_, Some(_)) if !here =>""")
+# Publish the final UI state before shutting down hardware, without
+# clearing any worker-owned handles required by the cleanup code.
+edit(core/"voice.rs","    fn disconnected(&mut self) {","    pub(crate) fn disconnected(&mut self) {")
+voice_path = core/"discord_voice.rs"
+edit(voice_path,"    let result = async {", """    let mut removed_by_server = false;
+    let result = async {""")
+edit(voice_path,"    state.phase = Phase::Leaving;\n    snapshots.send_replace(state.clone());", """    if !removed_by_server {
+        state.phase = Phase::Leaving;
+        snapshots.send_replace(state.clone());
+    }""")
+notify_removed = """removed_by_server = true;
+                        let mut closed = state.clone();
+                        closed.disconnected();
+                        snapshots.send_replace(closed);
+                        sending_sounds.clear();"""
+edit(voice_path,'                    tracing::warn!(%reason, "Discord voice disconnected");',
+     '                    '+notify_removed+'\n                    tracing::warn!(%reason, "Discord voice disconnected");')
 edit(core/"discord_voice.rs","                    // Joined on another client, which takes the call over, as",'''                    Live::VoiceRemoved { guild: removed, session }
                         if removed == guild && session == server.session_id => {
-                        state.phase = Phase::Leaving;
-                        snapshots.send_replace(state.clone());
-                        sending_sounds.clear();
+                        '''+notify_removed+'''
                         break;
                     }
                     // Joined on another client, which takes the call over, as''')
@@ -777,3 +792,42 @@ edit(live_events, "    fn a_burst_of_reactions_adds_one_for_each_person() {",'''
 
     #[test]
     fn a_burst_of_reactions_adds_one_for_each_person() {''')
+
+# The Windows screen path used to draw a second cursor via WebRTC, even
+# after games had hidden it. Let Windows supply it together with the pixels
+# as it does for window capture. Never synthesize one on fallback backends.
+desktop_cpp = Path("vendor/webrtc-sys/src/desktop_capturer.cpp")
+edit(desktop_cpp, """#if defined(_WIN64)
+  const bool compose_cursor =
+      options.include_cursor && options.source_type == SourceType::Screen;""", """#if defined(_WIN64)
+  // Windows Capture owns cursor visibility, including borderless games.
+  const bool compose_cursor = false;""")
+assert "set_prefer_cursor_embedded(options.include_cursor &&" in desktop_cpp.read_text()
+assert "options.set_include_cursor(include_cursor);" in (core/"stream_worker.rs").read_text()
+
+# Set the existing privacy preference before starting the capture worker.
+share_ui = "call/popups/share.rs"
+edit(share_ui, "    HighQuality,\n    Go,", "    HighQuality,\n    HideCursor,\n    Go,")
+edit(share_ui, "        ShareEvent::HighQuality => {", """        ShareEvent::HideCursor => {
+            if let Some(share) = &mut app.call.share && !share.switching {
+                share.side = None;
+                let hide = !app.layout.voice.hide_share_cursor;
+                app.layout.voice.hide_share_cursor = hide;
+                yapfast_core::stream_worker::set_hide_cursor(hide);
+                crate::layout::store(app.client.root(), "hide_share_cursor", hide);
+            }
+        }
+        ShareEvent::HighQuality => {""")
+edit(share_ui, "            ROW_GAP + TOGGLE\n", "            ROW_GAP + TOGGLE + ROW_GAP + controls::ITEM\n")
+edit(share_ui, "        let (hint, quality) = if ctx.layout.voice.gpu_encoding.unwrap_or(true) {", """        settings = settings.push(
+            mouse_area(crate::call::popups::popup_row(
+                ctx,
+                tr("Hide cursor when sharing"),
+                None,
+                None,
+                Check::Box(ctx.layout.voice.hide_share_cursor),
+                Some(event(ShareEvent::HideCursor)),
+            ))
+            .on_enter(event(ShareEvent::Side(None))),
+        );
+        let (hint, quality) = if ctx.layout.voice.gpu_encoding.unwrap_or(true) {""")
