@@ -73,3 +73,53 @@ fn window_order() {
 sound_page = (ui/'settings/pages/sounds.rs').read_text()
 assert 'Event::ToggleAlert(slot)' in sound_page and 'if custom || voice.adjust_each_sound' not in sound_page
 assert 'muted_alerts.contains(&SoundSlot::of_sound(sound))' in (ui/'layout.rs').read_text()
+
+# Compile the production microphone sync logic and backend state capture in CI.
+from pathlib import Path
+call = Path("crates/yapfast-iced/src/call/mod.rs").read_text()
+start = call.index("#[derive(Default)]\nstruct CallAudioMemory")
+end = call.index("/// After the core's state changed:", start)
+voice = Path("crates/yapfast-core/src/voice.rs").read_text()
+a = voice.index("    pub(crate) fn remember_call_audio(")
+z = voice.index("    pub(crate) fn disconnected(", a)
+rust = call[start:end] + """
+#[derive(Clone, Copy)]
+enum Phase { Disconnected, Joining, Connected, Reconnecting, Leaving }
+struct State {
+    phase: Phase,
+    call_epoch: u64,
+    muted: bool,
+    deafened: bool,
+    unmute_on_undeafen: bool,
+    last_call_audio: Option<(u64, bool, bool)>,
+}
+impl State {
+""" + voice[a:z] + """
+}
+#[test]
+fn self_audio_is_saved_before_reset() {
+    let mut state = State {
+        phase: Phase::Connected, call_epoch: 7, muted: false, deafened: false,
+        unmute_on_undeafen: false, last_call_audio: None,
+    };
+    state.remember_call_audio();
+    assert_eq!(state.last_call_audio, Some((7, true, false)));
+    state.muted = true;
+    state.remember_call_audio();
+    assert_eq!(state.last_call_audio, Some((7, false, false)));
+    state.phase = Phase::Reconnecting;
+    state.deafened = true;
+    state.unmute_on_undeafen = true;
+    state.remember_call_audio();
+    assert_eq!(state.last_call_audio, Some((7, true, true)));
+    for phase in [Phase::Joining, Phase::Leaving, Phase::Disconnected] {
+        state.phase = phase;
+        state.call_epoch = 8;
+        state.remember_call_audio();
+        assert_eq!(state.last_call_audio, Some((7, true, true)));
+    }
+}
+"""
+
+with Path('checks/src/lib.rs').open('a') as out:
+    out.write(rust)

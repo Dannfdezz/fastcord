@@ -110,6 +110,59 @@ jobs:
           PY
           rustc --edition=2024 --test /tmp/stream-stretch-tests.rs -o /tmp/stream-stretch-tests
           /tmp/stream-stretch-tests
+      - name: Test actual FastCord microphone state transitions (Rust)
+        working-directory: upstream
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          call = Path("crates/yapfast-iced/src/call/mod.rs").read_text()
+          start = call.index("#[derive(Default)]\nstruct CallAudioMemory")
+          end = call.index("/// After the core's state changed:", start)
+          voice = Path("crates/yapfast-core/src/voice.rs").read_text()
+          a = voice.index("    pub(crate) fn remember_call_audio(")
+          z = voice.index("    pub(crate) fn disconnected(", a)
+          rust = call[start:end] + """
+          #[derive(Clone, Copy)]
+          enum Phase { Disconnected, Joining, Connected, Reconnecting, Leaving }
+          struct State {
+              phase: Phase,
+              call_epoch: u64,
+              muted: bool,
+              deafened: bool,
+              unmute_on_undeafen: bool,
+              last_call_audio: Option<(u64, bool, bool)>,
+          }
+          impl State {
+          """ + voice[a:z] + """
+          }
+          #[test]
+          fn self_audio_is_saved_before_reset() {
+              let mut state = State {
+                  phase: Phase::Connected, call_epoch: 7, muted: false, deafened: false,
+                  unmute_on_undeafen: false, last_call_audio: None,
+              };
+              state.remember_call_audio();
+              assert_eq!(state.last_call_audio, Some((7, true, false)));
+              state.muted = true;
+              state.remember_call_audio();
+              assert_eq!(state.last_call_audio, Some((7, false, false)));
+              state.phase = Phase::Reconnecting;
+              state.deafened = true;
+              state.unmute_on_undeafen = true;
+              state.remember_call_audio();
+              assert_eq!(state.last_call_audio, Some((7, true, true)));
+              for phase in [Phase::Joining, Phase::Leaving, Phase::Disconnected] {
+                  state.phase = phase;
+                  state.call_epoch = 8;
+                  state.remember_call_audio();
+                  assert_eq!(state.last_call_audio, Some((7, true, true)));
+              }
+          }
+          """
+          Path("/tmp/fastcord-mic-tests.rs").write_text(rust)
+          PY
+          rustc --edition=2024 --test /tmp/fastcord-mic-tests.rs -o /tmp/fastcord-mic-tests
+          /tmp/fastcord-mic-tests
       - uses: cachix/install-nix-action@382a9ed9481c7c1f94f68b72ef105b3417c73877
         with:
           github_access_token: ${{ github.token }}
@@ -322,6 +375,6 @@ jobs:
         run: |
           set -euo pipefail
           tag="v${FASTCORD_VERSION}"
-          gh release create "$tag" release/* --target "$GITHUB_SHA" --draft --title "FastCord $tag" --notes "Cursor automático para juegos en Windows. Al compartir una pantalla o ventana se consulta la visibilidad del puntero en cada fotograma. La opción de ocultarlo siempre sigue disponible."
+          gh release create "$tag" release/* --target "$GITHUB_SHA" --draft --title "FastCord $tag" --notes "Corrección del micrófono al salir, reconectar o cambiar de llamada: conserva el mute y el ensordecimiento anteriores. Se mantienen los sonidos personalizados, la vista en segundo plano, el estirado y las mejoras de captura del cursor."
           gh api -X PUT "repos/$GH_REPO/contents/updates/keys/$tag.pub" -f branch=main -f message="Record update key for $tag [skip ci]" -f content="$(base64 -w0 "$RUNNER_TEMP/update.pub")" --silent
           gh release edit "$tag" --draft=false --latest

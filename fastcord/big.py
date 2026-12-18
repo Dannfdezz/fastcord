@@ -987,3 +987,113 @@ void DesktopFrame::draw_visible_pointer(uint64_t selected, bool window) {
 #endif
 
 void DesktopCapturer::start(""")
+
+# Voice snapshots can skip the disconnected phase on a fast channel switch.
+# Give each actual join a unique identity and retain the final *self* audio
+# controls before the worker resets them. Server mute and PTT aren't preferences.
+edit(core/"voice.rs", "pub struct State {\n    pub phase: Phase,", """pub struct State {
+    pub call_epoch: u64,
+    pub last_call_audio: Option<(u64, bool, bool)>,
+    pub phase: Phase,""")
+edit(core/"voice.rs", "            phase: Phase::Disconnected,\n            room: None,", """            call_epoch: 0,
+            last_call_audio: None,
+            phase: Phase::Disconnected,
+            room: None,""")
+edit(core/"voice.rs", "    pub(crate) fn disconnected(&mut self) {\n        self.phase", """    pub(crate) fn remember_call_audio(&mut self) {
+        if matches!(self.phase, Phase::Connected | Phase::Reconnecting) {
+            self.last_call_audio = Some((
+                self.call_epoch,
+                !self.muted || (self.deafened && self.unmute_on_undeafen),
+                self.deafened,
+            ));
+        }
+    }
+
+    pub(crate) fn disconnected(&mut self) {
+        self.remember_call_audio();
+        self.phase""")
+edit(core/"voice.rs", "            Command::Join(id) => {\n                state.error", """            Command::Join(id) => {
+                static NEXT_CALL: std::sync::atomic::AtomicU64 = std::sync::atomic::AtomicU64::new(1);
+                state.call_epoch = NEXT_CALL.fetch_add(1, std::sync::atomic::Ordering::Relaxed);
+                state.error""")
+edit(core/"discord_voice.rs", "    if !removed_by_server {\n        state.phase = Phase::Leaving;", """    state.remember_call_audio();
+    if !removed_by_server {
+        state.phase = Phase::Leaving;""")
+
+# Keep the existing join preferences and explicit settings changes. A settled
+# call's last self-mute/deafen becomes the next preference, unless the user
+# edited those preferences during the call. Consume each completed call once.
+edit(call_ui, "    pub ready: bool,", """    pub ready: bool,
+    audio_memory: CallAudioMemory,""")
+edit(call_ui, "/// After the core's state changed: a new stream starts large,", """#[derive(Default)]
+struct CallAudioMemory {
+    joined: Option<(u64, (bool, bool))>,
+    saved: Option<u64>,
+}
+
+impl CallAudioMemory {
+    fn sync(
+        &mut self,
+        ready: bool,
+        was_ready: bool,
+        epoch: u64,
+        last: Option<(u64, bool, bool)>,
+        prefs: (bool, bool),
+    ) -> (Option<(bool, bool)>, bool) {
+        let mut save = None;
+        if let Some((ended, unmuted, deafened)) = last {
+            if self.saved != Some(ended) {
+                self.saved = Some(ended);
+                if self.joined == Some((ended, prefs)) {
+                    save = Some((unmuted, deafened));
+                }
+            }
+        }
+        let fresh = ready && (!was_ready || self.joined.map(|(id, _)| id) != Some(epoch));
+        if fresh {
+            self.joined = Some((epoch, save.unwrap_or(prefs)));
+        }
+        (save, fresh)
+    }
+}
+
+#[test]
+fn fastcord_mic_rejoin() {
+    let mut memory = CallAudioMemory::default();
+    let on = (true, false);
+    let muted = (false, false);
+    let deaf = (true, true);
+    // Initial connection obeys preferences; ongoing snapshots do nothing.
+    assert_eq!(memory.sync(true, false, 1, None, on), (None, true));
+    assert_eq!(memory.sync(true, true, 1, None, on), (None, false));
+    // A channel switch can skip every disconnected/joining snapshot.
+    assert_eq!(memory.sync(true, true, 2, Some((1, true, false)), on), (Some(on), true));
+    // User muted before leaving. Restore mute even though the next join starts muted.
+    assert_eq!(memory.sync(false, true, 2, Some((2, false, false)), on), (Some(muted), false));
+    assert_eq!(memory.sync(true, false, 3, Some((2, false, false)), muted), (None, true));
+    // Preserve deafen with its underlying self-mute, and don't replay stale end state.
+    assert_eq!(memory.sync(true, true, 4, Some((3, true, true)), muted), (Some(deaf), true));
+    assert_eq!(memory.sync(true, true, 4, Some((3, true, true)), deaf), (None, false));
+    // Explicit preference change wins over the previous call state.
+    assert_eq!(memory.sync(false, true, 4, Some((4, true, true)), muted), (None, false));
+    // Failed attempts don't replace the last successful call's preferences.
+    assert_eq!(memory.sync(false, false, 5, Some((4, true, true)), muted), (None, false));
+    assert_eq!(memory.sync(true, false, 6, Some((4, true, true)), muted), (None, true));
+}
+
+/// After the core's state changed: a new stream starts large,""")
+edit(call_ui, """    if ready && !app.call.ready {
+        let unmuted = app.layout.unmute_on_join.unwrap_or(true);""", """    let prefs = (app.layout.unmute_on_join.unwrap_or(true), app.layout.deafen_on_join);
+    let (save, fresh) = app.call.audio_memory.sync(
+        ready, app.call.ready, voice.call_epoch, voice.last_call_audio, prefs,
+    );
+    if let Some((unmuted, deafened)) = save {
+        // Keep the existing controls and on-join preference in agreement.
+        app.layout.unmute_on_join = Some(unmuted);
+        app.layout.deafen_on_join = deafened;
+        let root = app.client.root();
+        crate::layout::store(root, "unmute_on_join", app.layout.unmute_on_join);
+        crate::layout::store(root, "deafen_on_join", deafened);
+    }
+    if fresh {
+        let unmuted = app.layout.unmute_on_join.unwrap_or(true);""")
