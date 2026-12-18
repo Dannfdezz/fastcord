@@ -137,3 +137,7 @@ with Path('checks/src/lib.rs').open('a') as out:
 Path('checks/camera_modes.cpp').write_text(camera_cpp)
 subprocess.run(['c++', '-std=c++17', 'checks/camera_modes.cpp', '-o', 'checks/camera_modes'], check=True)
 subprocess.run(['checks/camera_modes'], check=True)
+
+# Test CSS conversion parser and checked local/remote import wiring.
+with Path('checks/src/lib.rs').open('a') as out:
+    out.write(runpy.run_path(str(Path(__file__).with_name('css_import.py')))["source"]())

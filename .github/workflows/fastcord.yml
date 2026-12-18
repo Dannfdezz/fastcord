@@ -97,6 +97,7 @@ jobs:
           python3 ../fastcord/updater.py
           python3 ../fastcord/big.py
           git add -f assets/translations/*/LC_MESSAGES/yapfast-ui.po
+          git add crates/yapfast-core/src/themes/css_import.rs
           git diff --check
       - name: Test the actual aspect-ratio predicate (Rust)
         working-directory: upstream
@@ -177,6 +178,12 @@ jobs:
           /tmp/fastcord-camera-tests
           c++ -std=c++17 /tmp/fastcord-camera.cpp -o /tmp/fastcord-camera-modes
           /tmp/fastcord-camera-modes
+      - name: Test native CSS theme conversion
+        working-directory: upstream
+        run: |
+          python3 ../tests/css_import.py /tmp/fastcord-css.rs
+          rustc --edition=2024 --test /tmp/fastcord-css.rs -o /tmp/fastcord-css-tests
+          /tmp/fastcord-css-tests
       - uses: cachix/install-nix-action@382a9ed9481c7c1f94f68b72ef105b3417c73877
         with:
           github_access_token: ${{ github.token }}
@@ -256,6 +263,7 @@ jobs:
           source = next(folder.glob("*-source.zip"))
           assert hashlib.sha256(source.read_bytes()).hexdigest() == meta["source_archive_sha256"]
           with zipfile.ZipFile(source) as archive:
+              assert any(p.endswith("crates/yapfast-core/src/themes/css_import.rs") for p in archive.namelist())
               share = next(p for p in archive.namelist() if p.endswith("crates/yapfast-iced/src/call/popups/share.rs"))
               assert b"ShareEvent::HideCursor" in archive.read(share)
               sounds = next(p for p in archive.namelist() if p.endswith("crates/yapfast-iced/src/settings/pages/sounds.rs"))
@@ -389,6 +397,6 @@ jobs:
         run: |
           set -euo pipefail
           tag="v${FASTCORD_VERSION}"
-          gh release create "$tag" release/* --target "$GITHUB_SHA" --draft --title "FastCord $tag" --notes "Webcam en Discord: objetivo 1080p a 60 FPS con modo compatible si el dispositivo no lo admite. Menú de voz: aislar, retirar aislamiento, expulsar y banear según tus permisos. Corrección del micrófono al salir, reconectar o cambiar de llamada: conserva el mute y el ensordecimiento anteriores. Se mantienen los sonidos personalizados, la vista en segundo plano, el estirado y las mejoras de captura del cursor."
+          gh release create "$tag" release/* --target "$GITHUB_SHA" --draft --title "FastCord $tag" --notes "Importación de temas y apariencias desde archivos JSON/CSS y enlaces de BetterDiscord/GitHub, con conversión de colores y revisión. Webcam en Discord: objetivo 1080p a 60 FPS con modo compatible si el dispositivo no lo admite. Menú de voz: aislar, retirar aislamiento, expulsar y banear según tus permisos. Corrección del micrófono al salir, reconectar o cambiar de llamada: conserva el mute y el ensordecimiento anteriores. Se mantienen los sonidos personalizados, la vista en segundo plano, el estirado y las mejoras de captura del cursor."
           gh api -X PUT "repos/$GH_REPO/contents/updates/keys/$tag.pub" -f branch=main -f message="Record update key for $tag [skip ci]" -f content="$(base64 -w0 "$RUNNER_TEMP/update.pub")" --silent
           gh release edit "$tag" --draft=false --latest
