@@ -1,0 +1,65 @@
+# Extract the exact gateway branch and window transitions applied by FastCord.
+from pathlib import Path
+src = Path("fastcord/big.py").read_text()
+exec(src[:src.index('edit("plugin_safe')] + 'stage="call/stage/mod.rs"\n' + src[src.index('# Toggle the same'):])
+def between(path, start, end):
+    text = path.read_text()
+    i = text.index(start)
+    return text[i:text.index(end, i)]
+voice_case = between(live_events, '        Event::VoiceStateUpdate if data["user_id"] == me', '        // Answers to the member requests')
+voice_test = between(live_events, '    fn only_explicit_local_voice_removal', '    #[test]\n    fn a_burst')
+fit = between(ui/call_ui, 'pub fn fit_screen(', '/// Noise suppression off').replace('cfg!(windows)', 'true')
+assert 'Event::TileMenu(room.clone(), user.clone(), crate::call::Focus::OwnScreen' in (ui/'call/corner.rs').read_text()
+assert 'Layer::FullCall => crate::call::update(self, crate::call::Event::Full(false))' in (ui/'app/layers.rs').read_text()
+assert 'session == server.session_id' in (core/'discord_voice.rs').read_text()
+assert 'Vista en segundo plano' in Path('assets/translations/es-ES/LC_MESSAGES/yapfast-ui.po').read_text()
+Path('checks/src').mkdir(parents=True,exist_ok=True)
+Path('checks/Cargo.toml').write_text('[package]\nname="checks"\nversion="0.1.0"\nedition="2024"\n[dependencies]\nserde_json="1"\n[workspace]\n')
+Path('checks/src/lib.rs').write_text("""
+#![allow(dead_code,unused_imports)]
+use serde_json::{Value,json};
+use std::sync::RwLock;
+const PRIVATE:&str="private";
+enum Live { VoiceRemoved{guild:String,session:String}, VoiceChannel{guild:String,channel:String}, VoiceElsewhere{guild:String} }
+enum Event { VoiceStateUpdate }
+fn live_events(me:&str,session:Option<&str>,_:&RwLock<()>,event:&Event,data:&Value,_:Option<()>) -> Vec<Live> {
+    match event {
+""" + voice_case + """
+        _ => vec![]
+    }
+}
+#[test]
+""" + voice_test + """
+struct Message;
+struct Task<T>(Vec<&'static str>,std::marker::PhantomData<T>);
+impl<T> Task<T> {
+    fn none()->Self { Self(vec![],std::marker::PhantomData) }
+    fn chain(mut self, next:Self)->Self { self.0.extend(next.0); self }
+}
+mod iced { pub mod window {
+    use crate::{Task,Message};
+    pub enum Mode { Fullscreen, Windowed }
+    pub fn maximize(_:u8,on:bool)->Task<Message> { Task(vec![if on {"maximize"}else{"restore"}],std::marker::PhantomData) }
+    pub fn set_mode(_:u8,mode:Mode)->Task<Message> { Task(vec![match mode {Mode::Fullscreen=>"full",Mode::Windowed=>"window"}],std::marker::PhantomData) }
+}}
+mod call { pub mod stage { pub fn full_shown(app:&crate::App)->bool { app.show } } }
+struct App { show:bool, call:Call, shell:Shell }
+struct Call { screen:Option<(u8,bool)>,restore_maximized:bool }
+struct Shell { window:Option<u8>,full_screen:bool,maximized:bool }
+""" + fit + """
+#[test]
+fn window_order() {
+    for (maximized, full_screen, enter, leave) in [
+        (true,false,vec!["restore","full"],vec!["window","maximize"]),
+        (false,false,vec!["full"],vec!["window"]),
+        (false,true,vec![],vec![]),
+    ] {
+        let mut app=App { show:true,call:Call{screen:None,restore_maximized:false},shell:Shell{window:Some(1),maximized,full_screen} };
+        assert_eq!(fit_screen(&mut app).0,enter);
+        assert!(fit_screen(&mut app).0.is_empty());
+        app.show=false;
+        assert_eq!(fit_screen(&mut app).0,leave);
+        assert!(fit_screen(&mut app).0.is_empty());
+    }
+}
+""")

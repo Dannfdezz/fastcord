@@ -1,0 +1,31 @@
+name: FastCord regression tests
+on:
+  push:
+    paths:
+      - 'tests/checks.py'
+      - '.github/workflows/checks.yml'
+      - 'fastcord/big.py'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v7
+        with:
+          repository: yapfast/yapfast
+          ref: f7db7de244d9ca040517ae5795d03ea5fa268ff9
+          path: upstream
+          persist-credentials: false
+      - name: Test gateway filtering, menu wiring and Windows mode transitions
+        working-directory: upstream
+        run: |
+          mkdir -p fastcord assets/translations/{es-ES,es-419}/LC_MESSAGES
+          cp ../fastcord/big.py fastcord/
+          python3 ../tests/checks.py
+          cargo +stable test --manifest-path checks/Cargo.toml
