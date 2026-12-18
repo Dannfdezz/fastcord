@@ -169,6 +169,14 @@ jobs:
           python3 ../tests/moderation.py /tmp/fastcord-voice-moderation.rs
           rustc --edition=2024 --test /tmp/fastcord-voice-moderation.rs -o /tmp/fastcord-voice-moderation
           /tmp/fastcord-voice-moderation
+      - name: Test Discord webcam profile and fallback modes
+        working-directory: upstream
+        run: |
+          python3 ../tests/camera.py /tmp/fastcord-camera.rs /tmp/fastcord-camera.cpp
+          rustc --edition=2024 --test /tmp/fastcord-camera.rs -o /tmp/fastcord-camera-tests
+          /tmp/fastcord-camera-tests
+          c++ -std=c++17 /tmp/fastcord-camera.cpp -o /tmp/fastcord-camera-modes
+          /tmp/fastcord-camera-modes
       - uses: cachix/install-nix-action@382a9ed9481c7c1f94f68b72ef105b3417c73877
         with:
           github_access_token: ${{ github.token }}
@@ -381,6 +389,6 @@ jobs:
         run: |
           set -euo pipefail
           tag="v${FASTCORD_VERSION}"
-          gh release create "$tag" release/* --target "$GITHUB_SHA" --draft --title "FastCord $tag" --notes "Menú de voz: aislar, retirar aislamiento, expulsar y banear según tus permisos. Corrección del micrófono al salir, reconectar o cambiar de llamada: conserva el mute y el ensordecimiento anteriores. Se mantienen los sonidos personalizados, la vista en segundo plano, el estirado y las mejoras de captura del cursor."
+          gh release create "$tag" release/* --target "$GITHUB_SHA" --draft --title "FastCord $tag" --notes "Webcam en Discord: objetivo 1080p a 60 FPS con modo compatible si el dispositivo no lo admite. Menú de voz: aislar, retirar aislamiento, expulsar y banear según tus permisos. Corrección del micrófono al salir, reconectar o cambiar de llamada: conserva el mute y el ensordecimiento anteriores. Se mantienen los sonidos personalizados, la vista en segundo plano, el estirado y las mejoras de captura del cursor."
           gh api -X PUT "repos/$GH_REPO/contents/updates/keys/$tag.pub" -f branch=main -f message="Record update key for $tag [skip ci]" -f content="$(base64 -w0 "$RUNNER_TEMP/update.pub")" --silent
           gh release edit "$tag" --draft=false --latest

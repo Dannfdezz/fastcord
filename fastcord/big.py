@@ -1210,3 +1210,90 @@ edit(member_tests, "    assert!(dave.contains(&LocalMute));", """    assert!(dav
     });
     let dialog = switched.state.person_dialog.as_ref().unwrap();
     assert_eq!(dialog.server.as_deref(), Some(SERVER));""")
+
+# Discord webcam quality is independent of screen sharing and Matrix.
+# Advertise the same maximum that capture and the encoder request. Keep
+# native resolution (never upscale a lower-quality webcam into fake 1080p).
+camera_rs = core/"camera.rs"
+edit(camera_rs, """    pub async fn start(replaced: Option<Self>, id: Option<String>, mut sink: Sink) -> Result<Self> {
+        let (first, came)""", """    pub async fn start(replaced: Option<Self>, id: Option<String>, sink: Sink) -> Result<Self> {
+        Self::start_at(replaced, id, (WIDTH, HEIGHT, FPS), sink).await
+    }
+
+    /// Starts with the caller's requested capture limits.
+    pub async fn start_at(
+        replaced: Option<Self>, id: Option<String>, size: Size, mut sink: Sink,
+    ) -> Result<Self> {
+        let (first, came)""")
+edit(camera_rs, "            Self::open(id.as_deref(), sink)", "            Self::open_at(id.as_deref(), size, sink)")
+cam_video = core/"discord_video.rs"
+edit(cam_video, """/// The camera's bitrate, in kbit/s: about what Discord's clients send 720p
+/// at.
+const BITRATE: u32 = 1500;""", """// The maximum requested webcam profile. The driver can deliver a smaller
+// picture or fewer frames; timestamps still come from actual capture.
+const CAMERA_PROFILE: camera::Size = (1920, 1080, 60);
+
+fn camera_bitrate((width, height): (u32, u32)) -> u32 {
+    let pixels = u64::from(width) * u64::from(height);
+    if pixels > 1280 * 720 { 4500 }
+    else if pixels >= 1280 * 720 { 2500 }
+    else { 1500 }
+}""")
+edit(cam_video, "call.film(camera::WIDTH, camera::HEIGHT, camera::FPS)", "call.film(CAMERA_PROFILE.0, CAMERA_PROFILE.1, CAMERA_PROFILE.2)")
+edit(cam_video, "Camera::start(self.camera.take(), id.map(str::to_owned), self.sink())", "Camera::start_at(self.camera.take(), id.map(str::to_owned), CAMERA_PROFILE, self.sink())")
+edit(cam_video, "                    camera::FPS,\n                    BITRATE,", "                    CAMERA_PROFILE.2,\n                    camera_bitrate(size),")
+
+# A device can advertise a mode but fail to open it (e.g. USB bandwidth).
+# Try lower modes only if the high-quality open actually fails. Every
+# attempt owns its own capture module and keeps the original aspect ratio.
+native_camera = Path("crates/yapfast-core/native/camera.cc")
+edit(native_camera, """class Sink : public webrtc::RawVideoSinkInterface {""", """struct CameraMode { int width, height, fps; };
+std::vector<CameraMode> camera_modes(int width, int height, int fps) {
+  std::vector<CameraMode> modes{{width, height, fps}};
+  if (width == 1920 && height == 1080 && fps == 60) {
+    modes.push_back({1920, 1080, 30});
+    modes.push_back({1280, 720, 60});
+    modes.push_back({1280, 720, 30});
+  }
+  return modes;
+}
+
+class Sink : public webrtc::RawVideoSinkInterface {""")
+edit(native_camera, """  webrtc::VideoCaptureCapability wanted;
+  wanted.width = width;
+  wanted.height = height;
+  wanted.maxFPS = fps;
+  webrtc::VideoCaptureCapability chosen;
+  // A device that lists no capabilities takes what was asked.
+  if (info->GetBestMatchedCapability(id, wanted, chosen) < 0) chosen = wanted;
+  chosen.maxFPS = std::min(chosen.maxFPS > 0 ? chosen.maxFPS : fps, fps);
+
+  auto camera = std::make_unique<yapfast_camera>();
+  camera->module = webrtc::VideoCaptureFactory::Create(id);
+  if (!camera->module) return nullptr;
+  camera->sink = std::make_unique<Sink>(width, height, frame, user);
+  camera->module->RegisterCaptureDataCallback(camera->sink.get());
+  if (camera->module->StartCapture(chosen) != 0) {
+    camera->module->DeRegisterCaptureDataCallback();
+    return nullptr;
+  }
+  return camera.release();""", """  for (const CameraMode &mode : camera_modes(width, height, fps)) {
+    webrtc::VideoCaptureCapability wanted;
+    wanted.width = mode.width;
+    wanted.height = mode.height;
+    wanted.maxFPS = mode.fps;
+    webrtc::VideoCaptureCapability chosen;
+    // Use the nearest real camera capability, never invent a supported mode.
+    if (info->GetBestMatchedCapability(id, wanted, chosen) < 0) chosen = wanted;
+    chosen.maxFPS = std::min(chosen.maxFPS > 0 ? chosen.maxFPS : mode.fps, mode.fps);
+
+    auto camera = std::make_unique<yapfast_camera>();
+    camera->module = webrtc::VideoCaptureFactory::Create(id);
+    if (!camera->module) continue;
+    camera->sink = std::make_unique<Sink>(mode.width, mode.height, frame, user);
+    camera->module->RegisterCaptureDataCallback(camera->sink.get());
+    if (camera->module->StartCapture(chosen) == 0) return camera.release();
+    camera->module->StopCapture();
+    camera->module->DeRegisterCaptureDataCallback();
+  }
+  return nullptr;""")

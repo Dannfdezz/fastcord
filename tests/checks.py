@@ -128,3 +128,12 @@ with Path('checks/src/lib.rs').open('a') as out:
 import runpy
 with Path('checks/src/lib.rs').open('a') as out:
     out.write(runpy.run_path(str(Path(__file__).with_name('moderation.py')))["source"]())
+
+# Verify actual webcam target and native fallback order.
+import subprocess
+camera_rust, camera_cpp = runpy.run_path(str(Path(__file__).with_name('camera.py')))["sources"]()
+with Path('checks/src/lib.rs').open('a') as out:
+    out.write(camera_rust)
+Path('checks/camera_modes.cpp').write_text(camera_cpp)
+subprocess.run(['c++', '-std=c++17', 'checks/camera_modes.cpp', '-o', 'checks/camera_modes'], check=True)
+subprocess.run(['checks/camera_modes'], check=True)
