@@ -64,26 +64,12 @@ for fn in ['shell.rs','app/subscription.rs','settings/updates.rs','updates.rs']:
     p=Path(root+fn)
     p.write_text(re.sub(r'((?:self\.layout\.|app\.layout\.)?prefs)\.check_for_updates', r'!\1.fastcord_checks_disabled',p.read_text()))
 change(root+'updates.rs','nightlies: prefs.update_nightlies,','nightlies: false,')
-change(root+'updates.rs','        announce_update(app, updates.offered(&choices));','''        let shown = updates.shown(&choices);
-        if app.layout.prefs.fastcord_auto_install && !app.layout.prefs.fastcord_checks_disabled
-            && shown.status == UpdateStatus::Available && shown.can_install
-            && !updates.installing() {
-            updates.install(&choices);
-        } else {
-            announce_update(app, updates.offered(&choices));
-        }''')
 about=root+"settings/pages/about.rs"
 p=Path(about)
 s=p.read_text().replace('https://github.com/yapfast/yapfast','https://github.com/'+repo)
 i=s.index('            .push(\n                self.switch(\n                    Key::Nightlies')
 j=s.index('        let ink =',i)
-s=s[:i]+'''            .push(
-                form::setting(tr("Install updates automatically"))
-                    .switch(theme, prefs.fastcord_auto_install,
-                        (!prefs.fastcord_checks_disabled).then(|| pref(Pref::Nightlies(!prefs.fastcord_auto_install))))
-                    .view(look),
-            );
-'''+s[j:]
+s=s[:i].rstrip()+";\n"+s[j:]
 s=s.replace('!prefs.check_for_updates','prefs.fastcord_checks_disabled').replace('prefs.check_for_updates','!prefs.fastcord_checks_disabled')
 s=s.replace('link(tr("Website"), Icon::Logo, WEBSITE)', 'link(if yapfast_core::i18n::language().code().starts_with("es") { "Historial de versiones" } else { "Release history" }, Icon::Logo, "https://github.com/Dannfdezz/fastcord/releases")')
 p.write_text(s)
