@@ -23,7 +23,7 @@ pub fn validate() -> anyhow::Result<()> {
     Ok(())
 }
 pub fn install(root: &Path) -> anyhow::Result<()> {
-    let marker = root.join(".aurora-themes-v1");
+    let marker = root.join(".aurora-themes-v4-test");
     if marker.is_file() { return Ok(()); }
     std::fs::create_dir_all(root)?;
     let store = Themes::open(root);
@@ -152,3 +152,4 @@ mod native {
         }
     }
 }
+
