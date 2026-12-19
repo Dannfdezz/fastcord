@@ -16,7 +16,36 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  signing-key-check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - name: Require the persistent release signing key
+        shell: bash
+        env:
+          FASTCORD_UPDATE_SIGNING_KEY: ${{ secrets.FASTCORD_UPDATE_SIGNING_KEY }}
+        run: |
+          set -euo pipefail
+          if [[ -z "${FASTCORD_UPDATE_SIGNING_KEY:-}" ]]; then
+            echo "Configure FASTCORD_UPDATE_SIGNING_KEY before publishing."
+            exit 1
+          fi
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq minisign
+          umask 077
+          key="$RUNNER_TEMP/sign.key"
+          trap 'rm -f "$key"' EXIT
+          printf '%s\n' "$FASTCORD_UPDATE_SIGNING_KEY" > "$key"
+          minisign -R -s "$key" -p "$RUNNER_TEMP/update.pub"
+          if [[ -f updates/keys/production.pub ]] &&
+             ! cmp -s "$RUNNER_TEMP/update.pub" updates/keys/production.pub; then
+            echo "FASTCORD_UPDATE_SIGNING_KEY does not match the published production key."
+            exit 1
+          fi
   build:
+    needs: signing-key-check
     runs-on: ubuntu-26.04
     timeout-minutes: 180
     steps:
@@ -370,6 +399,9 @@ jobs:
       - name: FastCord Aurora 3.0.1
         shell: bash
         run: echo "FASTCORD_VERSION=3.0.1" >> "$GITHUB_ENV"
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
       - uses: actions/download-artifact@v8
         with:
           name: FastCord-Setup
@@ -379,6 +411,8 @@ jobs:
           name: FastCord-Windows-x64
           path: bundle
       - name: Sign release checksums and verify integrity
+        env:
+          FASTCORD_UPDATE_SIGNING_KEY: ${{ secrets.FASTCORD_UPDATE_SIGNING_KEY }}
         shell: bash
         run: |
           set -euo pipefail
@@ -390,7 +424,14 @@ jobs:
           sha256sum *.zip *.exe > SHA256SUMS.txt
           key="$RUNNER_TEMP/sign.key"
           trap 'rm -f "$key"' EXIT
-          minisign -G -W -p "$RUNNER_TEMP/update.pub" -s "$key"
+          umask 077
+          printf '%s\n' "$FASTCORD_UPDATE_SIGNING_KEY" > "$key"
+          minisign -R -s "$key" -p "$RUNNER_TEMP/update.pub"
+          if [[ -f "$GITHUB_WORKSPACE/updates/keys/production.pub" ]] &&
+             ! cmp -s "$RUNNER_TEMP/update.pub" "$GITHUB_WORKSPACE/updates/keys/production.pub"; then
+            echo "FASTCORD_UPDATE_SIGNING_KEY does not match the published production key."
+            exit 1
+          fi
           minisign -S -s "$key" -m SHA256SUMS.txt -t "FastCord v${FASTCORD_VERSION} SHA256SUMS.txt"
           minisign -V -p "$RUNNER_TEMP/update.pub" -m SHA256SUMS.txt
           sha256sum -c SHA256SUMS.txt
@@ -402,6 +443,17 @@ jobs:
         run: |
           set -euo pipefail
           tag="v${FASTCORD_VERSION}"
-          gh release create "$tag" release/* --target "$GITHUB_SHA" --draft --title "FastCord Aurora $tag" --notes "FastCord Aurora para Windows x64. Incluye la nueva vista de llamada y GIFs animados en avatares y banners. La tienda y misiones se abren en Discord."
-          gh api -X PUT "repos/$GH_REPO/contents/updates/keys/$tag.pub" -f branch=main -f message="Record update key for $tag [skip ci]" -f content="$(base64 -w0 "$RUNNER_TEMP/update.pub")" --silent
+          gh release create "$tag" release/* --target "$GITHUB_SHA" --draft --title "FastCord Aurora $tag" --notes "FastCord Aurora para Windows x64. Incluye la nueva vista de llamada y GIFs animados en avatares y banners. Por rotación de firma, se recomienda instalar manualmente FastCord 3.0.1 una sola vez; las siguientes versiones usarán el autoactualizador. La tienda y misiones se abren en Discord."
+          publish_key() {
+            local path="$1"
+            local content sha
+            content="$(base64 -w0 "$RUNNER_TEMP/update.pub")"
+            if sha="$(gh api "repos/$GH_REPO/contents/$path?ref=main" --jq .sha 2>/dev/null)"; then
+              gh api -X PUT "repos/$GH_REPO/contents/$path" -f branch=main -f message="Record update key for $tag [skip ci]" -f sha="$sha" -f content="$content" --silent
+            else
+              gh api -X PUT "repos/$GH_REPO/contents/$path" -f branch=main -f message="Record update key for $tag [skip ci]" -f content="$content" --silent
+            fi
+          }
+          publish_key "updates/keys/production.pub"
+          publish_key "updates/keys/$tag.pub"
           gh release edit "$tag" --draft=false --latest
