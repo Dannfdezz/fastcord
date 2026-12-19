@@ -3,6 +3,7 @@ on:
   push:
     paths:
       - 'tests/checks.py'
+      - 'tests/css_import.py'
       - '.github/workflows/checks.yml'
       - 'fastcord/big.py'
       - 'fastcord/css_assets.py'
