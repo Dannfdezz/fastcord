@@ -765,11 +765,6 @@ edit(UI/"profile/editor/page.rs", "ProfilePicture::Avatar => tr(\"Change Avatar\
         ProfilePicture::Avatar => tr("Change Avatar"),
         ProfilePicture::Banner => tr("Change Banner"),""")
 
-edit(UI/"profile/editor/card.rs", "    if editor.colour_open {", """    for kind in [ProfilePicture::Avatar, ProfilePicture::Banner] {
-        body = body.push(super::page::picture_buttons(ctx, core, kind, ready));
-    }
-    if editor.colour_open {""")
-
 edit(UI/"profile/editor/mod.rs", "                            .add_filter(tr(\"Pictures\"), &[\"png\", \"jpg\", \"jpeg\", \"gif\", \"webp\"])", """                            .add_filter(tr("Pictures"), &["png", "jpg", "jpeg", "gif", "webp"])
                             .add_filter("GIF animado", &["gif"])""")
 
