@@ -372,7 +372,7 @@ jobs:
         run: echo "FASTCORD_VERSION=3.0.1" >> "$GITHUB_ENV"
       - uses: actions/download-artifact@v8
         with:
-          name: FastCord-Setup/
+          name: FastCord-Setup
           path: release
       - uses: actions/download-artifact@v8
         with:
