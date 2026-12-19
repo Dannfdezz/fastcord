@@ -26,7 +26,18 @@ edit(a,anchor,anchor+'''
                 let n = (2*i+j) as u8;
                 let active = layout.liquid_ui.unwrap_or(1)==n;
                 let label = if active { format!("●  {name}") } else { name.to_owned() };
-                let control = button(text(label).size(14)).width(Length::Fill)
+                let control = button(text(label).size(13)).width(Length::Fill)
+                    .style(move |theme: &iced::Theme, status| {
+                        let palette = theme.extended_palette();
+                        let selected = active;
+                        let hovered = matches!(status, iced::widget::button::Status::Hovered);
+                        iced::widget::button::Style {
+                            background: Some((if selected { palette.primary.weak.color } else if hovered { palette.secondary.weak.color } else { Color::TRANSPARENT }).into()),
+                            text_color: if selected { palette.primary.weak.text } else { palette.background.base.text },
+                            border: iced::Border { color: if selected { palette.primary.base.color } else { palette.background.strong.color }, width: 1.0, radius: 7.0.into() },
+                            ..Default::default()
+                        }
+                    })
                     .on_press(theme_message(Event::Liquid(n)));
                 line = line.push(crate::theme_effects::selected_row(control,self.cx,active));
             }
@@ -36,8 +47,7 @@ f="theme_effects.rs"
 def fx(old,new): edit(f,old,new)
 fx("struct Effects {","struct Effects {\n    liquid: u8,\n    marked: bool,\n    ink: Color,")
 fx("struct State {\n    hovered:", "struct State {\n    splash: Option<(Instant,Point)>,\n    hovered:")
-fx("    if click.is_none() && hover.is_none() && select.is_none() && foil.is_none() {",'''    let liquid = if room == 0.0 && foil_surface.is_none() && !ctx.layout.reduced_motion()
-        && performance != Performance::Light { ctx.layout.liquid_ui.unwrap_or(1) } else { 0 };
+fx("    if click.is_none() && hover.is_none() && select.is_none() && foil.is_none() {",'''    let liquid = if room == 0.0 && foil_surface.is_none() && performance != Performance::Light { ctx.layout.liquid_ui.unwrap_or(1) } else { 0 };
     let marked = matches!(highlighter,Some((EventSlot::Select,true,_)));
     if liquid == 0 && click.is_none() && hover.is_none() && select.is_none() && foil.is_none() {''')
 fx("        Effects {\n            click,",'''        Effects {
