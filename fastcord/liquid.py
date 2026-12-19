@@ -45,23 +45,26 @@ edit(a,anchor,anchor+'''
         }''')
 f="theme_effects.rs"
 def fx(old,new): edit(f,old,new)
-fx("struct Effects {","struct Effects {\n    liquid: u8,\n    marked: bool,\n    ink: Color,")
+fx("struct Effects {","struct Effects {\n    liquid: u8,\n    liquid_running: bool,\n    marked: bool,\n    ink: Color,")
 fx("struct State {\n    hovered:", "struct State {\n    splash: Option<(Instant,Point)>,\n    hovered:")
-fx("    if click.is_none() && hover.is_none() && select.is_none() && foil.is_none() {",'''    let liquid = if room == 0.0 && foil_surface.is_none() && performance != Performance::Light { ctx.layout.liquid_ui.unwrap_or(1) } else { 0 };
+fx("    if click.is_none() && hover.is_none() && select.is_none() && foil.is_none() {",'''    // Stock palettes report Performance::Light because they have no theme art.
+    // Liquid UI belongs to the user, independently of the theme package.
+    let (liquid, liquid_running) = liquid_state(ctx.layout.liquid_ui,
+        room == 0.0 && foil_surface.is_none(), ctx.layout.reduced_motion(), ctx.pace.runs());
     let marked = matches!(highlighter,Some((EventSlot::Select,true,_)));
     if liquid == 0 && click.is_none() && hover.is_none() && select.is_none() && foil.is_none() {''')
 fx("        Effects {\n            click,",'''        Effects {
-            liquid, marked, ink: ctx.look.theme.accent,
+            liquid, liquid_running, marked, ink: ctx.look.theme.accent,
             click,''')
 fx("        let now = Instant::now();\n        match event {",'''        let now = Instant::now();
-        if self.liquid != 0 && self.running
+        if self.liquid_running
             && matches!(event,iced::Event::Mouse(iced::mouse::Event::ButtonPressed(iced::mouse::Button::Left)))
             && let Some(p) = at.cursor.position().filter(|p| at.bounds.contains(*p)) {
             state.splash = Some((now,Point::new(p.x-at.bounds.x,p.y-at.bounds.y)));
             shell.request_redraw();
         }
         match event {''')
-fx("                if self.running && state.animating(self, *at) {",'''                if self.running && self.liquid != 0 {
+fx("                if self.running && state.animating(self, *at) {",'''                if self.liquid_running {
                     shell.request_redraw_at(crate::themes::next_tick(*at,1000/self.fps.min(30)));
                 }
                 if self.running && state.animating(self, *at) {''')
@@ -72,13 +75,20 @@ fx("            child(renderer);\n\n            let now = Instant::now();",'''  
 
             let now = Instant::now();''')
 
+fx("state.tick(*at, self.running);", "state.tick(*at, self.running || self.liquid_running);")
 with (root/f).open("a",encoding="utf-8") as out:
     out.write(r'''
+fn liquid_state(style: Option<u8>, eligible: bool, reduced: bool, awake: bool) -> (u8, bool) {
+    let n = style.unwrap_or(1);
+    let id = if eligible && n <= 6 { n } else { 0 };
+    (id, id != 0 && !reduced && awake)
+}
+
 impl Effects {
     fn paint_liquid(&self, r: &mut crate::widgets::Renderer, b: Rectangle, s: &State) {
         let (w,h)=(b.width,b.height);
         let rect=|x,y,width,height| Rectangle{x:b.x+x,y:b.y+y,width,height};
-        if self.running && let Some((start,p))=s.splash {
+        if self.liquid_running && let Some((start,p))=s.splash {
             let u=age(Instant::now(),start)/0.67;
             if u<1.0 {
                 let d=2.0*w.hypot(h)*(1.0-(1.0-u).powi(3));
@@ -86,8 +96,8 @@ impl Effects {
                     Color::from_rgba(1.0,0.31,0.65,0.44*(1.0-u*u)),d/2.0);
             }
         }
-        if !self.running && !self.marked && !s.hovered { return; }
-        let t=s.elapsed.as_secs_f32();
+
+        let t=if self.liquid_running { s.elapsed.as_secs_f32() } else { 0.0 };
         let base=match self.liquid {
             4|6=>Color::from_rgb(0.35,0.88,0.89),
             5=>Color::from_rgb(0.57,0.76,1.0),
@@ -100,7 +110,7 @@ impl Effects {
                 border:iced::Border::default().rounded(6.0).width(1.2).color(ink.scale_alpha(a)),
                 ..Default::default()},Color::TRANSPARENT);
         };
-        frame(r,0.5,match self.liquid {2=>0.35+0.6*pulse,6=>0.18,_=>0.68});
+        frame(r,0.5,match self.liquid {2=>0.35+0.6*pulse,6=>0.18,_=>0.68} * if self.marked || s.hovered {1.0} else {0.5});
         match self.liquid {
             1|4=>{
                 for i in 0..96 {
@@ -147,4 +157,4 @@ impl Effects {
 }
 ''')
 
-# Rebuild with the appearance picker fix.
+
