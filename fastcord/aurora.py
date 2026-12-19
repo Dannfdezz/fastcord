@@ -57,7 +57,7 @@ def splash(a,b):
         d.line((x*sc,8*sc,(x+36)*sc,60*sc),fill=(*b,int(16*beam)),width=sc)
     orbit=Image.new("RGBA",im.size)
     od=ImageDraw.Draw(orbit)
-    od.ellipse((62*sc,87*sc,213*sc,147*sc),outline=(*b,180),width=2*sc)
+    od.ellipse((68*sc,42*sc,206*sc,180*sc),outline=(*b,180),width=2*sc)
     orbit=orbit.rotate(22,resample=Image.Resampling.BICUBIC,center=(137*sc,117*sc))
     im=Image.alpha_composite(im.convert("RGBA"),orbit.filter(ImageFilter.GaussianBlur(5*sc)))
     im=Image.alpha_composite(im,orbit)
@@ -68,9 +68,9 @@ def splash(a,b):
     d.polygon(pts([(113,141),(128,117),(148,117),(160,141),(137,133)]),fill=(*b,255))
     d.line(pts([(88,151),(137,50),(187,151)]),fill=(237,247,255,255),width=sc)
     d.ellipse((192*sc,90*sc,198*sc,96*sc),fill=(244,252,255,255))
-    d.text((W*sc//2,180*sc),"FastCord Aurora",font=font("DejaVuSans-Bold.ttf",23*sc),fill=(244,246,255,255),anchor="mm")
-    d.text((W*sc//2,212*sc),"E V O L U T I O N",font=font("DejaVuSans.ttf",10*sc),fill=(178,196,230,255),anchor="mm")
-    d.text((W*sc//2,276*sc),"V3.0",font=font("DejaVuSans.ttf",11*sc),fill=(172,190,224,255),anchor="mm")
+    d.text((W*sc//2,195*sc),"FastCord Aurora",font=font("DejaVuSans-Bold.ttf",23*sc),fill=(244,246,255,255),anchor="mm")
+    d.text((W*sc//2,223*sc),"E V O L U T I O N",font=font("DejaVuSans.ttf",10*sc),fill=(178,196,230,255),anchor="mm")
+    d.text((36*sc,29*sc),"V3",font=font("DejaVuSans.ttf",11*sc),fill=(172,190,224,255),anchor="mm")
     d.rounded_rectangle((36*sc,248*sc,239*sc,251*sc),radius=2*sc,fill=(61,74,103,255))
     return im.convert("RGB").resize((W,H),Image.Resampling.LANCZOS)
 bundle=[]
@@ -327,3 +327,23 @@ edit(UI/"layout.rs", "        if layout.voice.uses_custom_sounds() {", """      
             let _ = std::fs::write(root.join(".aurora-migrated"), b"1");
         }
         if layout.voice.uses_custom_sounds() {""")
+
+edit(UI/"profile/body.rs", "    let ring = size + 12.0;", """    let pointed = pointed || (ctx.look.theme.id.starts_with("installed:com.fastcord.aurora.")
+        && !ctx.layout.reduced_motion() && ctx.pace.runs());
+    let ring = size + 12.0;""")
+edit(stage, "    if focused.is_none() && aurora_orbit(app, &slots, size).is_some() {", """    let orbital = focused.is_none() && aurora_orbit(app, &slots, size).is_some();
+    if orbital {""")
+edit(stage, "focused == Some(place), full);", "focused == Some(place), full, orbital);")
+edit(stage, """    large: bool,
+    full: bool,
+) -> Element<'_, Message> {""", """    large: bool,
+    full: bool,
+    orbital: bool,
+) -> Element<'_, Message> {""")
+edit(stage, "                let side = side.round();", """                let side = if orbital { (size.height - below - 6.0).max(16.0).round() } else { side.round() };""")
+edit(stage, "                (content.into(), theme.raised)", """                (content.into(), if orbital { Color::TRANSPARENT } else { theme.raised })""")
+edit(stage, '    tile = tile.surface(theme, "call");', '''    if orbital {
+        tile = tile.radius(size.width * 0.5);
+    } else {
+        tile = tile.surface(theme, "call");
+    }''')

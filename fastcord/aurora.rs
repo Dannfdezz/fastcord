@@ -46,7 +46,7 @@ pub fn install(root: &Path) -> anyhow::Result<()> {
     match std::fs::OpenOptions::new().create_new(true).write(true).open(layout) {
         Ok(mut f) => {
             use std::io::Write;
-            f.write_all(br#"{"theme":"installed:com.fastcord.aurora.amethyst","first_version":"3.0.0","fastcord_auto_install":true,"liquid_ui":0}"#)?;
+            f.write_all(br#"{"theme":"installed:com.fastcord.aurora.amethyst","first_version":"3.0.0","fastcord_auto_install":true,"liquid_ui":1}"#)?;
         }
         Err(e) if e.kind() == std::io::ErrorKind::AlreadyExists => {}
         Err(e) => return Err(e.into())
@@ -119,6 +119,7 @@ mod native {
             let mut msg:MSG=std::mem::zeroed();
             let began=Instant::now();
             let mut last=0;
+            let mut shown=0_u8;
             while !stop.load(Ordering::Acquire) && (!yapfast_core::startup::aurora_is_open() || began.elapsed()<Duration::from_millis(950)) &&
                 began.elapsed()<Duration::from_secs(30) {
                 let mut repaint=false;
@@ -127,6 +128,8 @@ mod native {
                     TranslateMessage(&msg); DispatchMessageW(&msg);
                 }
                 let p=if yapfast_core::startup::aurora_is_open() {100} else {PROGRESS.load(Ordering::Acquire)};
+                shown=shown.saturating_add(2).min(p);
+                let p=shown;
                 if repaint || p!=last {
                     last=p;
                     let dc=GetDC(hwnd);
@@ -135,7 +138,11 @@ mod native {
                             &info,DIB_RGB_COLORS,SRCCOPY);
                         let brush=CreateSolidBrush(0x00f6d5aa);
                         let rect=RECT{left:36,top:248,right:36+(203*i32::from(p)/100),bottom:251};
-                        FillRect(dc,&rect,brush);DeleteObject(brush);ReleaseDC(hwnd,dc);
+                        FillRect(dc,&rect,brush);DeleteObject(brush);
+                        let glint=CreateSolidBrush(0x00fff7ef);
+                        let tip=RECT{left:(rect.right-5).max(36),..rect};
+                        FillRect(dc,&tip,glint);DeleteObject(glint);
+                        ReleaseDC(hwnd,dc);
                     }
                 }
                 std::thread::sleep(Duration::from_millis(16));
