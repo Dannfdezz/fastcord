@@ -1,34 +1,34 @@
 [Setup]
 AppId={{AC628E59-34BA-4CE7-AE34-502DAAF38321}
-AppName=FastCord V3 Lab
+AppName=FastCord Canary
 AppPublisher=CUELLO
 AppVersion={#Version}
 VersionInfoVersion=3.0.0.1
 PrivilegesRequired=lowest
 ArchitecturesAllowed=x64compatible
 ArchitecturesInstallIn64BitMode=x64compatible
-DefaultDirName={localappdata}\Programs\FastCord-V3-Lab
+DefaultDirName={localappdata}\Programs\FastCord-Canary
 DisableDirPage=yes
 UsePreviousAppDir=no
 DisableProgramGroupPage=yes
 CloseApplications=no
 RestartApplications=no
-UninstallDisplayIcon={app}\FastCord-V3.exe
+UninstallDisplayIcon={app}\FastCord-Canary.exe
 Compression=lzma2/fast
 SolidCompression=no
 OutputDir=..\release
-OutputBaseFilename=FastCord-V3-Lab-Setup
+OutputBaseFilename=FastCord-Canary-Setup
 InfoBeforeFile=..\portable\README.txt
 
 [Files]
 Source: "..\portable\*"; DestDir: "{app}"; Flags: ignoreversion recursesubdirs createallsubdirs
 
 [Icons]
-Name: "{autoprograms}\FastCord V3 Lab"; Filename: "{app}\FastCord-V3.exe"
-Name: "{autodesktop}\FastCord V3 Lab"; Filename: "{app}\FastCord-V3.exe"
+Name: "{autoprograms}\FastCord Canary"; Filename: "{app}\FastCord-Canary.exe"
+Name: "{autodesktop}\FastCord Canary"; Filename: "{app}\FastCord-Canary.exe"
 
 [Run]
-Filename: "{app}\FastCord-V3.exe"; Description: "Abrir FastCord V3 Lab"; Flags: nowait postinstall skipifsilent
+Filename: "{app}\FastCord-Canary.exe"; Description: "Abrir FastCord Canary"; Flags: nowait postinstall skipifsilent
 
 [Code]
 function PrepareToInstall(var NeedsRestart: Boolean): String;

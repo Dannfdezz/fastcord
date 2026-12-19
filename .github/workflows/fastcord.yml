@@ -1,4 +1,4 @@
-name: FastCord V3 Lab (solo pruebas Windows x64)
+name: FastCord Canary (solo pruebas Windows x64)
 on:
   workflow_dispatch:
   push:
@@ -64,7 +64,7 @@ jobs:
                       t=t.replace('IconChoice::Default => Self::Default,','IconChoice::Default => image::load_from_memory_with_format(include_bytes!("../assets/icons/app/yapfast.ico"), ImageFormat::Ico).map(|img| Self::Custom(img.into_rgba8())).unwrap_or(Self::Default),')
                   if t!=s: p.write_text(t)
           p=Path('packaging/windows/yapfast.rc')
-          p.write_text(p.read_text().replace('Yapfast','FastCord').replace('yapfast.exe','FastCord.exe').replace('VALUE "ProductName"',r'VALUE "CompanyName", "CUELLO\0"'+'\n            VALUE "ProductName"'))
+          p.write_text(p.read_text().replace('Yapfast','FastCord Canary').replace('yapfast.exe','FastCord-Canary.exe').replace('VALUE "ProductName"',r'VALUE "CompanyName", "CUELLO\0"'+'\n            VALUE "ProductName"'))
           p=Path('crates/yapfast-plugins/src/spawn.rs')
           p.write_text(p.read_text().replace('yapfast-plugins.exe','FastCord-plugins.exe'))
           p=Path('scripts/package-windows.py')
@@ -74,7 +74,16 @@ jobs:
           p.write_text(s)
           assert 'package / "FastCord.exe"' in s
           assert 'package / "FastCord-plugins.exe"' in s
-          # Preserve the original ICO colours in the shared client logo and taskbar.
+          # Recolour the Canary icon before generating the shared logo.
+          ico=Path('assets/icons/app/yapfast.ico')
+          pixels=bytearray(ico.read_bytes())
+          for i in range(62,62+32*32*4,4):
+              b,g,r,a=pixels[i:i+4]
+              if a and max(r,g,b)>70 and max(r,g,b)-min(r,g,b)>35:
+                  v=max(r,g,b)
+                  pixels[i:i+3]=bytes([int(v*.12),int(v*.78),v])
+          ico.write_bytes(pixels)
+          # Use the Canary ICO colours in the shared client logo and taskbar.
           raw=Path('assets/icons/app/yapfast.ico').read_bytes()
           assert raw[6:8]==bytes([32,32]) and len(raw)==4286
           svg=['<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="12 12 78 78"><g transform="translate(12 12) scale(2.4375)">']
@@ -369,10 +378,10 @@ jobs:
             if ($LASTEXITCODE) {throw 'Installer compiler unavailable'}
           }
           New-Item -ItemType Directory -Path release | Out-Null
-          Rename-Item portable/FastCord.exe FastCord-V3.exe
+          Rename-Item portable/FastCord.exe FastCord-Canary.exe
           Remove-Item portable/FastCord.cmd
           @'
-          FastCord V3 Lab · 3.0.0-alpha.1 · Windows x64
+          FastCord Canary · 3.0.0-alpha.1 · Windows x64
 
           Edición experimental con ajustes y temas separados de FastCord estable.
           Usa las cuentas ya vinculadas en FastCord para este usuario de Windows.
@@ -386,19 +395,19 @@ jobs:
           & $c /Qp "/DVersion=$v" fastcord/update.iss
           if ($LASTEXITCODE) {throw 'ISCC failed'}
           $dest = Join-Path $env:RUNNER_TEMP 'Pruebas V3 ñ'
-          $setup = (Get-Item release/FastCord-V3-Lab-Setup.exe).FullName
+          $setup = (Get-Item release/FastCord-Canary-Setup.exe).FullName
           $run = Start-Process $setup -Wait -PassThru -ArgumentList "/VERYSILENT /SUPPRESSMSGBOXES /NORESTART /DIR=`"$dest`""
           if ($run.ExitCode -or (Test-Path "$dest\FastCord.exe")) {throw 'V3 setup failed'}
-          foreach ($n in 'FastCord-V3.exe','FastCord-plugins.exe') {
+          foreach ($n in 'FastCord-Canary.exe','FastCord-plugins.exe') {
             if ((Get-FileHash "$dest\$n").Hash -ne (Get-FileHash "portable\$n").Hash) {throw $n}
           }
-          $app = Start-Process "$dest\FastCord-V3.exe" -Wait -PassThru -ArgumentList '--smoke-test'
+          $app = Start-Process "$dest\FastCord-Canary.exe" -Wait -PassThru -ArgumentList '--smoke-test'
           if ($app.ExitCode) {throw 'V3 failed to start'}
           if ((Get-Content "$dest\BUILD.json" -Raw | ConvertFrom-Json).version -ne $v) {throw 'Wrong build'}
           (Get-FileHash $setup).Hash | Out-File -Encoding ascii release/SHA256.txt
       - uses: actions/upload-artifact@v7
         with:
-          name: FastCord-V3-Lab-Windows-x64
+          name: FastCord-Canary-Windows-x64
           path: project/release/*
           if-no-files-found: error
           compression-level: 0
