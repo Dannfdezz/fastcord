@@ -137,3 +137,29 @@ s = s[:i] + '        (package / "README.txt").write_text(' + repr(guide) + ', en
 s = s.replace("FastCord exited with an error.", "FastCord se ha cerrado con un error.")
 compile(s, str(p), "exec")
 p.write_text(s)
+
+# Experimental VPN compatibility: keep the fast initial retry, but allow
+# delayed UDP discovery responses on tunneled networks. Applies to voice
+# and Go Live through the shared connection implementation.
+voice = "crates/yapfast-discord/src/voice_connection.rs"
+edit(voice, """/// with the same five-second limit for a silent server.
+const DISCOVERY_WAITS: [Duration; 5] = [
+    Duration::from_millis(250),
+    Duration::from_millis(1_000),
+    Duration::from_millis(1_250),
+    Duration::from_millis(1_250),
+    Duration::from_millis(1_250),
+];""", """/// with a fifteen-second limit for a silent server.
+const DISCOVERY_WAITS: [Duration; 8] = [
+    Duration::from_millis(250),
+    Duration::from_millis(1_000),
+    Duration::from_millis(1_250),
+    Duration::from_millis(1_250),
+    Duration::from_millis(1_250),
+    Duration::from_secs(3),
+    Duration::from_secs(3),
+    Duration::from_secs(4),
+];""")
+edit(voice, """DISCOVERY_WAITS.iter().sum::<Duration>(),
+            Duration::from_secs(5)""", """DISCOVERY_WAITS.iter().sum::<Duration>(),
+            Duration::from_secs(15)""")
