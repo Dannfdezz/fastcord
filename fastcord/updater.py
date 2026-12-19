@@ -65,7 +65,7 @@ for fn in ['shell.rs','app/subscription.rs','settings/updates.rs','updates.rs']:
     p.write_text(re.sub(r'((?:self\.layout\.|app\.layout\.)?prefs)\.check_for_updates', r'!\1.fastcord_checks_disabled',p.read_text()))
 change(root+'updates.rs','nightlies: prefs.update_nightlies,','nightlies: false,')
 change(root+'updates.rs','        announce_update(app, updates.offered(&choices));','''        let shown = updates.shown(&choices);
-        if app.layout.prefs.fastcord_auto_install && !app.layout.prefs.fastcord_checks_disabled
+        if false && app.layout.prefs.fastcord_auto_install && !app.layout.prefs.fastcord_checks_disabled
             && shown.status == UpdateStatus::Available && shown.can_install
             && !updates.installing() {
             updates.install(&choices);
