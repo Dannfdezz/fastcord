@@ -422,7 +422,175 @@ edit(UI/"layout.rs", "        if layout.voice.uses_custom_sounds() {", """      
 
 edit(UI/"profile/body.rs", "    let ring = size + 12.0;", """    let pointed = pointed || (ctx.look.theme.id.starts_with("installed:com.fastcord.aurora.")
         && !ctx.layout.reduced_motion() && ctx.pace.runs());
+    let aurora_gifs = ctx.look.theme.id.starts_with("installed:com.fastcord.aurora.");
     let ring = size + 12.0;""")
+
+# Aurora profile GIFs play on visible profile cards, not only on hover or
+# when the global "other images" category is enabled. Still respect Animate
+# and reduced-motion preferences, and keep fetching GIF frames on demand.
+pictures=UI/"pictures.rs"
+edit(pictures, "    pub fn moving(self, url: &str, size: Size, at: Rectangle, cover: bool) -> Option<Animated<'a>> {", """    fn profile_gif(
+        self,
+        picture: &Arc<Picture>,
+        size: Size,
+        at: Rectangle,
+        cover: bool,
+    ) -> Option<Animated<'a>> {
+        if !self.plays || self.layout.reduced_motion() || picture.animation.is_none() {
+            return None;
+        }
+        let still = self.fit(picture, at.width as u32, at.height as u32, cover);
+        Some(
+            self.pictures
+                .animated(picture, size, at, cover, self.media_look())
+                .still(still),
+        )
+    }
+
+    pub fn moving_profile_gif(
+        self,
+        url: &str,
+        size: Size,
+        at: Rectangle,
+        cover: bool,
+    ) -> Option<Animated<'a>> {
+        let picture = self.state.pictures.get(url)?;
+        self.profile_gif(picture, size, at, cover)
+    }
+
+    pub fn picked_profile_gif(
+        self,
+        picture: &Arc<Picture>,
+        size: Size,
+        at: Rectangle,
+        cover: bool,
+    ) -> Option<Animated<'a>> {
+        self.profile_gif(picture, size, at, cover)
+    }
+
+    pub fn moving(self, url: &str, size: Size, at: Rectangle, cover: bool) -> Option<Animated<'a>> {""")
+
+edit(UI/"profile/body.rs", "    let moving = profile.banner.as_deref()", """    let aurora_gifs = ctx.look.theme.id.starts_with("installed:com.fastcord.aurora.");
+    let moving = profile.banner.as_deref()""")
+edit(UI/"profile/body.rs", """    let moving = profile.banner.as_deref()
+        .filter(|_| background)
+        .and_then(|url| shown.picked.borrow().get(url).cloned())
+        .and_then(|pic| ctx.picked_gif(&pic, banner_size, Rectangle::with_size(banner_size)))
+        .or_else(|| profile
+        .banner
+        .as_deref()
+        .filter(|_| background)
+        .and_then(chat::moving_banner)
+        .and_then(|url| ctx.moving(&url, banner_size, Rectangle::with_size(banner_size), true)));""", """                let moving = profile.banner.as_deref()
+        .filter(|_| background)
+        .and_then(|url| shown.picked.borrow().get(url).cloned())
+        .and_then(|pic| {
+            if aurora_gifs {
+                ctx.picked_profile_gif(&pic, banner_size, Rectangle::with_size(banner_size), true)
+            } else {
+                ctx.picked_gif(&pic, banner_size, Rectangle::with_size(banner_size))
+            }
+        })
+        .or_else(|| profile
+            .banner
+            .as_deref()
+            .filter(|_| background)
+            .and_then(|url| {
+                if aurora_gifs {
+                    chat::moving_banner(url).and_then(|url|
+                        ctx.moving_profile_gif(&url, banner_size, Rectangle::with_size(banner_size), true))
+                } else {
+                    chat::moving_banner(url).and_then(|url|
+                        ctx.moving(&url, banner_size, Rectangle::with_size(banner_size), true))
+                }
+            }));""")
+edit(UI/"profile/body.rs", """    let moving = profile.avatar.as_deref()
+        .and_then(|url| shown.picked.borrow().get(url).cloned())
+        .and_then(|pic| ctx.picked_gif(&pic, ring_size, at))
+        .or_else(|| profile
+        .avatar
+        .as_deref()
+        .filter(|_| pointed)
+        .and_then(looks::moving_avatar)
+        .and_then(|url| ctx.moving(&url, ring_size, at, true)));""", """    let moving = profile.avatar.as_deref()
+        .and_then(|url| shown.picked.borrow().get(url).cloned())
+        .and_then(|pic| {
+            if aurora_gifs {
+                ctx.picked_profile_gif(&pic, ring_size, at, true)
+            } else {
+                ctx.picked_gif(&pic, ring_size, at)
+            }
+        })
+        .or_else(|| profile.avatar.as_deref().and_then(|url| {
+            if aurora_gifs {
+                looks::moving_avatar(url).and_then(|url|
+                    ctx.moving_profile_gif(&url, ring_size, at, true))
+            } else {
+                pointed.then(|| looks::moving_avatar(url))
+                    .flatten()
+                    .and_then(|url| ctx.moving(&url, ring_size, at, true))
+            }
+        }));""")
+
+edit(UI/"profile/mod.rs", """        if pointed || shown.look.view.large {
+            urls.extend(decoration.map(looks::animated_url));
+            // A Nitro avatar's GIF, only while it would play.
+            if ctx.plays_kind(crate::layout::AnimationKind::Other) {
+                urls.extend(profile.avatar.as_deref().and_then(looks::moving_avatar));
+            }
+        }""", """        let aurora_gifs = ctx.look.theme.id.starts_with("installed:com.fastcord.aurora.")
+            && ctx.plays && !ctx.layout.reduced_motion();
+        if pointed || shown.look.view.large {
+            urls.extend(decoration.map(looks::animated_url));
+        }
+        if aurora_gifs || ((pointed || shown.look.view.large)
+            && ctx.plays_kind(crate::layout::AnimationKind::Other)) {
+            urls.extend(profile.avatar.as_deref().and_then(looks::moving_avatar));
+        }""")
+edit(UI/"profile/editor/mod.rs", """    let mut urls: Vec<String> = [
+        profile.avatar.clone(),
+        banner.map(str::to_owned),""", """    let moving_avatar = (ctx.look.theme.id.starts_with("installed:com.fastcord.aurora.")
+        && ctx.plays && !ctx.layout.reduced_motion())
+        .then(|| profile.avatar.as_deref().and_then(looks::moving_avatar))
+        .flatten();
+    let mut urls: Vec<String> = [
+        profile.avatar.clone(),
+        moving_avatar,
+        banner.map(str::to_owned),""")
+
+edit(UI/"profile/editor/card.rs", """    let moving = profile.banner.as_deref()
+        .filter(|_| background)
+        .and_then(|url| shown.picked.borrow().get(url).cloned())
+        .and_then(|pic| ctx.picked_gif(&pic, banner_size, Rectangle::with_size(banner_size)))
+        .or_else(|| profile
+        .banner
+        .as_deref()
+        .filter(|_| background && width == still_width)
+        .and_then(chat::moving_banner)
+        .and_then(|url| ctx.moving(&url, banner_size, Rectangle::with_size(banner_size), true)));""", """    let aurora_gifs = ctx.look.theme.id.starts_with("installed:com.fastcord.aurora.");
+    let moving = profile.banner
+        .as_deref()
+        .filter(|_| background)
+        .and_then(|url| shown.picked.borrow().get(url).cloned())
+        .and_then(|pic| {
+            if aurora_gifs {
+                ctx.picked_profile_gif(&pic, banner_size, Rectangle::with_size(banner_size), true)
+            } else {
+                ctx.picked_gif(&pic, banner_size, Rectangle::with_size(banner_size))
+            }
+        })
+        .or_else(|| profile.banner.as_deref().filter(|_| background)
+            .and_then(|url| {
+                if aurora_gifs {
+                    chat::moving_banner(url).and_then(|url|
+                        ctx.moving_profile_gif(&url, banner_size, Rectangle::with_size(banner_size), true))
+                } else if width == still_width {
+                    chat::moving_banner(url).and_then(|url|
+                        ctx.moving(&url, banner_size, Rectangle::with_size(banner_size), true))
+                } else {
+                    None
+                }
+            }));""")
 edit(stage, "    if focused.is_none() && aurora_orbit(app, &slots, size).is_some() {", """    let orbital = focused.is_none() && aurora_orbit(app, &slots, size).is_some();
     if orbital {""")
 edit(stage, "focused == Some(place), full);", "focused == Some(place), full, orbital);")
