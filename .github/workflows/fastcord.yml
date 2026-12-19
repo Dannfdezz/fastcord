@@ -2,7 +2,7 @@ name: FastCord by CUELLO (Windows x64)
 on:
   workflow_dispatch:
   push:
-    branches: [main, v2-css-gif, css-import-expansion, liquid-ui, liquid-ui-fix]
+    branches: [release-2.0.5]
     paths:
       - '.github/workflows/fastcord.yml'
       - 'fastcord/**'
@@ -20,9 +20,9 @@ jobs:
     runs-on: ubuntu-26.04
     timeout-minutes: 180
     steps:
-      - name: Use FastCord 2.0.4
+      - name: Use FastCord 2.0.5
         shell: bash
-        run: echo "FASTCORD_VERSION=2.0.4" >> "$GITHUB_ENV"
+        run: echo "FASTCORD_VERSION=2.0.5" >> "$GITHUB_ENV"
       - name: Free disk space
         run: sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL
       - name: Check out this patch
@@ -180,6 +180,34 @@ jobs:
           /tmp/fastcord-camera-tests
           c++ -std=c++17 /tmp/fastcord-camera.cpp -o /tmp/fastcord-camera-modes
           /tmp/fastcord-camera-modes
+      - name: Check Liquid UI across stock palettes and installed themes
+        working-directory: upstream
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          code = Path("crates/yapfast-iced/src/theme_effects.rs").read_text()
+          gate = code.split("fn decorated_with_room",1)[1].split("fn age(",1)[0]
+          assert "let (liquid, liquid_running) = liquid_state(ctx.layout.liquid_ui," in gate
+          assert "if liquid == 0 && click.is_none()" in gate
+          assert "state.tick(*at, self.running || self.liquid_running)" in code
+          assert "if self.liquid_running {" in code
+          begin = code.index("fn liquid_state(")
+          end = code.index("\n}",begin)+2
+          Path("/tmp/liquid.rs").write_text(code[begin:end]+"""
+          #[test] fn palette_independent() {
+              for n in 1..=6 {
+                  assert_eq!(liquid_state(Some(n),true,false,true),(n,true));
+                  assert_eq!(liquid_state(Some(n),true,true,true),(n,false));
+                  assert_eq!(liquid_state(Some(n),true,false,false),(n,false));
+                  assert_eq!(liquid_state(Some(n),false,false,true),(0,false));
+              }
+              assert_eq!(liquid_state(None,true,false,true),(1,true));
+              assert_eq!(liquid_state(Some(0),true,false,true),(0,false));
+          }
+          """)
+          PY
+          rustc --edition=2024 --test /tmp/liquid.rs -o /tmp/liquid
+          /tmp/liquid
       - name: Test native CSS theme conversion
         working-directory: upstream
         run: |
@@ -301,9 +329,9 @@ jobs:
     runs-on: windows-2025
     timeout-minutes: 15
     steps:
-      - name: Use FastCord 2.0.4
+      - name: Use FastCord 2.0.5
         shell: bash
-        run: echo "FASTCORD_VERSION=2.0.4" >> "$GITHUB_ENV"
+        run: echo "FASTCORD_VERSION=2.0.5" >> "$GITHUB_ENV"
       - uses: actions/download-artifact@v8
         with:
           name: FastCord-Windows-x64
@@ -359,14 +387,14 @@ jobs:
           if-no-files-found: error
   publish:
     needs: smoke
-    if: (github.ref == 'refs/heads/main' || github.ref == 'refs/heads/v2-css-gif' || github.ref == 'refs/heads/css-import-expansion' || github.ref == 'refs/heads/liquid-ui' || github.ref == 'refs/heads/liquid-ui-fix') && github.repository == 'Dannfdezz/fastcord'
+    if: github.ref == 'refs/heads/release-2.0.5' && github.repository == 'Dannfdezz/fastcord'
     runs-on: ubuntu-latest
     permissions:
       contents: write
     steps:
-      - name: Use FastCord 2.0.4
+      - name: Use FastCord 2.0.5
         shell: bash
-        run: echo "FASTCORD_VERSION=2.0.4" >> "$GITHUB_ENV"
+        run: echo "FASTCORD_VERSION=2.0.5" >> "$GITHUB_ENV"
       - uses: actions/download-artifact@v8
         with:
           name: FastCord-Setup
@@ -399,6 +427,6 @@ jobs:
         run: |
           set -euo pipefail
           tag="v${FASTCORD_VERSION}"
-          gh release create "$tag" release/* --target "$GITHUB_SHA" --draft --title "FastCord $tag" --notes "Liquid UI en Ajustes → Apariencia. Seis bordes animados y onda rosa al pulsar. Incluye opción para desactivar."
+          gh release create "$tag" release/* --target "$GITHUB_SHA" --draft --title "FastCord $tag" --notes "Liquid UI funciona también con los temas predeterminados claros y oscuros. Mantiene el estilo elegido al cambiar de tema y respeta el movimiento reducido."
           gh api -X PUT "repos/$GH_REPO/contents/updates/keys/$tag.pub" -f branch=main -f message="Record update key for $tag [skip ci]" -f content="$(base64 -w0 "$RUNNER_TEMP/update.pub")" --silent
           gh release edit "$tag" --draft=false --latest
