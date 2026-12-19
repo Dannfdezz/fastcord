@@ -226,8 +226,29 @@ mod imported_design_tests {
     }
 }
 """
-assert css.count(marker) == 1
-css_path.write_text(css.replace(marker, extra + "\n" + marker))
+import_marker = "use sha2::{Digest, Sha256};"
+parser_marker = "#[cfg(test)]\nmod tests {"
+split = extra.index("fn set_shape_radius(")
+parser_extra, design_extra = extra[:split], extra[split:]
+parser_extra += r"""
+#[cfg(test)]
+mod imported_background_tests {
+    use super::*;
+    #[test]
+    fn reads_background_images_from_variables_and_surface_rules() {
+        let css = br##":root { --background-image: url('https://i.imgur.com/test.jpg'); }
+            .sidebar { background-image: var(--background-image); }"##;
+        let images = background_images(css);
+        assert!(images.iter().any(|(surface, url)| surface == "window" && url.contains("imgur.com")));
+        assert!(images.iter().any(|(surface, url)| surface == "sidebar" && url.contains("imgur.com")));
+    }
+}
+"""
+assert css.count(parser_marker) == 1
+assert css.count(import_marker) == 1
+css = css.replace(parser_marker, parser_extra + "\n" + parser_marker)
+css = css.replace(import_marker, import_marker + "\n" + design_extra)
+css_path.write_text(css)
 
 # Fetch and install only image URLs from known public theme/CDN hosts.
 remote_path = ui / "theme_remote.rs"
