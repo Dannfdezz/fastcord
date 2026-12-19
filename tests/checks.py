@@ -2,6 +2,7 @@
 from pathlib import Path
 src = Path("fastcord/big.py").read_text()
 exec(src[:src.index('edit("plugin_safe')] + 'stage="call/stage/mod.rs"\n' + src[src.index('# Toggle the same'):])
+exec(Path("../fastcord/css_assets.py").read_text())
 def between(path, start, end):
     text = path.read_text()
     i = text.index(start)
