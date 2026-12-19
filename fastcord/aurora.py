@@ -823,3 +823,13 @@ edit(UI/"status.rs", "        let mut name = row![", """        let face: Elemen
             _ => face.into(),
         };
         let mut name = row![""")
+
+# FastCord: expose the native wallpaper theme creator directly.
+edit(UI/"settings/theme_creator.rs", "pub enum Event {\n    Open,", "pub enum Event {\n    Open,\n    OpenPicture,")
+edit(UI/"settings/theme_creator.rs", "            Event::Open => {", "            Event::OpenPicture => {\n                self.open_creator(cx);\n                return self.creator.as_ref().map_or_else(Task::none, |creator| pick_picture(creator.generation));\n            }\n            Event::Open => {")
+edit(UI/"settings/theme_page.rs", "                action(theme, \"Importar desde archivo\", Kind::Plain,", "                action(theme, \"Elegir imagen de fondo\", Kind::Plain,\n                    Some(theme_message(Event::Creator(theme_creator::Event::OpenPicture)))),\n                action(theme, \"Importar desde archivo\", Kind::Plain,")
+edit(UI/"settings/theme_creator.rs", "\"Choose a picture for your theme\"", "\"Elige una imagen de fondo\"")
+edit(UI/"settings/theme_creator.rs", "\"Choose another picture\"", "\"Cambiar imagen de fondo\"")
+edit(UI/"settings/theme_creator.rs", "\"Choose a picture\"", "\"Elegir imagen de fondo\"")
+edit(UI/"settings/theme_creator.rs", "\"The picture goes behind FastCord, and its colours become the theme's.\"", "\"La imagen se aplica detrás de FastCord. Ajusta la transparencia, el brillo y el desenfoque y guarda tu tema.\"")
+edit(UI/"settings/theme_creator.rs", "\"Save theme\"", "\"Guardar tema\"")
