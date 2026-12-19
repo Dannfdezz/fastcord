@@ -439,11 +439,17 @@ edit(pictures, "    pub fn moving(self, url: &str, size: Size, at: Rectangle, co
         if !self.plays || self.layout.reduced_motion() || picture.animation.is_none() {
             return None;
         }
-        let still = self.fit(picture, at.width as u32, at.height as u32, cover);
+        let hover = self.plays_on_hover();
+        let still = if hover {
+            self.fit(picture, at.width as u32, at.height as u32, cover)
+        } else {
+            None
+        };
         Some(
             self.pictures
                 .animated(picture, size, at, cover, self.media_look())
-                .still(still),
+                .still(still)
+                .on_hover(hover),
         )
     }
 
