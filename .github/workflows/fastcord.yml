@@ -96,6 +96,7 @@ jobs:
           python3 ../fastcord/prepare.py
           python3 ../fastcord/updater.py
           python3 ../fastcord/big.py
+          python3 ../fastcord/css_assets.py
           git add -f assets/translations/*/LC_MESSAGES/yapfast-ui.po
           git add crates/yapfast-core/src/themes/css_import.rs
           git diff --check
