@@ -90,7 +90,7 @@ pub fn background_images(bytes: &[u8]) -> Vec<(String, String)> {
 }
 
 fn css_radius(value: &str) -> Option<f64> {
-    let mut numbers = value.split(|c: char| !(c.is_ascii_digit() || c == '.'))
+    let numbers = value.split(|c: char| !(c.is_ascii_digit() || c == '.'))
         .filter(|part| !part.is_empty())
         .filter_map(|part| part.parse::<f64>().ok());
     let amount = numbers.reduce(f64::max)?;
@@ -172,11 +172,14 @@ pub fn convert_css_with_images(
         if raw.len() as u64 > check::MAX_IMAGE_BYTES { continue; }
         let Ok(prepared) = creator::prepare_picture(&raw) else { continue };
         let digest = Sha256::digest(&prepared.jpeg).iter().map(|b| format!("{b:02x}")).collect::<String>();
-        let path = paths.entry(digest).or_insert_with(|| {
-            let path = format!("art/css-background-{}.jpg", paths.len().max(index));
+        let path = if let Some(path) = paths.get(&digest) {
+            path.clone()
+        } else {
+            let path = format!("art/css-background-{}.jpg", files.len());
             files.insert(PathBuf::from(&path), prepared.jpeg.clone());
+            paths.insert(digest, path.clone());
             path
-        }).clone();
+        };
         let art = manifest.as_object_mut().unwrap()
             .entry("art".to_owned()).or_insert_with(|| serde_json::json!({}));
         let art = art.as_object_mut().ok_or("El tema no es válido.")?;
