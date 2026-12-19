@@ -113,14 +113,13 @@ assert not m["check"](texts)
 p = Path("scripts/package-windows.py")
 s = p.read_text().replace('f"Yapfast-{version}', 'f"FastCord-{version}')
 i = s.index('        (package / "README.txt").write_text(')
-j = s.index('        (package / "FastCord.cmd").write_text(', i)
-guide = """FastCord para Windows 10 y 11 de 64 bits
+j = s.index('        (package / "FastCordV4.cmd").write_text(', i)
+guide = """FastCord V4 Prueba para Windows 10 y 11 de 64 bits
 
-Cierra CuelloCord o cualquier versión anterior, también en la bandeja del sistema.
-Extrae el ZIP completo en una carpeta y abre FastCord.exe. Mantén juntos los archivos.
-FastCord utiliza el mismo perfil de Windows que CuelloCord. Mantén la misma cuenta
-de Windows y la misma carpeta de datos. No cierres sesión antes de actualizar.
-Si Discord ha invalidado la sesión, tendrás que iniciar sesión de nuevo.
+Instala esta prueba en una carpeta independiente de FastCord estable.
+Extrae el ZIP completo en una carpeta y abre FastCordV4.exe. Mantén juntos los archivos.
+FastCord V4 utiliza su propia carpeta de datos y servicio de credenciales.
+Es posible que tengas que iniciar sesión de nuevo.
 Comparte únicamente el ZIP de distribución. Nunca envíes tus datos de usuario.
 
 Puedes cambiar el idioma en Ajustes de usuario > Idioma y hora.
@@ -128,7 +127,7 @@ Change the language under User Settings > Language & Time.
 Some translations are machine-assisted. Missing strings appear in English.
 StreamStretch estira las transmisiones estrechas al ancho del reproductor.
 Para desactivarlo, inicia la aplicación con YAPFAST_STRETCH_STREAMS=0.
-Si se cierra al arrancar, FastCord.cmd permite leer el error en la consola.
+Si se cierra al arrancar, FastCordV4.cmd permite leer el error en la consola.
 
 Basado en Yapfast, bajo la licencia GNU GPL v3 o posterior.
 Consulta LICENSE.txt, SOURCE.txt y la carpeta de licencias de terceros.
