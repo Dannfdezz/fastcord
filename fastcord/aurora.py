@@ -200,15 +200,98 @@ edit(UI/"app/view.rs",'    // As in Slint: the workspaces at the left, the centr
           }).into());
     }
     // As in Slint: the workspaces at the left, the centre label in the''')
-# Immersive voice: arrange real participants around a central speaking signal.
-# Existing stage logic is preserved for cameras, streams, focused tiles and small screens.
+# Immersive calls: streams use a large stage with participant cards below,
+# while voice-only calls keep a central speaking signal with an orbital strip.
+# Existing stage logic is preserved for cameras, focused tiles and small screens.
 stage=UI/"call/stage/mod.rs"
-edit(stage,'    let (tiles, content) = tiles(\n        slots.len(),','''    if focused.is_none() && !full && let Some(bounds) = aurora_orbit(app, &slots, size) {
-        return (slots, None, bounds, size.height);
+edit(stage,'    let (tiles, content) = tiles(\n        slots.len(),','''    if focused.is_none() && !full && let Some((bounds, content)) = aurora_layout(app, &slots, size) {
+        return (slots, None, bounds, content);
     }
     let (tiles, content) = tiles(
         slots.len(),''')
-edit(stage,'/// What the corner picture shows while the call is off screen.','''fn aurora_orbit(app: &App, slots: &[Slot], size: Size) -> Option<Vec<Rectangle>> {
+edit(stage,'/// What the corner picture shows while the call is off screen.','''fn aurora_layout(app: &App, slots: &[Slot], size: Size) -> Option<(Vec<Rectangle>, f32)> {
+    if !app.theme.id.starts_with("installed:com.fastcord.aurora.")
+        || !voice_panel(app)
+        || size.width < 530.0
+        || size.height < 330.0
+    {
+        return None;
+    }
+
+    let main = slots.iter().position(|slot| {
+        matches!(slot, Slot::OwnScreen | Slot::Stream(_))
+    });
+    let Some(main) = main else {
+        return aurora_orbit(app, slots, size).map(|bounds| (bounds, size.height));
+    };
+
+    let inset = 20.0;
+    let gap = 12.0;
+    let span = size.width - 2.0 * inset;
+    let others = slots.len().saturating_sub(1);
+    let strip_height = if others == 0 {
+        0.0
+    } else {
+        let strip_width = ((span - (others as f32 - 1.0) * gap) / others as f32)
+            .clamp(120.0, 192.0);
+        let strip_columns = ((span + gap) / (strip_width + gap))
+            .floor()
+            .min(others as f32)
+            .max(1.0) as usize;
+        let strip_rows = others.div_ceil(strip_columns);
+        let tile_height = strip_width * 9.0 / 16.0;
+        strip_rows as f32 * tile_height
+            + (strip_rows as f32 - 1.0).max(0.0) * gap
+    };
+    let strip_room = if others == 0 { 0.0 } else { strip_height + gap };
+    let top = inset;
+    let main_height = (size.height - top - strip_room - inset).max(160.0);
+    let mut bounds =
+        vec![Rectangle::new(iced::Point::new(0.0, size.height), Size::ZERO); slots.len()];
+    let round = |x: f32, y: f32, width: f32, height: f32| Rectangle {
+        x: x.round(),
+        y: y.round(),
+        width: width.round(),
+        height: height.round(),
+    };
+    bounds[main] = round(inset, top, span, main_height);
+
+    if others > 0 {
+        let strip_width = ((span - (others as f32 - 1.0) * gap) / others as f32)
+            .clamp(120.0, 192.0);
+        let tile_height = strip_width * 9.0 / 16.0;
+        let strip_columns = ((span + gap) / (strip_width + gap))
+            .floor()
+            .min(others as f32)
+            .max(1.0) as usize;
+        let strip_rows = others.div_ceil(strip_columns);
+        let strip_height = strip_rows as f32 * tile_height
+            + (strip_rows as f32 - 1.0).max(0.0) * gap;
+        let actual_width = strip_columns as f32 * strip_width
+            + (strip_columns as f32 - 1.0).max(0.0) * gap;
+        let first_x = (size.width - actual_width) / 2.0;
+        let strip_top = size.height - inset - strip_height;
+        let mut place = 0;
+        for (index, slot) in slots.iter().enumerate() {
+            if index == main {
+                continue;
+            }
+            let column = place % strip_columns;
+            bounds[index] = round(
+                first_x + column as f32 * (strip_width + gap),
+                strip_top + (place / strip_columns) as f32 * (tile_height + gap),
+                strip_width,
+                tile_height,
+            );
+            place += 1;
+        }
+    }
+
+    let content = size.height.max(top + main_height + strip_room + inset);
+    Some((bounds, content))
+}
+
+fn aurora_orbit(app: &App, slots: &[Slot], size: Size) -> Option<Vec<Rectangle>> {
     if !app.theme.id.starts_with("installed:com.fastcord.aurora.") ||
         !voice_panel(app) || !(3..=8).contains(&slots.len()) ||
         size.width < 530.0 || size.height < 330.0 {
@@ -247,6 +330,15 @@ edit(stage,'    for (place, (slot, bounds)) in slots.iter().zip(&tiles).enumerat
         layers = layers.push(pin(face).x(size.width/2.0-54.0).y(size.height/2.0-54.0));
     }
     for (place, (slot, bounds)) in slots.iter().zip(&tiles).enumerate() {''')
+# Keep the call leave action circular in Aurora while preserving the gel leave pill elsewhere.
+edit(stage,"fn call_controls(app: &App) -> Element<'_, Message> {",
+     """fn call_controls(app: &App) -> Element<'_, Message> {
+    let aurora = app.theme.id.starts_with("installed:com.fastcord.aurora.");""")
+edit(stage,'            (76.0, ROUND),',
+     '(if aurora { ROUND } else { 76.0 }, ROUND),')
+edit(stage,'.width(76)\n    .height(ROUND)',
+     '.width(if aurora { ROUND } else { 76.0 })\n    .height(ROUND)')
+
 # Keep update checks automatic, and allow explicit opt-in auto-install (no surprise restart).
 updates=UI/"updates.rs"
 edit(updates,'    if app.announce_updates && updates.shown(&choices).status != UpdateStatus::Checking {','''    let shown = updates.shown(&choices);
