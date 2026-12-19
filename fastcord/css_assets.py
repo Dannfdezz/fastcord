@@ -51,7 +51,7 @@ pub fn background_images(bytes: &[u8]) -> Vec<(String, String)> {
         if name.contains("sidebar") { "sidebar" }
         else if name.contains("member") { "members" }
         else if name.contains("chat") || name.contains("message") { "chat" }
-        else if name.contains("window") || name.contains("app") || name.contains("root") || name.contains("body") { "window" }
+        else if name.starts_with("--") || name.contains("window") || name.contains("app") || name.contains("root") || name.contains("body") { "window" }
         else { "chat" }
     };
     let mut found: Vec<(String, String)> = Vec::new();
