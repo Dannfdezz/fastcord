@@ -48,8 +48,18 @@ pub fn background_images(bytes: &[u8]) -> Vec<(String, String)> {
     }
     let surface = |name: &str| -> &'static str {
         let name = name.to_ascii_lowercase();
-        if name.contains("sidebar") { "sidebar" }
+        if name.contains("guild") || name.contains("server-list") || name.contains("rail") { "rail" }
+        else if name.contains("sidebar") || name.contains("channel-list") { "sidebar" }
         else if name.contains("member") { "members" }
+        else if name.contains("composer") || name.contains("textarea") { "composer" }
+        else if name.contains("setting") { "settings" }
+        else if name.contains("account") { "account" }
+        else if name.contains("modal") || name.contains("dialog") { "dialog" }
+        else if name.contains("menu") || name.contains("popout") { "menu" }
+        else if name.contains("profile") || name.contains("card") { "card" }
+        else if name.contains("header") { "header" }
+        else if name.contains("embed") { "embed" }
+        else if name.contains("call") || name.contains("voice") { "call" }
         else if name.contains("chat") || name.contains("message") { "chat" }
         else if name.starts_with("--") || name.contains("window") || name.contains("app") || name.contains("root") || name.contains("body") { "window" }
         else { "chat" }
@@ -57,7 +67,7 @@ pub fn background_images(bytes: &[u8]) -> Vec<(String, String)> {
     let mut found: Vec<(String, String)> = Vec::new();
     let mut add = |where_: &'static str, value: &str| {
         if let Some(url) = css_url(value, &variables, 8) {
-            if found.len() < 6 && !found.iter().any(|(slot, existing)| slot == where_ && existing == &url) {
+            if found.len() < 12 && !found.iter().any(|(slot, existing)| slot == where_ && existing == &url) {
                 found.push((where_.to_owned(), url));
             }
         }
@@ -71,8 +81,18 @@ pub fn background_images(bytes: &[u8]) -> Vec<(String, String)> {
     for block in clean.split('}') {
         let Some((selector, declarations)) = block.split_once('{') else { continue };
         let selector = selector.to_ascii_lowercase();
-        let target = if selector.contains("sidebar") { Some("sidebar") }
+        let target = if selector.contains("guild") || selector.contains("server-list") || selector.contains("rail") { Some("rail") }
+            else if selector.contains("sidebar") || selector.contains("channel-list") { Some("sidebar") }
             else if selector.contains("member") { Some("members") }
+            else if selector.contains("composer") || selector.contains("textarea") { Some("composer") }
+            else if selector.contains("setting") { Some("settings") }
+            else if selector.contains("account") { Some("account") }
+            else if selector.contains("modal") || selector.contains("dialog") { Some("dialog") }
+            else if selector.contains("menu") || selector.contains("popout") { Some("menu") }
+            else if selector.contains("profile") || selector.contains("card") { Some("card") }
+            else if selector.contains("header") { Some("header") }
+            else if selector.contains("embed") { Some("embed") }
+            else if selector.contains("call") || selector.contains("voice") { Some("call") }
             else if selector.contains("chat") || selector.contains("message") { Some("chat") }
             else if selector.contains(":root") || selector.contains("body") || selector.contains("appmount") { Some("window") }
             else { None };
@@ -167,8 +187,8 @@ pub fn convert_css_with_images(
     apply_native_css_styles(bytes, &mut manifest);
     let mut files = std::collections::BTreeMap::<PathBuf, Vec<u8>>::new();
     let mut paths = std::collections::BTreeMap::<String, String>::new();
-    for (index, (surface, raw)) in images.into_iter().take(6).enumerate() {
-        if !matches!(surface.as_str(), "window" | "chat" | "sidebar" | "members") { continue; }
+    for (surface, raw) in images.into_iter().take(12) {
+        if !matches!(surface.as_str(), "window" | "rail" | "sidebar" | "chat" | "members" | "account" | "card" | "dialog" | "composer" | "menu" | "actions" | "profile-pane" | "settings" | "embed" | "code" | "row-selected" | "card_over" | "header" | "label" | "footer" | "call" | "toast" | "tooltip" | "picker") { continue; }
         if raw.len() as u64 > check::MAX_IMAGE_BYTES { continue; }
         let Ok(prepared) = creator::prepare_picture(&raw) else { continue };
         let digest = Sha256::digest(&prepared.jpeg).iter().map(|b| format!("{b:02x}")).collect::<String>();
@@ -273,7 +293,7 @@ async fn fetch_css_backgrounds(
     let mut images = Vec::new();
     let mut seen = std::collections::BTreeSet::new();
     for (surface, raw) in yapfast_core::themes::css_import::background_images(css) {
-        if images.len() >= 6 { break; }
+        if images.len() >= 12 { break; }
         let Ok(mut url) = reqwest::Url::options().base_url(base.as_ref()).parse(raw.trim()) else { continue };
         url.set_fragment(None);
         if !css_image_host(&url) { continue; }
