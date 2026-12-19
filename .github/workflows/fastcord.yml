@@ -397,6 +397,6 @@ jobs:
         run: |
           set -euo pipefail
           tag="v${FASTCORD_VERSION}"
-          gh release create "$tag" release/* --target "$GITHUB_SHA" --draft --title "FastCord $tag" --notes "Importación de temas y apariencias desde archivos JSON/CSS y enlaces de BetterDiscord/GitHub, con conversión de colores y revisión. Webcam en Discord: objetivo 1080p a 60 FPS con modo compatible si el dispositivo no lo admite. Menú de voz: aislar, retirar aislamiento, expulsar y banear según tus permisos. Corrección del micrófono al salir, reconectar o cambiar de llamada: conserva el mute y el ensordecimiento anteriores. Se mantienen los sonidos personalizados, la vista en segundo plano, el estirado y las mejoras de captura del cursor."
+          gh release create "$tag" release/* --target "$GITHUB_SHA" --draft --title "FastCord $tag" --notes "Añade importación de temas y apariencias CSS desde archivo y URL, con resolución de @import y paleta compatible con FastCord. Permite usar GIF animados como avatar y banner, con vista previa animada en el editor. Conserva la búsqueda manual de actualizaciones."
           gh api -X PUT "repos/$GH_REPO/contents/updates/keys/$tag.pub" -f branch=main -f message="Record update key for $tag [skip ci]" -f content="$(base64 -w0 "$RUNNER_TEMP/update.pub")" --silent
           gh release edit "$tag" --draft=false --latest
