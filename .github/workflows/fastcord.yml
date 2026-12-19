@@ -1,8 +1,13 @@
-name: FastCord Canary (solo pruebas Windows x64)
+name: FastCord Aurora V3 - Windows x64 (desarrollo)
 on:
   workflow_dispatch:
+    inputs:
+      publish_prerelease:
+        description: 'Publicar una versión Aurora solo tras completar la revisión funcional'
+        type: boolean
+        default: false
   push:
-    branches: [v3-lab]
+    branches: [aurora-v3]
     paths:
       - '.github/workflows/fastcord.yml'
       - 'fastcord/**'
@@ -12,7 +17,7 @@ permissions:
   contents: read
 
 concurrency:
-  group: fastcord-v3-lab
+  group: fastcord-aurora-v3
   cancel-in-progress: false
 
 jobs:
@@ -36,6 +41,8 @@ jobs:
           ref: f7db7de244d9ca040517ae5795d03ea5fa268ff9
           path: upstream
           persist-credentials: false
+      - name: Install original Aurora art generator dependencies
+        run: sudo apt-get update -qq && sudo apt-get install -y python3-pil fonts-dejavu-core
       - name: Apply native renderer patch
         working-directory: upstream
         run: |
@@ -64,7 +71,7 @@ jobs:
                       t=t.replace('IconChoice::Default => Self::Default,','IconChoice::Default => image::load_from_memory_with_format(include_bytes!("../assets/icons/app/yapfast.ico"), ImageFormat::Ico).map(|img| Self::Custom(img.into_rgba8())).unwrap_or(Self::Default),')
                   if t!=s: p.write_text(t)
           p=Path('packaging/windows/yapfast.rc')
-          p.write_text(p.read_text().replace('Yapfast','FastCord Canary').replace('yapfast.exe','FastCord-Canary.exe').replace('VALUE "ProductName"',r'VALUE "CompanyName", "CUELLO\0"'+'\n            VALUE "ProductName"'))
+          p.write_text(p.read_text().replace('Yapfast','FastCord Aurora').replace('yapfast.exe','FastCord-Aurora.exe').replace('VALUE "ProductName"',r'VALUE "CompanyName", "CUELLO\0"'+'\n            VALUE "ProductName"'))
           p=Path('crates/yapfast-plugins/src/spawn.rs')
           p.write_text(p.read_text().replace('yapfast-plugins.exe','FastCord-plugins.exe'))
           p=Path('scripts/package-windows.py')
@@ -107,10 +114,14 @@ jobs:
           python3 ../fastcord/big.py
           python3 ../fastcord/css_assets.py
           python3 ../fastcord/liquid.py
-          grep -q 'FastCordV3Lab' crates/yapfast-core/src/lib.rs
-          grep -q 'FastCordV3Lab' src/main.rs
+          /usr/bin/python3 ../fastcord/aurora.py
+          git add -f src/aurora.rs src/aurora_assets.rs src/aurora_assets
+          grep -q 'FastCordAurora' crates/yapfast-core/src/lib.rs
+          grep -q 'FastCordAurora' src/main.rs
           grep -q 'liquid_favorite' crates/yapfast-iced/src/settings/appearance.rs
-          grep -q 'io.github.Dannfdezz.CuelloCord' crates/yapfast-discord/src/token.rs
+          grep -q 'io.github.Dannfdezz.FastCordAurora' crates/yapfast-discord/src/token.rs
+          grep -q 'aurora_opened' crates/yapfast-iced/src/shell.rs
+          grep -q 'aurora_tag' src/update.rs
           git add -f assets/translations/*/LC_MESSAGES/yapfast-ui.po
           git add crates/yapfast-core/src/themes/css_import.rs
           git diff --check
@@ -221,6 +232,18 @@ jobs:
           PY
           rustc --edition=2024 --test /tmp/liquid.rs -o /tmp/liquid
           /tmp/liquid
+      - name: Test Aurora release channel isolation
+        working-directory: upstream
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          s=Path('src/update.rs').read_text()
+          i=s.index('fn aurora_tag(')
+          j=s.index('/// Reads GitHub',i)
+          Path('/tmp/aurora-channel.rs').write_text(s[i:j])
+          PY
+          rustc --edition=2024 --test /tmp/aurora-channel.rs -o /tmp/aurora-channel
+          /tmp/aurora-channel
       - name: Test native CSS theme conversion
         working-directory: upstream
         run: |
@@ -357,7 +380,9 @@ jobs:
           $exe = Get-ChildItem -LiteralPath $dest -Recurse -Filter FastCord.exe | Select-Object -First 1
           if (-not $exe) { throw 'FastCord.exe was not packaged' }
           $process = Start-Process -FilePath $exe.FullName -ArgumentList '--smoke-test' -Wait -PassThru
-          exit $process.ExitCode
+          if ($process.ExitCode) { throw 'Smoke test failed' }
+          $themes = Start-Process -FilePath $exe.FullName -ArgumentList '--aurora-theme-check' -Wait -PassThru
+          if ($themes.ExitCode) { throw 'Aurora packaged themes failed validation' }
       - uses: actions/checkout@v7
         with:
           path: project
@@ -366,7 +391,7 @@ jobs:
         with:
           name: FastCord-Portable
           path: project/portable
-      - name: Build independent V3 installer and verify profile separation
+      - name: Build independent Aurora installer and verify profile separation
         working-directory: project
         shell: pwsh
         run: |
@@ -378,36 +403,82 @@ jobs:
             if ($LASTEXITCODE) {throw 'Installer compiler unavailable'}
           }
           New-Item -ItemType Directory -Path release | Out-Null
-          Rename-Item portable/FastCord.exe FastCord-Canary.exe
+          Rename-Item portable/FastCord.exe FastCord-Aurora.exe
           Remove-Item portable/FastCord.cmd
           @'
-          FastCord Canary · 3.0.0-alpha.1 · Windows x64
+          FastCord Aurora · 3.0.0-alpha.1 · Windows x64
 
           Edición experimental con ajustes y temas separados de FastCord estable.
-          Usa las cuentas ya vinculadas en FastCord para este usuario de Windows.
-          Cambiar de cuenta o cerrar sesión puede afectar a ambas versiones.
-          Al probarla, cierra la otra aplicación para evitar notificaciones duplicadas.
-
-          Abre Ajustes > Apariencia para personalizar Liquid UI.
-          Esta edición se distribuye por separado, sin actualizaciones de V2.
+          Cuenta, perfiles locales y actualizaciones separados de FastCord estable.
+          Inicia sesión en FastCord Aurora de forma independiente.
+          Abre Ajustes > Apariencia > Temas para elegir un tema Aurora.
+          Compilación de desarrollo: las funciones de tienda y misiones todavía abren Discord oficial.
+          No se publicó como versión estable ni final de Aurora.
           Basado en Yapfast, GPL v3 o posterior. Consulta LICENSE.txt y SOURCE.txt.
           '@ | Set-Content -Encoding utf8BOM portable/README.txt
           & $c /Qp "/DVersion=$v" fastcord/update.iss
           if ($LASTEXITCODE) {throw 'ISCC failed'}
           $dest = Join-Path $env:RUNNER_TEMP 'Pruebas V3 ñ'
-          $setup = (Get-Item release/FastCord-Canary-Setup.exe).FullName
+          $setup = (Get-Item release/FastCord-Aurora-$v-windows-x64-setup.exe).FullName
           $run = Start-Process $setup -Wait -PassThru -ArgumentList "/VERYSILENT /SUPPRESSMSGBOXES /NORESTART /DIR=`"$dest`""
           if ($run.ExitCode -or (Test-Path "$dest\FastCord.exe")) {throw 'V3 setup failed'}
-          foreach ($n in 'FastCord-Canary.exe','FastCord-plugins.exe') {
+          foreach ($n in 'FastCord-Aurora.exe','FastCord-plugins.exe') {
             if ((Get-FileHash "$dest\$n").Hash -ne (Get-FileHash "portable\$n").Hash) {throw $n}
           }
-          $app = Start-Process "$dest\FastCord-Canary.exe" -Wait -PassThru -ArgumentList '--smoke-test'
-          if ($app.ExitCode) {throw 'V3 failed to start'}
+          $app = Start-Process "$dest\FastCord-Aurora.exe" -Wait -PassThru -ArgumentList '--smoke-test'
+          if ($app.ExitCode) {throw 'Aurora failed to start'}
+          $themes = Start-Process "$dest\FastCord-Aurora.exe" -Wait -PassThru -ArgumentList '--aurora-theme-check'
+          if ($themes.ExitCode) {throw 'Themes failed validation'}
           if ((Get-Content "$dest\BUILD.json" -Raw | ConvertFrom-Json).version -ne $v) {throw 'Wrong build'}
           (Get-FileHash $setup).Hash | Out-File -Encoding ascii release/SHA256.txt
       - uses: actions/upload-artifact@v7
         with:
-          name: FastCord-Canary-Windows-x64
+          name: FastCord-Aurora-Development-Windows-x64
           path: project/release/*
           if-no-files-found: error
           compression-level: 0
+
+  publish_aurora:
+    needs: smoke
+    if: github.event_name == 'workflow_dispatch' && inputs.publish_prerelease && github.ref == 'refs/heads/aurora-v3' && github.repository == 'Dannfdezz/fastcord'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Record Aurora version
+        run: echo "FASTCORD_VERSION=3.0.0-alpha.1" >> "$GITHUB_ENV"
+      - uses: actions/download-artifact@v8
+        with:
+          name: FastCord-Aurora-Development-Windows-x64
+          path: release
+      - uses: actions/download-artifact@v8
+        with:
+          name: FastCord-Windows-x64
+          path: bundle
+      - name: Sign independent update
+        shell: bash
+        run: |
+          set -euo pipefail
+          sudo apt-get update -qq
+          sudo apt-get install -y minisign
+          cp bundle/*-source.zip release/
+          cd release
+          test -s "FastCord-Aurora-${FASTCORD_VERSION}-windows-x64-setup.exe"
+          sha256sum *.zip *.exe > SHA256SUMS.txt
+          key="$RUNNER_TEMP/aurora.key"
+          trap 'rm -f "$key"' EXIT
+          minisign -G -W -p "$RUNNER_TEMP/aurora.pub" -s "$key"
+          minisign -S -s "$key" -m SHA256SUMS.txt -t "FastCord v${FASTCORD_VERSION} SHA256SUMS.txt"
+          minisign -V -p "$RUNNER_TEMP/aurora.pub" -m SHA256SUMS.txt
+          sha256sum -c SHA256SUMS.txt
+      - name: Publish only Aurora prerelease (never latest)
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          tag="v${FASTCORD_VERSION}"
+          gh release create "$tag" release/* --target "$GITHUB_SHA" --draft --prerelease --latest=false --title "FastCord Aurora $tag" --notes "Edición de pruebas de FastCord Aurora. Independiente del canal estable; revisa las notas antes de instalar."
+          gh api -X PUT "repos/$GH_REPO/contents/updates/keys/$tag.pub" -f branch=aurora-v3 -f message="Record Aurora update key for $tag [skip ci]" -f content="$(base64 -w0 "$RUNNER_TEMP/aurora.pub")" --silent
+          gh release edit "$tag" --draft=false --prerelease --latest=false

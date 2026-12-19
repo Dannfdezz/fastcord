@@ -1,39 +1,39 @@
 [Setup]
-AppId={{AC628E59-34BA-4CE7-AE34-502DAAF38321}
-AppName=FastCord Canary
-AppPublisher=CUELLO
+AppId={{7D58C2BB-84B8-49EE-BC63-644B4D39CEF7}
+AppName=FastCord Aurora
+AppPublisher=FastCord
 AppVersion={#Version}
 VersionInfoVersion=3.0.0.1
 PrivilegesRequired=lowest
 ArchitecturesAllowed=x64compatible
 ArchitecturesInstallIn64BitMode=x64compatible
-DefaultDirName={localappdata}\Programs\FastCord-Canary
+DefaultDirName={localappdata}\Programs\FastCord-Aurora
 DisableDirPage=yes
 UsePreviousAppDir=no
 DisableProgramGroupPage=yes
 CloseApplications=no
 RestartApplications=no
-UninstallDisplayIcon={app}\FastCord-Canary.exe
+UninstallDisplayIcon={app}\FastCord-Aurora.exe
 Compression=lzma2/fast
 SolidCompression=no
 OutputDir=..\release
-OutputBaseFilename=FastCord-Canary-Setup
+OutputBaseFilename=FastCord-Aurora-{#Version}-windows-x64-setup
 InfoBeforeFile=..\portable\README.txt
 
 [Files]
 Source: "..\portable\*"; DestDir: "{app}"; Flags: ignoreversion recursesubdirs createallsubdirs
 
 [Icons]
-Name: "{autoprograms}\FastCord Canary"; Filename: "{app}\FastCord-Canary.exe"
-Name: "{autodesktop}\FastCord Canary"; Filename: "{app}\FastCord-Canary.exe"
+Name: "{autoprograms}\FastCord Aurora"; Filename: "{app}\FastCord-Aurora.exe"
+Name: "{autodesktop}\FastCord Aurora"; Filename: "{app}\FastCord-Aurora.exe"
 
 [Run]
-Filename: "{app}\FastCord-Canary.exe"; Description: "Abrir FastCord Canary"; Flags: nowait postinstall skipifsilent
+Filename: "{app}\FastCord-Aurora.exe"; Description: "Abrir FastCord Aurora"; Flags: nowait postinstall skipifsilent
 
 [Code]
 function PrepareToInstall(var NeedsRestart: Boolean): String;
 begin
   Result := '';
-  if FileExists(ExpandConstant('{app}\FastCord.exe')) then
+  if FileExists(ExpandConstant('{app}\FastCord.exe')) or FileExists(ExpandConstant('{app}\FastCord-Canary.exe')) then
     Result := 'Elige una carpeta separada de FastCord estable.';
 end;

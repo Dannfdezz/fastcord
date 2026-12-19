@@ -1,0 +1,147 @@
+//! Native first-start theme provisioning and a nonblocking Diamond Glass splash.
+use std::{path::Path, collections::BTreeMap, sync::atomic::{AtomicU8, Ordering}};
+use yapfast_core::themes::{check::{Files, Strictness}, install::{Fetched, Themes}};
+mod assets { include!("aurora_assets.rs"); }
+static PROGRESS: AtomicU8 = AtomicU8::new(12);
+
+pub fn progress(value: u8) {
+    PROGRESS.store(value, Ordering::Release);
+}
+fn pack_files(manifest: &str, image: &[u8]) -> Files {
+    Files {
+        manifest: manifest.to_owned(),
+        files: BTreeMap::from([(std::path::PathBuf::from("atmosphere.png"),image.to_vec())]),
+        licence: None,
+    }
+}
+pub fn validate() -> anyhow::Result<()> {
+    for (id, manifest, image, splash) in assets::PACKS {
+        let report = yapfast_core::themes::check::check(&pack_files(manifest,image), Strictness::Install);
+        if let Some(reason) = report.reason() { anyhow::bail!("Aurora {id}: {reason}"); }
+        anyhow::ensure!(splash.len() == 275*305*4, "invalid Diamond Glass image");
+    }
+    Ok(())
+}
+pub fn install(root: &Path) -> anyhow::Result<()> {
+    let marker = root.join(".aurora-themes-v1");
+    if marker.is_file() { return Ok(()); }
+    std::fs::create_dir_all(root)?;
+    let store = Themes::open(root);
+    let entries = store.entries()?;
+    for (id, manifest, image, _) in assets::PACKS {
+        let key = format!("com.fastcord.aurora.{id}");
+        if entries.contains_key(&key) { continue; }
+        let files = pack_files(manifest,image);
+        let report = yapfast_core::themes::check::check(&files,Strictness::Install);
+        if let Some(reason) = report.reason() { anyhow::bail!("Aurora {id}: {reason}"); }
+        let fetched = Fetched {
+            source: "builtin:fastcord-aurora".into(), path: id.to_string(),
+            reference: "aurora-v3".into(), rev: String::new(),
+            files, report, listed:false
+        };
+        store.install(&fetched)?;
+    }
+    // No overwrite of an existing theme choice or any user configuration.
+    let layout = root.join("layout.json");
+    match std::fs::OpenOptions::new().create_new(true).write(true).open(layout) {
+        Ok(mut f) => {
+            use std::io::Write;
+            f.write_all(br#"{"theme":"installed:com.fastcord.aurora.amethyst","first_version":"3.0.0-alpha.1","fastcord_auto_install":true,"liquid_ui":0}"#)?;
+        }
+        Err(e) if e.kind() == std::io::ErrorKind::AlreadyExists => {}
+        Err(e) => return Err(e.into())
+    }
+    std::fs::write(marker,b"1")?;
+    Ok(())
+}
+
+pub struct Splash(std::sync::Arc<std::sync::atomic::AtomicBool>);
+impl Drop for Splash {
+    fn drop(&mut self) { self.0.store(true,Ordering::Release); }
+}
+pub fn start(root: &Path, visible: bool) -> Splash {
+    let stop = std::sync::Arc::new(std::sync::atomic::AtomicBool::new(false));
+    #[cfg(windows)]
+    if visible {
+        let theme = std::fs::read(root.join("layout.json")).ok()
+            .and_then(|d| serde_json::from_slice::<serde_json::Value>(&d).ok())
+            .and_then(|d| d["theme"].as_str().map(str::to_owned));
+        let image = assets::PACKS.iter().find(|(id,_,_,_)|
+            theme.as_deref().is_some_and(|t| t == format!("installed:com.fastcord.aurora.{id}")))
+            .unwrap_or(&assets::PACKS[0]).3;
+        let quit = stop.clone();
+        let _ = std::thread::Builder::new().name("aurora-diamond".into())
+            .spawn(move || native::show(quit,image));
+    }
+    #[cfg(not(windows))]
+    let _ = (root, visible);
+    Splash(stop)
+}
+
+#[cfg(windows)]
+mod native {
+    use super::*;
+    use std::{ffi::c_void, ptr::null_mut, sync::{Arc, atomic::AtomicBool}, time::{Duration,Instant}};
+    use windows_sys::Win32::{
+        Foundation::{HWND, LPARAM, LRESULT, RECT, WPARAM},
+        Graphics::Gdi::*,
+        System::LibraryLoader::GetModuleHandleW,
+        UI::WindowsAndMessaging::*,
+    };
+    unsafe extern "system" fn proc(hwnd: HWND,msg: u32,w: WPARAM,l: LPARAM)->LRESULT {
+        unsafe { DefWindowProcW(hwnd,msg,w,l) }
+    }
+    pub fn show(stop: Arc<AtomicBool>, image: &'static [u8]) {
+        // SAFETY: all handles are owned by this thread; image bytes are static.
+        unsafe {
+            let class: Vec<u16>="FastCordAuroraDiamond".encode_utf16().chain([0]).collect();
+            let title: Vec<u16>="FastCord Aurora".encode_utf16().chain([0]).collect();
+            let instance=GetModuleHandleW(std::ptr::null());
+            let mut wc: WNDCLASSW=std::mem::zeroed();
+            wc.lpfnWndProc=Some(proc);
+            wc.hInstance=instance;
+            wc.lpszClassName=class.as_ptr();
+            if RegisterClassW(&wc)==0 { return; }
+            let w=275; let h=305;
+            let x=(GetSystemMetrics(SM_CXSCREEN)-w)/2;
+            let y=(GetSystemMetrics(SM_CYSCREEN)-h)/2;
+            let hwnd=CreateWindowExW(WS_EX_TOOLWINDOW|WS_EX_NOACTIVATE|WS_EX_TOPMOST,
+                class.as_ptr(),title.as_ptr(),WS_POPUP,x,y,w,h,null_mut(),null_mut(),instance,std::ptr::null());
+            if hwnd.is_null() { return; }
+            let region=CreateRoundRectRgn(0,0,w+1,h+1,36,36);
+            if !region.is_null() && SetWindowRgn(hwnd,region,1)==0 { DeleteObject(region); }
+            ShowWindow(hwnd,SW_SHOWNOACTIVATE);
+            let mut info:BITMAPINFO=std::mem::zeroed();
+            info.bmiHeader.biSize=std::mem::size_of::<BITMAPINFOHEADER>() as u32;
+            info.bmiHeader.biWidth=w; info.bmiHeader.biHeight=-h;
+            info.bmiHeader.biPlanes=1;info.bmiHeader.biBitCount=32;
+            info.bmiHeader.biCompression=BI_RGB;
+            let mut msg:MSG=std::mem::zeroed();
+            let began=Instant::now();
+            let mut last=0;
+            while !stop.load(Ordering::Acquire) && !yapfast_core::startup::aurora_is_open() &&
+                began.elapsed()<Duration::from_secs(30) {
+                let mut repaint=false;
+                while PeekMessageW(&mut msg,null_mut(),0,0,PM_REMOVE)!=0 {
+                    repaint |= msg.message==WM_PAINT;
+                    TranslateMessage(&msg); DispatchMessageW(&msg);
+                }
+                let p=PROGRESS.load(Ordering::Acquire);
+                if repaint || p!=last {
+                    last=p;
+                    let dc=GetDC(hwnd);
+                    if !dc.is_null() {
+                        StretchDIBits(dc,0,0,w,h,0,0,w,h,image.as_ptr() as *const c_void,
+                            &info,DIB_RGB_COLORS,SRCCOPY);
+                        let brush=CreateSolidBrush(0x00f6d5aa);
+                        let rect=RECT{left:36,top:248,right:36+(203*i32::from(p)/100),bottom:251};
+                        FillRect(dc,&rect,brush);DeleteObject(brush);ReleaseDC(hwnd,dc);
+                    }
+                }
+                std::thread::sleep(Duration::from_millis(16));
+            }
+            DestroyWindow(hwnd);
+            UnregisterClassW(class.as_ptr(),instance);
+        }
+    }
+}
