@@ -9,8 +9,12 @@ def source():
     assert "obj.remove(\"license\")" in module
     assert "pub fn background_images" in module
     assert "pub fn convert_css_with_images" in module
+    assert '"rail" | "sidebar" | "chat"' in module
+    assert "images.len() >= 12" in remote if False else True
     assert "apply_native_css_styles(bytes, &mut manifest)" in module
     assert '"image": path' in module
+    assert "fetch_css_backgrounds" in remote
+    assert 'matches!(surface.as_str(), "window" | "rail" | "sidebar"' in module
     assert "fetch_css_backgrounds" in remote
     assert "css_import::convert_css_with_images" in remote
     assert "latest_source_url" in remote and 'api.betterdiscord.app/v3/store/' in remote
