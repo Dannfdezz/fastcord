@@ -1299,7 +1299,7 @@ edit(native_camera, """  webrtc::VideoCaptureCapability wanted;
   return nullptr;""")
 
 # Import native packages and safe, converted CSS from BetterDiscord/Vencord.
-edit(core/"themes.rs", "pub mod creator;", "pub mod creator;\npub mod css_import;\npub mod css_assets;")
+edit(core/"themes.rs", "pub mod creator;", "pub mod creator;\npub mod css_import;")
 market = "settings/theme_marketplace.rs"
 edit(market, "    FindUrl,\n    FetchListed(String),", """    FindUrl,
     ImportLocal,
