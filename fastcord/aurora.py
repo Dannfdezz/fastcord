@@ -551,7 +551,7 @@ edit(UI/"profile/editor/mod.rs", """    let mut urls: Vec<String> = [
         profile.avatar.clone(),
         banner.map(str::to_owned),""", """    let moving_avatar = (ctx.look.theme.id.starts_with("installed:com.fastcord.aurora.")
         && ctx.plays && !ctx.layout.reduced_motion())
-        .then(|| profile.avatar.as_deref().and_then(looks::moving_avatar))
+        .then(|| profile.avatar.as_deref().and_then(crate::looks::moving_avatar))
         .flatten();
     let mut urls: Vec<String> = [
         profile.avatar.clone(),
