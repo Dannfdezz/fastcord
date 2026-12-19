@@ -357,7 +357,7 @@ jobs:
           if-no-files-found: error
   publish:
     needs: smoke
-    if: github.ref == 'refs/heads/main' && github.repository == 'Dannfdezz/fastcord'
+    if: (github.ref == 'refs/heads/main' || github.ref == 'refs/heads/v2-css-gif') && github.repository == 'Dannfdezz/fastcord'
     runs-on: ubuntu-latest
     permissions:
       contents: write
