@@ -2,7 +2,7 @@ name: FastCord Aurora (Windows x64)
 on:
   workflow_dispatch:
   push:
-    branches: [main, aurora-production]
+    branches: [main, aurora-production, experimental/warp-udp]
     paths:
       - '.github/workflows/fastcord.yml'
       - 'fastcord/**'
@@ -20,9 +20,9 @@ jobs:
     runs-on: ubuntu-26.04
     timeout-minutes: 180
     steps:
-      - name: FastCord Aurora 3.0.5
+      - name: FastCord Aurora 3.0.6 (VPN test)
         shell: bash
-        run: echo "FASTCORD_VERSION=3.0.5" >> "$GITHUB_ENV"
+        run: echo "FASTCORD_VERSION=3.0.6" >> "$GITHUB_ENV"
       - name: Free disk space
         run: sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL
       - name: Check out this patch
@@ -306,7 +306,7 @@ jobs:
     steps:
       - name: FastCord Aurora 3.0.5
         shell: bash
-        run: echo "FASTCORD_VERSION=3.0.5" >> "$GITHUB_ENV"
+        run: echo "FASTCORD_VERSION=3.0.6" >> "$GITHUB_ENV"
       - uses: actions/download-artifact@v8
         with:
           name: FastCord-Windows-x64
@@ -369,7 +369,7 @@ jobs:
     steps:
       - name: FastCord Aurora 3.0.5
         shell: bash
-        run: echo "FASTCORD_VERSION=3.0.5" >> "$GITHUB_ENV"
+        run: echo "FASTCORD_VERSION=3.0.6" >> "$GITHUB_ENV"
       - uses: actions/download-artifact@v8
         with:
           name: FastCord-Setup
