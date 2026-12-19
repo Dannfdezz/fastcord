@@ -7,6 +7,12 @@ def source():
     settings = Path("crates/yapfast-iced/src/settings/theme_marketplace.rs").read_text()
     assert "check::check(&files, check::Strictness::Install)" in module
     assert "obj.remove(\"license\")" in module
+    assert "pub fn background_images" in module
+    assert "pub fn convert_css_with_images" in module
+    assert "apply_native_css_styles(bytes, &mut manifest)" in module
+    assert '"image": path' in module
+    assert "fetch_css_backgrounds" in remote
+    assert "css_import::convert_css_with_images" in remote
     assert "latest_source_url" in remote and 'api.betterdiscord.app/v3/store/' in remote
     assert 'Some("theme")' in remote and 'Solo se pueden importar temas, no plugins.' in remote
     assert "theme_remote::local_theme(runtime, path)" in settings
