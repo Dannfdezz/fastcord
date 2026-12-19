@@ -1336,7 +1336,7 @@ edit(market, "                let repository = match Repository::parse(&self.url
 edit(market, 'form::field(theme, URL, "https://github.com/ada/vaporwave", &self.url)', 'form::field(theme, URL, "https://betterdiscord.app/themes/ClearVision", &self.url)')
 edit(market, 'form::heading(theme, "GITHUB REPOSITORY")', 'form::heading(theme, "URL DEL TEMA")')
 edit(market, "The address of a theme's public GitHub repository. A branch, tag or folder in the address works too.", "Pega el enlace de un tema de BetterDiscord, un CSS de GitHub/GitHub Pages o un repositorio nativo.")
-edit(market, "Straight from its repository, at the commit it's at now.", "Los CSS se convierten en colores nativos. No se ejecutan ni se cargan imágenes o fuentes externas.")
+edit(market, "Straight from its repository, at the commit it's at now.", "Los colores, fondos e imágenes compatibles se adaptan a las superficies nativas de FastCord. No se ejecuta CSS ni se cargan fuentes externas.")
 theme_page = "settings/theme_page.rs"
 edit(theme_page, "            self.theme_tabs(),\n        ];", """            self.theme_tabs(),
             row![
