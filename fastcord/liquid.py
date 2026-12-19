@@ -61,8 +61,7 @@ fx("        let now = Instant::now();\n        match event {",'''        let now
             shell.request_redraw();
         }
         match event {''')
-fx("                if self.running && state.animating(self, *at) {",'''                if self.running && self.liquid != 0 && (self.marked || state.hovered ||
-                    state.splash.is_some_and(|(start,_)| age(*at,start)<0.68)) {
+fx("                if self.running && state.animating(self, *at) {",'''                if self.running && self.liquid != 0 {
                     shell.request_redraw_at(crate::themes::next_tick(*at,1000/self.fps.min(30)));
                 }
                 if self.running && state.animating(self, *at) {''')
@@ -87,7 +86,7 @@ impl Effects {
                     Color::from_rgba(1.0,0.31,0.65,0.44*(1.0-u*u)),d/2.0);
             }
         }
-        if !self.marked && !s.hovered { return; }
+        if !self.running && !self.marked && !s.hovered { return; }
         let t=s.elapsed.as_secs_f32();
         let base=match self.liquid {
             4|6=>Color::from_rgb(0.35,0.88,0.89),
