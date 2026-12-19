@@ -597,6 +597,150 @@ edit(UI/"profile/editor/card.rs", """    let moving = profile.banner.as_deref()
                     None
                 }
             }));""")
+
+# FastCord Aurora search: find friends and DMs by nickname, display name,
+# Discord username or a short misspelling, instead of requiring exact text.
+edit(UI/"sidebar/rows.rs", "pub fn sidebar_in(", """fn fastcord_query_text(value: &str) -> String {
+    value
+        .trim()
+        .to_lowercase()
+        .chars()
+        .filter(|c| c.is_alphanumeric())
+        .collect()
+}
+
+fn fastcord_query_distance(left: &str, right: &str) -> usize {
+    let left: Vec<char> = left.chars().collect();
+    let right: Vec<char> = right.chars().collect();
+    let mut previous: Vec<usize> = (0..=right.len()).collect();
+    for (row, a) in left.iter().enumerate() {
+        let mut current = vec![row + 1];
+        for (column, b) in right.iter().enumerate() {
+            current.push(
+                if a == b {
+                    previous[column]
+                } else {
+                    (previous[column] + 1)
+                        .min(previous[column + 1] + 1)
+                        .min(current[column] + 1)
+                },
+            );
+        }
+        previous = current;
+    }
+    previous[right.len()]
+}
+
+fn fastcord_query_match(value: &str, query: &str) -> bool {
+    let haystack = fastcord_query_text(value);
+    let needle = fastcord_query_text(query);
+    if needle.is_empty() {
+        return true;
+    }
+    if haystack.contains(&needle) {
+        return true;
+    }
+    if needle.len() < 3 {
+        return false;
+    }
+    let distance_limit = if needle.len() <= 5 {
+        1
+    } else if needle.len() <= 10 {
+        2
+    } else {
+        3
+    };
+    haystack
+        .split_whitespace()
+        .any(|word| fastcord_query_distance(word, &needle) <= distance_limit)
+        || fastcord_query_distance(&haystack, &needle) <= distance_limit
+}
+
+fn fastcord_room_match(state: &AppState, room: &ChatRoom, query: &str) -> bool {
+    if fastcord_query_match(&room.name, query) {
+        return true;
+    }
+    room.person.as_deref().is_some_and(|id| {
+        state.friends.iter().any(|friend| {
+            friend.id == id
+                && (fastcord_query_match(&friend.name, query)
+                    || friend
+                        .nickname
+                        .as_deref()
+                        .is_some_and(|nickname| fastcord_query_match(nickname, query)))
+        })
+    })
+}
+
+pub fn sidebar_in(""")
+edit(UI/"sidebar/rows.rs",
+     ".filter(|room| room.name.to_lowercase().contains(&query))",
+     ".filter(|room| fastcord_room_match(state, room, &query))",
+     2)
+edit(UI/"sidebar/rows.rs",
+     "if !name.to_lowercase().contains(&query) {",
+     "if !fastcord_query_match(name, &query) {")
+
+edit(UI/"friends/mod.rs",
+     "fn friends_shown<'a>(ctx: crate::ctx::Ctx<'a>) -> Vec<&'a Friend> {",
+     """fn fastcord_friend_match(friend: &Friend, query: &str) -> bool {
+    let normalize = |value: &str| {
+        value
+            .trim()
+            .to_lowercase()
+            .chars()
+            .filter(|c| c.is_alphanumeric())
+            .collect::<String>()
+    };
+    let needle = normalize(query);
+    if needle.is_empty() {
+        return true;
+    }
+    let haystack = normalize(&friend.name);
+    if haystack.contains(&needle) {
+        return true;
+    }
+    if let Some(nickname) = friend.nickname.as_deref() {
+        if normalize(nickname).contains(&needle) {
+            return true;
+        }
+    }
+    let distance = |left: &str, right: &str| {
+        let left: Vec<char> = left.chars().collect();
+        let right: Vec<char> = right.chars().collect();
+        let mut previous: Vec<usize> = (0..=right.len()).collect();
+        for (row, a) in left.iter().enumerate() {
+            let mut current = vec![row + 1];
+            for (column, b) in right.iter().enumerate() {
+                current.push(
+                    if a == b {
+                        previous[column]
+                    } else {
+                        (previous[column] + 1)
+                            .min(previous[column + 1] + 1)
+                            .min(current[column] + 1)
+                    },
+                );
+            }
+            previous = current;
+        }
+        previous[right.len()]
+    };
+    if needle.len() < 3 {
+        return false;
+    }
+    let limit = if needle.len() <= 5 { 1 } else if needle.len() <= 10 { 2 } else { 3 };
+    distance(&haystack, &needle) <= limit
+        || friend.nickname.as_deref().is_some_and(|nickname| {
+            distance(&normalize(nickname), &needle) <= limit
+        })
+}
+
+fn friends_shown<'a>(ctx: crate::ctx::Ctx<'a>) -> Vec<&'a Friend> {""")
+edit(UI/"friends/mod.rs",
+     ".filter(|friend| query.is_empty() || friend.name.to_lowercase().contains(&query))",
+     ".filter(|friend| fastcord_friend_match(friend, &query))")
+
 edit(stage, "    if focused.is_none() && aurora_orbit(app, &slots, size).is_some() {", """    let orbital = focused.is_none() && aurora_orbit(app, &slots, size).is_some();
     if orbital {""")
 edit(stage, "focused == Some(place), full);", "focused == Some(place), full, orbital);")
