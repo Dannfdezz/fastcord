@@ -234,14 +234,18 @@ pub fn convert_css_with_images(
 mod imported_design_tests {
     use super::*;
     #[test]
-    fn imports_known_background_images_and_style_values() {
+    fn imports_backgrounds_across_native_fastcord_surfaces_and_style_values() {
         let css = br##":root { --background-image: url('https://i.imgur.com/test.jpg'); }
             .sidebar { background-image: var(--background-image); }
+            .guilds { background-image: url('https://i.imgur.com/rail.jpg'); }
+            .settings { background-image: url('https://i.imgur.com/settings.jpg'); }
+            .profile-card { background-image: url('https://i.imgur.com/card.jpg'); }
             .button { border-radius: 12px; }
             body { font-size: 16px; }"##;
         let images = background_images(css);
-        assert!(images.iter().any(|(surface, url)| surface == "window" && url.contains("imgur.com")));
-        assert!(images.iter().any(|(surface, url)| surface == "sidebar" && url.contains("imgur.com")));
+        for surface in ["window", "sidebar", "rail", "settings", "card"] {
+            assert!(images.iter().any(|(found, url)| found == surface && url.contains("imgur.com")), "missing {surface}");
+        }
         let mut manifest = serde_json::json!({});
         apply_native_css_styles(css, &mut manifest);
         assert_eq!(manifest["shape"]["button"]["radius"], 12.0);
