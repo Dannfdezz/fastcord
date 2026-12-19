@@ -22,7 +22,7 @@ jobs:
     steps:
       - name: FastCord V4 de prueba
         shell: bash
-        run: echo "FASTCORD_VERSION=4.0.0" >> "$GITHUB_ENV"
+        run: echo "FASTCORD_VERSION=4.0.1" >> "$GITHUB_ENV"
       - name: Free disk space
         run: sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL
       - name: Check out this patch
@@ -65,15 +65,15 @@ jobs:
                       t=t.replace('IconChoice::Default => Self::Default,','IconChoice::Default => image::load_from_memory_with_format(include_bytes!("../assets/icons/app/yapfast.ico"), ImageFormat::Ico).map(|img| Self::Custom(img.into_rgba8())).unwrap_or(Self::Default),')
                   if t!=s: p.write_text(t)
           p=Path('packaging/windows/yapfast.rc')
-          p.write_text(p.read_text().replace('Yapfast','FastCord').replace('yapfast.exe','FastCord.exe').replace('VALUE "ProductName"',r'VALUE "CompanyName", "CUELLO\0"'+'\n            VALUE "ProductName"'))
+          p.write_text(p.read_text().replace('Yapfast','FastCord').replace('yapfast.exe','FastCordV4.exe').replace('VALUE "ProductName"',r'VALUE "CompanyName", "CUELLO\0"'+'\n            VALUE "ProductName"'))
           p=Path('crates/yapfast-plugins/src/spawn.rs')
           p.write_text(p.read_text().replace('yapfast-plugins.exe','FastCord-plugins.exe'))
           p=Path('scripts/package-windows.py')
-          s=p.read_text().replace('package / "yapfast-plugins.exe"','package / "FastCord-plugins.exe"').replace('package / "yapfast.exe"','package / "FastCord.exe"')
+          s=p.read_text().replace('package / "yapfast-plugins.exe"','package / "FastCord-plugins.exe"').replace('package / "yapfast.exe"','package / "FastCordV4.exe"')
           s=s.replace('The source code of this build of Yapfast','FastCord by CUELLO. Modified 2026-12-18 (branding, translations, icon and StreamStretch). Based on Yapfast')
-          s=s.replace('run-yapfast.cmd','FastCord.cmd').replace('yapfast.exe %*','FastCord.exe %*').replace('Double-click yapfast.exe','Double-click FastCord.exe').replace('Yapfast exited','FastCord exited').replace('Yapfast{edition}', 'FastCord{edition}')
+          s=s.replace('run-yapfast.cmd','FastCordV4.cmd').replace('yapfast.exe %*','FastCordV4.exe %*').replace('Double-click yapfast.exe','Double-click FastCordV4.exe').replace('Yapfast exited','FastCord exited').replace('Yapfast{edition}', 'FastCord{edition}')
           p.write_text(s)
-          assert 'package / "FastCord.exe"' in s
+          assert 'package / "FastCordV4.exe"' in s
           assert 'package / "FastCord-plugins.exe"' in s
           # Preserve the original ICO colours in the shared client logo and taskbar.
           raw=Path('assets/icons/app/yapfast.ico').read_bytes()
@@ -263,7 +263,7 @@ jobs:
               files = {Path(key).name: key for key in package.namelist()}
               meta = json.loads(package.read(files["BUILD.json"]))
               assert meta["target"] == "x86_64-pc-windows-msvc"
-              assert hashlib.sha256(package.read(files["FastCord.exe"])).hexdigest() == meta["executable_sha256"]
+              assert hashlib.sha256(package.read(files["FastCordV4.exe"])).hexdigest() == meta["executable_sha256"]
               assert "FastCord-plugins.exe" in files
           source = next(folder.glob("*-source.zip"))
           assert hashlib.sha256(source.read_bytes()).hexdigest() == meta["source_archive_sha256"]
@@ -285,7 +285,7 @@ jobs:
                       dest=Path("portable",*Path(k).parts[1:]) if "/" in k else Path("portable",k)
                       dest.parent.mkdir(parents=True,exist_ok=True)
                       dest.write_bytes(z.read(k))
-          assert Path("portable/FastCord.exe").is_file()
+          assert Path("portable/FastCordV4.exe").is_file()
           PY
       - uses: actions/upload-artifact@v7
         with:
@@ -306,7 +306,7 @@ jobs:
     steps:
       - name: FastCord V4 de prueba
         shell: bash
-        run: echo "FASTCORD_VERSION=4.0.0" >> "$GITHUB_ENV"
+        run: echo "FASTCORD_VERSION=4.0.1" >> "$GITHUB_ENV"
       - uses: actions/download-artifact@v8
         with:
           name: FastCord-Windows-x64
@@ -316,8 +316,8 @@ jobs:
         run: |
           $dest = Join-Path $env:RUNNER_TEMP 'yapfast-streamstretch'
           Expand-Archive 'dist/FastCord-Windows-x64.zip' -DestinationPath $dest
-          $exe = Get-ChildItem -LiteralPath $dest -Recurse -Filter FastCord.exe | Select-Object -First 1
-          if (-not $exe) { throw 'FastCord.exe was not packaged' }
+          $exe = Get-ChildItem -LiteralPath $dest -Recurse -Filter FastCordV4.exe | Select-Object -First 1
+          if (-not $exe) { throw 'FastCordV4.exe was not packaged' }
           $process = Start-Process -FilePath $exe.FullName -ArgumentList '--smoke-test' -Wait -PassThru
           exit $process.ExitCode
       - uses: actions/checkout@v7
@@ -344,15 +344,15 @@ jobs:
           if ($LASTEXITCODE) {throw 'ISCC failed'}
           $dest = Join-Path $env:RUNNER_TEMP 'FastCord prueba ñ'
           New-Item -ItemType Directory -Path $dest | Out-Null
-          Set-Content "$dest\FastCord.exe" 'previous build'
+          Set-Content "$dest\FastCordV4.exe" 'previous build'
           Set-Content "$dest\profile-test.txt" 'keep'
           $setup = (Get-ChildItem release/*-setup.exe).FullName
           $run = Start-Process $setup -Wait -PassThru -ArgumentList "/VERYSILENT /SUPPRESSMSGBOXES /NORESTART /NOCLOSEAPPLICATIONS /DIR=`"$dest`""
           if ($run.ExitCode -or (Get-Content "$dest\profile-test.txt") -ne 'keep') {throw 'Update failed'}
-          foreach ($n in 'FastCord.exe','FastCord-plugins.exe','FastCord.cmd') {
+          foreach ($n in 'FastCordV4.exe','FastCord-plugins.exe','FastCordV4.cmd') {
             if ((Get-FileHash "$dest\$n").Hash -ne (Get-FileHash "portable\$n").Hash) {throw $n}
           }
-          $app = Start-Process "$dest\FastCord.exe" -Wait -PassThru -ArgumentList '--smoke-test'
+          $app = Start-Process "$dest\FastCordV4.exe" -Wait -PassThru -ArgumentList '--smoke-test'
           if ($app.ExitCode) {throw 'Updated client failed'}
           if ((Get-Content "$dest\BUILD.json" -Raw | ConvertFrom-Json).version -ne $v) {throw 'Wrong build'}
       - uses: actions/upload-artifact@v7

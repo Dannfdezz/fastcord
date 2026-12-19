@@ -863,3 +863,26 @@ edit(UI/"status.rs", "        let mut name = row![", """        let face: Elemen
         };
         let mut name = row![""")
 
+
+# FastCord: expose the native wallpaper theme creator directly.
+edit(UI/"settings/theme_creator.rs", "pub enum Event {\n    Open,", "pub enum Event {\n    Open,\n    OpenPicture,")
+edit(UI/"settings/theme_creator.rs", "            Event::Open => {", "            Event::OpenPicture => {\n                self.open_creator(cx);\n                return self.creator.as_ref().map_or_else(Task::none, |creator| pick_picture(creator.generation));\n            }\n            Event::Open => {")
+edit(UI/"settings/theme_page.rs", "                action(theme, \"Importar desde archivo\", Kind::Plain,", "                action(theme, \"Elegir imagen de fondo\", Kind::Plain,\n                    Some(theme_message(Event::Creator(theme_creator::Event::OpenPicture)))),\n                action(theme, \"Importar desde archivo\", Kind::Plain,")
+edit(UI/"settings/theme_creator.rs", "\"Choose a picture for your theme\"", "\"Elige una imagen de fondo\"")
+edit(UI/"settings/theme_creator.rs", "\"Choose another picture\"", "\"Cambiar imagen de fondo\"")
+edit(UI/"settings/theme_creator.rs", "\"Choose a picture\"", "\"Elegir imagen de fondo\"")
+edit(UI/"settings/theme_creator.rs", "\"The picture goes behind FastCord, and its colours become the theme's.\"", "\"La imagen se aplica detrás de FastCord. Ajusta la transparencia, el brillo y el desenfoque y guarda tu tema.\"")
+edit(UI/"settings/theme_creator.rs", "\"Save theme\"", "\"Guardar tema\"")
+
+# Standalone V4 identity and disabled stable registrations/updates.
+edit(CORE/"lib.rs", "ProjectDirs::from(\"io.github\", \"yapfast\", \"Yapfast\")", "ProjectDirs::from(\"io.github\", \"CUELLO\", \"FastCord V4 Prueba\")")
+edit(CORE/"session/store.rs", "const SERVICE: &str = \"io.github.Dannfdezz.CuelloCord\";", "const SERVICE: &str = \"io.github.Dannfdezz.FastCordV4\";")
+edit(Path("crates/yapfast-discord/src/token.rs"), "const SERVICE: &str = \"io.github.Dannfdezz.CuelloCord\";", "const SERVICE: &str = \"io.github.Dannfdezz.FastCordV4\";")
+edit(SRC/"main.rs", "const APP_ID: &str = \"io.github.Dannfdezz.CuelloCord\";", "const APP_ID: &str = \"io.github.Dannfdezz.FastCordV4\";")
+edit(SRC/"main.rs", "        if protocol::SUPPORTED {\n            protocol::refresh(&root);\n        }\n        autostart::refresh();", "        // Standalone V4 preview: leave stable client registrations alone.")
+edit(SRC/"desktop.rs", "fn updates(&self) -> Option<&dyn yapfast_iced::Updates> {\n        Some(self)\n    }", "fn updates(&self) -> Option<&dyn yapfast_iced::Updates> {\n        None\n    }")
+edit(SRC/"desktop.rs", "(crate::autostart::SUPPORTED && !self.preview).then(crate::autostart::mode)", "None")
+edit(SRC/"desktop.rs", "(crate::protocol::SUPPORTED && !self.preview)\n            .then(|| crate::protocol::discord_enabled(root))", "None")
+edit(SRC/"main.rs", "headline: format!(\"FastCord Aurora {}\", build.version()),", "headline: format!(\"FastCord V4 Prueba {}\", build.version()),")
+edit(SRC/"main.rs", "channel: \"Aurora V3\".to_owned(),", "channel: \"V4 Prueba\".to_owned(),")
+edit(SRC/"main.rs", "summary: format!(\"FastCord Aurora {}\", build.version()),", "summary: format!(\"FastCord V4 Prueba {}\", build.version()),")
