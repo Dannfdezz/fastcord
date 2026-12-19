@@ -147,3 +147,5 @@ impl Effects {
     }
 }
 ''')
+
+# Rebuild with the appearance picker fix.
