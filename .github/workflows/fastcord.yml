@@ -20,9 +20,9 @@ jobs:
     runs-on: ubuntu-26.04
     timeout-minutes: 180
     steps:
-      - name: Use FastCord 2.0.1
+      - name: Use FastCord 2.0.2
         shell: bash
-        run: echo "FASTCORD_VERSION=2.0.1" >> "$GITHUB_ENV"
+        run: echo "FASTCORD_VERSION=2.0.2" >> "$GITHUB_ENV"
       - name: Free disk space
         run: sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL
       - name: Check out this patch
@@ -300,9 +300,9 @@ jobs:
     runs-on: windows-2025
     timeout-minutes: 15
     steps:
-      - name: Use FastCord 2.0.1
+      - name: Use FastCord 2.0.2
         shell: bash
-        run: echo "FASTCORD_VERSION=2.0.1" >> "$GITHUB_ENV"
+        run: echo "FASTCORD_VERSION=2.0.2" >> "$GITHUB_ENV"
       - uses: actions/download-artifact@v8
         with:
           name: FastCord-Windows-x64
@@ -363,9 +363,9 @@ jobs:
     permissions:
       contents: write
     steps:
-      - name: Use FastCord 2.0.1
+      - name: Use FastCord 2.0.2
         shell: bash
-        run: echo "FASTCORD_VERSION=2.0.1" >> "$GITHUB_ENV"
+        run: echo "FASTCORD_VERSION=2.0.2" >> "$GITHUB_ENV"
       - uses: actions/download-artifact@v8
         with:
           name: FastCord-Setup
@@ -398,6 +398,6 @@ jobs:
         run: |
           set -euo pipefail
           tag="v${FASTCORD_VERSION}"
-          gh release create "$tag" release/* --target "$GITHUB_SHA" --draft --title "FastCord $tag" --notes "Amplía la importación de temas BetterDiscord CSS a la interfaz nativa: convierte colores, radios, tamaño de texto y fondos de imagen compatibles. Mantiene el CSS como datos seguros y omite reglas que FastCord no puede representar. Incluye la base de GIF de perfil/banner de v2.0.0."
+          gh release create "$tag" release/* --target "$GITHUB_SHA" --draft --title "FastCord $tag" --notes "Amplía la adaptación de temas BetterDiscord/Vencord a las superficies nativas de FastCord: incorpora fondos e imágenes compatibles en rail, chat, paneles, menús, ajustes, cabeceras, perfiles y llamada, además de estilos admitidos. No ejecuta CSS arbitrario ni elimina funciones existentes."
           gh api -X PUT "repos/$GH_REPO/contents/updates/keys/$tag.pub" -f branch=main -f message="Record update key for $tag [skip ci]" -f content="$(base64 -w0 "$RUNNER_TEMP/update.pub")" --silent
           gh release edit "$tag" --draft=false --latest
