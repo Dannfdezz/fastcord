@@ -439,7 +439,7 @@ edit(pictures, "    pub fn moving(self, url: &str, size: Size, at: Rectangle, co
         if !self.plays || self.layout.reduced_motion() || picture.animation.is_none() {
             return None;
         }
-        let hover = self.plays_on_hover();
+        let hover = false;
         let still = if hover {
             self.fit(picture, at.width as u32, at.height as u32, cover)
         } else {
@@ -757,3 +757,74 @@ edit(stage, '    tile = tile.surface(theme, "call");', '''    if orbital {
     } else {
         tile = tile.surface(theme, "call");
     }''')
+
+edit(UI/"profile/editor/page.rs", "fn picture_buttons<", """pub(super) fn picture_buttons<""")
+
+edit(UI/"profile/editor/page.rs", "ProfilePicture::Avatar => tr(\"Change Avatar\"),\n        ProfilePicture::Banner => tr(\"Change Banner\"),", """ProfilePicture::Avatar if core.animated() => "Cambiar avatar · GIF o imagen",
+        ProfilePicture::Banner if may => "Cambiar banner · GIF o imagen",
+        ProfilePicture::Avatar => tr("Change Avatar"),
+        ProfilePicture::Banner => tr("Change Banner"),""")
+
+edit(UI/"profile/editor/card.rs", "    if editor.colour_open {", """    for kind in [ProfilePicture::Avatar, ProfilePicture::Banner] {
+        body = body.push(super::page::picture_buttons(ctx, core, kind, ready));
+    }
+    if editor.colour_open {""")
+
+edit(UI/"profile/editor/mod.rs", "                            .add_filter(tr(\"Pictures\"), &[\"png\", \"jpg\", \"jpeg\", \"gif\", \"webp\"])", """                            .add_filter(tr("Pictures"), &["png", "jpg", "jpeg", "gif", "webp"])
+                            .add_filter("GIF animado", &["gif"])""")
+
+edit(UI/"profile/mod.rs", "        urls.extend(cosmetics.background(profile.banner.clone()));", """        urls.extend(cosmetics.background(profile.banner.clone()));
+        urls.extend(profile.avatar.clone());
+        if ctx.plays && !ctx.layout.reduced_motion() {
+            urls.extend(cosmetics.background(profile.banner.as_deref()).and_then(chat::moving_banner));
+            urls.extend(profile.avatar.as_deref().and_then(looks::moving_avatar));
+            urls.extend(cosmetics.decoration(profile.decoration.as_deref()).map(looks::animated_url));
+        }
+        urls.extend(cosmetics.decoration(profile.decoration.as_deref()).map(str::to_owned));""")
+
+edit(UI/"profile/body.rs", "pub(super) fn profile_avatar", """pub(crate) fn profile_avatar""")
+
+edit(UI/"profile/body.rs", "    let mut top = stack![", """    let mut banner = mouse_area(banner);
+    if let Some(url) = profile.banner.as_deref().filter(|url| background && url.starts_with("https://")) {
+        banner = banner.on_press(Message::Image(crate::image_viewer::Event::OpenAvatar(
+            profile.name.clone(), chat::moving_banner(url).unwrap_or_else(|| url.to_owned())
+        ))).interaction(iced::mouse::Interaction::Pointer);
+    }
+    let mut top = stack![""")
+
+edit(UI/"status.rs", "        let ring = inks.ground;", """        let mut banner_area = mouse_area(banner);
+        if let Some(url) = profile.and_then(|p| p.banner.as_deref()).filter(|url| background && url.starts_with("https://")) {
+            let full = yapfast_core::chat::moving_banner(url).unwrap_or_else(|| url.to_owned());
+            banner_area = banner_area.on_press(Message::Image(crate::image_viewer::Event::OpenAvatar(
+                account.name.clone(), full
+            ))).interaction(iced::mouse::Interaction::Pointer);
+        }
+        let ring = inks.ground;""")
+
+edit(UI/"status.rs", "        if let Some(picture) = card\n            .filter(|_| background)", """        let size = iced::Size::new(POPOVER, BANNER);
+        let animated = profile.and_then(|p| p.banner.as_deref())
+            .filter(|_| background)
+            .and_then(yapfast_core::chat::moving_banner)
+            .and_then(|url| self.cx.moving_profile_gif(&url, size, iced::Rectangle::with_size(size), true));
+        if let Some(frames) = animated {
+            banner = banner.push(frames.radius_each([8.0, 8.0, 0.0, 0.0]));
+        } else if let Some(picture) = card
+            .filter(|_| background)""")
+
+edit(UI/"status.rs", "            banner,\n            placed(account.viewable_avatar(face), 12.0, 36.0),", """            banner_area,
+            placed(account.viewable_avatar(face), 12.0, 36.0),""")
+
+edit(UI/"status.rs", "        let mut name = row![", """        let face: Element<'a, Message> = match card {
+            Some(shown) if shown.look.profile().avatar.is_some() => {
+                let mut portrait = stack![crate::profile::body::profile_avatar(
+                    self.cx, shown, 76.0, true, ring, crate::profile::Mode::Card
+                )];
+                if shown.look.presence.is_none()
+                    && let Some(dot) = self.cx.mark(Mark::Dot(status.indicator(), rgb(ring))) {
+                    portrait = portrait.push(placed(Pic::square(dot, DOT), 66.0, 65.0));
+                }
+                portrait.into()
+            }
+            _ => face.into(),
+        };
+        let mut name = row![""")

@@ -20,9 +20,9 @@ jobs:
     runs-on: ubuntu-26.04
     timeout-minutes: 180
     steps:
-      - name: FastCord Aurora 3.0.3
+      - name: FastCord Aurora 3.0.4
         shell: bash
-        run: echo "FASTCORD_VERSION=3.0.3" >> "$GITHUB_ENV"
+        run: echo "FASTCORD_VERSION=3.0.4" >> "$GITHUB_ENV"
       - name: Free disk space
         run: sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL
       - name: Check out this patch
@@ -304,9 +304,9 @@ jobs:
     runs-on: windows-2025
     timeout-minutes: 15
     steps:
-      - name: FastCord Aurora 3.0.3
+      - name: FastCord Aurora 3.0.4
         shell: bash
-        run: echo "FASTCORD_VERSION=3.0.3" >> "$GITHUB_ENV"
+        run: echo "FASTCORD_VERSION=3.0.4" >> "$GITHUB_ENV"
       - uses: actions/download-artifact@v8
         with:
           name: FastCord-Windows-x64
@@ -367,9 +367,9 @@ jobs:
     permissions:
       contents: write
     steps:
-      - name: FastCord Aurora 3.0.3
+      - name: FastCord Aurora 3.0.4
         shell: bash
-        run: echo "FASTCORD_VERSION=3.0.3" >> "$GITHUB_ENV"
+        run: echo "FASTCORD_VERSION=3.0.4" >> "$GITHUB_ENV"
       - uses: actions/download-artifact@v8
         with:
           name: FastCord-Setup
@@ -403,6 +403,6 @@ jobs:
         run: |
           set -euo pipefail
           tag="v${FASTCORD_VERSION}"
-          gh release create "$tag" release/* --target "$GITHUB_SHA" --draft --title "FastCord Aurora $tag" --notes "FastCord Aurora para Windows x64. Corrige la reproducción real de avatares y banners GIF y mejora la búsqueda de amigos y conversaciones con apodos, nombres de Discord y coincidencias aproximadas. Conserva el canal habitual de actualizaciones y mantiene la tienda y misiones enlazadas con Discord."
+          gh release create "$tag" release/* --target "$GITHUB_SHA" --draft --title "FastCord Aurora $tag" --notes "FastCord Aurora para Windows x64. Añade botones para elegir avatar y banner desde el editor, anima la vista rápida de cuenta y permite abrir el banner en el visor. Los GIF requieren los permisos correspondientes de Discord. Conserva el canal habitual de actualizaciones y mantiene la tienda y misiones enlazadas con Discord."
           gh api -X PUT "repos/$GH_REPO/contents/updates/keys/$tag.pub" -f branch=main -f message="Record update key for $tag [skip ci]" -f content="$(base64 -w0 "$RUNNER_TEMP/update.pub")" --silent
           gh release edit "$tag" --draft=false --latest
