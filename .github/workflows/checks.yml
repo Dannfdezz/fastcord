@@ -5,6 +5,7 @@ on:
       - 'tests/checks.py'
       - '.github/workflows/checks.yml'
       - 'fastcord/big.py'
+      - 'fastcord/css_assets.py'
   workflow_dispatch:
 permissions:
   contents: read
