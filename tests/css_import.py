@@ -4,6 +4,7 @@ import sys
 def source():
     module = Path("crates/yapfast-core/src/themes/css_import.rs").read_text()
     remote = Path("crates/yapfast-iced/src/theme_remote.rs").read_text()
+    adapter = Path("../fastcord/css_assets.py").read_text()
     settings = Path("crates/yapfast-iced/src/settings/theme_marketplace.rs").read_text()
     assert "check::check(&files, check::Strictness::Install)" in module
     assert "obj.remove(\"license\")" in module
@@ -14,6 +15,8 @@ def source():
     assert "apply_native_css_styles(bytes, &mut manifest)" in module
     assert '"image": path' in module
     assert "fetch_css_backgrounds" in remote
+    assert "images.len() >= 12" in adapter
+    assert '"window" | "rail" | "sidebar"' in adapter
     assert 'matches!(surface.as_str(), "window" | "rail" | "sidebar"' in module
     assert "fetch_css_backgrounds" in remote
     assert "css_import::convert_css_with_images" in remote
