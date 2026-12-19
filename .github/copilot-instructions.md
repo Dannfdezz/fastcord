@@ -119,3 +119,13 @@ No utilices información antigua del repositorio. Consulta siempre su estado act
 Si hay una compilación activa, evita duplicarla innecesariamente. Si falla, identifica y corrige el error real.
 
 Quiero continuar desarrollando FastCord desde este chat, sin tener que repetir todas estas instrucciones cada vez.
+
+## 9. Modo de trabajo autónomo y Pull Requests
+
+- Trabaja de principio a fin sin interrumpirme constantemente ni pedir confirmación para modificaciones rutinarias.
+- Ejecuta las herramientas, pruebas y compilaciones necesarias; corrige errores y vuelve a intentarlo.
+- Toma por tu cuenta las decisiones técnicas menores y no te detengas esperando que pulse «Create pull request».
+- Crea automáticamente una Pull Request para los cambios, comprueba los cambios y las pruebas y, si tienes permisos y todas las comprobaciones son correctas, intégrala en `main`.
+- Si el cambio corresponde a una actualización de FastCord, ejecuta el workflow oficial, corrige los errores y publica la release estable para el actualizador interno.
+- No dupliques compilaciones activas ni publiques versiones defectuosas.
+- Solicita mi intervención únicamente si existe un bloqueo real, faltan permisos o GitHub exige una autorización obligatoria, o hay riesgo para los datos, la seguridad o la aplicación.
