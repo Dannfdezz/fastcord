@@ -2,7 +2,7 @@ name: FastCord by CUELLO (Windows x64)
 on:
   workflow_dispatch:
   push:
-    branches: [main, v2-css-gif]
+    branches: [main, v2-css-gif, css-import-expansion]
     paths:
       - '.github/workflows/fastcord.yml'
       - 'fastcord/**'
@@ -20,9 +20,9 @@ jobs:
     runs-on: ubuntu-26.04
     timeout-minutes: 180
     steps:
-      - name: Use FastCord 2.0.0
+      - name: Use FastCord 2.0.1
         shell: bash
-        run: echo "FASTCORD_VERSION=2.0.0" >> "$GITHUB_ENV"
+        run: echo "FASTCORD_VERSION=2.0.1" >> "$GITHUB_ENV"
       - name: Free disk space
         run: sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL
       - name: Check out this patch
@@ -300,9 +300,9 @@ jobs:
     runs-on: windows-2025
     timeout-minutes: 15
     steps:
-      - name: Use FastCord 2.0.0
+      - name: Use FastCord 2.0.1
         shell: bash
-        run: echo "FASTCORD_VERSION=2.0.0" >> "$GITHUB_ENV"
+        run: echo "FASTCORD_VERSION=2.0.1" >> "$GITHUB_ENV"
       - uses: actions/download-artifact@v8
         with:
           name: FastCord-Windows-x64
@@ -358,14 +358,14 @@ jobs:
           if-no-files-found: error
   publish:
     needs: smoke
-    if: (github.ref == 'refs/heads/main' || github.ref == 'refs/heads/v2-css-gif') && github.repository == 'Dannfdezz/fastcord'
+    if: (github.ref == 'refs/heads/main' || github.ref == 'refs/heads/v2-css-gif' || github.ref == 'refs/heads/css-import-expansion') && github.repository == 'Dannfdezz/fastcord'
     runs-on: ubuntu-latest
     permissions:
       contents: write
     steps:
-      - name: Use FastCord 2.0.0
+      - name: Use FastCord 2.0.1
         shell: bash
-        run: echo "FASTCORD_VERSION=2.0.0" >> "$GITHUB_ENV"
+        run: echo "FASTCORD_VERSION=2.0.1" >> "$GITHUB_ENV"
       - uses: actions/download-artifact@v8
         with:
           name: FastCord-Setup
@@ -398,6 +398,6 @@ jobs:
         run: |
           set -euo pipefail
           tag="v${FASTCORD_VERSION}"
-          gh release create "$tag" release/* --target "$GITHUB_SHA" --draft --title "FastCord $tag" --notes "Añade importación de temas y apariencias CSS desde archivo y URL, con resolución de @import y paleta compatible con FastCord. Permite usar GIF animados como avatar y banner, con vista previa animada en el editor. Conserva la búsqueda manual de actualizaciones."
+          gh release create "$tag" release/* --target "$GITHUB_SHA" --draft --title "FastCord $tag" --notes "Amplía la importación de temas BetterDiscord CSS a la interfaz nativa: convierte colores, radios, tamaño de texto y fondos de imagen compatibles. Mantiene el CSS como datos seguros y omite reglas que FastCord no puede representar. Incluye la base de GIF de perfil/banner de v2.0.0."
           gh api -X PUT "repos/$GH_REPO/contents/updates/keys/$tag.pub" -f branch=main -f message="Record update key for $tag [skip ci]" -f content="$(base64 -w0 "$RUNNER_TEMP/update.pub")" --silent
           gh release edit "$tag" --draft=false --latest
