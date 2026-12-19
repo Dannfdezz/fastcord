@@ -118,7 +118,7 @@ fn apply_native_css_styles(bytes: &[u8], manifest: &mut serde_json::Value) {
     for block in clean.split('}') {
         let Some((selector, declarations)) = block.split_once('{') else { continue };
         let selector = selector.to_ascii_lowercase();
-        let mut target = if selector.contains("avatar") { Some("avatar") }
+        let target = if selector.contains("avatar") { Some("avatar") }
             else if selector.contains("button") { Some("button") }
             else if selector.contains("textarea") || selector.contains("input") || selector.contains("composer") { Some("field") }
             else if selector.contains("message") { Some("message") }
@@ -143,7 +143,6 @@ fn apply_native_css_styles(bytes: &[u8], manifest: &mut serde_json::Value) {
                     body_size = Some(size);
                 }
             }
-            target = target.take();
         }
     }
     if let Some(size) = body_size {
@@ -214,15 +213,15 @@ mod imported_design_tests {
     #[test]
     fn imports_known_background_images_and_style_values() {
         let css = br##":root { --background-image: url('https://i.imgur.com/test.jpg'); }
-            .sidebar { background-image: var(--background-image); border-radius: 12px; }
+            .sidebar { background-image: var(--background-image); }
+            .button { border-radius: 12px; }
             body { font-size: 16px; }"##;
         let images = background_images(css);
         assert!(images.iter().any(|(surface, url)| surface == "window" && url.contains("imgur.com")));
         assert!(images.iter().any(|(surface, url)| surface == "sidebar" && url.contains("imgur.com")));
         let mut manifest = serde_json::json!({});
         apply_native_css_styles(css, &mut manifest);
-        assert_eq!(manifest["shape"]["sidebar"]["radius"], serde_json::Value::Null);
-        assert_eq!(manifest["shape"]["radii"]["medium"], serde_json::Value::Null);
+        assert_eq!(manifest["shape"]["button"]["radius"], 12.0);
         assert_eq!(manifest["type"]["body"]["size"], 16.0);
     }
 }
