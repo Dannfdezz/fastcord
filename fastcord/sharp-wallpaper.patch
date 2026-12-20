@@ -1,0 +1,100 @@
+--- a/crates/yapfast-core/src/themes/creator.rs
++++ b/crates/yapfast-core/src/themes/creator.rs
+@@ -1341,7 +1341,7 @@
+             "glass".to_owned(),
+             json!({
+                 "surfaces": ["rail", "sidebar", "chat", "members", "account"],
+-                "blur": if picture { blur.max(8.0) } else { 24.0 },
++                "blur": if picture { blur } else { 24.0 },
+                 "opacity": opacity,
+                 "gap": 10,
+                 "radius": radius(spec.corners, 12.0, 24.0).min(32.0),
+--- a/crates/yapfast-iced/src/themes.rs
++++ b/crates/yapfast-iced/src/themes.rs
+@@ -1096,6 +1096,23 @@
+                     // are layers only: preserve their type/art/media, but
+                     // merge the palette currently edited in layout.json on
+                     // top, exactly as the Slint build's export/apply path does.
++                    // Older creator manifests forced blur to eight even when
++                    // Sharp was selected. Correct only this in memory, leaving
++                    // the saved package and every other theme field untouched.
++                    if custom.creator.as_ref().is_some_and(|spec|
++                        spec.picture.is_some()
++                            && spec.background == yapfast_core::themes::creator::Background::Picture
++                            && spec.glass && spec.blur == 0)
++                    {
++                        if let Ok(mut json) = serde_json::from_str::<serde_json::Value>(&files.manifest)
++                            && let Some(glass) = json.get_mut("art")
++                                .and_then(|art| art.get_mut("glass"))
++                                .and_then(|glass| glass.as_object_mut())
++                        {
++                            glass.insert("blur".into(), serde_json::json!(0));
++                            files.manifest = json.to_string();
++                        }
++                    }
+                     if custom.creator.is_none() {
+                         files.manifest =
+                             package::export_custom(custom, "", Some(&files.manifest))?;
+@@ -3219,7 +3236,7 @@
+     const SHRINK: u32 = yapfast_core::themes::check::art::GLASS_SHRINK;
+     // A reduced canvas for a 4K window is 960 wide; a fitted layer kept at
+     // this size serves any window without decoding again.
+-    const FIT_MOST: u32 = 1024;
++    let fit_most: u32 = if style.blur < 0.01 { 2048 } else { 1024 };
+     let ground = surface_ground(resolved, palette, ArtSurface::Window);
+     let [_, red, green, blue] = ground.to_be_bytes();
+     let filter = image::imageops::FilterType::Triangle;
+@@ -3269,9 +3286,9 @@
+                 filter,
+             )),
+             fit => {
+-                if picture.width() > FIT_MOST || picture.height() > FIT_MOST {
++                if picture.width() > fit_most || picture.height() > fit_most {
+                     picture = image::DynamicImage::ImageRgba8(picture)
+-                        .resize(FIT_MOST, FIT_MOST, filter)
++                        .resize(fit_most, fit_most, filter)
+                         .to_rgba8();
+                 }
+                 GlassLayer::Fit(fit, picture)
+@@ -3293,7 +3310,17 @@
+ ) -> yapfast_iced_kit::widgets::BlurredWindow {
+     const SHRINK: u32 = yapfast_core::themes::check::art::GLASS_SHRINK;
+     let window = glass_window(window);
+-    let size = ((window.0 / SHRINK).max(64), (window.1 / SHRINK).max(48));
++    // Zero blur needs a larger canvas to remain sharp. Keep tiled and
++    // fixed-size layers on the original sizing path and cap memory at 2048px.
++    let sharp = source.blur < 0.01
++        && source.layers.iter().all(|layer| matches!(layer, GlassLayer::Fit(_, _)));
++    let size = if sharp {
++        let scale = (2048.0 / window.0.max(window.1) as f32).min(1.0);
++        (((window.0 as f32 * scale).round() as u32).max(64),
++         ((window.1 as f32 * scale).round() as u32).max(48))
++    } else {
++        ((window.0 / SHRINK).max(64), (window.1 / SHRINK).max(48))
++    };
+     let [red, green, blue] = source.ground;
+     let mut canvas =
+         image::RgbaImage::from_pixel(size.0, size.1, image::Rgba([red, green, blue, 255]));
+@@ -3329,7 +3356,9 @@
+             }
+         }
+     }
+-    let canvas = image::imageops::fast_blur(&canvas, (source.blur / SHRINK as f32).max(0.5));
++    let canvas = if sharp { canvas } else {
++        image::imageops::fast_blur(&canvas, (source.blur / SHRINK as f32).max(0.5))
++    };
+     let (width, height) = canvas.dimensions();
+     let mut pixels = canvas.into_raw();
+     crate::paint::to_native(&mut pixels);
+--- a/crates/yapfast-iced/src/settings/theme_creator.rs
++++ b/crates/yapfast-iced/src/settings/theme_creator.rs
+@@ -1477,7 +1477,8 @@
+     }
+ 
+     fn handle(&self, blur: u8, glass: bool) -> Handle {
+-        let radius = ((f32::from(blur) * 0.48).round() as u8).max(if glass { 8 } else { 0 });
++        let radius = (f32::from(blur) * 0.48).round() as u8;
++        let _ = glass;
+         let mut cache = self.last.lock().unwrap_or_else(std::sync::PoisonError::into_inner);
+         if let Some((cached, handle)) = cache.as_ref()
+             && *cached == radius
