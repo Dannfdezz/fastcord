@@ -190,3 +190,41 @@ edit(viewer, '    let image = chat::moving_banner(&large).unwrap_or(large);','''
 edit(viewer, '''            let natural = if avatar.url.ends_with(chat::VIEW_AVATAR) {
                 Size::new(chat::VIEW_AVATAR_SIDE as f32, chat::VIEW_AVATAR_SIDE as f32)''','''            let natural = if avatar.url.ends_with(chat::VIEW_AVATAR) {
                 Size::new(256.0, 256.0)''')
+
+# Try the animated WebP used for avatars in the account banner too, then GIF.
+status = iced/'status.rs'
+edit(status, '''        let animated = profile.and_then(|p| p.banner.as_deref())
+            .filter(|_| background)
+            .and_then(yapfast_core::chat::moving_banner)
+            .and_then(|url| self.cx.moving_profile_gif(&url, size, iced::Rectangle::with_size(size), true));''', '''        let source = profile.and_then(|p| p.banner.as_deref()).filter(|_| background);
+        let at = iced::Rectangle::with_size(size);
+        let animated = source.and_then(crate::looks::moving_account_banner)
+            .and_then(|url| self.cx.moving_profile_gif(&url, size, at, true))
+            .or_else(|| source.and_then(yapfast_core::chat::moving_banner)
+                .and_then(|url| self.cx.moving_profile_gif(&url, size, at, true)));''')
+profile = iced/'profile/mod.rs'
+edit(profile, '''        if ctx.plays && !ctx.layout.reduced_motion() {
+            urls.extend(cosmetics.background(profile.banner.as_deref()).and_then(chat::moving_banner));''', '''        if ctx.plays && !ctx.layout.reduced_motion() {
+            urls.extend(cosmetics.background(profile.banner.as_deref()).and_then(crate::looks::moving_account_banner));
+            urls.extend(cosmetics.background(profile.banner.as_deref()).and_then(chat::moving_banner));''')
+with looks.open('a') as f:
+    f.write(r'''
+
+/// The animated WebP of an account banner, if Discord marks it animated.
+pub fn moving_account_banner(url: &str) -> Option<String> {
+    if !url.contains("/banners/") { return None; }
+    let (path, suffix) = url.split_at(url.find('?').unwrap_or(url.len()));
+    let (start, extension) = path.rsplit_once('.')?;
+    if !start.rsplit('/').next()?.starts_with("a_") ||
+       !matches!(extension, "png" | "webp" | "gif" | "jpg" | "jpeg") { return None; }
+    let separator = if suffix.is_empty() { '?' } else { '&' };
+    Some(format!("{start}.webp{suffix}{separator}animated=true"))
+}
+#[cfg(test)]
+#[test]
+fn account_banner_webp_address() {
+    assert_eq!(moving_account_banner("https://cdn.discordapp.com/banners/1/a_hash.png?size=600").as_deref(),
+        Some("https://cdn.discordapp.com/banners/1/a_hash.webp?size=600&animated=true"));
+    assert_eq!(moving_account_banner("https://cdn.discordapp.com/banners/1/still.png"), None);
+}
+''')
