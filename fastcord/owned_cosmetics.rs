@@ -198,18 +198,28 @@ pub fn confirm_global_change(profile: &Value, own_user_id: &str, kind: Kind, sel
             let Some(metadata) = profile.get("user_profile").and_then(Value::as_object) else { return false };
             let Some(actual) = metadata.get("collectibles") else { return false };
             let mut ids = Vec::new();
+            let mut chosen = None;
+            let target = if kind == Kind::Effect { 1 } else { 3 };
             match actual {
                 Value::Null => {},
                 Value::Array(items) if items.len() <= 16 => for item in items {
                     let Some(id) = sku(item.get("sku_id")) else { return false };
+                    let Some(item_type) = item.get("type").and_then(Value::as_u64) else { return false };
+                    if item_type == target { if chosen.is_some() { return false; } chosen = Some(id); }
                     ids.push(id);
                 },
                 _ => return false,
             }
-            if let Some(id) = sku(metadata.get("profile_effect").and_then(|effect| effect.get("id"))) && !ids.contains(&id) { ids.push(id); }
+            if let Some(id) = sku(metadata.get("profile_effect").and_then(|effect| effect.get("id"))) {
+                if kind == Kind::Effect {
+                    if chosen.is_some_and(|existing| existing != id) { return false; }
+                    chosen = Some(id);
+                }
+                if !ids.contains(&id) { ids.push(id); }
+            }
             let Some(mut wanted) = expected.iter().map(|value| sku(Some(value))).collect::<Option<Vec<_>>>() else { return false };
             ids.sort_unstable(); wanted.sort_unstable();
-            ids == wanted
+            chosen == selected && ids == wanted
         }
     }
 }
@@ -224,6 +234,7 @@ mod readback_tests {
         let saved = json!({"user":{"id":"1"},"user_profile":{"collectibles":[{"type":1,"sku_id":"8"},{"type":91,"sku_id":"7"}]}});
         assert!(confirm_global_change(&saved,"1",Kind::Effect,Some(8),&requested));
         assert!(!confirm_global_change(&saved,"2",Kind::Effect,Some(8),&requested));
+        assert!(!confirm_global_change(&saved,"1",Kind::Frame,Some(8),&requested));
         assert!(!confirm_global_change(&saved,"1",Kind::Effect,Some(8),&json!({"collectibles_sku_ids":["8"]})));
         assert!(!confirm_global_change(&saved,"1",Kind::Avatar,None,&json!({})));
         assert!(confirm_global_change(&json!({"user":{"id":"1","avatar_decoration_data":null}}),"1",Kind::Avatar,None,&json!({})));
