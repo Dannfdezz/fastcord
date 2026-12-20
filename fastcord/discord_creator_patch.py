@@ -2,12 +2,14 @@ from pathlib import Path
 
 ui = Path("crates/yapfast-iced/src/settings/theme_creator.rs")
 core = Path("crates/yapfast-core/src/themes/creator.rs")
+package = Path("crates/yapfast-core/src/themes/package.rs")
 
 def edit(path, old, new):
     s = path.read_text()
     assert s.count(old) == 1, (str(path), old[:100], s.count(old))
     path.write_text(s.replace(old, new))
 
+edit(package, 'pub const BRUSHES: [&str; 6] = ["rail", "sidebar", "chat", "panel", "raised", "accent"];', 'pub const BRUSHES: [&str; 7] = ["rail", "sidebar", "chat", "panel", "raised", "accent", "stage"];')
 edit(core, "    pub accent: u32,\n    /// The colour whose hue", """    pub accent: u32,
     /// Custom gradient stops are optional for backwards compatibility.
     pub gradient_colours: Vec<u32>,
@@ -34,7 +36,7 @@ edit(core, '''    let mut theme = json!({
             format!("#{:02X}{:02X}{:02X}", ch(0), ch(1), ch(2))
         }).collect();
         let gradient = format!("linear({}deg, {})", spec.gradient_angle % 360, stops.join(", "));
-        for token in ["rail", "sidebar", "panel", "chat", "raised"] {
+        for token in ["rail", "sidebar", "panel", "chat", "raised", "stage"] {
             colours.insert(token.to_owned(), Value::String(gradient.clone()));
         }
         // Every stop must remain readable, not just the original solid surface.
