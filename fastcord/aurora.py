@@ -147,7 +147,7 @@ for id,name,a,b in themes:
     base=(240,242,245) if id in LIGHT_THEMES else (12,15,20)
     surface=lambda t: hx(mix(base,a,t))
     # Palette uses bright accent with dark on-accent text for contrast.
-    accent=hx(mix(a,(30,35,65),.45)) if id in LIGHT_THEMES else hx(mix(a,(255,255,255),.35))
+    accent="#344A83" if id in LIGHT_THEMES else "#B9C9FF"
     edge=hx(mix((45,46,72),a,.4))
     colours={
       "rail":surface(.035),"sidebar":surface(.065),"panel":surface(.10),
@@ -156,7 +156,7 @@ for id,name,a,b in themes:
       "active":surface(.28),"row-hover":surface(.13),"line":edge,"edge":edge,
       "outline":edge,"outline-chat":edge,"outline-field":edge,
       "text":"#F5F5FF","secondary":"#CECEE7","muted":"#AFB5D0",
-      "accent":accent,"accent-hover":hx(mix(a,(255,255,255),.45)),"on-accent":"#101323",
+      "accent":accent,"accent-hover":"#253864" if id in LIGHT_THEMES else "#DBE4FF","on-accent":"#101323",
       "accent-text":accent,"link":"#9FCBFF","row-selected":surface(.24),"row-selected-text":"#F5F5FF",
       "composer":surface(.125),"members":surface(.085),"account":surface(.13),
       "menu":surface(.16),"tooltip":surface(.16),"pill":accent,
