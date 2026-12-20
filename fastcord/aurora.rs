@@ -23,15 +23,12 @@ pub fn validate() -> anyhow::Result<()> {
     Ok(())
 }
 pub fn install(root: &Path) -> anyhow::Result<()> {
-    let marker = root.join(".aurora-themes-v4");
-    let upgrading = root.join(".aurora-themes-v1").is_file();
+    let marker = root.join(".fastcord-gradient-themes-v1");
     if marker.is_file() { return Ok(()); }
     std::fs::create_dir_all(root)?;
     let store = Themes::open(root);
     let entries = store.entries()?;
     for (id, manifest, image, _) in assets::PACKS {
-        // Respect previously removed V3 themes when upgrading an existing profile.
-        if upgrading && !id.starts_with("v4-") { continue; }
         let key = format!("com.fastcord.aurora.{id}");
         if entries.contains_key(&key) { continue; }
         let files = pack_files(manifest,image);
@@ -39,17 +36,38 @@ pub fn install(root: &Path) -> anyhow::Result<()> {
         if let Some(reason) = report.reason() { anyhow::bail!("Aurora {id}: {reason}"); }
         let fetched = Fetched {
             source: "builtin:fastcord-aurora".into(), path: id.to_string(),
-            reference: "aurora-v4".into(), rev: String::new(),
+            reference: "gradient-v1".into(), rev: String::new(),
             files, report, listed:false
         };
         store.install(&fetched)?;
+    }
+    // Remove only the ten shipped Aurora themes, preserving user imports.
+    let old = ["amethyst","ocean","crimson","diamond","sunset","obsidian",
+        "rose-gold","v4-neon-city","v4-frozen-forest","v4-red-eclipse"];
+    let layout_path = root.join("layout.json");
+    if let Ok(data) = std::fs::read(&layout_path)
+        && let Ok(mut layout) = serde_json::from_slice::<serde_json::Value>(&data)
+        && let Some(name) = layout.get("theme").and_then(|v| v.as_str())
+        && let Some(id) = name.strip_prefix("installed:com.fastcord.aurora.")
+        && old.contains(&id)
+        && entries.get(&format!("com.fastcord.aurora.{id}"))
+            .is_some_and(|entry| entry.source == "builtin:fastcord-aurora")
+    {
+        layout["theme"] = serde_json::Value::String("installed:com.fastcord.aurora.neon-nights".into());
+        std::fs::write(&layout_path, serde_json::to_vec_pretty(&layout)?)?;
+    }
+    for id in old {
+        let key = format!("com.fastcord.aurora.{id}");
+        if entries.get(&key).is_some_and(|entry| entry.source == "builtin:fastcord-aurora") {
+            store.uninstall(&key)?;
+        }
     }
     // No overwrite of an existing theme choice or any user configuration.
     let layout = root.join("layout.json");
     match std::fs::OpenOptions::new().create_new(true).write(true).open(layout) {
         Ok(mut f) => {
             use std::io::Write;
-            f.write_all(br#"{"theme":"installed:com.fastcord.aurora.v4-neon-city","first_version":"4.0.2","fastcord_auto_install":true,"liquid_ui":1}"#)?;
+            f.write_all(br#"{"theme":"installed:com.fastcord.aurora.neon-nights","first_version":"4.0.2","fastcord_auto_install":true,"liquid_ui":1}"#)?;
         }
         Err(e) if e.kind() == std::io::ErrorKind::AlreadyExists => {}
         Err(e) => return Err(e.into())

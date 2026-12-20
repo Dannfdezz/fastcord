@@ -16,17 +16,48 @@ def edit(path, old, new, n=1):
     p.write_text(s.replace(old, new))
 
 themes = [
-    ("amethyst", "Amethyst", (129, 83, 240), (56, 205, 244)),
-    ("ocean", "Ocean", (46, 147, 234), (61, 226, 189)),
-    ("crimson", "Crimson", (223, 64, 106), (255, 164, 112)),
-    ("diamond", "Diamond", (148, 183, 255), (134, 247, 241)),
-    ("sunset", "Sunset", (235, 119, 108), (172, 104, 239)),
-    ("obsidian", "Obsidian", (115, 128, 167), (108, 180, 193)),
-    ("rose-gold", "Rose Gold", (222, 130, 177), (255, 199, 157)),
-    ("v4-neon-city", "V4 · Neon City", (125, 68, 238), (29, 215, 241)),
-    ("v4-frozen-forest", "V4 · Frozen Forest", (75, 141, 200), (58, 211, 176)),
-    ("v4-red-eclipse", "V4 · Red Eclipse", (224, 52, 78), (250, 133, 87)),
+    ("mint", "Menta", (160,221,202), (214,236,168)),
+    ("peach", "Melocotón", (255,223,159), (249,184,182)),
+    ("pastel-sky", "Cielo pastel", (173,207,229), (181,161,205)),
+    ("lemon", "Limón", (206,241,207), (255,230,212)),
+    ("rose-sand", "Arena rosa", (219,169,184), (222,221,166)),
+    ("pink-lavender", "Rosa lavanda", (248,197,213), (209,222,255)),
+    ("ice-mint", "Hielo menta", (202,227,251), (215,243,210)),
+    ("cream", "Crema", (248,238,206), (234,238,218)),
+    ("copper-violet", "Violeta cobre", (74,42,128), (185,100,54)),
+    ("prism", "Prisma", (103,26,159), (20,142,211)),
+    ("forest", "Bosque", (22,66,50), (131,125,65)),
+    ("red-black", "Rojo y negro", (95,0,9), (0,0,0)),
+    ("midnight-violet", "Medianoche violeta", (18,9,65), (53,38,127)),
+    ("terracotta", "Terracota", (126,65,56), (115,48,57)),
+    ("dusk", "Crepúsculo", (62,47,63), (129,153,191)),
+    ("evergreen", "Verde gris", (55,90,75), (76,119,108)),
+    ("neon-nights", "Noches de neón", (0,66,60), (79,24,76)),
+    ("teal-magenta", "Turquesa magenta", (0,127,126), (151,35,111)),
+    ("ember", "Rojo naranja", (131,19,69), (232,150,0)),
+    ("aurora-sea", "Aurora marina", (9,46,109), (3,153,127)),
+    ("bronze", "Bronce", (76,60,37), (145,118,57)),
+    ("deep-blue", "Azul profundo", (5,16,96), (42,49,194)),
+    ("sunset-promo", "Atardecer", (102,0,199), (241,117,43)),
 ]
+LIGHT_THEMES = {"mint","peach","pastel-sky","lemon","rose-sand","pink-lavender","ice-mint","cream"}
+def gradient(id, a, b):
+    # A single continuous vertical wash under the transparent interface.
+    img=Image.new("RGB",(640,360))
+    pix=img.load()
+    light=id in LIGHT_THEMES
+    for y in range(360):
+        t=y/359
+        for x in range(640):
+            u=x/639
+            if id == "red-black":
+                rgb=tuple(round(a[i]*(1-u)*0.37*(1-.38*t)) for i in range(3))
+            else:
+                col=tuple(a[i]*(1-t)+b[i]*t for i in range(3))
+                factor=(0.91 if light else 0.26)*(1-0.16*u)
+                rgb=tuple(max(0,min(255,round((255 if light else 0)*(0.08 if light else 0)+v*factor))) for v in col)
+            pix[x,y]=rgb
+    return img
 def hx(rgb): return "#" + "".join(f"{v:02x}" for v in rgb)
 def mix(a, b, t): return tuple(round(x*(1-t)+y*t) for x,y in zip(a,b))
 def scene(w,h,a,b):
@@ -113,10 +144,10 @@ def splash(a,b):
     return im.convert("RGB").resize((W,H),Image.Resampling.LANCZOS)
 bundle=[]
 for id,name,a,b in themes:
-    base=(12,15,28)
+    base=(240,242,245) if id in LIGHT_THEMES else (12,15,20)
     surface=lambda t: hx(mix(base,a,t))
     # Palette uses bright accent with dark on-accent text for contrast.
-    accent=hx(mix(a,(255,255,255),.35))
+    accent=hx(mix(a,(30,35,65),.45)) if id in LIGHT_THEMES else hx(mix(a,(255,255,255),.35))
     edge=hx(mix((45,46,72),a,.4))
     colours={
       "rail":surface(.035),"sidebar":surface(.065),"panel":surface(.10),
@@ -131,19 +162,23 @@ for id,name,a,b in themes:
       "menu":surface(.16),"tooltip":surface(.16),"pill":accent,
       "composer-focus":accent,"button-default":surface(.17),"button-default-hover":surface(.25)
     }
+    if id in LIGHT_THEMES:
+        colours.update({"text":"#20232A","secondary":"#444B56","muted":"#59616C",
+                        "row-selected-text":"#20232A","on-accent":"#FFFFFF",
+                        "accent-text":"#293650","link":"#245AAB"})
     shape={k:{"radius":v,"border":1,"border_colour":edge} for k,v in [
         ("composer",16),("card",20),("menu",14),("dialog",18),("call",24),
         ("picker",16),("popout",16),("field",10),("button",10),("rail-icon",18),("stream",16)
     ]}
     shape["avatar"]={"radius":50}
-    shape["card-section"]={"radius":12,"ground":surface(.11),"bar":surface(.13),"text":"#F5F5FF"}
+    shape["card-section"]={"radius":12,"ground":surface(.11),"bar":surface(.13),"text":colours["text"]}
     shape["row"]={"radius":9,"inset":[4,1]}
     shape["header"]={"radius":10,"ground":surface(.09)}
     manifest={
-        "theme_api":1,"id":"com.fastcord.aurora."+id,"name":"Aurora · "+name,
+        "theme_api":1,"id":"com.fastcord.aurora."+id,"name":"FastCord · "+name,
         "version":"1.0.0","authors":["FastCord"],"license":"GPL-3.0-or-later",
-        "description":"Aurora Future Glass: paneles de cristal y luz espectral.",
-        "variants":{"dark":{"base":"bonfire"}},
+        "description":"Degradado inspirado en los temas de Discord.",
+        "variants": {"light":{"base":"lavender"}} if id in LIGHT_THEMES else {"dark":{"base":"bonfire"}},
         "colours":colours,"shape":shape,
         "art":{
             "surfaces":{"window":{"image":"atmosphere.png","fit":"cover"},
@@ -151,7 +186,7 @@ for id,name,a,b in themes:
                         "header":{"image":"atmosphere.png","fit":"cover","dim":.55},
                         "call":{"image":"atmosphere.png","fit":"cover","dim":.5}},
             "glass":{"surfaces":["rail","sidebar","chat","members","account","menu","card","picker"],
-                     "blur":20,"opacity":.78,"gap":7,"radius":16,
+                     "blur":0,"opacity":.35,"gap":7,"radius":16,
                      "highlight":accent,"rim":{"colour":edge,"width":1}},
             "events":{"select":{"effect":"highlighter","colour":accent,"duration":260},
                       "hover":{"effect":"gloss","colour":hx(b),"duration":350}},
@@ -160,7 +195,7 @@ for id,name,a,b in themes:
         "chrome":{"topbar":{"height":36,"size":12,"centre":"{channel}","right":"{time}","workspaces":0,"ground":surface(.04)}}
     }
     (ASSETS/f"{id}.json").write_text(json.dumps(manifest,ensure_ascii=False))
-    (v4_backdrop(id,a,b) if id.startswith("v4-") else scene(640,360,a,b)).save(ASSETS/f"{id}.png",optimize=True)
+    gradient(id,a,b).save(ASSETS/f"{id}.png",optimize=True)
     (ASSETS/f"{id}.bgra").write_bytes(splash(a,b).tobytes("raw","BGRX"))
     bundle.append(f'("{id}", include_str!("aurora_assets/{id}.json"), include_bytes!("aurora_assets/{id}.png"), include_bytes!("aurora_assets/{id}.bgra"))')
 (SRC/"aurora_assets.rs").write_text('pub const PACKS: &[(&str, &str, &[u8], &[u8])] = &[\n'+',\n'.join(bundle)+'\n];\n')
@@ -322,7 +357,7 @@ edit(UI/"profile/body.rs", "        pointed,\n        inks.ground,\n        mode
         mode,""")
 edit(UI/"layout.rs", "        if layout.voice.uses_custom_sounds() {", """        if !root.join(".aurora-themes-v4").is_file() && root.join(".aurora-themes-v1").is_file() && layout.first_version.as_deref() != Some("3.0.0") && !root.join(".aurora-migrated").exists() {
             if matches!(layout.theme.as_deref(), None | Some("bonfire")) {
-                layout.theme = Some("installed:com.fastcord.aurora.amethyst".into());
+                layout.theme = Some("installed:com.fastcord.aurora.neon-nights".into());
                 store(root, "theme", &layout.theme);
             }
             let _ = std::fs::write(root.join(".aurora-migrated"), b"1");
