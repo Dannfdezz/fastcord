@@ -29,27 +29,30 @@ pub fn validate() -> anyhow::Result<()> {
     Ok(())
 }
 pub fn install(root: &Path) -> anyhow::Result<()> {
-    let marker = root.join(".fastcord-gradient-themes-v1");
+    let marker = root.join(".fastcord-photo-themes-v1");
     if marker.is_file() { return Ok(()); }
     std::fs::create_dir_all(root)?;
     let store = Themes::open(root);
     let entries = store.entries()?;
     for (id, manifest, image, _) in assets::PACKS {
         let key = format!("com.fastcord.aurora.{id}");
-        if entries.contains_key(&key) { continue; }
+        if entries.get(&key).is_some_and(|entry| entry.source != "builtin:fastcord-aurora" || entry.path != *id) { continue; }
         let files = pack_files(manifest,image);
         let report = yapfast_core::themes::check::check(&files,Strictness::Install);
         if let Some(reason) = report.reason() { anyhow::bail!("Aurora {id}: {reason}"); }
         let fetched = Fetched {
             source: "builtin:fastcord-aurora".into(), path: id.to_string(),
-            reference: "gradient-v1".into(), rev: String::new(),
+            reference: "photo-gradient-v1".into(), rev: String::new(),
             files, report, listed:false
         };
         store.install(&fetched)?;
     }
     // Remove only the ten shipped Aurora themes, preserving user imports.
     let old = ["amethyst","ocean","crimson","diamond","sunset","obsidian",
-        "rose-gold","v4-neon-city","v4-frozen-forest","v4-red-eclipse"];
+        "rose-gold","v4-neon-city","v4-frozen-forest","v4-red-eclipse",
+        "mint","peach","pastel-sky","lemon","rose-sand","pink-lavender","ice-mint","cream",
+        "copper-violet","prism","forest","midnight-violet","terracotta","dusk","evergreen",
+        "teal-magenta","ember","aurora-sea","bronze","deep-blue","sunset-promo"];
     let layout_path = root.join("layout.json");
     if let Ok(data) = std::fs::read(&layout_path)
         && let Ok(mut layout) = serde_json::from_slice::<serde_json::Value>(&data)
