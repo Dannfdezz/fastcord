@@ -459,9 +459,7 @@ edit(UI/"layout.rs", "        if layout.voice.uses_custom_sounds() {", """      
         }
         if layout.voice.uses_custom_sounds() {""")
 
-edit(UI/"profile/body.rs", "    let ring = size + 12.0;", """    let pointed = pointed || (ctx.look.theme.id.starts_with("installed:com.fastcord.aurora.")
-        && !ctx.layout.reduced_motion() && ctx.pace.runs());
-    let aurora_gifs = ctx.look.theme.id.starts_with("installed:com.fastcord.aurora.");
+edit(UI/"profile/body.rs", "    let ring = size + 12.0;", """    let aurora_gifs = true;
     let ring = size + 12.0;""")
 
 # Aurora profile GIFs play on visible profile cards, not only on hover or
@@ -515,7 +513,7 @@ edit(pictures, "    pub fn moving(self, url: &str, size: Size, at: Rectangle, co
 
     pub fn moving(self, url: &str, size: Size, at: Rectangle, cover: bool) -> Option<Animated<'a>> {""")
 
-edit(UI/"profile/body.rs", "    let moving = profile.banner.as_deref()", """    let aurora_gifs = ctx.look.theme.id.starts_with("installed:com.fastcord.aurora.");
+edit(UI/"profile/body.rs", "    let moving = profile.banner.as_deref()", """    let aurora_gifs = true;
     let moving = profile.banner.as_deref()""")
 edit(UI/"profile/body.rs", """    let moving = profile.banner.as_deref()
         .filter(|_| background)
@@ -583,8 +581,7 @@ edit(UI/"profile/mod.rs", """        if pointed || shown.look.view.large {
             if ctx.plays_kind(crate::layout::AnimationKind::Other) {
                 urls.extend(profile.avatar.as_deref().and_then(looks::moving_avatar));
             }
-        }""", """        let aurora_gifs = ctx.look.theme.id.starts_with("installed:com.fastcord.aurora.")
-            && ctx.plays && !ctx.layout.reduced_motion();
+        }""", """        let aurora_gifs = ctx.plays && !ctx.layout.reduced_motion();
         if pointed || shown.look.view.large {
             urls.extend(decoration.map(looks::animated_url));
         }
@@ -594,8 +591,7 @@ edit(UI/"profile/mod.rs", """        if pointed || shown.look.view.large {
         }""")
 edit(UI/"profile/editor/mod.rs", """    let mut urls: Vec<String> = [
         profile.avatar.clone(),
-        banner.map(str::to_owned),""", """    let moving_avatar = (ctx.look.theme.id.starts_with("installed:com.fastcord.aurora.")
-        && ctx.plays && !ctx.layout.reduced_motion())
+        banner.map(str::to_owned),""", """    let moving_avatar = (ctx.plays && !ctx.layout.reduced_motion())
         .then(|| profile.avatar.as_deref().and_then(crate::looks::moving_avatar))
         .flatten();
     let mut urls: Vec<String> = [
@@ -612,7 +608,7 @@ edit(UI/"profile/editor/card.rs", """    let moving = profile.banner.as_deref()
         .as_deref()
         .filter(|_| background && width == still_width)
         .and_then(chat::moving_banner)
-        .and_then(|url| ctx.moving(&url, banner_size, Rectangle::with_size(banner_size), true)));""", """    let aurora_gifs = ctx.look.theme.id.starts_with("installed:com.fastcord.aurora.");
+        .and_then(|url| ctx.moving(&url, banner_size, Rectangle::with_size(banner_size), true)));""", """    let aurora_gifs = true;
     let moving = profile.banner
         .as_deref()
         .filter(|_| background)
