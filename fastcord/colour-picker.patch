@@ -1,0 +1,157 @@
+--- a/crates/yapfast-iced/src/settings/theme_creator.rs
++++ b/crates/yapfast-iced/src/settings/theme_creator.rs
+@@ -31,6 +31,7 @@
+     form,
+     pictures::Icon,
+     themes,
++    widgets::{ColourPad, Hsv, hsv_rgb, rgb_hsv},
+ };
+ 
+ const HISTORY: usize = 64;
+@@ -114,6 +115,8 @@
+     initial: Snapshot,
+     history: Vec<Snapshot>,
+     active_drag: Option<DragControl>,
++    picker: Option<usize>,
++    hsv: Hsv,
+ }
+ 
+ /// The useful, cloneable part of a picture prepared off the UI thread.
+@@ -209,7 +212,9 @@
+             assets,
+             initial,
+             history: Vec::new(),
+-            active_drag: None,
++    active_drag: None,
++            picker: None,
++            hsv: Hsv::default(),
+         };
+         creator.fill();
+         creator
+@@ -317,6 +322,8 @@
+     FontPicked(u64, bool, Option<PathBuf>),
+     FontReady(u64, bool, Result<Vec<u8>, String>),
+     AdvancedColour(usize, String),
++    Picker(Option<usize>),
++    Hsv(Hsv),
+     Undo,
+     StartOver,
+     Save,
+@@ -728,7 +735,35 @@
+                     self.creator_font(headings, bytes, cx);
+                 }
+             }
+-            Event::AdvancedColour(index, text) => self.creator_colour(index, text, cx),
++            Event::AdvancedColour(index, text) => {
++                if let Some(creator) = self.creator.as_mut()
++                    && creator.picker == Some(index)
++                    && let Some(colour) = palette::parse(&text)
++                {
++                    creator.hsv = rgb_hsv(colour.rgb_part());
++                }
++                self.creator_colour(index, text, cx);
++            }
++            Event::Picker(which) => {
++                let Some(creator) = self.creator.as_mut() else { return Task::none(); };
++                match which {
++                    Some(index) if creator.picker != Some(index) => {
++                        if let Some(colour) = creator.theme.colour(index) {
++                            creator.picker = Some(index);
++                            creator.hsv = rgb_hsv(colour.rgb_part());
++                        }
++                    }
++                    _ => creator.picker = None,
++                }
++            }
++            Event::Hsv(hsv) => {
++                let Some(creator) = self.creator.as_mut() else { return Task::none(); };
++                let Some(index) = creator.picker else { return Task::none(); };
++                let Some(alpha) = creator.theme.colour(index).map(Colour::alpha) else { return Task::none(); };
++                creator.hsv = hsv;
++                let colour = Colour::from_argb((u32::from(alpha) << 24) | hsv_rgb(hsv));
++                self.creator_colour(index, palette::hex(colour), cx);
++            }
+             Event::Undo => {
+                 let restored = self
+                     .creator
+@@ -3035,9 +3070,7 @@
+                     theme,
+                     "Each as #rgb, #rrggbb or #rrggbbaa. The window shows a change as you type it.",
+                 ),
+-                colour_rows(theme, &creator.fields, &creator.theme, |index, text| {
+-                    message(Event::AdvancedColour(index, text))
+-                }),
++                creator_colour_rows(theme, creator),
+             ],
+             None,
+         ));
+@@ -3045,40 +3078,43 @@
+     }
+ }
+ 
+-/// Every colour's row, in two columns read down when they fit.
+-pub(super) fn colour_rows<'a>(
+-    theme: &'a crate::theme::Theme,
+-    fields: &'a [(String, String, bool)],
+-    palette: &'a palette::Theme,
+-    on_input: impl Fn(usize, String) -> Message + Copy + 'a,
+-) -> Element<'a, Message> {
++/// Interactive colour rows for the theme creator.
++fn creator_colour_rows<'a>(theme: &'a crate::theme::Theme, creator: &'a Creator) -> Element<'a, Message> {
+     iced::widget::responsive(move |size| {
+         let columns = if size.width >= TWO_COLUMNS { 2 } else { 1 };
+-        let per = fields.len().div_ceil(columns);
++        let per = creator.fields.len().div_ceil(columns);
+         let mut line = row![].spacing(COLOUR_GAP);
+-        for column_index in 0..columns {
++        for col in 0..columns {
+             let mut cells = column![];
+-            for (index, (name, hex, wrong)) in
+-                fields.iter().enumerate().skip(column_index * per).take(per)
+-            {
+-                let shown = palette
+-                    .colour(index)
+-                    .map_or(Color::TRANSPARENT, themes::color);
+-                cells = cells.push(form::colour_row(
+-                    theme,
+-                    name,
+-                    shown,
+-                    hex,
+-                    *wrong,
+-                    move |text| on_input(index, text),
+-                ));
++            for index in col * per..((col + 1) * per).min(creator.fields.len()) {
++                let (name, hex, wrong) = &creator.fields[index];
++                let shown = creator.theme.colour(index).map_or(Color::TRANSPARENT, themes::color);
++                let open = creator.picker == Some(index);
++                let card = open.then(|| {
++                    let mut code = form::field(theme, "creator-colour-code", "#rrggbb", hex)
++                        .on_input(move |text| message(Event::AdvancedColour(index, text)))
++                        .on_submit(message(Event::Picker(None)));
++                    if *wrong {
++                        code = code.style(crate::controls::field_style(
++                            theme, Color { a: 0.16, ..theme.danger }, true,
++                        ));
++                    }
++                    form::colour_card(
++                        theme,
++                        ColourPad::new(creator.hsv, |hsv| message(Event::Hsv(hsv))),
++                        code,
++                    )
++                });
++                cells = cells.push(
++                    form::colour_row(theme, name, shown, hex, *wrong, move |text| {
++                        message(Event::AdvancedColour(index, text))
++                    }).picker(open, message(Event::Picker(Some(index))), card, message(Event::Picker(None))),
++                );
+             }
+             line = line.push(container(cells).width(Length::FillPortion(1)));
+         }
+         line.into()
+-    })
+-    .height(Length::Shrink)
+-    .into()
++    }).height(Length::Shrink).into()
+ }
+ 
+ #[cfg(test)]
