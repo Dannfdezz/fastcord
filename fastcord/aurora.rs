@@ -27,11 +27,17 @@ pub fn validate() -> anyhow::Result<()> {
         let spec = Spec {
             background: if dark { Background::Dark } else { Background::Light },
             gradient_colours: vec![0xe9b0ef, 0x000000, 0xff00cc],
+            gradient_positions: vec![12, 47, 90],
             gradient_angle: 145,
             gradient_intensity: 100,
             ..Spec::default()
         };
         let manifest = creator::manifest(&spec, "Prueba", "gradient-check", &creator::derive(&spec));
+        let parsed: serde_json::Value = serde_json::from_str(&manifest)?;
+        let stage = parsed.get("variants").and_then(|variants| variants.get(if dark { "dark" } else { "light" })).and_then(|variant| variant.get("colours")).and_then(|colours| colours.get("stage")).and_then(|value| value.as_str()).unwrap_or_default();
+        if !stage.starts_with("linear(") || !stage.contains("47%") {
+            errors.push("El degradado no llega al fondo de la llamada".into());
+        }
         let files = Files { manifest, files: BTreeMap::new(), licence: None };
         let report = yapfast_core::themes::check::check(&files, Strictness::Install);
         if let Some(reason) = report.reason() {
@@ -40,6 +46,7 @@ pub fn validate() -> anyhow::Result<()> {
         let restored = serde_json::to_string(&spec).ok()
             .and_then(|json| serde_json::from_str::<Spec>(&json).ok());
         if !restored.is_some_and(|saved| saved.gradient_colours == spec.gradient_colours
+            && saved.gradient_positions == spec.gradient_positions
             && saved.gradient_angle == spec.gradient_angle
             && saved.gradient_intensity == spec.gradient_intensity)
         {
@@ -210,3 +217,4 @@ mod native {
         }
     }
 }
+
