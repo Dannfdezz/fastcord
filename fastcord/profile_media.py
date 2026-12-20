@@ -184,3 +184,9 @@ edit(viewer, '    let image = chat::moving_banner(&large).unwrap_or(large);','''
         Some(animated) => animated,
         None => chat::moving_banner(&large).unwrap_or(large),
     };''')
+
+# An avatar opens small, so it sits inside the window instead of filling it;
+# its picture is still fetched at 512 px, so zooming keeps it sharp.
+edit(viewer, '''            let natural = if avatar.url.ends_with(chat::VIEW_AVATAR) {
+                Size::new(chat::VIEW_AVATAR_SIDE as f32, chat::VIEW_AVATAR_SIDE as f32)''','''            let natural = if avatar.url.ends_with(chat::VIEW_AVATAR) {
+                Size::new(256.0, 256.0)''')
