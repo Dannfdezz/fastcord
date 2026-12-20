@@ -61,27 +61,27 @@ edit(profile,'    pub error: Option<String>,\n}','''    pub error: Option<String
     pub cosmetic_error: Option<String>,
     pub cosmetic_saving: bool,
 }''')
-edit(profile,"    /// Opens Discord's Nitro page, from the editor's offer.",'''    fn open_owned_cosmetics(&mut self, kind: u8) -> Vec<Effect> {
+edit(profile,"    /// Opens Discord's Nitro page, from the editor's offer.",'''    pub(super) fn open_owned_cosmetics(&mut self, kind: u8) -> Vec<Effect> {
         if kind > 3 || self.state.discord_user.is_none() { return vec![]; }
         let Some(editor) = self.state.edited_profile().filter(|editor| editor.main()) else { return vec![]; };
         editor.cosmetic_kind = Some(kind); editor.cosmetic_items = None; editor.cosmetic_selection = None; editor.cosmetic_error = None;
         vec![Effect::Backend(Command::Discord(DiscordCommand::ReadOwnedCosmetics))]
     }
-    fn owned_cosmetics_loaded(&mut self, user: String, result: Result<Vec<crate::chat::OwnedProfileCosmetic>, String>) {
-        if self.state.discord_user.as_deref() != Some(user.as_str()) { return; }
+    pub(super) fn owned_cosmetics_loaded(&mut self, user: String, result: Result<Vec<crate::chat::OwnedProfileCosmetic>, String>) {
+        if !user.is_empty() && self.state.discord_user.as_deref() != Some(user.as_str()) { return; }
         if let Some(editor) = self.state.edited_profile().filter(|editor| editor.cosmetic_kind.is_some()) {
             match result { Ok(items) => editor.cosmetic_items = Some(items), Err(error) => editor.cosmetic_error = Some(error) }
         }
     }
-    fn apply_owned_cosmetic(&mut self) -> Vec<Effect> {
+    pub(super) fn apply_owned_cosmetic(&mut self) -> Vec<Effect> {
         let Some(editor) = self.state.edited_profile().filter(|editor| !editor.cosmetic_saving) else { return vec![]; };
         let (Some(kind), Some(sku)) = (editor.cosmetic_kind, editor.cosmetic_selection) else { return vec![]; };
         if sku.is_some_and(|sku| !editor.cosmetic_items.as_ref().is_some_and(|items| items.iter().any(|item| item.kind == kind && item.sku == sku && item.available))) { return vec![]; }
         editor.cosmetic_saving = true; editor.cosmetic_error = None;
         vec![Effect::Backend(Command::Discord(DiscordCommand::ApplyOwnedCosmetic { kind, sku }))]
     }
-    fn owned_cosmetic_applied(&mut self, user: String, result: Result<(), String>) -> Vec<Effect> {
-        if self.state.discord_user.as_deref() != Some(user.as_str()) { return vec![]; }
+    pub(super) fn owned_cosmetic_applied(&mut self, user: String, result: Result<(), String>) -> Vec<Effect> {
+        if !user.is_empty() && self.state.discord_user.as_deref() != Some(user.as_str()) { return vec![]; }
         let Some(editor) = self.state.edited_profile() else { return vec![]; };
         editor.cosmetic_saving = false;
         match result {
