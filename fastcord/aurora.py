@@ -182,9 +182,9 @@ for id,name,a,b in themes:
         "colours":colours,"shape":shape,
         "art":{
             "surfaces":{"window":{"image":"atmosphere.png","fit":"cover"},
-                        "card":{"image":"atmosphere.png","fit":"cover","dim":.58},
-                        "header":{"image":"atmosphere.png","fit":"cover","dim":.55},
-                        "call":{"image":"atmosphere.png","fit":"cover","dim":.5}},
+                        "card":{"image":"atmosphere.png","fit":"cover","dim":0 if id in LIGHT_THEMES else .58},
+                        "header":{"image":"atmosphere.png","fit":"cover","dim":0 if id in LIGHT_THEMES else .55},
+                        "call":{"image":"atmosphere.png","fit":"cover","dim":0 if id in LIGHT_THEMES else .5}},
             "glass":{"surfaces":["rail","sidebar","chat","members","account","menu","card","picker"],
                      "blur":0,"opacity":.35,"gap":7,"radius":16,
                      "highlight":accent,"rim":{"colour":edge,"width":1}},
