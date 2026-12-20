@@ -239,144 +239,15 @@ edit(UI/"app/view.rs",'    // As in Slint: the workspaces at the left, the centr
           }).into());
     }
     // As in Slint: the workspaces at the left, the centre label in the''')
-# Immersive calls: streams use a large stage with participant cards below,
-# while voice-only calls keep a central speaking signal with an orbital strip.
-# Existing stage logic is preserved for cameras, focused tiles and small screens.
-stage=UI/"call/stage/mod.rs"
-edit(stage,'    let (tiles, content) = tiles(\n        slots.len(),','''    if focused.is_none() && !full && let Some((bounds, content)) = aurora_layout(app, &slots, size) {
-        return (slots, None, bounds, content);
-    }
-    let (tiles, content) = tiles(
-        slots.len(),''')
-edit(stage,'/// What the corner picture shows while the call is off screen.','''fn aurora_layout(app: &App, slots: &[Slot], size: Size) -> Option<(Vec<Rectangle>, f32)> {
-    if !app.theme.id.starts_with("installed:com.fastcord.aurora.")
-        || !voice_panel(app)
-        || size.width < 530.0
-        || size.height < 330.0
-    {
-        return None;
-    }
-
-    let main = slots.iter().position(|slot| {
-        matches!(slot, Slot::OwnScreen | Slot::Stream(_))
-    });
-    let Some(main) = main else {
-        return aurora_orbit(app, slots, size).map(|bounds| (bounds, size.height));
-    };
-
-    let inset = 20.0;
-    let gap = 12.0;
-    let span = size.width - 2.0 * inset;
-    let others = slots.len().saturating_sub(1);
-    let strip_height = if others == 0 {
-        0.0
-    } else {
-        let strip_width = ((span - (others as f32 - 1.0) * gap) / others as f32)
-            .clamp(120.0, 192.0);
-        let strip_columns = ((span + gap) / (strip_width + gap))
-            .floor()
-            .min(others as f32)
-            .max(1.0) as usize;
-        let strip_rows = others.div_ceil(strip_columns);
-        let tile_height = strip_width * 9.0 / 16.0;
-        strip_rows as f32 * tile_height
-            + (strip_rows as f32 - 1.0).max(0.0) * gap
-    };
-    let strip_room = if others == 0 { 0.0 } else { strip_height + gap };
-    let top = inset;
-    let main_height = (size.height - top - strip_room - inset).max(160.0);
-    let mut bounds =
-        vec![Rectangle::new(iced::Point::new(0.0, size.height), Size::ZERO); slots.len()];
-    let round = |x: f32, y: f32, width: f32, height: f32| Rectangle {
-        x: x.round(),
-        y: y.round(),
-        width: width.round(),
-        height: height.round(),
-    };
-    bounds[main] = round(inset, top, span, main_height);
-
-    if others > 0 {
-        let strip_width = ((span - (others as f32 - 1.0) * gap) / others as f32)
-            .clamp(120.0, 192.0);
-        let tile_height = strip_width * 9.0 / 16.0;
-        let strip_columns = ((span + gap) / (strip_width + gap))
-            .floor()
-            .min(others as f32)
-            .max(1.0) as usize;
-        let strip_rows = others.div_ceil(strip_columns);
-        let strip_height = strip_rows as f32 * tile_height
-            + (strip_rows as f32 - 1.0).max(0.0) * gap;
-        let actual_width = strip_columns as f32 * strip_width
-            + (strip_columns as f32 - 1.0).max(0.0) * gap;
-        let first_x = (size.width - actual_width) / 2.0;
-        let strip_top = size.height - inset - strip_height;
-        let mut place = 0;
-        for (index, slot) in slots.iter().enumerate() {
-            if index == main {
-                continue;
-            }
-            let column = place % strip_columns;
-            bounds[index] = round(
-                first_x + column as f32 * (strip_width + gap),
-                strip_top + (place / strip_columns) as f32 * (tile_height + gap),
-                strip_width,
-                tile_height,
-            );
-            place += 1;
-        }
-    }
-
-    let content = size.height.max(top + main_height + strip_room + inset);
-    Some((bounds, content))
-}
-
-fn aurora_orbit(app: &App, slots: &[Slot], size: Size) -> Option<Vec<Rectangle>> {
-    if !app.theme.id.starts_with("installed:com.fastcord.aurora.") ||
-        !voice_panel(app) || !(3..=8).contains(&slots.len()) ||
-        size.width < 530.0 || size.height < 330.0 {
-        return None;
-    }
-    let voice = &app.client.state().voice;
-    if !slots.iter().all(|slot| match *slot {
-        Slot::Person(i) => voice.participants.get(i).is_some_and(|p| !p.streaming && p.video.is_none()),
-        _ => false
-    }) { return None; }
-    let n=slots.len();
-    let side=(size.width.min(size.height) * 0.26).clamp(72.0,142.0);
-    let rx=(size.width-side)/2.0-18.0;
-    let ry=(size.height-side)/2.0-14.0;
-    Some((0..n).map(|i| {
-        let angle=i as f32 * std::f32::consts::TAU/n as f32-std::f32::consts::FRAC_PI_2;
-        Rectangle {x:size.width/2.0+rx*angle.cos()-side/2.0,
-            y:size.height/2.0+ry*angle.sin()-side/2.0,width:side,height:side}
-    }).collect())
-}
-
-/// What the corner picture shows while the call is off screen.''')
-edit(stage,'    for (place, (slot, bounds)) in slots.iter().zip(&tiles).enumerate() {','''    if focused.is_none() && aurora_orbit(app, &slots, size).is_some() {
-        let active = app.client.state().voice.participants.iter().filter(|p| speaking(p)).count();
-        let tint = if active > 0 { app.theme.live } else { app.theme.accent };
-        let face = container(column![
-            text(match active { 0=>"· · · · ·", 1=>"▂▄█▄▂", _=>"▅█▃█▅" }).size(23).color(tint),
-            text("Aurora Voice").size(13).color(app.theme.text),
-            text(format!("{} en llamada", slots.len())).size(11).color(app.theme.muted)
-        ].spacing(3).align_x(Alignment::Center)).center(108.0)
-          .style(move |_| iced::widget::container::Style {
-              background: Some(tint.scale_alpha(0.075).into()),
-              border: iced::Border { color:tint.scale_alpha(0.65), width: 1.0, radius:54.0.into() },
-              ..Default::default()
-          });
-        layers = layers.push(pin(face).x(size.width/2.0-54.0).y(size.height/2.0-54.0));
-    }
-    for (place, (slot, bounds)) in slots.iter().zip(&tiles).enumerate() {''')
-# Keep the call leave action circular in Aurora while preserving the gel leave pill elsewhere.
-edit(stage,"fn call_controls(app: &App) -> Element<'_, Message> {",
-     """fn call_controls(app: &App) -> Element<'_, Message> {
-    let aurora = app.theme.id.starts_with("installed:com.fastcord.aurora.");""")
-edit(stage,'            (76.0, ROUND),',
-     '(if aurora { ROUND } else { 76.0 }, ROUND),')
-edit(stage,'.width(76)\n    .height(ROUND)',
-     '.width(if aurora { ROUND } else { 76.0 })\n    .height(ROUND)')
+# The call layout is shared across all themes (call-stage.patch).
+for code in ("es-ES", "es-419"):
+    po = Path("assets/translations") / code / "LC_MESSAGES/yapfast-ui.po"
+    data = po.read_text()
+    for en, es in (("Fusion", "Fusión"), ("Glass", "Cristal"), ("Cinema", "Cine"), ("Compact", "Compacto")):
+        key = "msgid " + json.dumps(en)
+        if key not in data:
+            data += "\n" + key + "\nmsgstr " + json.dumps(es, ensure_ascii=False) + "\n"
+    po.write_text(data)
 
 # Keep update checks automatic, and allow explicit opt-in auto-install (no surprise restart).
 updates=UI/"updates.rs"
@@ -775,23 +646,6 @@ fn friends_shown<'a>(ctx: crate::ctx::Ctx<'a>) -> Vec<&'a Friend> {""")
 edit(UI/"friends/mod.rs",
      ".filter(|friend| query.is_empty() || friend.name.to_lowercase().contains(&query))",
      ".filter(|friend| fastcord_friend_match(friend, &query))")
-
-edit(stage, "    if focused.is_none() && aurora_orbit(app, &slots, size).is_some() {", """    let orbital = focused.is_none() && aurora_orbit(app, &slots, size).is_some();
-    if orbital {""")
-edit(stage, "focused == Some(place), full);", "focused == Some(place), full, orbital);")
-edit(stage, """    large: bool,
-    full: bool,
-) -> Element<'_, Message> {""", """    large: bool,
-    full: bool,
-    orbital: bool,
-) -> Element<'_, Message> {""")
-edit(stage, "                let side = side.round();", """                let side = if orbital { (size.height - below - 6.0).max(16.0).round() } else { side.round() };""")
-edit(stage, "                (content.into(), theme.raised)", """                (content.into(), if orbital { Color::TRANSPARENT } else { theme.raised })""")
-edit(stage, '    tile = tile.surface(theme, "call");', '''    if orbital {
-        tile = tile.radius(size.width * 0.5);
-    } else {
-        tile = tile.surface(theme, "call");
-    }''')
 
 edit(UI/"profile/editor/page.rs", "fn picture_buttons<", """pub(super) fn picture_buttons<""")
 

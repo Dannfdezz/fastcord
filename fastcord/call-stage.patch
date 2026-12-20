@@ -1,0 +1,970 @@
+diff --git a/crates/yapfast-iced-kit/src/tile.rs b/crates/yapfast-iced-kit/src/tile.rs
+index 7250db4..45f5117 100644
+--- a/crates/yapfast-iced-kit/src/tile.rs
++++ b/crates/yapfast-iced-kit/src/tile.rs
+@@ -57,6 +57,7 @@ pub struct Tile<'a, M> {
+     content: Element<'a, M>,
+     ring: Option<Color>,
+     chip: Option<Element<'a, M>>,
++    centre_chip: bool,
+     top_left: Option<Element<'a, M>>,
+     top_right: Vec<Element<'a, M>>,
+     bottom_right: Option<Element<'a, M>>,
+@@ -82,6 +83,7 @@ impl<'a, M: Clone + 'a> Tile<'a, M> {
+             content: content.into(),
+             ring: None,
+             chip: None,
++            centre_chip: false,
+             top_left: None,
+             top_right: Vec::new(),
+             bottom_right: None,
+@@ -124,6 +126,18 @@ impl<'a, M: Clone + 'a> Tile<'a, M> {
+         self
+     }
+ 
++    /// Light edge for the main call only. Retain the package's declared borders.
++    pub fn call_card(mut self, colour: Color, centre: bool) -> Self {
++        self.centre_chip = centre;
++        if self.border.width == 0.0 && !self.outline.as_ref()
++            .is_some_and(|(theme, _, name)| theme.outline(name).is_some())
++        {
++            self.border.color = colour;
++            self.border.width = 1.0;
++        }
++        self
++    }
++
+     /// The ring of someone speaking, in `color`.
+     pub fn ring(mut self, color: Option<Color>) -> Self {
+         self.ring = color;
+@@ -208,11 +222,10 @@ impl<'a, M: Clone + 'a> From<Tile<'a, M>> for Element<'a, M> {
+             ));
+         }
+         if let Some(chip) = tile.chip {
+-            over = over.push(
+-                pin(container(chip).max_width((width - 2.0 * INSET).max(0.0)))
+-                    .x(INSET)
+-                    .y(height - CHIP - INSET),
+-            );
++            let room = (width - 2.0 * INSET).max(0.0);
++            let chip = container(chip).max_width(room);
++            let chip = if tile.centre_chip { chip.center_x(room) } else { chip };
++            over = over.push(pin(chip).x(INSET).y(height - CHIP - INSET));
+         }
+         if let Some(badge) = tile.top_left {
+             over = over.push(pin(badge).x(INSET).y(INSET));
+diff --git a/crates/yapfast-iced/src/call/dm.rs b/crates/yapfast-iced/src/call/dm.rs
+index bfa223a..40491a8 100644
+--- a/crates/yapfast-iced/src/call/dm.rs
++++ b/crates/yapfast-iced/src/call/dm.rs
+@@ -20,7 +20,7 @@ use crate::{
+     dialog::dialog,
+     fonts::BOLD,
+     pictures::{Face, GroupIcon, Icon, room_group_icon},
+-    style::{card_shadow, fill, rounded},
++    style::{card_shadow, rounded},
+     widgets::{At, Hooks, Inner, Renderer, Wrap},
+ };
+ use yapfast_core::i18n::{self, tr};
+@@ -79,13 +79,12 @@ pub fn dm_call_view(app: &App) -> Option<Element<'_, Message>> {
+         call_invite(app, room)
+     };
+     let theme = &app.theme;
+-    let stage = theme.stage;
++    let body = crate::call::stage::themed_stage(app, body);
+     Some(
+         column![
+             container(body)
+                 .width(Length::Fill)
+-                .height(height - 1.0)
+-                .style(move |_| fill(stage)),
++                .height(height - 1.0),
+             controls::bar(theme.edge, Length::Fill, 1),
+         ]
+         .into(),
+diff --git a/crates/yapfast-iced/src/call/mod.rs b/crates/yapfast-iced/src/call/mod.rs
+index 620c40a..adce101 100644
+--- a/crates/yapfast-iced/src/call/mod.rs
++++ b/crates/yapfast-iced/src/call/mod.rs
+@@ -107,6 +107,8 @@ pub struct Call {
+     /// Whose streams were watched as the window last looked, so one
+     /// watched in place of another starts large.
+     pub watched: Vec<String>,
++    /// Only spotlight our share at the start, never after returning to the grid.
++    was_sharing: bool,
+     /// The large tile over the whole window.
+     pub full: bool,
+     /// The voice channels whose strip of members under a large tile is
+@@ -219,6 +221,7 @@ pub enum Event {
+     StopWatching(String),
+     /// A tile shown large, by its place, or none.
+     Focus(Option<usize>),
++    StageView(stage::CallView),
+     Full(bool),
+     /// The wheel over the large stream: its notches, and where the
+     /// pointer is from the tile's middle as a part of its size.
+@@ -368,7 +371,12 @@ pub fn update(app: &mut App, event: Event) -> Task<Message> {
+         // A click on a stream's tile shows it large; with Shift it's
+         // watched beside those watched, as in Discord's client.
+         Event::Watch(user) => {
+-            app.call.focus = Some(Focus::Stream(user.clone()));
++            if stage::call_view_mode(app).follows_stream() {
++                app.call.focus = Some(Focus::Stream(user.clone()));
++                app.call.stream_zoom = crate::media_zoom::StreamZoom::default();
++                app.call.scrolled = 0.0;
++                app.call.pointed = None;
++            }
+             if app.modifiers.shift() {
+                 Action::WatchAlongside(user)
+             } else {
+@@ -377,9 +385,15 @@ pub fn update(app: &mut App, event: Event) -> Task<Message> {
+         }
+         Event::WatchAlongside(user) => Action::WatchAlongside(user),
+         Event::StopWatching(user) => Action::Voice(Command::StopWatching(user)),
++        Event::StageView(mode) => {
++            app.layout.fastcord_call_view = mode as u8;
++            crate::layout::store(app.client.root(), "fastcord_call_view", mode as u8);
++            stage::select_view(app, mode);
++            return stage::back_to_top();
++        }
+         Event::Focus(place) => {
+             crate::call::stage::focus_tile(app, place);
+-            return Task::none();
++            return stage::back_to_top();
+         }
+         Event::Full(full) => {
+             app.call.full = full && app.call.focus.is_some();
+@@ -640,7 +654,10 @@ pub fn call_sync(app: &mut App) -> Task<Message> {
+         // showed it. One stopped while large leaves the grid.
+         if let [only] = watching.as_slice()
+             && !app.call.watched.contains(only)
++            && stage::call_view_mode(app).follows_stream()
+         {
++            app.call.scrolled = 0.0;
++            app.call.pointed = None;
+             app.call.focus = Some(Focus::Stream(only.clone()));
+             app.call.stream_zoom = crate::media_zoom::StreamZoom::default();
+         } else if matches!(&app.call.focus, Some(Focus::Stream(user)) if app.call.watched.contains(user) && !watching.contains(user))
+@@ -650,6 +667,16 @@ pub fn call_sync(app: &mut App) -> Task<Message> {
+         }
+         app.call.watched = watching;
+     }
++    let sharing = voice.sharing.is_some();
++    if sharing && !app.call.was_sharing && app.call.focus.is_none()
++        && voice.watching.is_empty() && stage::call_view_mode(app).follows_stream()
++    {
++        app.call.focus = Some(Focus::OwnScreen);
++        app.call.stream_zoom = crate::media_zoom::StreamZoom::default();
++        app.call.scrolled = 0.0;
++        app.call.pointed = None;
++    }
++    app.call.was_sharing = sharing;
+     // Yapfast joins calls muted and hearing; these preferences deafen,
+     // or turn the microphone on, once connected. Deafened, the microphone
+     // waits for the undeafening.
+diff --git a/crates/yapfast-iced/src/call/stage/hybrid.rs b/crates/yapfast-iced/src/call/stage/hybrid.rs
+new file mode 100644
+index 0000000..f6730d6
+--- /dev/null
++++ b/crates/yapfast-iced/src/call/stage/hybrid.rs
+@@ -0,0 +1,193 @@
++//! Shared by stage painting, hit testing and the video workers. No theme IDs,
++//! window handles or timers here. All rectangles stay in the original slot order.
++
++#[derive(Clone, Copy, Debug, Default, PartialEq, Eq)]
++#[repr(u8)]
++pub enum CallView {
++    #[default]
++    Fusion,
++    Glass,
++    Cinema,
++    Compact,
++}
++
++impl CallView {
++    pub const ALL: [Self; 4] = [Self::Fusion, Self::Glass, Self::Cinema, Self::Compact];
++
++    pub fn from_index(index: u8) -> Self {
++        Self::ALL.get(index as usize).copied().unwrap_or_default()
++    }
++
++    pub fn follows_stream(self) -> bool {
++        self != Self::Compact
++    }
++
++    pub fn opacity(self) -> f32 {
++        match self {
++            Self::Glass => 0.39,
++            Self::Fusion => 0.62,
++            Self::Cinema => 0.48,
++            Self::Compact => 0.82,
++        }
++    }
++}
++
++/// Whole-pixel boxes. The caller supplies its native rectangle constructor.
++/// A partial last row is centred independently, even after a focus change.
++pub fn arrange<R>(
++    view: CallView,
++    count: usize,
++    focus: Option<usize>,
++    width: f32,
++    height: f32,
++    rect: impl Fn(f32, f32, f32, f32) -> R,
++) -> (Vec<R>, f32) {
++    if count == 0 || width < 1.0 {
++        return ((0..count).map(|_| rect(0.0, height, 0.0, 0.0)).collect(), height);
++    }
++    let focus = focus.filter(|&i| i < count);
++    let n = count - usize::from(focus.is_some());
++    let compact = view == CallView::Compact;
++    let cinema = view == CallView::Cinema;
++    let glass = view == CallView::Glass;
++    let tight = compact || width < 680.0 || height < 360.0;
++    let gap: f32 = if tight { 8.0 } else if glass { 16.0 } else { 12.0 };
++    let inset = (if tight { 8.0_f32 } else { 16.0 }).min((width - 1.0) * 0.5);
++    let span = width - 2.0 * inset;
++    let room = (height - 2.0 * inset).max(0.0);
++    let mut featured = (0.0, 0.0);
++    let cols;
++    let w;
++    let h;
++    let max_columns = |min: f32| {
++        (((span + gap) / (min + gap)).floor() as usize).max(1).min(n.max(1))
++    };
++    let fit = |c: usize| (span + gap) / c as f32 - gap;
++    if focus.is_some() {
++        let (min, cap, target) = match view {
++            CallView::Glass => (162.0, 236.0_f32, 148.0_f32),
++            CallView::Fusion => (144.0, 206.0, 122.0),
++            CallView::Cinema => (112.0, 154.0, 94.0),
++            CallView::Compact => (128.0, 174.0, 104.0),
++        };
++        cols = max_columns(min);
++        w = cap.min(fit(cols));
++        h = target.min(w * 0.68).min(room * 0.28).max(84.0);
++        // Long lists can scroll. Never place their first row over the video.
++        let visible = if room > 570.0 && !cinema { 2 } else { 1 };
++        let strip = n.div_ceil(cols).min(visible) as f32 * (h + gap);
++        let video_h = (room - strip).max(96.0).min(span * 9.0 / 16.0);
++        featured = (video_h * 16.0 / 9.0, video_h);
++    } else {
++        let (min, cap, aspect) = match view {
++            CallView::Glass => (180.0, 406.0_f32, 0.62),
++            CallView::Fusion => (154.0, 342.0, 0.59),
++            CallView::Cinema => (156.0, 384.0, 0.5625),
++            CallView::Compact => (136.0, 230.0, 0.61),
++        };
++        // Choose the largest readable grid that fits vertically. If none fits,
++        // favour a scrollable grid over unreadably small avatars and captions.
++        let last = max_columns(min);
++        let mut chosen = last;
++        let mut best = 0.0_f32;
++        for c in 1..=last {
++            let rows = n.div_ceil(c);
++            let by_height = ((room + gap) / rows as f32 - gap) / aspect;
++            let candidate = cap.min(fit(c)).min(by_height);
++            if candidate >= min && (candidate > best || (candidate == best && c <= rows + 1)) {
++                best = candidate;
++                chosen = c;
++            }
++        }
++        cols = chosen;
++        w = if best > 0.0 { best } else { cap.min(fit(cols)) };
++        h = (w * aspect).max(96.0);
++    }
++    let rows = n.div_ceil(cols);
++    let grid = rows as f32 * h + rows.saturating_sub(1) as f32 * gap;
++    let lead = featured.1 + if focus.is_some() && n > 0 { gap } else { 0.0 };
++    let top = inset.max((height - lead - grid) * 0.5);
++    let content = height.max((top + lead + grid + inset).round());
++    let whole = |x: f32, y: f32, w: f32, h: f32| {
++        rect(x.round(), y.round(), (x+w).round()-x.round(), (y+h).round()-y.round())
++    };
++    let boxes = (0..count).map(|i| {
++        if focus == Some(i) {
++            return whole((width - featured.0) * 0.5, top, featured.0, featured.1);
++        }
++        let k = i - usize::from(focus.is_some_and(|f| f < i));
++        let row = k / cols;
++        let items = cols.min(n - row * cols);
++        let left = (width - (w + gap) * items as f32 + gap) * 0.5;
++        whole(left + (k % cols) as f32 * (w + gap), top + lead + row as f32 * (h + gap), w, h)
++    }).collect();
++    (boxes, content)
++}
++
++#[cfg(test)]
++mod tests {
++    use super::*;
++    fn boxes(v: CallView, n: usize, f: Option<usize>, w: f32, h: f32) -> (Vec<[f32;4]>, f32) {
++        arrange(v, n, f, w, h, |x,y,w,h| [x,y,w,h])
++    }
++
++    #[test]
++    fn old_profiles_start_in_fusion_and_compact_keeps_the_grid() {
++        assert_eq!(CallView::from_index(0), CallView::Fusion);
++        assert_eq!(CallView::from_index(255), CallView::Fusion);
++        for view in CallView::ALL {
++            assert_eq!(CallView::from_index(view as u8), view);
++            assert_eq!(view.follows_stream(), view != CallView::Compact);
++            assert!((0.0..1.0).contains(&view.opacity()));
++        }
++    }
++
++    #[test]
++    fn huntrix_one_stream_and_five_people_switch_without_losing_a_slot() {
++        for selected in 0..6 {
++            let (tiles, content) = boxes(CallView::Fusion, 6, Some(selected), 1550.0, 852.0);
++            let hero = tiles[selected];
++            assert_eq!(content, 852.0);
++            assert!(hero[2] > 1100.0);
++            assert!((hero[2] / hero[3] - 16.0/9.0).abs() < 0.01);
++            let row: Vec<_> = tiles.iter().enumerate().filter(|(i,_)| *i != selected).collect();
++            assert_eq!(row.len(), 5);
++            assert!(row.iter().all(|(_,r)| r[1] == row[0].1[1] && r[1] >= hero[1]+hero[3]));
++        }
++    }
++
++    #[test]
++    fn partial_rows_centred_and_large_calls_scroll() {
++        let (tiles, content) = boxes(CallView::Fusion, 7, None, 1090.0, 780.0);
++        assert_eq!(content, 780.0);
++        let last = tiles[6];
++        assert!((last[0] * 2.0 + last[2] - 1090.0).abs() <= 1.0);
++        assert!(boxes(CallView::Cinema, 50, Some(1), 600.0, 360.0).1 > 360.0);
++        let video = |v| boxes(v, 6, Some(0), 1550.0, 852.0).0[0][3];
++        assert!(video(CallView::Cinema) > video(CallView::Fusion));
++        assert!(video(CallView::Fusion) > video(CallView::Glass));
++    }
++
++    #[test]
++    fn narrow_dms_large_calls_and_stale_focus_have_disjoint_reachable_tiles() {
++        for mode in CallView::ALL {
++            for (width, height) in [(240.0,148.0),(436.5,260.5),(960.0,540.0),
++                                    (1550.0,852.0),(2560.0,1080.0)] {
++                for n in [0,1,2,3,5,6,7,9,16,31,80] {
++                    for f in [None, Some(n/2), Some(n)] {
++                        let (tiles, content) = boxes(mode,n,f,width,height);
++                        assert_eq!(tiles.len(),n);
++                        assert!(content >= height);
++                        for (i,&[x,y,w,h]) in tiles.iter().enumerate() {
++                            assert!(x>=0.0 && y>=0.0 && w>0.0 && h>0.0);
++                            assert!(x+w<=width+0.5 && y+h<=content+0.5);
++                            for &[a,b,c,d] in &tiles[..i] {
++                                assert!(x+w<=a || a+c<=x || y+h<=b || b+d<=y);
++                            }
++                        }
++                    }
++                }
++            }
++        }
++    }
++}
+diff --git a/crates/yapfast-iced/src/call/stage/mod.rs b/crates/yapfast-iced/src/call/stage/mod.rs
+index 0482196..fff393a 100644
+--- a/crates/yapfast-iced/src/call/stage/mod.rs
++++ b/crates/yapfast-iced/src/call/stage/mod.rs
+@@ -19,7 +19,7 @@ use crate::{
+     header,
+     media_zoom::StreamZoom,
+     pictures::Icon,
+-    style::{faded, fill, hex, rounded},
++    style::{faded, fill, rounded},
+     theme::rgb,
+     tile::{self, GLASS, NOTE, Tile},
+     video::{self, Video},
+@@ -27,7 +27,9 @@ use crate::{
+ };
+ use yapfast_core::i18n::{self, later, tr};
+ 
++mod hybrid;
+ mod layout;
++pub use hybrid::CallView;
+ pub use layout::{
+     CORNER, Focus, Pip, Slot, Stage, share_status, shown_at, speaking, status, tiles,
+ };
+@@ -52,15 +54,49 @@ fn chip_width(name: &str, marks: usize, live: bool) -> f32 {
+ 
+ /// The controls' row under the stage: 8 px over the buttons, 16 under.
+ const CONTROLS_HEIGHT: f32 = 8.0 + ROUND + 16.0;
+-/// The Hide/Show Members capsule (`60 × 32`), 8 px into the strip's top
+-/// when shown, and 6 px above the bottom of the stage (14 px over the
+-/// controls' buttons) when hidden.
++/// The participants toggle lives in the header, never over a camera.
+ pub const MEMBERS_TOGGLE: &str = "stage-members-toggle";
+ const MEMBERS_WIDTH: f32 = 60.0;
+ const MEMBERS_HEIGHT: f32 = 32.0;
+ const MEMBERS_GLYPH: u32 = 24;
+-const MEMBERS_STRIP_OFFSET: f32 = 8.0;
+-const MEMBERS_BOTTOM_GAP: f32 = 6.0;
++const CALL_SCROLL: &str = "fastcord-call-scroll";
++
++pub(super) fn back_to_top() -> iced::Task<Message> {
++    iced::widget::operation::snap_to(
++        iced::widget::Id::new(CALL_SCROLL),
++        iced::widget::scrollable::RelativeOffset::START,
++    )
++}
++
++pub(super) fn call_view_mode(app: &App) -> CallView {
++    CallView::from_index(app.layout.fastcord_call_view)
++}
++
++/// Selecting a view is a local layout change. Never join a new stream or
++/// change audio, subscriptions, popouts or the channel's hidden members.
++pub(super) fn select_view(app: &mut App, mode: CallView) {
++    let next = if mode == CallView::Compact {
++        None
++    } else {
++        let out = popped(app);
++        let stage = call_stage(app).without(&out);
++        let voice = &app.client.state().voice;
++        let watching = || voice.watching.iter()
++            .find_map(|w| stage.slot(&Focus::Stream(w.user.clone())));
++        let screen = || stage.slot(&Focus::OwnScreen);
++        let current = || app.call.focus.as_ref().and_then(|f| stage.slot(f));
++        let camera = || stage.slots().iter().position(|s| {
++            matches!(*s, Slot::Person(i) if camera_shown(app, &voice.participants[i]))
++        });
++        if mode == CallView::Cinema {
++            watching().or_else(screen).or_else(current).or_else(camera)
++                .or_else(|| (!stage.slots().is_empty()).then_some(0))
++        } else {
++            current().or_else(watching).or_else(screen)
++        }
++    };
++    focus_tile(app, next);
++}
+ 
+ /// The open room is a voice channel: the window shows its call.
+ pub fn voice_selected(app: &App) -> bool {
+@@ -153,13 +189,14 @@ fn stage_in(app: &App, size: Size) -> (Vec<Slot>, Option<usize>, Vec<Rectangle>,
+     let slots = stage.slots();
+     let focused = app.call.focus.as_ref().and_then(|focus| stage.slot(focus));
+     let full = full_shown(app);
+-    let (tiles, content) = tiles(
+-        slots.len(),
+-        focused,
+-        size,
+-        full,
+-        !full && crate::call::members_hidden(app),
+-    );
++    let hidden = !full && crate::call::members_hidden(app);
++    let (tiles, content) = if full || (hidden && focused.is_some()) {
++        // Keep native fullscreen and hidden-strip dimensions for frame delivery.
++        tiles(slots.len(), focused, size, full, hidden)
++    } else {
++        hybrid::arrange(call_view_mode(app), slots.len(), focused, size.width, size.height,
++            |x, y, width, height| Rectangle { x, y, width, height })
++    };
+     (slots, focused, tiles, content)
+ }
+ 
+@@ -229,7 +266,7 @@ pub fn place_videos(app: &mut App) {
+     let scrolled = if content <= height + 0.5 {
+         0.0
+     } else {
+-        app.call.scrolled
++        app.call.scrolled.min((content - height).max(0.0))
+     };
+     let corner = corner(app);
+     let voice = &app.client.state().voice;
+@@ -378,6 +415,8 @@ pub fn focus_tile(app: &mut App, place: Option<usize>) {
+     if focus != app.call.focus {
+         app.call.stream_zoom = StreamZoom::default();
+     }
++    app.call.scrolled = 0.0;
++    app.call.pointed = None;
+     app.call.focus = focus;
+     if app.call.focus.is_none() {
+         app.call.full = false;
+@@ -463,6 +502,29 @@ pub(super) fn paused_share_preview(content: Element<'_, Message>) -> Element<'_,
+     .into()
+ }
+ 
++pub(super) fn themed_stage<'a>(app: &'a App, body: Element<'a, Message>) -> Element<'a, Message> {
++    use yapfast_core::themes::package::art::ArtSurface;
++    let theme = &app.theme;
++    let id = &theme.id;
++    if app.themes.decorates(id, ArtSurface::Call) {
++        return crate::theme_art::surface(body, app.ctx(), ArtSurface::Call);
++    }
++    if app.themes.decorates(id, ArtSurface::Chat) {
++        return body;
++    }
++    if let Some(art) = crate::theme_art::art_under(app.ctx(), ArtSurface::Window) {
++        let tint = faded(theme.stage, 0.32);
++        return stack![art, container(body).style(move |_| fill(tint))]
++            .width(Length::Fill).height(Length::Fill).into();
++    }
++    if theme.packaged() {
++        return crate::theme_art::surface(body, app.ctx(), ArtSurface::Call);
++    }
++    let ground = crate::theme::mix(theme.accent, theme.stage, 0.045);
++    container(body).width(Length::Fill).height(Length::Fill)
++        .style(move |_| fill(ground)).into()
++}
++
+ /// A voice channel's view: its header, then its call's stage with the
+ /// controls, or its Join while this account is elsewhere.
+ pub fn call_view(app: &App) -> Element<'_, Message> {
+@@ -472,25 +534,7 @@ pub fn call_view(app: &App) -> Element<'_, Message> {
+     } else {
+         join_view(app)
+     };
+-    // As Slint: the header and the banners stay the conversation's; the
+-    // stage under them takes the theme's `call` ground, art and glass
+-    // (the stock stage paints its own only where it differs from the
+-    // chat's, as a ground under the video is drawn again every frame).
+-    let theme = &app.theme;
+-    let body = if app.theme.packaged() {
+-        crate::theme_art::surface(
+-            body,
+-            app.ctx(),
+-            yapfast_core::themes::package::art::ArtSurface::Call,
+-        )
+-    } else {
+-        let stage = (theme.stage != theme.chat).then_some(theme.stage);
+-        container(body)
+-            .width(Length::Fill)
+-            .height(Length::Fill)
+-            .style(move |_| stage.map(fill).unwrap_or_default())
+-            .into()
+-    };
++    let body = themed_stage(app, body);
+     // A theme's box frame round the conversation frames the call too, as
+     // Slint's chat column holds the stage.
+     let header = app.ctx().header;
+@@ -524,32 +568,10 @@ pub fn call_view(app: &App) -> Element<'_, Message> {
+ /// The call this account is in: the line over the stage, the stage
+ /// (unless it's full screen), and the controls.
+ pub fn call_panel(app: &App) -> Element<'_, Message> {
+-    let theme = &app.theme;
+-    let description = voice_description(app);
+-    let hint = [tr(CALL_HINT), tr(VOICE_HINT)].contains(&description.as_str());
+-    let words: Element<'_, Message> = if hint && app.layout.hide_voice_hint {
+-        Space::new().width(Length::Fill).into()
+-    } else {
+-        let words = text(description).size(14).color(theme.muted);
+-        if hint {
+-            row![words, hint_close(app)]
+-                .spacing(4)
+-                .align_y(Alignment::Center)
+-                .into()
+-        } else {
+-            words.align_x(Alignment::Center).width(Length::Fill).into()
+-        }
+-    };
+-    let line = container(words)
+-        .align_x(Alignment::Center)
++    let line = container(iced::widget::responsive(move |area| call_header(app, area.width)))
++        .height(CONTROLS - CONTROLS_HEIGHT)
+         .width(Length::Fill)
+-        .padding(Padding {
+-            top: 16.0,
+-            left: 16.0,
+-            right: 16.0,
+-            bottom: 0.0,
+-        })
+-        .height(CONTROLS - CONTROLS_HEIGHT);
++        .align_y(Alignment::Center);
+     // The stage takes the height left between the line and the controls,
+     // so the controls always sit under the tiles, whatever shows above.
+     let stage: Element<'_, Message> = if full_shown(app) {
+@@ -560,30 +582,104 @@ pub fn call_panel(app: &App) -> Element<'_, Message> {
+     // The stage takes what's left, so the controls always show (the
+     // banners over the call take room the stage's size doesn't know).
+     let stage = container(stage).height(Length::Fill).clip(true);
+-    // With the strip hidden, Show Members sits 6 px over the stage's foot,
+-    // whatever room the banners leave the stage.
+-    let stage: Element<'_, Message> = if has_strip(app) && crate::call::members_hidden(app) {
+-        stack![
+-            stage,
+-            container(members_toggle(app))
+-                .width(Length::Fill)
+-                .height(Length::Fill)
+-                .align_x(Alignment::Center)
+-                .align_y(Alignment::End)
+-                .padding(Padding {
+-                    bottom: MEMBERS_BOTTOM_GAP,
+-                    ..Padding::ZERO
+-                })
+-        ]
+-        .into()
+-    } else {
+-        stage.into()
+-    };
+     column![line, stage, call_controls(app)]
+         .height(Length::Fill)
+         .into()
+ }
+ 
++/// A fixed voice indicator. Only changes when the real speaking state changes.
++fn voice_bars<'a>(ink: Color) -> Element<'a, Message> {
++    row![bar(ink, 2, 6), bar(ink, 2, 12), bar(ink, 2, 18), bar(ink, 2, 12), bar(ink, 2, 6)]
++        .spacing(2).align_y(Alignment::Center).into()
++}
++
++fn call_header(app: &App, width: f32) -> Element<'_, Message> {
++    let theme = &app.theme;
++    let active = call_view_mode(app);
++    let voice = &app.client.state().voice;
++    let strip = has_strip(app);
++    let wide = width >= 820.0;
++    let small = width < 470.0;
++    let cycling = width < 350.0;
++    let mut group = row![].spacing(if small { 1 } else { 4 }).align_y(Alignment::Center);
++    if strip {
++        group = group.push(members_toggle(app));
++    }
++    for mode in CallView::ALL {
++        let selected = active == mode;
++        if cycling && !selected {
++            continue;
++        }
++        let label = match mode {
++            CallView::Fusion => tr("Fusion"),
++            CallView::Glass => tr("Glass"),
++            CallView::Cinema => tr("Cinema"),
++            CallView::Compact => tr("Compact"),
++        };
++        let choose = if cycling { CallView::ALL[(mode as usize + 1) % 4] } else { mode };
++        let ink = if selected { theme.on_accent } else { theme.text };
++        let face = if cycling { format!("{label}  ›") } else { label.to_owned() };
++        let tab = button(text(face).size(if small { 11 } else { 13 })
++                .font(crate::fonts::SEMIBOLD).color(ink)
++                .wrapping(text::Wrapping::None).align_x(Alignment::Center))
++            .padding([5, if small { 5 } else if wide { 23 } else { 12 }])
++            .style(controls::lit_style(
++                selected.then_some(theme.accent),
++                if selected { theme.accent_hover } else { theme.button_default_hover }, 17.0,
++            ))
++            .on_press(Message::Call(Event::StageView(choose)));
++        group = group.push(tab);
++    }
++    let accent = theme.accent;
++    let tint = faded(theme.panel, 0.90);
++    let edge = crate::theme::mix(accent, theme.text, 0.67);
++    let tabs = container(group).padding([1, 3]).style(move |_| container::Style {
++        background: Some(tint.into()),
++        border: iced::Border { color: faded(edge, 0.45), width: 1.0, radius: 20.0.into() },
++        ..Default::default()
++    });
++    let description = voice_description(app);
++    let hint = [tr(CALL_HINT), tr(VOICE_HINT)].contains(&description.as_str());
++    let show_hint = hint && !app.layout.hide_voice_hint;
++    if !wide {
++        let tabs = container(tabs).center_x(Length::Fill);
++        if !hint || show_hint {
++            return iced::widget::tooltip(tabs, controls::tip(theme, description),
++                iced::widget::tooltip::Position::Bottom).gap(4).into();
++        }
++        return tabs.into();
++    }
++    let people = &voice.participants;
++    let talking = people.iter().filter(|p| speaking(p)).count();
++    let live = people.iter().filter(|p| p.streaming && !p.local).count()
++        + usize::from(voice.sharing.as_ref().is_some_and(|s| s.phase == SharePhase::Live));
++    let count = |n: usize| text(n.to_string()).font(crate::fonts::SEMIBOLD).size(14).color(theme.text);
++    let stats = row![
++        app.look().glyph(Icon::Users, 19, accent), count(people.len()),
++        bar(faded(theme.text, 0.34), 1, 14), voice_bars(accent), count(talking)
++    ].spacing(10).align_y(Alignment::Center);
++    let stats = container(stats).padding([5, 12]).style(move |_| rounded(tint, 16));
++    let mut left = row![].spacing(5).align_y(Alignment::Center);
++    if !hint || show_hint {
++        left = left.push(iced::widget::tooltip(stats, controls::tip(theme, description),
++                iced::widget::tooltip::Position::Bottom).gap(5));
++        if show_hint {
++            left = left.push(hint_close(app));
++        }
++    } else {
++        left = left.push(stats);
++    }
++    let mut right = row![].spacing(7).align_y(Alignment::Center);
++    if live > 0 {
++        right = right.push(count(live)).push(controls::live_pill(theme, None));
++    }
++    let right = container(right).padding([6, 12]).style(move |_| {
++        if live > 0 { rounded(tint, 16) } else { container::Style::default() }
++    });
++    row![container(left).width(Length::Fill), tabs, container(right).align_right(Length::Fill)]
++        .padding([0, 16]).align_y(Alignment::Center).width(Length::Fill).into()
++}
++
+ /// The line over a DM's call, and a voice channel's, once others are in
+ /// it; its close button hides it for good.
+ const CALL_HINT: &str = later("The call stays connected while you browse other conversations.");
+@@ -763,7 +859,6 @@ fn stage_at(app: &App, size: Size) -> Element<'_, Message> {
+         .center(Length::Fill)
+         .into();
+     }
+-    let has_strip = has_strip(app);
+     // A click beside the large tile shows the grid again.
+     let beside = if focused.is_some() && !full {
+         Message::Call(Event::Focus(None))
+@@ -776,21 +871,17 @@ fn stage_at(app: &App, size: Size) -> Element<'_, Message> {
+         if bounds.width <= 0.0 || (full && focused != Some(place)) {
+             continue;
+         }
+-        let tile = stage_tile(app, place, *slot, *bounds, focused == Some(place), full);
++        let large = focused == Some(place);
++        if large && !full && bounds.y >= 5.0 && bounds.width >= 260.0 {
++            let beam = (bounds.width * 0.42).round();
++            let x = bounds.x + (bounds.width - beam) * 0.5;
++            for y in [bounds.y - 4.0, bounds.y + bounds.height + 2.0] {
++                layers = layers.push(pin(bar(faded(app.theme.accent, 0.60), beam, 2)).x(x).y(y));
++            }
++        }
++        let tile = stage_tile(app, place, *slot, *bounds, large, full);
+         layers = layers.push(pin(tile).x(bounds.x).y(bounds.y));
+     }
+-    let toggle_x = ((size.width - MEMBERS_WIDTH) / 2.0).max(0.0);
+-    if has_strip
+-        && !crate::call::members_hidden(app)
+-        && let Some(strip_top) = tiles
+-            .iter()
+-            .enumerate()
+-            .find(|&(place, _)| focused != Some(place))
+-            .map(|(_, bounds)| bounds.y)
+-    {
+-        let y = (strip_top + MEMBERS_STRIP_OFFSET).clamp(0.0, (content - MEMBERS_HEIGHT).max(0.0));
+-        layers = layers.push(pin(members_toggle(app)).x(toggle_x).y(y));
+-    }
+     let grid = layers.width(size.width).height(content);
+     let panel: Element<'_, Message> = if content <= size.height + 0.5 {
+         container(grid)
+@@ -800,6 +891,7 @@ fn stage_at(app: &App, size: Size) -> Element<'_, Message> {
+             .into()
+     } else {
+         scroll_view(grid)
++            .id(iced::widget::Id::new(CALL_SCROLL))
+             .width(size.width)
+             .height(size.height)
+             .on_scroll(|viewport| Message::Call(Event::Scrolled(viewport.absolute_offset().y)))
+@@ -811,8 +903,12 @@ fn stage_at(app: &App, size: Size) -> Element<'_, Message> {
+ /// Whether the Hide/Show Members pill shows: a tile is large beside
+ /// others, not full screen.
+ fn has_strip(app: &App) -> bool {
+-    let (slots, focused, _, _) = stage(app);
+-    focused.is_some_and(|place| place < slots.len()) && !full_shown(app) && slots.len() > 1
++    if full_shown(app) || app.call.focus.is_none() {
++        return false;
++    }
++    let out = popped(app);
++    let current = call_stage(app).without(&out);
++    current.slots().len() > 1 && app.call.focus.as_ref().and_then(|f| current.slot(f)).is_some()
+ }
+ 
+ /// The pill toggling the bottom participant strip under a large tile: a
+@@ -824,11 +920,7 @@ fn members_toggle(app: &App) -> Element<'_, Message> {
+     } else {
+         (Icon::ChevronDown, tr("Hide Members"))
+     };
+-    let (rest, lit) = if theme.bonfire {
+-        (hex(0x2c2d32), hex(0x38393b))
+-    } else {
+-        (theme.button_default, theme.button_default_hover)
+-    };
++    let (rest, lit) = (faded(theme.raised, 0.64), theme.button_default_hover);
+     let face = container(
+         row![
+             app.look().glyph(icon, MEMBERS_GLYPH, theme.text),
+@@ -876,6 +968,8 @@ fn stage_tile(
+     let stage = Stage::of(voice).without(&out);
+     let size = bounds.size();
+     let pointed = app.call.pointed == Some(place);
++    let mode = call_view_mode(app);
++    let mut portrait = false;
+     let corners = (!full).then(|| (tile::RADIUS as u32, rgb(theme.stage)));
+     let watched = |id: &str| voice.watching.iter().find(|watching| watching.user == id);
+     let watch_viewers = |watching: &'_ voice::Watching| {
+@@ -927,13 +1021,18 @@ fn stage_tile(
+                 framed.unwrap_or_else(|| tile::note(app.look(), None, watch_status(app, watching)))
+             } else {
+                 on_press = Message::Call(Event::Watch(person.id.clone()));
+-                let column = column![
+-                    app.look().glyph(Icon::ScreenShare, 30, NOTE),
+-                    watch_offer(app, &person.id, watch_pill(app)),
+-                ]
+-                .spacing(10)
+-                .align_x(Alignment::Center);
+-                container(column).center(Length::Fill).into()
++                if size.height < 136.0 || size.width < 190.0 {
++                    let watch = tile::glass_button(app.look(), Icon::Eye, tr("Watch stream"),
++                        Message::Call(Event::Watch(person.id.clone())));
++                    container(watch_offer(app, &person.id, watch)).center(Length::Fill)
++                        .padding(Padding { bottom: CHIP_ROOM, ..Padding::ZERO }).into()
++                } else {
++                    let column = column![
++                        app.look().glyph(Icon::ScreenShare, 30, NOTE),
++                        watch_offer(app, &person.id, watch_pill(app)),
++                    ].spacing(10).align_x(Alignment::Center);
++                    container(column).center(Length::Fill).into()
++                }
+             };
+             Tile::new(size, content, Some(Color::BLACK)).chip(app.ctx().cover(
+                 crate::privacy::Detail::DisplayNames,
+@@ -976,13 +1075,10 @@ fn stage_tile(
+                 // last.
+                 // On a small tile the picture sits above the name's chip
+                 // rather than behind it: the chip's 40 px are left free.
+-                let small = size.height < 200.0;
+-                let below = if small { CHIP_ROOM } else { 16.0 };
+-                let mut side = (size.height * 0.45).min(80.0);
+-                if small {
+-                    side = side.min(size.height - below - 8.0).max(16.0);
+-                }
+-                let side = side.round();
++                portrait = !full;
++                let below = if portrait { CHIP_ROOM } else { 16.0 };
++                let side = (size.height * 0.57).min(if large { 136.0 } else { 94.0 })
++                    .min(size.height - below - 16.0).min(size.width - 18.0).max(14.0).round();
+                 let opacity = if person.connected { 1.0 } else { 0.5 };
+                 let avatar = app.ctx().avatar(
+                     person.avatar.as_deref(),
+@@ -991,11 +1087,28 @@ fn stage_tile(
+                     side / 2.0,
+                     opacity,
+                 );
++                let active = speaking(person);
++                let accent = theme.accent;
++                let edge = if active { accent } else { faded(theme.text, 0.32) };
++                let avatar = container(avatar).padding(3).style(move |_| container::Style {
++                    border: iced::Border {
++                        color: edge, width: if active { 2.0 } else { 1.0 },
++                        radius: (side * 0.5 + 3.0).into(),
++                    },
++                    shadow: if active {
++                        iced::Shadow {
++                            color: faded(accent, 0.55), blur_radius: 10.0, ..Default::default()
++                        }
++                    } else { iced::Shadow::default() },
++                    ..Default::default()
++                });
+                 let content = container(avatar).center(Length::Fill).padding(Padding {
+-                    bottom: below,
+-                    ..Padding::ZERO
++                    bottom: below, ..Padding::ZERO
+                 });
+-                (content.into(), theme.raised)
++                let amount = if active { 0.20 } else if pointed { 0.14 } else { 0.055 };
++                let tint = crate::theme::mix(accent, theme.raised, amount);
++                let ground = if full { theme.raised } else { faded(tint, mode.opacity()) };
++                (content.into(), ground)
+             };
+             if streams_here && !watched {
+                 on_press = Message::Call(Event::Watch(person.id.clone()));
+@@ -1014,7 +1127,7 @@ fn stage_tile(
+             let note = (person.problem.is_some() || !person.connected).then_some(said);
+             // A stream with a tile of its own is LIVE there.
+             let live = person.streaming && (person.local || person.video.is_none());
+-            let ring = speaking(person).then_some(theme.live);
++            let ring = speaking(person).then_some(if full { theme.live } else { theme.accent });
+             let full_stream = full && streams_here;
+             let mut tile = Tile::new(size, content, Some(ground))
+                 .ring(ring.filter(|_| !full_stream))
+@@ -1030,6 +1143,9 @@ fn stage_tile(
+                         ring.filter(|_| full_stream),
+                     ),
+                 ));
++            if portrait && ring.is_some() && size.width >= 115.0 {
++                tile = tile.top_right(voice_bars(theme.accent));
++            }
+             if person.local && voice.camera_phase == voice::CameraPhase::Starting {
+                 tile = tile.top_left(tile::pill(tr("Starting camera..."), GLASS, Color::WHITE));
+             }
+@@ -1062,6 +1178,12 @@ fn stage_tile(
+     tile = tile.surface(theme, "call");
+     if full {
+         tile = tile.square();
++    } else {
++        let edge = if pointed { faded(theme.accent, 0.84) } else { faded(theme.text, 0.23) };
++        tile = tile.call_card(edge, portrait);
++        if large && !portrait {
++            tile = tile.ring(Some(faded(theme.accent, 0.87)));
++        }
+     }
+     if let Some(viewers) = viewers {
+         tile = tile.top_right(viewers);
+@@ -1264,7 +1386,7 @@ fn call_controls(app: &App) -> Element<'_, Message> {
+         let gel = |icon, label: &'static str, tone, message| {
+             gel_call_button(ctx, icon, ROUND_GLYPH, label, tone, round, message)
+         };
+-        let mut row_of = row![].spacing(12).align_y(Alignment::Center);
++        let mut row_of = row![].spacing(8).align_y(Alignment::Center);
+         row_of = row_of.extend(gel(
+             if mic_off { Icon::MicOff } else { Icon::Mic },
+             mic_label,
+@@ -1362,16 +1484,7 @@ fn call_controls(app: &App) -> Element<'_, Message> {
+             (76.0, ROUND),
+             (!leaving).then_some(Message::Call(Event::Leave)),
+         ));
+-        return container(row_of)
+-            .padding(Padding {
+-                top: 8.0,
+-                bottom: 16.0,
+-                left: 16.0,
+-                right: 16.0,
+-            })
+-            .center_x(Length::Fill)
+-            .height(CONTROLS_HEIGHT)
+-            .into();
++        return control_dock(app, row_of.into());
+     }
+     let alert = faded(theme.danger, 0.18);
+     let face = |icon| app.look().glyph(icon, ROUND_GLYPH, theme.text);
+@@ -1412,7 +1525,7 @@ fn call_controls(app: &App) -> Element<'_, Message> {
+             Popup::Output,
+         ),
+     ]
+-    .spacing(12)
++    .spacing(8)
+     .align_y(Alignment::Center);
+     if voice.soundboard.is_some() {
+         controls = controls.push(app.ctx().popup_on_right_click(
+@@ -1519,16 +1632,20 @@ fn call_controls(app: &App) -> Element<'_, Message> {
+         );
+         controls = controls.push(plugins);
+     }
+-    container(controls.push(leave))
+-        .padding(Padding {
+-            top: 8.0,
+-            bottom: 16.0,
+-            left: 16.0,
+-            right: 16.0,
+-        })
+-        .center_x(Length::Fill)
+-        .height(CONTROLS_HEIGHT)
+-        .into()
++    control_dock(app, controls.push(leave).into())
++}
++
++fn control_dock<'a>(app: &'a App, controls: Element<'a, Message>) -> Element<'a, Message> {
++    let theme = &app.theme;
++    let ground = faded(crate::theme::mix(theme.accent, theme.panel, 0.075), 0.90);
++    let edge = faded(crate::theme::mix(theme.accent, theme.text, 0.63), 0.67);
++    let dock = container(controls).padding([6, 12]).style(move |_| container::Style {
++        background: Some(ground.into()),
++        border: iced::Border { color: edge, width: 1.0, radius: 34.0.into() },
++        ..Default::default()
++    });
++    container(dock).center_x(Length::Fill).align_y(Alignment::Center)
++        .height(CONTROLS_HEIGHT).into()
+ }
+ 
+ /// The frames of the screen this account shares, by their key.
+diff --git a/crates/yapfast-iced/src/layout.rs b/crates/yapfast-iced/src/layout.rs
+index a95b997..68cc0a2 100644
+--- a/crates/yapfast-iced/src/layout.rs
++++ b/crates/yapfast-iced/src/layout.rs
+@@ -166,6 +166,8 @@ pub struct Layout {
+     /// The line over a call saying it stays connected while browsing,
+     /// closed for good.
+     pub hide_voice_hint: bool,
++    /// Call layout is independent of the selected theme. Old profiles use Fusion.
++    pub fastcord_call_view: u8,
+     /// Long messages fold to twelve lines, with Show more.
+     pub collapse_long: bool,
+     /// Whether a menu row's submenu opens beside the menu, or folds down
