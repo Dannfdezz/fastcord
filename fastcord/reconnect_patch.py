@@ -60,8 +60,21 @@ new='''                let mut target = id;
                                     None => return,
                                     Some(Command::Leave) => break 'attempt Ok(()),
                                     Some(Command::Join(next)) => { target = next.clone(); state.room = Some(next); },
-                                    Some(Command::Mute(value)) => { state.muted = value; if !value { state.deafened = false; } },
-                                    Some(Command::Deafen(value)) => { state.deafened = value; if value { state.unmute_on_undeafen = !state.muted; state.muted = true; } },
+                                    Some(Command::Mute(value)) => {
+                                        state.muted = value;
+                                        state.unmute_on_undeafen = false;
+                                        if !value { state.deafened = false; }
+                                    },
+                                    Some(Command::Deafen(value)) => {
+                                        if value {
+                                            state.unmute_on_undeafen |= !state.muted;
+                                            state.muted = true;
+                                            state.deafened = true;
+                                        } else {
+                                            state.deafened = false;
+                                            if std::mem::take(&mut state.unmute_on_undeafen) { state.muted = false; }
+                                        }
+                                    },
                                     Some(Command::DeafenUnmuted) => { state.unmute_on_undeafen = true; state.muted = true; state.deafened = true; },
                                     Some(Command::Microphone(id)) => state.microphone = Some(id),
                                     Some(Command::Speaker(id)) => state.speaker = Some(id),
