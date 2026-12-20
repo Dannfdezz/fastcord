@@ -20,9 +20,9 @@ jobs:
     runs-on: ubuntu-26.04
     timeout-minutes: 180
     steps:
-      - name: FastCord Aurora 4.0.14
+      - name: FastCord Aurora 4.0.15
         shell: bash
-        run: echo "FASTCORD_VERSION=4.0.14" >> "$GITHUB_ENV"
+        run: echo "FASTCORD_VERSION=4.0.15" >> "$GITHUB_ENV"
       - name: Free disk space
         run: sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL
       - name: Check out this patch
@@ -115,6 +115,7 @@ jobs:
           python3 ../fastcord/liquid.py
           /usr/bin/python3 ../fastcord/aurora.py
           python3 ../fastcord/profile_media.py
+          python3 ../fastcord/self_avatar.py
           git add -f src/aurora.rs src/aurora_assets.rs src/aurora_assets
           git add -f assets/translations/*/LC_MESSAGES/yapfast-ui.po
           git add crates/yapfast-core/src/themes/css_import.rs
@@ -336,9 +337,9 @@ jobs:
     runs-on: windows-2025
     timeout-minutes: 15
     steps:
-      - name: FastCord Aurora 4.0.14
+      - name: FastCord Aurora 4.0.15
         shell: bash
-        run: echo "FASTCORD_VERSION=4.0.14" >> "$GITHUB_ENV"
+        run: echo "FASTCORD_VERSION=4.0.15" >> "$GITHUB_ENV"
       - uses: actions/download-artifact@v8
         with:
           name: FastCord-Windows-x64
@@ -401,9 +402,9 @@ jobs:
     permissions:
       contents: write
     steps:
-      - name: FastCord Aurora 4.0.14
+      - name: FastCord Aurora 4.0.15
         shell: bash
-        run: echo "FASTCORD_VERSION=4.0.14" >> "$GITHUB_ENV"
+        run: echo "FASTCORD_VERSION=4.0.15" >> "$GITHUB_ENV"
       - uses: actions/download-artifact@v8
         with:
           name: FastCord-Setup
@@ -437,7 +438,7 @@ jobs:
         run: |
           set -euo pipefail
           tag="v${FASTCORD_VERSION}"
-          gh release create "$tag" release/* --target "$GITHUB_SHA" --draft --title "FastCord Aurora $tag" --notes "FastCord Aurora 4.0.14 para Windows x64. El avatar animado se pide a Discord como WebP animado, que sí existe para cualquier avatar en movimiento, así que se vuelve a mover y su vista grande carga la imagen en vez de quedarse en «Loading avatar…». Esa vista abre ahora más pequeña, para que encaje en la ventana. El selector de imagen y GIF se rediseña con esquinas redondeadas, botones discretos y miniaturas más pequeñas. Se mantienen los GIFs de KLIPY para avatar y banner, con búsqueda, categorías, vista previa y los seis avatares guardados en esta sesión."
+          gh release create "$tag" release/* --target "$GITHUB_SHA" --draft --title "FastCord Aurora $tag" --notes "FastCord Aurora 4.0.15 para Windows x64. El avatar animado se pide a Discord como WebP animado, que sí existe para cualquier avatar en movimiento, así que se vuelve a mover y su vista grande carga la imagen en vez de quedarse en «Loading avatar…». Ahora también se mueve en el menú de usuario y en la tarjeta de la cuenta, no solo en la tarjeta de perfil: esos avatares se piden siempre que las animaciones estén activas. La vista grande del avatar abre más pequeña, para que encaje en la ventana. El selector de imagen y GIF se mantiene rediseñado con esquinas redondeadas, botones discretos y miniaturas pequeñas. Se mantienen los GIFs de KLIPY para avatar y banner, con búsqueda, categorías, vista previa y los seis avatares guardados en esta sesión."
           gh api -X PUT "repos/$GH_REPO/contents/updates/keys/$tag.pub" -f branch=main -f message="Record update key for $tag [skip ci]" -f content="$(base64 -w0 "$RUNNER_TEMP/update.pub")" --silent
           gh release edit "$tag" --draft=false --latest
       - name: Verify the stable launcher feed and published files
