@@ -78,6 +78,11 @@ new='''                let mut target = id;
                 };'''
 change(voice,old,new)
 change(discord_voice, '''                Some(reason) = endings.recv() => {
+                    removed_by_server = true;
+                        let mut closed = state.clone();
+                        closed.disconnected();
+                        snapshots.send_replace(closed);
+                        sending_sounds.clear();
                     tracing::warn!(%reason, "Discord voice disconnected");
                     bail!("Discord voice disconnected. Join again to reconnect.");
                 }''','''                Some(reason) = endings.recv() => {
@@ -85,6 +90,11 @@ change(discord_voice, '''                Some(reason) = endings.recv() => {
                     let lost = !matches!(discord_states.borrow().status, Status::Online)
                         || matches!(tokio::time::timeout(Duration::from_secs(3), discord_states.wait_for(|snapshot| !matches!(snapshot.status, Status::Online))).await, Ok(Ok(_)));
                     if lost { bail!(crate::voice::RetryDiscordVoice); }
+                    removed_by_server = true;
+                    let mut closed = state.clone();
+                    closed.disconnected();
+                    snapshots.send_replace(closed);
+                    sending_sounds.clear();
                     bail!("Discord voice disconnected. Join again to reconnect.");
                 }''')
 change(discord_voice, '''                    if changed.is_err() || discord_states.borrow().status != Status::Online {
