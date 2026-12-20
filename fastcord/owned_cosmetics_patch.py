@@ -19,3 +19,10 @@ edit(api, '    pub async fn modify_me(&self, body: &Value) -> Result<Value> {', 
     }
 
     pub async fn modify_me(&self, body: &Value) -> Result<Value> {''')
+service = root / 'service.rs'
+edit(service, '    pub async fn own_profile(&self, guild: Option<&str>) -> Result<profile::OwnProfile> {', '''    /// The signed-in account's owned avatar decorations, effects, frames and nameplates.
+    pub async fn owned_cosmetics(&self) -> Result<Vec<crate::owned_cosmetics::OwnedCosmetic>> {
+        self.api.owned_cosmetics().await
+    }
+
+    pub async fn own_profile(&self, guild: Option<&str>) -> Result<profile::OwnProfile> {''')
