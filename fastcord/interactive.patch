@@ -1,0 +1,397 @@
+--- a/crates/yapfast-iced/src/settings/theme_creator.rs
++++ b/crates/yapfast-iced/src/settings/theme_creator.rs
+@@ -85,6 +85,7 @@
+ #[derive(Clone, Default)]
+ struct DraftAssets {
+     picture: Option<Arc<[u8]>>,
++    preview: Option<Arc<PicturePreview>>,
+     fonts: BTreeMap<String, Arc<[u8]>>,
+ }
+ 
+@@ -112,12 +113,14 @@
+     assets: DraftAssets,
+     initial: Snapshot,
+     history: Vec<Snapshot>,
++    active_drag: Option<DragControl>,
+ }
+ 
+ /// The useful, cloneable part of a picture prepared off the UI thread.
+ #[derive(Clone, Debug)]
+ pub struct PictureArrival {
+     jpeg: Vec<u8>,
++    thumbnail: Arc<::image::RgbaImage>,
+     picture: core::Picture,
+     accent: u32,
+     ground: u32,
+@@ -159,6 +162,7 @@
+         let prepared = core::prepare_picture(bytes)?;
+         Ok(Self {
+             jpeg: prepared.jpeg,
++            thumbnail: Arc::new(prepared.thumbnail),
+             picture: prepared.picture,
+             accent: prepared.accent,
+             ground: prepared.ground,
+@@ -205,6 +209,7 @@
+             assets,
+             initial,
+             history: Vec::new(),
++            active_drag: None,
+         };
+         creator.fill();
+         creator
+@@ -220,6 +225,7 @@
+     }
+ 
+     fn remember(&mut self) {
++        self.active_drag = None;
+         if self.history.len() == HISTORY {
+             self.history.remove(0);
+         }
+@@ -228,6 +234,7 @@
+     }
+ 
+     fn restore(&mut self, snapshot: Snapshot) {
++        self.active_drag = None;
+         self.spec = snapshot.spec;
+         self.theme = snapshot.theme;
+         self.base = snapshot.base;
+@@ -292,6 +299,7 @@
+     Suggested(usize),
+     Blur(u8),
+     Dim(u8),
++    ControlReleased(u64),
+     Neutral(bool),
+     Messages(Messages),
+     Corners(u8),
+@@ -653,17 +661,24 @@
+                 };
+                 return prepare_picture(creator.generation, suggestion.path.clone());
+             }
+-            Event::Blur(blur) => self.creator_change(cx, false, |spec| spec.blur = blur.min(100)),
+-            Event::Dim(dim) => self.creator_change(cx, false, |spec| spec.dim = dim.min(100)),
++            Event::Blur(blur) => self.drag_control(DragControl::Blur, blur),
++            Event::Dim(dim) => self.drag_control(DragControl::Dim, dim),
++            Event::ControlReleased(generation) => {
++                if let Some(creator) = self.creator.as_mut()
++                    && creator.generation == generation
++                    && creator.active_drag.take().is_some()
++                {
++                    creator.refresh(false);
++                    self.show_creator(cx);
++                }
++            }
+             Event::Neutral(on) => self.creator_change(cx, true, |spec| {
+                 spec.ground = if on { 0x80_8080 } else { spec.accent };
+             }),
+             Event::Messages(messages) => {
+                 self.creator_change(cx, false, |spec| spec.messages = messages);
+             }
+-            Event::Corners(corners) => {
+-                self.creator_change(cx, false, |spec| spec.corners = corners.min(100));
+-            }
++            Event::Corners(corners) => self.drag_control(DragControl::Corners, corners),
+             Event::Density(density) => {
+                 self.creator_change(cx, false, |spec| spec.density = density);
+             }
+@@ -671,6 +686,8 @@
+                 self.creator_change(cx, false, |spec| spec.outline = outline.min(4));
+             }
+             Event::Glass(glass) => self.creator_change(cx, false, |spec| spec.glass = glass),
++            Event::Window(WindowChange::Amount(value)) => self.drag_control(DragControl::Amount, value),
++            Event::Window(WindowChange::Frost(value)) => self.drag_control(DragControl::Frost, value),
+             Event::Window(change) => self.creator_change(cx, false, |spec| {
+                 use yapfast_core::themes::window::{Look, MOST};
+                 let window = &mut spec.window;
+@@ -874,6 +891,34 @@
+             }
+         }
+         self.show_creator(cx);
++    }
++
++    // Update the actual draft immediately so even Save/Export before release
++    // sees the latest value. Only a completed gesture rebuilds the window.
++    fn drag_control(&mut self, control: DragControl, value: u8) {
++        let Some(creator) = self.creator.as_mut() else { return; };
++        let value = value.min(if control == DragControl::Amount {
++            yapfast_core::themes::window::MOST
++        } else { 100 });
++        let current = match control {
++            DragControl::Blur => creator.spec.blur,
++            DragControl::Dim => creator.spec.dim,
++            DragControl::Corners => creator.spec.corners,
++            DragControl::Amount => creator.spec.window.amount,
++            DragControl::Frost => creator.spec.window.frost,
++        };
++        if current == value { return; }
++        if creator.active_drag != Some(control) {
++            creator.remember();
++            creator.active_drag = Some(control);
++        }
++        match control {
++            DragControl::Blur => creator.spec.blur = value,
++            DragControl::Dim => creator.spec.dim = value,
++            DragControl::Corners => creator.spec.corners = value,
++            DragControl::Amount => creator.spec.window.amount = value,
++            DragControl::Frost => creator.spec.window.frost = value,
++        }
+     }
+ 
+     fn creator_change(&mut self, cx: &mut Cx<'_>, recolour: bool, change: impl FnOnce(&mut Spec)) {
+@@ -974,6 +1019,7 @@
+                 .as_ref()
+                 .and_then(|source| std::fs::read(source.join(core::PICTURE)).ok())
+                 .map(Arc::from);
++            assets.preview = assets.picture.as_deref().and_then(PicturePreview::read).map(Arc::new);
+             if assets.picture.is_none() {
+                 spec.picture = None;
+                 if spec.background == Background::Picture {
+@@ -1047,6 +1093,7 @@
+         let first = creator.spec.picture.is_none();
+         creator.remember();
+         creator.assets.picture = Some(Arc::from(arrival.jpeg));
++        creator.assets.preview = Some(Arc::new(PicturePreview::new(arrival.thumbnail)));
+         creator.spec.picture = Some(arrival.picture);
+         creator.spec.background = Background::Picture;
+         creator.spec.accent = arrival.accent;
+@@ -1341,6 +1388,69 @@
+         .map_or(crate::fonts::REGULAR, |loaded| loaded.font);
+     faces.insert(memo, font);
+     font
++}
++
++#[derive(Clone, Copy, PartialEq, Eq)]
++enum DragControl { Blur, Dim, Corners, Amount, Frost }
++
++/// A bounded thumbnail shared by the draft and Undo snapshots. Neither disk
++/// operations nor full-size image decoding run during a slider gesture.
++struct PicturePreview {
++    pixels: Arc<::image::RgbaImage>,
++    last: std::sync::Mutex<Option<(u8, Handle)>>,
++}
++
++impl PicturePreview {
++    fn new(pixels: Arc<::image::RgbaImage>) -> Self {
++        Self { pixels, last: std::sync::Mutex::new(None) }
++    }
++
++    fn read(bytes: &[u8]) -> Option<Self> {
++        let mut reader = ::image::ImageReader::new(std::io::Cursor::new(bytes))
++            .with_guessed_format().ok()?;
++        let mut limits = ::image::Limits::default();
++        limits.max_image_width = Some(4096);
++        limits.max_image_height = Some(4096);
++        limits.max_alloc = Some(64 << 20);
++        reader.limits(limits);
++        let small = reader.decode().ok()?.thumbnail(480, 480).to_rgba8();
++        Some(Self::new(Arc::new(small)))
++    }
++
++    fn handle(&self, blur: u8, glass: bool) -> Handle {
++        let radius = ((f32::from(blur) * 0.48).round() as u8).max(if glass { 8 } else { 0 });
++        let mut cache = self.last.lock().unwrap_or_else(std::sync::PoisonError::into_inner);
++        if let Some((cached, handle)) = cache.as_ref()
++            && *cached == radius
++        {
++            return handle.clone();
++        }
++        let (w, h) = self.pixels.dimensions();
++        let sigma = f32::from(radius) * (w.max(h) as f32 / 1920.0) * 0.5;
++        let mut bytes = if radius == 0 {
++            self.pixels.as_raw().clone()
++        } else {
++            ::image::imageops::fast_blur(self.pixels.as_ref(), sigma.max(0.5)).into_raw()
++        };
++        crate::paint::to_native(&mut bytes);
++        let handle = Handle::from_rgba(w, h, bytes);
++        *cache = Some((radius, handle.clone()));
++        handle
++    }
++}
++
++// Dim is a composited black layer, independent of the cached blur.
++fn preview_art<'a>(handle: Handle, dim: f32) -> Element<'a, Message> {
++    stack![
++        iced::widget::image(handle)
++            .content_fit(iced::ContentFit::Cover)
++            .width(Length::Fill)
++            .height(Length::Fill),
++        container(Space::new())
++            .width(Length::Fill)
++            .height(Length::Fill)
++            .style(move |_| crate::style::fill(Color::from_rgba(0.0, 0.0, 0.0, dim)))
++    ].into()
+ }
+ 
+ /// The picture started from, for the tiles and the preview, decoded once.
+@@ -1959,13 +2069,15 @@
+         } else {
+             0.0
+         };
+-        let shown_picture = picture(creator);
++        let shown_picture = if has_picture {
++            creator.assets.preview.as_ref()
++                .map(|preview| preview.handle(spec.blur, glass))
++                .or_else(|| picture(creator))
++        } else { None };
++        let dim = if has_picture { creator.derived().dim } else { 0.0 };
+         let chat: Element<'a, Message> = match (&shown_picture, has_picture && !glass) {
+             (Some(handle), true) => stack![
+-                iced::widget::image(handle.clone())
+-                    .content_fit(iced::ContentFit::Cover)
+-                    .width(Length::Fill)
+-                    .height(Length::Fill),
++                preview_art(handle.clone(), dim),
+                 chat_body
+             ]
+             .into(),
+@@ -1988,11 +2100,7 @@
+                 .height(Length::Fill),
+         ];
+         let behind: Element<'a, Message> = match (&shown_picture, glass && has_picture) {
+-            (Some(handle), true) => iced::widget::image(handle.clone())
+-                .content_fit(iced::ContentFit::Cover)
+-                .width(Length::Fill)
+-                .height(Length::Fill)
+-                .into(),
++            (Some(handle), true) => preview_art(handle.clone(), dim),
+             _ if glass => {
+                 let glow = crate::style::faded(theme.accent, if theme.dark { 0.3 } else { 0.2 });
+                 container(Space::new())
+@@ -2332,6 +2440,7 @@
+                             slider("Blur", u32::from(spec.blur), 100, |value| {
+                                 message(Event::Blur(value as u8))
+                             })
++                            .on_release(message(Event::ControlReleased(creator.generation)))
+                             .step(1)
+                             .shown(if spec.blur == 0 {
+                                 "Sharp".to_owned()
+@@ -2346,6 +2455,7 @@
+                             slider("Dim", u32::from(spec.dim), 100, |value| {
+                                 message(Event::Dim(value as u8))
+                             })
++                            .on_release(message(Event::ControlReleased(creator.generation)))
+                             .step(1)
+                             .shown(format!("{}%", spec.dim))
+                             .mark(false)
+@@ -2591,6 +2701,7 @@
+                 slider("Square to round", u32::from(spec.corners), 100, |value| {
+                     message(Event::Corners(value as u8))
+                 })
++                .on_release(message(Event::ControlReleased(creator.generation)))
+                 .step(1)
+                 .shown(corners_word.to_owned())
+                 .mark(false)
+@@ -2703,6 +2814,7 @@
+                 u32::from(MOST),
+                 move |value| change(WindowChange::Amount(value as u8)),
+             )
++            .on_release(message(Event::ControlReleased(creator.generation)))
+             .step(5)
+             .mark(false)
+             .shown(if window.amount == 0 {
+@@ -2740,6 +2852,7 @@
+                 slider("Frost", u32::from(window.frost), 100, move |value| {
+                     change(WindowChange::Frost(value as u8))
+                 })
++                .on_release(message(Event::ControlReleased(creator.generation)))
+                 .step(5)
+                 .mark(false)
+                 .shown(format!("{}%", window.frost))
+--- a/crates/yapfast-iced/src/settings/pages/mod.rs
++++ b/crates/yapfast-iced/src/settings/pages/mod.rs
+@@ -89,6 +89,7 @@
+     /// Space Between Message Groups, in pixels, as its slider moves;
+     /// none, the display's own again.
+     GroupSpacing(Option<u8>),
++    KeepGroupSpacing,
+     /// Messages' Show user avatars, in Compact.
+     CompactAvatars(bool),
+     SyncReducedMotion(bool),
+@@ -290,13 +291,13 @@
+                 let px = crate::layout::nearest_text_size(px);
+                 if prefs.text_px() != px {
+                     prefs.chat_text_size = Some(px);
+-                    cx.request(Request::Changed(Shown::Rows));
+                 }
+             }
+             // Kept as it's let go; the drag only shows it.
+             Pref::KeepTextPx => {
+                 if let Some(px) = prefs.chat_text_size {
+                     cx.keep("chat_text_size", px);
++                    cx.request(Request::Changed(Shown::Rows));
+                 }
+             }
+             Pref::Animate(index) => {
+@@ -338,9 +339,16 @@
+                     && prefs.group_spacing() != px
+                 {
+                     prefs.message_group_spacing = px;
+-                    cx.keep("message_group_spacing", px);
+-                    cx.request(Request::Changed(Shown::Rows));
+-                }
++                    if px.is_none() {
++                        cx.keep("message_group_spacing", px);
++                        cx.request(Request::Changed(Shown::Rows));
++                    }
++                }
++            }
++            Pref::KeepGroupSpacing => {
++                let px = prefs.message_group_spacing;
++                cx.keep("message_group_spacing", px);
++                cx.request(Request::Changed(Shown::Rows));
+             }
+             Pref::CompactAvatars(on) => {
+                 prefs.display_compact_avatars = on;
+@@ -625,8 +633,8 @@
+             true
+         }
+     };
+-    cx.request(Request::Changed(Shown::Theme));
+     if settled {
++        cx.request(Request::Changed(Shown::Theme));
+         let see = cx.layout.see_through;
+         cx.keep("see_through", see);
+         cx.request(Request::SeeThrough);
+--- a/crates/yapfast-iced/src/settings/pages/accessibility.rs
++++ b/crates/yapfast-iced/src/settings/pages/accessibility.rs
+@@ -101,6 +101,7 @@
+                 pref(Pref::GroupSpacing(Some(nearest)))
+             },
+         )
++        .on_release(pref(Pref::KeepGroupSpacing))
+         .step(1)
+         .marks(
+             GROUP_SPACINGS
+--- a/crates/yapfast-iced/src/layout.rs
++++ b/crates/yapfast-iced/src/layout.rs
+@@ -343,6 +343,10 @@
+     }
+ }
+ 
++fn default_gpu_rendering() -> bool {
++    cfg!(windows)
++}
++
+ /// Settings' pages besides Voice's, each under its key in `layout.json`:
+ /// `None` is the default, which for most switches is on.
+ #[derive(Default, serde::Deserialize)]
+@@ -428,6 +432,8 @@
+     pub flash_taskbar: Option<bool>,
+     /// Advanced: rendering with the GPU from the next start, closing to the
+     /// tray, starting another Yapfast rather than showing this one.
++    // Keep an explicit CPU choice, including the existing failed-GPU fallback.
++    #[serde(default = "default_gpu_rendering")]
+     pub gpu_rendering: bool,
+     pub close_to_tray: Option<bool>,
+     pub multiple_windows: bool,
+@@ -1085,7 +1091,9 @@
+     pub fn read(root: &Path) -> Self {
+         flush(root);
+         let Ok(bytes) = std::fs::read(root.join(LAYOUT)) else {
+-            return Self::default();
++            let mut layout = Self::default();
++            layout.prefs.gpu_rendering = default_gpu_rendering();
++            return layout;
+         };
+         let value = match serde_json::from_slice::<serde_json::Value>(&bytes) {
+             Ok(value) => value,

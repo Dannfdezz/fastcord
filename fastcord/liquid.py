@@ -8,8 +8,16 @@ def edit(file, old, new):
 
 edit("layout.rs","pub readable_text: bool,", "pub readable_text: bool,\n    pub liquid_ui: Option<u8>,\n    pub liquid_tune: Option<[u8; 3]>,\n    pub liquid_favorite: Option<[u8; 4]>,")
 a="settings/appearance.rs"
-edit(a,"ReadableText(bool),","ReadableText(bool),\n    Liquid(u8),\n    LiquidTune([u8; 3]),\n    LiquidSave([u8; 4]),\n    LiquidLoad([u8; 4]),")
-edit(a,"Event::ReadableText(on) => {",'''Event::LiquidTune(values) => {
+edit(a,"ReadableText(bool),","ReadableText(bool),\n    Liquid(u8),\n    LiquidTune([u8; 3]),\n    LiquidPreview([u8; 3]),\n    LiquidCommit,\n    LiquidSave([u8; 4]),\n    LiquidLoad([u8; 4]),")
+edit(a,"Event::ReadableText(on) => {",'''Event::LiquidPreview(values) => {
+                cx.layout.liquid_tune = Some(values);
+            }
+            Event::LiquidCommit => {
+                if let Some(values) = cx.layout.liquid_tune {
+                    cx.keep("liquid_tune", values);
+                }
+            }
+            Event::LiquidTune(values) => {
                 cx.layout.liquid_tune = Some(values);
                 cx.keep("liquid_tune", values);
                 cx.touch();
@@ -101,10 +109,12 @@ edit(a,anchor,anchor+'''
         }
         studio = studio.push(colours)
             .push(controls::slider("Intensidad",u32::from(power),100,move |v|
-                theme_message(Event::LiquidTune([v as u8,rate,hue])))
+                theme_message(Event::LiquidPreview([v as u8,rate,hue])))
+                .on_release(theme_message(Event::LiquidCommit))
                 .shown(format!("{power}%")).view(theme))
             .push(controls::slider("Velocidad",u32::from(rate),100,move |v|
-                theme_message(Event::LiquidTune([power,v as u8,hue])))
+                theme_message(Event::LiquidPreview([power,v as u8,hue])))
+                .on_release(theme_message(Event::LiquidCommit))
                 .shown(format!("{rate}%")).view(theme));
         let footer = row![
             action(theme,if mode==0 {"Activar"} else {"Desactivar"},Kind::Plain,
@@ -154,17 +164,21 @@ fx("        let now = Instant::now();\n        match event {",'''        let now
             shell.request_redraw();
         }
         match event {''')
-fx("                if self.running && state.animating(self, *at) {",'''                if self.liquid_running {
+fx("                if self.running && state.animating(self, *at) {",'''                if self.liquid_running && self.liquid_active(state) {
                     shell.request_redraw_at(crate::themes::next_tick(*at,1000/self.fps.min(30)));
                 }
                 if self.running && state.animating(self, *at) {''')
 fx("            child(renderer);\n\n            let now = Instant::now();",'''            child(renderer);
-            if self.liquid != 0 && bounds.width >= 18.0 && bounds.height >= 16.0 {
+            if self.liquid != 0 && self.liquid_active(state) && bounds.width >= 18.0 && bounds.height >= 16.0 {
                 self.paint_liquid(renderer,bounds,state);
             }
 
             let now = Instant::now();''')
 
+fx("                state.hovered = hovered;", """                if self.liquid != 0 && state.hovered != hovered {
+                    shell.request_redraw();
+                }
+                state.hovered = hovered;""")
 fx("state.tick(*at, self.running);", "state.tick(*at, self.running || self.liquid_running);")
 with (root/f).open("a",encoding="utf-8") as out:
     out.write(r'''
@@ -175,6 +189,12 @@ fn liquid_state(style: Option<u8>, eligible: bool, reduced: bool, awake: bool) -
 }
 
 impl Effects {
+    // Avoid animating every idle channel and button on every frame.
+    fn liquid_active(&self, state: &State) -> bool {
+        self.marked || state.hovered || (self.liquid_running &&
+            state.splash.is_some_and(|(at, _)| age(Instant::now(), at) < 0.67))
+    }
+
     fn paint_liquid(&self, r: &mut crate::widgets::Renderer, b: Rectangle, s: &State) {
         let (w,h)=(b.width,b.height);
         let rect=|x,y,width,height| Rectangle{x:b.x+x,y:b.y+y,width,height};
