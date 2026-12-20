@@ -179,9 +179,20 @@ mod update_tests {
 pub fn confirm_global_change(profile: &Value, own_user_id: &str, kind: Kind, selected: Option<u64>, body: &Value) -> bool {
     if profile.pointer("/user/id").and_then(Value::as_str) != Some(own_user_id) { return false; }
     let sku = |value: Option<&Value>| value.and_then(Value::as_str).and_then(|id| id.parse::<u64>().ok());
+    let optional_sku = |value: Option<&Value>| -> Result<Option<u64>, ()> {
+        match value {
+            Some(Value::Null) => Ok(None),
+            Some(Value::Object(_)) => sku(value.and_then(|v| v.get("sku_id"))).filter(|id| *id != 0).map(Some).ok_or(()),
+            _ => Err(()),
+        }
+    };
     match kind {
-        Kind::Avatar => sku(profile.pointer("/user/avatar_decoration_data/sku_id")) == selected,
-        Kind::Nameplate => sku(profile.pointer("/user/collectibles/nameplate/sku_id")) == selected,
+        Kind::Avatar => optional_sku(profile.pointer("/user/avatar_decoration_data")) == Ok(selected),
+        Kind::Nameplate => match profile.pointer("/user/collectibles") {
+            Some(Value::Null) => selected.is_none(),
+            Some(Value::Object(object)) => optional_sku(object.get("nameplate")) == Ok(selected),
+            _ => false,
+        },
         Kind::Effect | Kind::Frame => {
             let Some(expected) = body.get("collectibles_sku_ids").and_then(Value::as_array) else { return false };
             let Some(metadata) = profile.get("user_profile").and_then(Value::as_object) else { return false };
@@ -214,5 +225,7 @@ mod readback_tests {
         assert!(confirm_global_change(&saved,"1",Kind::Effect,Some(8),&requested));
         assert!(!confirm_global_change(&saved,"2",Kind::Effect,Some(8),&requested));
         assert!(!confirm_global_change(&saved,"1",Kind::Effect,Some(8),&json!({"collectibles_sku_ids":["8"]})));
+        assert!(!confirm_global_change(&saved,"1",Kind::Avatar,None,&json!({})));
+        assert!(confirm_global_change(&json!({"user":{"id":"1","avatar_decoration_data":null}}),"1",Kind::Avatar,None,&json!({})));
     }
 }
