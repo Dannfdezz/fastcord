@@ -78,3 +78,15 @@ edit(h,"    fn partial_rows_centred_and_large_calls_scroll() {","""    fn cinema
 
     #[test]
     fn partial_rows_centred_and_large_calls_scroll() {""")
+
+# The preview is relative to the list. Keep the actual pointer in window
+# coordinates for drop targeting and edge scrolling.
+arrange = "yapfast-iced/src/arrange.rs"
+edit(arrange, "        let ghost = container(face)\n            .width(sidebar::width(self.cx.layout, self.cx.look.theme) - 48.0)\n            .height(30)",
+    """        const PREVIEW_HEIGHT: f32 = 30.0;
+        let ghost = container(face)
+            .width(sidebar::width(self.cx.layout, self.cx.look.theme) - 48.0)
+            .height(PREVIEW_HEIGHT)""")
+edit(arrange, "moving.at.y - top + 12.0", "moving.at.y - top - PREVIEW_HEIGHT * 0.5")
+edit(arrange, "    /// Who is dragged, just below the pointer so the channel they'd drop\n    /// on stays readable, and how far down the list.",
+    "    /// Voice member preview centred vertically on the pointer.")
