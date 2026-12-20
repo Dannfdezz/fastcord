@@ -163,8 +163,8 @@ for id,name,a,b in themes:
       "composer-focus":accent,"button-default":surface(.17),"button-default-hover":surface(.25)
     }
     if id in LIGHT_THEMES:
-        colours.update({"text":"#20232A","secondary":"#444B56","muted":"#59616C",
-                        "row-selected-text":"#20232A","on-accent":"#FFFFFF",
+        colours.update({"text":"#101318","secondary":"#242933","muted":"#303641",
+                        "row-selected-text":"#101318","on-accent":"#FFFFFF",
                         "accent-text":"#293650","link":"#245AAB"})
     shape={k:{"radius":v,"border":1,"border_colour":edge} for k,v in [
         ("composer",16),("card",20),("menu",14),("dialog",18),("call",24),

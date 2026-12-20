@@ -15,13 +15,16 @@ fn pack_files(manifest: &str, image: &[u8]) -> Files {
     }
 }
 pub fn validate() -> anyhow::Result<()> {
+    let mut errors = Vec::new();
     for (id, manifest, image, splash) in assets::PACKS {
         let report = yapfast_core::themes::check::check(&pack_files(manifest,image), Strictness::Install);
-        if let Some(reason) = report.reason() {
-            let _ = std::fs::write(std::env::temp_dir().join("fastcord-theme-validation.txt"), format!("Aurora {id}: {reason}"));
-            anyhow::bail!("Aurora {id}: {reason}");
-        }
-        anyhow::ensure!(splash.len() == 275*305*4, "invalid Diamond Glass image");
+        if let Some(reason) = report.reason() { errors.push(format!("Aurora {id}: {reason}")); }
+        if splash.len() != 275*305*4 { errors.push(format!("Aurora {id}: invalid splash")); }
+    }
+    if !errors.is_empty() {
+        let details = errors.join("\n");
+        let _ = std::fs::write(std::env::temp_dir().join("fastcord-theme-validation.txt"), &details);
+        anyhow::bail!("{details}");
     }
     Ok(())
 }
