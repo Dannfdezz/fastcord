@@ -95,3 +95,81 @@ mod tests {
         assert_eq!(result.len(), 1);
     }
 }
+
+/// Construct an explicit global-profile edit from a freshly read profile.
+/// Existing effect/frame SKUs are retained, including kinds unknown to us.
+pub fn prepare_global_change(
+    profile: &Value,
+    own_user_id: &str,
+    inventory: &[OwnedCosmetic],
+    kind: Kind,
+    selected: Option<u64>,
+    unix_seconds: i64,
+) -> Result<(&'static str, Value), &'static str> {
+    if own_user_id.parse::<u64>().ok().filter(|id| *id != 0).is_none()
+        || profile.pointer("/user/id").and_then(Value::as_str) != Some(own_user_id)
+        || profile.pointer("/user/bot").and_then(Value::as_bool) == Some(true)
+        || profile.get("private").and_then(Value::as_bool) == Some(true)
+    { return Err("Discord no ha confirmado el perfil de la cuenta activa"); }
+    if let Some(sku) = selected {
+        let nitro = profile.get("premium_type").and_then(Value::as_u64) == Some(2);
+        if !inventory.iter().any(|item| item.kind == kind && item.sku == sku && item.available(nitro, unix_seconds)) {
+            return Err("Este artículo no está confirmado como disponible en tu cuenta");
+        }
+    }
+    let sku = selected.map(|id| id.to_string());
+    match kind {
+        Kind::Avatar => Ok(("/users/@me", serde_json::json!({"avatar_decoration_sku_id":sku}))),
+        Kind::Nameplate => Ok(("/users/@me", serde_json::json!({"nameplate_sku_id":sku}))),
+        Kind::Effect | Kind::Frame => {
+            let profile_data = profile.get("user_profile").and_then(Value::as_object)
+                .ok_or("No se han podido comprobar los elementos actuales del perfil")?;
+            let current: &[Value] = match profile_data.get("collectibles") {
+                Some(Value::Array(items)) if items.len() <= 16 => items.as_slice(),
+                Some(Value::Null) => &[],
+                _ => return Err("No se han podido comprobar los elementos actuales del perfil"),
+            };
+            let changing_type = if kind == Kind::Effect { 1 } else { 3 };
+            let mut ids = Vec::new();
+            for item in current {
+                let item_type = item.get("type").and_then(Value::as_u64).ok_or("Elemento actual desconocido")?;
+                let id = item.get("sku_id").and_then(Value::as_str).ok_or("Elemento actual desconocido")?;
+                if id.parse::<u64>().ok().filter(|id| *id != 0).is_none() { return Err("Elemento actual desconocido"); }
+                if item_type != changing_type { ids.push(id.to_owned()); }
+            }
+            // Legacy effect records are preserved when editing a frame.
+            if kind == Kind::Frame && let Some(effect) = profile_data.get("profile_effect").filter(|v| !v.is_null()) {
+                let id = effect.get("id").and_then(Value::as_str).ok_or("Efecto actual desconocido")?;
+                if id.parse::<u64>().ok().filter(|id| *id != 0).is_none() { return Err("Efecto actual desconocido"); }
+                if !ids.iter().any(|old| old == id) { ids.push(id.to_owned()); }
+            }
+            if let Some(sku) = sku && !ids.contains(&sku) { ids.push(sku); }
+            if ids.len() > 16 { return Err("Demasiados elementos en el perfil"); }
+            Ok(("/users/@me/profile", serde_json::json!({"collectibles_sku_ids":ids})))
+        }
+    }
+}
+
+#[cfg(test)]
+mod update_tests {
+    use super::*;
+    use serde_json::json;
+    #[test]
+    fn preserves_other_equipped_items_and_rejects_unowned() {
+        let inventory = vec![OwnedCosmetic {kind:Kind::Effect,sku:8,name:"Efecto".into(),expires_at:None,requires_nitro:false}];
+        let profile = json!({"user":{"id":"1"}, "user_profile":{"collectibles":[{"type":91,"sku_id":"7"},{"type":1,"sku_id":"9"}]}});
+        let (path, body) = prepare_global_change(&profile,"1",&inventory,Kind::Effect,Some(8),0).unwrap();
+        assert_eq!(path, "/users/@me/profile");
+        assert_eq!(body, json!({"collectibles_sku_ids":["7","8"]}));
+        assert!(prepare_global_change(&profile,"1",&inventory,Kind::Effect,Some(42),0).is_err());
+        assert!(prepare_global_change(&profile,"2",&inventory,Kind::Effect,Some(8),0).is_err());
+    }
+    #[test]
+    fn does_not_overwrite_unknown_profile_contents() {
+        let profile = json!({"user":{"id":"1"},"user_profile":{}});
+        assert!(prepare_global_change(&profile,"1",&[],Kind::Frame,None,0).is_err());
+        let profile = json!({"user":{"id":"1"},"user_profile":{"collectibles":null,"profile_effect":{"id":"9"}}});
+        let (_,body) = prepare_global_change(&profile,"1",&[],Kind::Frame,None,0).unwrap();
+        assert_eq!(body,json!({"collectibles_sku_ids":["9"]}));
+    }
+}
