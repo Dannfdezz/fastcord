@@ -12,7 +12,7 @@ permissions:
   contents: read
 
 concurrency:
-  group: fastcord-gradient-retry-${{ github.ref }}
+  group: fastcord-clean-presets-${{ github.ref }}
   cancel-in-progress: false
 
 jobs:
@@ -20,9 +20,9 @@ jobs:
     runs-on: ubuntu-26.04
     timeout-minutes: 180
     steps:
-      - name: FastCord Aurora 4.0.26
+      - name: FastCord Aurora 4.0.27
         shell: bash
-        run: echo "FASTCORD_VERSION=4.0.26" >> "$GITHUB_ENV"
+        run: echo "FASTCORD_VERSION=4.0.27" >> "$GITHUB_ENV"
       - name: Free disk space
         run: sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL
       - name: Check out this patch
@@ -347,9 +347,9 @@ jobs:
     runs-on: windows-2025
     timeout-minutes: 15
     steps:
-      - name: FastCord Aurora 4.0.26
+      - name: FastCord Aurora 4.0.27
         shell: bash
-        run: echo "FASTCORD_VERSION=4.0.26" >> "$GITHUB_ENV"
+        run: echo "FASTCORD_VERSION=4.0.27" >> "$GITHUB_ENV"
       - uses: actions/download-artifact@v8
         with:
           name: FastCord-Windows-x64
@@ -412,9 +412,9 @@ jobs:
     permissions:
       contents: write
     steps:
-      - name: FastCord Aurora 4.0.26
+      - name: FastCord Aurora 4.0.27
         shell: bash
-        run: echo "FASTCORD_VERSION=4.0.26" >> "$GITHUB_ENV"
+        run: echo "FASTCORD_VERSION=4.0.27" >> "$GITHUB_ENV"
       - uses: actions/download-artifact@v8
         with:
           name: FastCord-Setup
@@ -448,7 +448,7 @@ jobs:
         run: |
           set -euo pipefail
           tag="v${FASTCORD_VERSION}"
-          gh release create "$tag" release/* --target "$GITHUB_SHA" --draft --title "FastCord Aurora $tag" --notes "FastCord Aurora 4.0.26 para Windows x64. Temas integrados con selección mediante muestras pequeñas y editor personalizado de degradados, con colores, dirección e intensidad."
+          gh release create "$tag" release/* --target "$GITHUB_SHA" --draft --title "FastCord Aurora $tag" --notes "FastCord Aurora 4.0.27 para Windows x64. Temas predeterminados con diseño limpio y degradados sincronizados."
           gh api -X PUT "repos/$GH_REPO/contents/updates/keys/$tag.pub" -f branch=main -f message="Record update key for $tag [skip ci]" -f content="$(base64 -w0 "$RUNNER_TEMP/update.pub")" --silent
           gh release edit "$tag" --draft=false --latest
       - name: Verify the stable launcher feed and published files
