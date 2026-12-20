@@ -68,20 +68,71 @@ edit(ui/'page.rs','    let ready = page.ready;','''    if let Some(panel) = edit
     let ready = page.ready;''')
 mod.write_text(mod.read_text().rstrip()+'\n\n'+Path(__file__).with_name('profile_media.rs').read_text())
 
-# Animated WebP goes as it is, like a GIF, so it keeps moving.
-edit(core/'discord_text/own_profile.rs','''    if format == ImageFormat::Gif {
+# Discord keeps an avatar or a banner moving only as a GIF: an animated WebP
+# it stores as its first frame. Turn one into a GIF so the motion survives.
+own = core/'discord_text/own_profile.rs'
+edit(own,'''    if format == ImageFormat::Gif {
         return Ok(PickedPicture {
             mime: "image/gif",
             data: data.into(),
             preview,
         });
-    }''','''    let animated_webp = format == ImageFormat::WebP
-        && data.get(8..16) == Some(&b"WEBPVP8X"[..])
-        && data.get(20).is_some_and(|flags| flags & 0x02 != 0);
-    if format == ImageFormat::Gif || animated_webp {
+    }''','''    if format == ImageFormat::Gif {
         return Ok(PickedPicture {
-            mime: if animated_webp { "image/webp" } else { "image/gif" },
+            mime: "image/gif",
             data: data.into(),
             preview,
         });
+    }
+    // As Discord's client does, an animated WebP goes as a GIF: sent as a
+    // WebP it would keep only its first frame.
+    if format == ImageFormat::WebP
+        && let Some(moving) = moving_picture(&data)
+    {
+        return Ok(PickedPicture {
+            mime: "image/gif",
+            data: moving.into(),
+            preview,
+        });
     }''')
+own.write_text(own.read_text().rstrip()+'\n\n'+r'''/// `data` as an animated GIF when it's an animated WebP: Discord keeps an
+/// avatar or a banner moving only as a GIF, and stores an animated WebP as
+/// its first frame. `None` when it's still, too long or too large.
+fn moving_picture(data: &[u8]) -> Option<Vec<u8>> {
+    use image::{AnimationDecoder, ImageDecoder};
+    const MAX_FRAMES: u32 = 300;
+    const MAX_SIDE: u32 = 4096;
+    const MAX_BYTES: usize = 8 * 1024 * 1024;
+    let mut webp = image::codecs::webp::WebPDecoder::new(std::io::Cursor::new(data)).ok()?;
+    if !webp.has_animation() {
+        return None;
+    }
+    let (width, height) = webp.dimensions();
+    if width > MAX_SIDE || height > MAX_SIDE {
+        return None;
+    }
+    let mut limits = image::Limits::default();
+    limits.max_image_width = Some(MAX_SIDE);
+    limits.max_image_height = Some(MAX_SIDE);
+    limits.max_alloc = Some(256 * 1024 * 1024);
+    webp.set_limits(limits).ok()?;
+    let mut gif = Vec::new();
+    let mut frames = 0;
+    {
+        use image::codecs::gif::{GifEncoder, Repeat};
+        let mut encoder = GifEncoder::new(&mut gif);
+        encoder.set_repeat(Repeat::Infinite).ok()?;
+        for frame in webp.into_frames() {
+            frames += 1;
+            // A tiny file can claim a huge or endless animation.
+            if frames > MAX_FRAMES
+                || u64::from(frames) * u64::from(width) * u64::from(height) > 32_000_000
+            {
+                return None;
+            }
+            encoder.encode_frame(frame.ok()?).ok()?;
+        }
+    }
+    (frames > 1 && gif.len() <= MAX_BYTES).then_some(gif)
+}
+''')
