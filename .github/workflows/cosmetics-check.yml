@@ -29,3 +29,6 @@ jobs:
           cp fastcord/owned_cosmetics.rs /tmp/fastcord-cosmetics/src/lib.rs
           printf '[package]\nname="fastcord-cosmetics-check"\nversion="0.1.0"\nedition="2024"\n[dependencies]\nserde_json="1"\nchrono="0.4"\n' > /tmp/fastcord-cosmetics/Cargo.toml
           cargo test --manifest-path /tmp/fastcord-cosmetics/Cargo.toml
+      - name: Compilar servicio Discord con la integración
+        working-directory: upstream
+        run: cargo check -p yapfast-discord
