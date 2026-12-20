@@ -64,7 +64,7 @@ pub fn validate() -> anyhow::Result<()> {
     Ok(())
 }
 pub fn install(root: &Path) -> anyhow::Result<()> {
-    let marker = root.join(".fastcord-photo-themes-v1");
+    let marker = root.join(".fastcord-photo-themes-v2");
     if marker.is_file() { return Ok(()); }
     std::fs::create_dir_all(root)?;
     let store = Themes::open(root);
@@ -77,7 +77,7 @@ pub fn install(root: &Path) -> anyhow::Result<()> {
         if let Some(reason) = report.reason() { anyhow::bail!("Aurora {id}: {reason}"); }
         let fetched = Fetched {
             source: "builtin:fastcord-aurora".into(), path: id.to_string(),
-            reference: "photo-gradient-v1".into(), rev: String::new(),
+            reference: "photo-gradient-v2".into(), rev: String::new(),
             files, report, listed:false
         };
         store.install(&fetched)?;
