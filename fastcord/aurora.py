@@ -15,49 +15,23 @@ def edit(path, old, new, n=1):
     assert s.count(old) == n, (str(p), old, s.count(old))
     p.write_text(s.replace(old, new))
 
-themes = [
-    ("mint", "Menta", (160,221,202), (214,236,168)),
-    ("peach", "Melocotón", (255,223,159), (249,184,182)),
-    ("pastel-sky", "Cielo pastel", (173,207,229), (181,161,205)),
-    ("lemon", "Limón", (206,241,207), (255,230,212)),
-    ("rose-sand", "Arena rosa", (219,169,184), (222,221,166)),
-    ("pink-lavender", "Rosa lavanda", (248,197,213), (209,222,255)),
-    ("ice-mint", "Hielo menta", (202,227,251), (215,243,210)),
-    ("cream", "Crema", (248,238,206), (234,238,218)),
-    ("copper-violet", "Violeta cobre", (74,42,128), (185,100,54)),
-    ("prism", "Prisma", (103,26,159), (20,142,211)),
-    ("forest", "Bosque", (22,66,50), (131,125,65)),
-    ("red-black", "Rojo y negro", (95,0,9), (0,0,0)),
-    ("midnight-violet", "Medianoche violeta", (18,9,65), (53,38,127)),
-    ("terracotta", "Terracota", (126,65,56), (115,48,57)),
-    ("dusk", "Crepúsculo", (62,47,63), (129,153,191)),
-    ("evergreen", "Verde gris", (55,90,75), (76,119,108)),
-    ("neon-nights", "Noches de neón", (0,66,60), (79,24,76)),
-    ("teal-magenta", "Turquesa magenta", (0,127,126), (151,35,111)),
-    ("ember", "Rojo naranja", (131,19,69), (232,150,0)),
-    ("aurora-sea", "Aurora marina", (9,46,109), (3,153,127)),
-    ("bronze", "Bronce", (76,60,37), (145,118,57)),
-    ("deep-blue", "Azul profundo", (5,16,96), (42,49,194)),
-    ("sunset-promo", "Atardecer", (102,0,199), (241,117,43)),
-]
-LIGHT_THEMES = {"mint","peach","pastel-sky","lemon","rose-sand","pink-lavender","ice-mint","cream"}
+themes = [["neon-nights","Noches de neón",[20,31,45],[61,22,54]],["violet-ember","Violeta y cobre",[18,10,35],[77,43,25]],["prism-blue","Prisma azul",[11,22,52],[12,48,77]],["forest-gold","Bosque dorado",[8,16,11],[60,50,26]],["red-black","Rojo y negro",[34,2,2],[10,1,1]],["terra-red","Rojo tierra",[34,20,16],[51,23,23]],["steel-dusk","Atardecer gris",[30,24,33],[51,57,73]],["ocean-depths","Océano profundo",[6,23,31],[7,41,57]],["amber-glow","Ámbar",[45,9,25],[47,32,8]]]
+themes.append(["magenta-custom","Magenta personalizado",[45,5,45],[68,51,70]])
+LIGHT_THEMES = set()
+MESHES = json.loads(r'''{"neon-nights":[[[14,26,35],[14,26,35],[14,26,35],[14,26,35]],[[23,21,37],[23,21,37],[23,21,37],[23,21,37]],[[30,16,34],[30,16,34],[30,16,34],[29,17,34]],[[34,12,31],[34,12,31],[34,12,31],[34,12,31]]],"violet-ember":[[[14,9,29],[21,12,24],[30,18,20],[41,24,16]],[[17,10,26],[26,16,24],[37,21,18],[43,25,15]],[[25,15,25],[33,19,19],[43,25,15],[43,25,15]],[[29,17,21],[38,23,17],[43,25,15],[43,25,15]]],"prism-blue":[[[13,5,44],[33,3,33],[29,17,51],[11,25,45]],[[21,1,40],[32,6,40],[23,21,49],[7,27,45]],[[30,2,34],[30,13,46],[14,23,47],[7,27,45]],[[32,6,36],[29,17,51],[7,27,45],[7,27,45]]],"forest-gold":[[[10,15,11],[10,15,11],[12,16,10],[14,17,13]],[[10,15,11],[12,16,10],[16,19,13],[18,23,17]],[[15,18,12],[15,21,15],[20,26,17],[30,27,17]],[[18,23,17],[23,26,16],[33,28,16],[34,27,16]]],"red-black":[[[21,2,1],[13,1,1],[0,0,0],[0,0,0]],[[23,2,2],[14,1,1],[3,0,1],[0,0,0]],[[25,2,3],[17,1,2],[6,1,0],[0,0,0]],[[26,3,2],[17,1,0],[7,0,0],[0,0,0]]],"terra-red":[[[29,18,15],[28,15,13],[28,15,13],[28,15,13]],[[28,15,13],[28,15,13],[28,15,13],[28,15,13]],[[28,15,15],[28,15,15],[28,15,15],[29,13,13]],[[30,15,15],[29,13,13],[29,13,13],[29,13,13]]],"steel-dusk":[[[23,19,25],[23,19,25],[23,19,25],[23,19,25]],[[24,23,31],[24,23,31],[24,23,31],[24,23,31]],[[26,29,37],[26,29,37],[26,29,37],[26,29,37]],[[30,35,47],[29,32,43],[29,32,43],[29,32,43]]],"ocean-depths":[[[8,27,25],[5,30,30],[4,9,37],[1,6,18]],[[5,23,24],[5,28,27],[4,15,34],[2,6,23]],[[4,19,23],[7,27,25],[5,21,34],[3,6,30]],[[3,15,25],[7,27,25],[4,26,32],[5,6,38]]],"amber-glow":[[[35,9,15],[36,13,14],[38,18,11],[40,22,5]],[[37,14,13],[38,19,9],[40,24,7],[42,27,7]],[[39,21,6],[40,24,7],[43,28,8],[45,31,8]],[[41,26,6],[43,28,6],[47,32,8],[47,32,8]]],"magenta-custom":[[[41,1,40],[40,0,38],[40,0,38],[41,1,38]],[[6,0,6],[6,0,4],[6,0,6],[6,0,6]],[[35,27,36],[35,27,36],[35,27,36],[35,27,36]],[[68,51,70],[68,51,70],[68,51,70],[68,51,70]]]}''')
 def gradient(id, a, b):
-    # A single continuous vertical wash under the transparent interface.
-    img=Image.new("RGB",(640,360))
-    pix=img.load()
-    light=id in LIGHT_THEMES
+    # Bilinear interpolation of color samples taken from the provided references.
+    grid = MESHES[id]
+    image = Image.new('RGB',(640,360))
+    pixels = image.load()
     for y in range(360):
-        t=y/359
+        fy=max(0.0,min(3.0,((y/359.0)-0.27)/(0.86-0.27)*3.0))
+        yi=min(int(fy),2); ty=fy-yi
         for x in range(640):
-            u=x/639
-            if id == "red-black":
-                rgb=tuple(round(a[i]*(1-u)*0.37*(1-.38*t)) for i in range(3))
-            else:
-                col=tuple(a[i]*(1-t)+b[i]*t for i in range(3))
-                factor=(0.91 if light else 0.26)*(1-0.16*u)
-                rgb=tuple(max(0,min(255,round((255 if light else 0)*(0.08 if light else 0)+v*factor))) for v in col)
-            pix[x,y]=rgb
-    return img
+            fx=max(0.0,min(3.0,((x/639.0)-0.24)/(0.94-0.24)*3.0))
+            xi=min(int(fx),2); tx=fx-xi
+            pixels[x,y]=tuple(round((1-ty)*((1-tx)*grid[yi][xi][c]+tx*grid[yi][xi+1][c])+ty*((1-tx)*grid[yi+1][xi][c]+tx*grid[yi+1][xi+1][c])) for c in range(3))
+    return image
 def hx(rgb): return "#" + "".join(f"{v:02x}" for v in rgb)
 def mix(a, b, t): return tuple(round(x*(1-t)+y*t) for x,y in zip(a,b))
 def scene(w,h,a,b):
@@ -144,7 +118,7 @@ def splash(a,b):
     return im.convert("RGB").resize((W,H),Image.Resampling.LANCZOS)
 bundle=[]
 for id,name,a,b in themes:
-    base=(240,242,245) if id in LIGHT_THEMES else (12,15,20)
+    base=a
     surface=lambda t: hx(mix(base,a,t))
     # Palette uses bright accent with dark on-accent text for contrast.
     accent="#344A83" if id in LIGHT_THEMES else "#B9C9FF"
@@ -158,7 +132,7 @@ for id,name,a,b in themes:
       "text":"#F5F5FF","secondary":"#CECEE7","muted":"#AFB5D0",
       "accent":accent,"accent-hover":"#253864" if id in LIGHT_THEMES else "#DBE4FF","on-accent":"#101323",
       "accent-text":accent,"link":"#9FCBFF","row-selected":surface(.24),"row-selected-text":"#F5F5FF",
-      "composer":surface(.125),"members":surface(.085),"account":surface(.13),
+      "composer":hx(b),"members":surface(.085),"account":surface(.13),
       "menu":surface(.16),"tooltip":surface(.16),"pill":accent,
       "composer-focus":accent,"button-default":surface(.17),"button-default-hover":surface(.25)
     }
@@ -167,17 +141,17 @@ for id,name,a,b in themes:
                         "row-selected-text":"#101318","on-accent":"#FFFFFF",
                         "accent-text":"#293650","link":"#245AAB"})
     shape={k:{"radius":v,"border":1,"border_colour":edge} for k,v in [
-        ("composer",16),("card",20),("menu",14),("dialog",18),("call",24),
-        ("picker",16),("popout",16),("field",10),("button",10),("rail-icon",18),("stream",16)
+        ("composer",8),("card",8),("menu",8),("dialog",10),("call",12),
+        ("picker",8),("popout",8),("field",8),("button",8),("rail-icon",12),("stream",10)
     ]}
     shape["avatar"]={"radius":50}
     shape["card-section"]={"radius":12,"ground":surface(.11),"bar":surface(.13),"text":colours["text"]}
-    shape["row"]={"radius":9,"inset":[4,1]}
+    shape["row"]={"radius":5,"inset":[4,1]}
     shape["header"]={"radius":10,"ground":surface(.09)}
     manifest={
         "theme_api":1,"id":"com.fastcord.aurora."+id,"name":"FastCord · "+name,
         "version":"1.0.0","authors":["FastCord"],"license":"GPL-3.0-or-later",
-        "description":"Degradado inspirado en los temas de Discord.",
+        "description":"Degradado recreado a partir de las capturas de referencia.",
         "variants": {"light":{"base":"lavender"}} if id in LIGHT_THEMES else {"dark":{"base":"bonfire"}},
         "colours":colours,"shape":shape,
         "art":{
@@ -186,11 +160,8 @@ for id,name,a,b in themes:
                         "header":{"image":"atmosphere.png","fit":"cover","dim":0 if id in LIGHT_THEMES else .55},
                         "call":{"image":"atmosphere.png","fit":"cover","dim":0 if id in LIGHT_THEMES else .5}},
             "glass":{"surfaces":["rail","sidebar","chat","members","account","menu","card","picker"],
-                     "blur":0,"opacity":.35,"gap":7,"radius":16,
-                     "highlight":accent,"rim":{"colour":edge,"width":1}},
-            "events":{"select":{"effect":"highlighter","colour":accent,"duration":260},
-                      "hover":{"effect":"gloss","colour":hx(b),"duration":350}},
-            "foil":{"surfaces":["card"],"colours":[accent,hx(b),"#F2EAFE"],"opacity":.13,"period":7000}
+                     "blur":0,"opacity":.16,"gap":0,"radius":0,
+                     "highlight":accent,"rim":{"colour":edge,"width":1}}
         },
         "chrome":{"topbar":{"height":36,"size":12,"centre":"{channel}","right":"{time}","workspaces":0,"ground":surface(.04)}}
     }
