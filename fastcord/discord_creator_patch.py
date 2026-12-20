@@ -35,6 +35,17 @@ edit(core, '''    let mut theme = json!({
         for token in ["rail", "sidebar", "panel", "chat", "raised"] {
             colours.insert(token.to_owned(), Value::String(gradient.clone()));
         }
+        // Every stop must remain readable, not just the original solid surface.
+        let inks = if derived.dark {
+            [("text", "#FFFFFF"), ("secondary", "#F2F4F8"), ("muted", "#E6E9F0"),
+             ("link", "#C6DDFF"), ("accent-text", "#C6DDFF"), ("mention-chip", "#FFFFFF")]
+        } else {
+            [("text", "#101318"), ("secondary", "#181C24"), ("muted", "#20252E"),
+             ("link", "#102F68"), ("accent-text", "#102F68"), ("mention-chip", "#101318")]
+        };
+        for (token, colour) in inks {
+            colours.insert(token.to_owned(), Value::String(colour.to_owned()));
+        }
     }
     let mut theme = json!({
         "theme_api": THEME_API,''')
