@@ -21,6 +21,34 @@ pub fn validate() -> anyhow::Result<()> {
         if let Some(reason) = report.reason() { errors.push(format!("Aurora {id}: {reason}")); }
         if splash.len() != 275*305*4 { errors.push(format!("Aurora {id}: invalid splash")); }
     }
+    // Exercise the same package and persistence path used by the compact editor.
+    use yapfast_core::themes::creator::{self, Background, Spec};
+    for dark in [true, false] {
+        let spec = Spec {
+            background: if dark { Background::Dark } else { Background::Light },
+            gradient_colours: vec![0xe9b0ef, 0x000000, 0xff00cc],
+            gradient_angle: 145,
+            gradient_intensity: 100,
+            ..Spec::default()
+        };
+        let manifest = creator::manifest(&spec, "Prueba", "gradient-check", &creator::derive(&spec));
+        let files = Files { manifest, files: BTreeMap::new(), licence: None };
+        let report = yapfast_core::themes::check::check(&files, Strictness::Install);
+        if let Some(reason) = report.reason() {
+            errors.push(format!("Editor {}: {reason}", if dark { "oscuro" } else { "claro" }));
+        }
+        let restored = serde_json::to_string(&spec).ok()
+            .and_then(|json| serde_json::from_str::<Spec>(&json).ok());
+        if !restored.is_some_and(|saved| saved.gradient_colours == spec.gradient_colours
+            && saved.gradient_angle == spec.gradient_angle
+            && saved.gradient_intensity == spec.gradient_intensity)
+        {
+            errors.push("No se pudieron conservar los controles del degradado".into());
+        }
+    }
+    if serde_json::from_str::<Spec>("{}").is_err() {
+        errors.push("Los temas personalizados anteriores no se pudieron leer".into());
+    }
     if !errors.is_empty() {
         let details = errors.join("\n");
         let _ = std::fs::write(std::env::temp_dir().join("fastcord-theme-validation.txt"), &details);

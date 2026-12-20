@@ -20,9 +20,9 @@ jobs:
     runs-on: ubuntu-26.04
     timeout-minutes: 180
     steps:
-      - name: FastCord Aurora 4.0.22
+      - name: FastCord Aurora 4.0.23
         shell: bash
-        run: echo "FASTCORD_VERSION=4.0.22" >> "$GITHUB_ENV"
+        run: echo "FASTCORD_VERSION=4.0.23" >> "$GITHUB_ENV"
       - name: Free disk space
         run: sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL
       - name: Check out this patch
@@ -117,6 +117,8 @@ jobs:
           python3 ../fastcord/profile_media.py
           python3 ../fastcord/self_avatar.py
           python3 ../fastcord/picked_gif.py
+          python3 ../fastcord/compact_theme_grid.py
+          python3 ../fastcord/discord_creator_patch.py
           git add -f src/aurora.rs src/aurora_assets.rs src/aurora_assets
           git add -f assets/translations/*/LC_MESSAGES/yapfast-ui.po
           git add crates/yapfast-core/src/themes/css_import.rs
@@ -132,6 +134,12 @@ jobs:
         run: |
           rustc --edition=2024 --test crates/yapfast-iced/src/call/stage/hybrid.rs -o /tmp/call-layout-tests
           /tmp/call-layout-tests
+      - name: Test gradient direction, intensity and stop limits
+        working-directory: upstream
+        run: |
+          python3 ../fastcord/test_simple_gradient.py /tmp/fastcord-gradient-tests.rs
+          rustc --edition=2024 --test /tmp/fastcord-gradient-tests.rs -o /tmp/fastcord-gradient-tests
+          /tmp/fastcord-gradient-tests
       - name: Test slider drags and release in the patched editor
         working-directory: upstream
         run: |
@@ -338,9 +346,9 @@ jobs:
     runs-on: windows-2025
     timeout-minutes: 15
     steps:
-      - name: FastCord Aurora 4.0.22
+      - name: FastCord Aurora 4.0.23
         shell: bash
-        run: echo "FASTCORD_VERSION=4.0.22" >> "$GITHUB_ENV"
+        run: echo "FASTCORD_VERSION=4.0.23" >> "$GITHUB_ENV"
       - uses: actions/download-artifact@v8
         with:
           name: FastCord-Windows-x64
@@ -403,9 +411,9 @@ jobs:
     permissions:
       contents: write
     steps:
-      - name: FastCord Aurora 4.0.22
+      - name: FastCord Aurora 4.0.23
         shell: bash
-        run: echo "FASTCORD_VERSION=4.0.22" >> "$GITHUB_ENV"
+        run: echo "FASTCORD_VERSION=4.0.23" >> "$GITHUB_ENV"
       - uses: actions/download-artifact@v8
         with:
           name: FastCord-Setup
@@ -439,7 +447,7 @@ jobs:
         run: |
           set -euo pipefail
           tag="v${FASTCORD_VERSION}"
-          gh release create "$tag" release/* --target "$GITHUB_SHA" --draft --title "FastCord Aurora $tag" --notes "FastCord Aurora 4.0.22 para Windows x64. Diez temas de degradado recreados a partir de las capturas, con nombres propios y conservación de temas personalizados."
+          gh release create "$tag" release/* --target "$GITHUB_SHA" --draft --title "FastCord Aurora $tag" --notes "FastCord Aurora 4.0.23 para Windows x64. Temas integrados con selección mediante muestras pequeñas y editor personalizado de degradados, con colores, dirección e intensidad."
           gh api -X PUT "repos/$GH_REPO/contents/updates/keys/$tag.pub" -f branch=main -f message="Record update key for $tag [skip ci]" -f content="$(base64 -w0 "$RUNNER_TEMP/update.pub")" --silent
           gh release edit "$tag" --draft=false --latest
       - name: Verify the stable launcher feed and published files
