@@ -23,12 +23,15 @@ pub fn validate() -> anyhow::Result<()> {
     Ok(())
 }
 pub fn install(root: &Path) -> anyhow::Result<()> {
-    let marker = root.join(".aurora-themes-v1");
+    let marker = root.join(".aurora-themes-v4");
+    let upgrading = root.join(".aurora-themes-v1").is_file();
     if marker.is_file() { return Ok(()); }
     std::fs::create_dir_all(root)?;
     let store = Themes::open(root);
     let entries = store.entries()?;
     for (id, manifest, image, _) in assets::PACKS {
+        // Respect previously removed V3 themes when upgrading an existing profile.
+        if upgrading && !id.starts_with("v4-") { continue; }
         let key = format!("com.fastcord.aurora.{id}");
         if entries.contains_key(&key) { continue; }
         let files = pack_files(manifest,image);
@@ -36,7 +39,7 @@ pub fn install(root: &Path) -> anyhow::Result<()> {
         if let Some(reason) = report.reason() { anyhow::bail!("Aurora {id}: {reason}"); }
         let fetched = Fetched {
             source: "builtin:fastcord-aurora".into(), path: id.to_string(),
-            reference: "aurora-v3".into(), rev: String::new(),
+            reference: "aurora-v4".into(), rev: String::new(),
             files, report, listed:false
         };
         store.install(&fetched)?;
@@ -46,7 +49,7 @@ pub fn install(root: &Path) -> anyhow::Result<()> {
     match std::fs::OpenOptions::new().create_new(true).write(true).open(layout) {
         Ok(mut f) => {
             use std::io::Write;
-            f.write_all(br#"{"theme":"installed:com.fastcord.aurora.amethyst","first_version":"3.0.0","fastcord_auto_install":true,"liquid_ui":1}"#)?;
+            f.write_all(br#"{"theme":"installed:com.fastcord.aurora.v4-neon-city","first_version":"4.0.2","fastcord_auto_install":true,"liquid_ui":1}"#)?;
         }
         Err(e) if e.kind() == std::io::ErrorKind::AlreadyExists => {}
         Err(e) => return Err(e.into())

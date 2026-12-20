@@ -13,16 +13,17 @@ permissions:
 
 concurrency:
   group: fastcord-windows-${{ github.ref }}
-  cancel-in-progress: false
+  # Supersede the pending 3.2 release only on the global V4 launch.
+  cancel-in-progress: ${{ github.ref == 'refs/heads/main' && github.event.before == '538f612ffa019c78f44d08b9ec73d86de1f29d96' }}
 
 jobs:
   build:
     runs-on: ubuntu-26.04
     timeout-minutes: 180
     steps:
-      - name: FastCord Aurora 3.2.0
+      - name: FastCord Aurora 4.0.2
         shell: bash
-        run: echo "FASTCORD_VERSION=3.2.0" >> "$GITHUB_ENV"
+        run: echo "FASTCORD_VERSION=4.0.2" >> "$GITHUB_ENV"
       - name: Free disk space
         run: sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL
       - name: Check out this patch
@@ -304,9 +305,9 @@ jobs:
     runs-on: windows-2025
     timeout-minutes: 15
     steps:
-      - name: FastCord Aurora 3.2.0
+      - name: FastCord Aurora 4.0.2
         shell: bash
-        run: echo "FASTCORD_VERSION=3.2.0" >> "$GITHUB_ENV"
+        run: echo "FASTCORD_VERSION=4.0.2" >> "$GITHUB_ENV"
       - uses: actions/download-artifact@v8
         with:
           name: FastCord-Windows-x64
@@ -318,6 +319,8 @@ jobs:
           Expand-Archive 'dist/FastCord-Windows-x64.zip' -DestinationPath $dest
           $exe = Get-ChildItem -LiteralPath $dest -Recurse -Filter FastCord.exe | Select-Object -First 1
           if (-not $exe) { throw 'FastCord.exe was not packaged' }
+          $themes = Start-Process -FilePath $exe.FullName -ArgumentList '--aurora-theme-check' -Wait -PassThru
+          if ($themes.ExitCode) { throw 'Bundled theme validation failed' }
           $process = Start-Process -FilePath $exe.FullName -ArgumentList '--smoke-test' -Wait -PassThru
           exit $process.ExitCode
       - uses: actions/checkout@v7
@@ -367,9 +370,9 @@ jobs:
     permissions:
       contents: write
     steps:
-      - name: FastCord Aurora 3.2.0
+      - name: FastCord Aurora 4.0.2
         shell: bash
-        run: echo "FASTCORD_VERSION=3.2.0" >> "$GITHUB_ENV"
+        run: echo "FASTCORD_VERSION=4.0.2" >> "$GITHUB_ENV"
       - uses: actions/download-artifact@v8
         with:
           name: FastCord-Setup
@@ -403,6 +406,27 @@ jobs:
         run: |
           set -euo pipefail
           tag="v${FASTCORD_VERSION}"
-          gh release create "$tag" release/* --target "$GITHUB_SHA" --draft --title "FastCord Aurora $tag" --notes "FastCord Aurora 3.2: fondos JPG y PNG personalizados, editor visual y compatibilidad con WARP."
+          gh release create "$tag" release/* --target "$GITHUB_SHA" --draft --title "FastCord Aurora $tag" --notes "FastCord Aurora V4 para Windows x64. Incluye los temas Neon City, Frozen Forest y Red Eclipse, fondos JPG y PNG y el ajuste para WARP. Actualiza la instalación habitual de FastCord conservando el perfil local."
           gh api -X PUT "repos/$GH_REPO/contents/updates/keys/$tag.pub" -f branch=main -f message="Record update key for $tag [skip ci]" -f content="$(base64 -w0 "$RUNNER_TEMP/update.pub")" --silent
           gh release edit "$tag" --draft=false --latest
+      - name: Verify the stable launcher feed and published files
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          tag="v${FASTCORD_VERSION}"
+          for attempt in {1..12}; do
+            if gh api "repos/$GH_REPO/releases/latest" > "$RUNNER_TEMP/feed.json" &&
+               jq -e --arg tag "$tag" '.tag_name == $tag and (.draft == false) and (.prerelease == false)' "$RUNNER_TEMP/feed.json" >/dev/null; then
+              break
+            fi
+            sleep 5
+          done
+          jq -e --arg tag "$tag" '.tag_name == $tag and (.draft == false) and (.prerelease == false)' "$RUNNER_TEMP/feed.json"
+          for file in release/*; do
+            jq -e --arg name "${file##*/}" --arg hash "sha256:$(sha256sum "$file" | cut -d" " -f1)" \
+              '.assets | any(.name == $name and .state == "uploaded" and .size > 0 and .digest == $hash)' "$RUNNER_TEMP/feed.json"
+          done
+          gh api "repos/$GH_REPO/contents/updates/keys/$tag.pub?ref=main" --jq .content | base64 -d | cmp - "$RUNNER_TEMP/update.pub"

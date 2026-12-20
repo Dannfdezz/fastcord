@@ -23,6 +23,9 @@ themes = [
     ("sunset", "Sunset", (235, 119, 108), (172, 104, 239)),
     ("obsidian", "Obsidian", (115, 128, 167), (108, 180, 193)),
     ("rose-gold", "Rose Gold", (222, 130, 177), (255, 199, 157)),
+    ("v4-neon-city", "V4 · Neon City", (125, 68, 238), (29, 215, 241)),
+    ("v4-frozen-forest", "V4 · Frozen Forest", (75, 141, 200), (58, 211, 176)),
+    ("v4-red-eclipse", "V4 · Red Eclipse", (224, 52, 78), (250, 133, 87)),
 ]
 def hx(rgb): return "#" + "".join(f"{v:02x}" for v in rgb)
 def mix(a, b, t): return tuple(round(x*(1-t)+y*t) for x,y in zip(a,b))
@@ -40,6 +43,42 @@ def scene(w,h,a,b):
             glow = math.exp(-wave**2*9)
             pix[x,y] = tuple(min(255,round((10,12,24)[i]+a[i]*(.23*g+.15*ribbon+.07*glow)+b[i]*(.16*k+.09*ribbon))) for i in range(3))
     return img
+
+def v4_backdrop(kind, a, b):
+    """Original, bundled landscapes: no external images or network access."""
+    w, h = 1280, 720
+    im = scene(w, h, a, b)
+    d = ImageDraw.Draw(im, "RGBA")
+    if kind == "v4-neon-city":
+        d.ellipse((825, 65, 1105, 345), fill=(*b, 45), outline=(*b, 110), width=3)
+        for i in range(25):
+            x = i * 57 - 12
+            top = 295 + (i * 137 % 185)
+            d.rectangle((x, top, x + 47, h), fill=(7, 9, 24, 230))
+            for y in range(top + 20, h - 40, 26):
+                for wx in range(x + 8, x + 43, 13):
+                    if (wx * 3 + y * 7) % 11 < 5:
+                        d.rectangle((wx, y, wx + 4, y + 9), fill=(*b, 95))
+        d.polygon([(0, 610), (1280, 520), (1280, 720), (0, 720)], fill=(12, 9, 32, 180))
+        d.line([(0, 635), (1280, 545)], fill=(*a, 160), width=4)
+    elif kind == "v4-frozen-forest":
+        d.ellipse((845, 45, 1145, 345), fill=(205, 235, 255, 38))
+        for layer in range(3):
+            baseline = 450 + layer * 90
+            for i in range(14):
+                x = i * 105 + layer * 31 - 80
+                height = 145 + (i * 73 + layer * 43) % 145
+                width = height // 3
+                d.polygon([(x, baseline-height), (x-width, baseline), (x+width, baseline)],
+                          fill=(5 + layer * 4, 17 + layer * 6, 32 + layer * 7, 165 + layer * 25))
+            d.rectangle((0, baseline, w, h), fill=(4, 14, 26, 40))
+    else:
+        d.ellipse((760, 35, 1150, 425), fill=(*a, 100), outline=(*b, 125), width=5)
+        d.ellipse((810, 8, 1180, 378), fill=(10, 11, 23, 235))
+        d.polygon([(0, 585), (300, 360), (525, 590), (735, 405), (990, 600), (1280, 395), (1280, 720), (0, 720)], fill=(9, 8, 18, 220))
+        for i in range(7):
+            d.line([(i * 230 - 200, 720), (900 + i * 32, 220)], fill=(*a, 35), width=3)
+    return im.filter(ImageFilter.GaussianBlur(1.5))
 fontdir = Path("/usr/share/fonts/truetype/dejavu")
 def font(name,size):
     return ImageFont.truetype(str(fontdir / name),size)
@@ -70,7 +109,7 @@ def splash(a,b):
     d.ellipse((192*sc,90*sc,198*sc,96*sc),fill=(244,252,255,255))
     d.text((W*sc//2,195*sc),"FastCord Aurora",font=font("DejaVuSans-Bold.ttf",23*sc),fill=(244,246,255,255),anchor="mm")
     d.text((W*sc//2,223*sc),"E V O L U T I O N",font=font("DejaVuSans.ttf",10*sc),fill=(178,196,230,255),anchor="mm")
-    d.text((36*sc,29*sc),"V3",font=font("DejaVuSans.ttf",11*sc),fill=(172,190,224,255),anchor="mm")
+    d.text((36*sc,29*sc),"V4",font=font("DejaVuSans.ttf",11*sc),fill=(172,190,224,255),anchor="mm")
     d.rounded_rectangle((36*sc,248*sc,239*sc,251*sc),radius=2*sc,fill=(61,74,103,255))
     return im.convert("RGB").resize((W,H),Image.Resampling.LANCZOS)
 bundle=[]
@@ -122,7 +161,7 @@ for id,name,a,b in themes:
         "chrome":{"topbar":{"height":36,"size":12,"centre":"{channel}","right":"{time}","workspaces":0,"ground":surface(.04)}}
     }
     (ASSETS/f"{id}.json").write_text(json.dumps(manifest,ensure_ascii=False))
-    scene(640,360,a,b).save(ASSETS/f"{id}.png",optimize=True)
+    (v4_backdrop(id,a,b) if id.startswith("v4-") else scene(640,360,a,b)).save(ASSETS/f"{id}.png",optimize=True)
     (ASSETS/f"{id}.bgra").write_bytes(splash(a,b).tobytes("raw","BGRX"))
     bundle.append(f'("{id}", include_str!("aurora_assets/{id}.json"), include_bytes!("aurora_assets/{id}.png"), include_bytes!("aurora_assets/{id}.bgra"))')
 (SRC/"aurora_assets.rs").write_text('pub const PACKS: &[(&str, &str, &[u8], &[u8])] = &[\n'+',\n'.join(bundle)+'\n];\n')
@@ -141,7 +180,7 @@ edit(SRC/"main.rs",'    let result = crash::run(&root, || {','''    let _splash 
     aurora::progress(48);
     let result = crash::run(&root, || {''')
 edit(SRC/"main.rs",'headline: build.headline(),','headline: format!("FastCord Aurora {}", build.version()),')
-edit(SRC/"main.rs",'channel: build.channel().label().to_owned(),','channel: "Aurora V3".to_owned(),')
+edit(SRC/"main.rs",'channel: build.channel().label().to_owned(),','channel: "Aurora V4".to_owned(),')
 edit(SRC/"main.rs",'summary: build.summary(),','summary: format!("FastCord Aurora {}", build.version()),')
 edit(SRC/"main.rs",'    let ran = yapfast_iced::run(','''    aurora::progress(75);
     let ran = yapfast_iced::run(''')
@@ -162,7 +201,7 @@ edit(UI/"shell.rs",'        self.shell.minimized = false;\n        self.focus_ch
 # Retain the previous motion controls as optional settings, but use Aurora assets
 # rather than Liquid as the default visible treatment.
 edit(UI/"settings/appearance.rs",'text("Liquid UI")','text("Aurora Studio")')
-edit(UI/"settings/appearance.rs",'text("FastCord   /   V3")','text("Aurora  /  V3")')
+edit(UI/"settings/appearance.rs",'text("FastCord   /   V3")','text("Aurora  /  V4")')
 # Aurora Island uses live call and activity state and no simulated user data.
 edit(UI/"app/view.rs",'    let centre = chrome::fill(&bar.centre, &values);','''    let aurora = app.theme.id.starts_with("installed:com.fastcord.aurora.");
     let centre = if aurora && state.voice.active() {
@@ -406,12 +445,12 @@ for path in ["assets/icons/ui/logo.svg","assets/icons/app/icon.svg"]:
 
 edit(UI/"settings/updates.rs",'            let mut install = column![', '''            let mut install = column![
                 text("Aurora está evolucionando").size(19).color(theme.text),
-                text("FastCord Aurora V3 · Nueva actualización").size(13).color(theme.muted),
+                text("FastCord Aurora V4 · Nueva actualización").size(13).color(theme.muted),
                 text(format!("{:.0}%", fraction * 100.0)).size(26).color(theme.accent),''')
 edit(UI/"profile/body.rs", "        pointed,\n        inks.ground,\n        mode,", """        pointed,
         if ctx.look.theme.id.starts_with("installed:com.fastcord.aurora.") { ctx.look.theme.accent } else { inks.ground },
         mode,""")
-edit(UI/"layout.rs", "        if layout.voice.uses_custom_sounds() {", """        if root.join(".aurora-themes-v1").is_file() && layout.first_version.as_deref() != Some("3.0.0") && !root.join(".aurora-migrated").exists() {
+edit(UI/"layout.rs", "        if layout.voice.uses_custom_sounds() {", """        if !root.join(".aurora-themes-v4").is_file() && root.join(".aurora-themes-v1").is_file() && layout.first_version.as_deref() != Some("3.0.0") && !root.join(".aurora-migrated").exists() {
             if matches!(layout.theme.as_deref(), None | Some("bonfire")) {
                 layout.theme = Some("installed:com.fastcord.aurora.amethyst".into());
                 store(root, "theme", &layout.theme);
@@ -823,6 +862,7 @@ edit(UI/"status.rs", "        let mut name = row![", """        let face: Elemen
             _ => face.into(),
         };
         let mut name = row![""")
+
 
 # FastCord: expose the native wallpaper theme creator directly.
 edit(UI/"settings/theme_creator.rs", "pub enum Event {\n    Open,", "pub enum Event {\n    Open,\n    OpenPicture,")
