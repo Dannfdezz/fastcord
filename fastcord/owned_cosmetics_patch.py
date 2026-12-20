@@ -26,3 +26,27 @@ edit(service, '    pub async fn own_profile(&self, guild: Option<&str>) -> Resul
     }
 
     pub async fn own_profile(&self, guild: Option<&str>) -> Result<profile::OwnProfile> {''')
+edit(service, '    pub async fn own_profile(&self, guild: Option<&str>) -> Result<profile::OwnProfile> {', '''    /// Apply one already-owned cosmetic to the active global Discord profile.
+    /// A fresh inventory/profile is required and a readback confirms success.
+    pub async fn set_owned_cosmetic(&self, kind: crate::owned_cosmetics::Kind, selected: Option<u64>) -> Result<()> {
+        let me = self.snapshots.borrow().user_id.clone()
+            .ok_or_else(|| anyhow!("Discord aún no ha confirmado la cuenta activa"))?;
+        let items = self.api.owned_cosmetics().await?;
+        let profile = self.api.profile(&me, None).await?;
+        let now = std::time::SystemTime::now().duration_since(std::time::UNIX_EPOCH)
+            .map_or(0, |time| time.as_secs() as i64);
+        let (path, body) = crate::owned_cosmetics::prepare_global_change(&profile, &me, &items, kind, selected, now)
+            .map_err(|error| anyhow!("{error}"))?;
+        if self.snapshots.borrow().user_id.as_deref() != Some(me.as_str()) {
+            anyhow::bail!("La cuenta activa ha cambiado; vuelve a abrir el selector");
+        }
+        if path == "/users/@me" { self.api.modify_me(&body).await?; }
+        else { self.api.modify_profile_me(&body).await?; }
+        let saved = self.api.profile(&me, None).await?;
+        if !crate::owned_cosmetics::confirm_global_change(&saved, &me, kind, selected, &body) {
+            anyhow::bail!("Discord no ha confirmado el cambio; vuelve a cargar el perfil");
+        }
+        Ok(())
+    }
+
+    pub async fn own_profile(&self, guild: Option<&str>) -> Result<profile::OwnProfile> {''')
