@@ -12,7 +12,7 @@ permissions:
   contents: read
 
 concurrency:
-  group: fastcord-windows-${{ github.ref }}
+  group: fastcord-gradient-retry-${{ github.ref }}
   cancel-in-progress: false
 
 jobs:
@@ -119,6 +119,7 @@ jobs:
           python3 ../fastcord/picked_gif.py
           python3 ../fastcord/compact_theme_grid.py
           python3 ../fastcord/discord_creator_patch.py
+          python3 ../fastcord/reconnect_patch.py
           git add -f src/aurora.rs src/aurora_assets.rs src/aurora_assets
           git add -f assets/translations/*/LC_MESSAGES/yapfast-ui.po
           git add crates/yapfast-core/src/themes/css_import.rs
