@@ -141,12 +141,12 @@ for id,name,a,b in themes:
                         "row-selected-text":"#101318","on-accent":"#FFFFFF",
                         "accent-text":"#293650","link":"#245AAB"})
     shape={k:{"radius":v,"border":1,"border_colour":edge} for k,v in [
-        ("composer",16),("card",20),("menu",14),("dialog",18),("call",24),
-        ("picker",16),("popout",16),("field",10),("button",10),("rail-icon",18),("stream",16)
+        ("composer",8),("card",8),("menu",8),("dialog",10),("call",12),
+        ("picker",8),("popout",8),("field",8),("button",8),("rail-icon",12),("stream",10)
     ]}
     shape["avatar"]={"radius":50}
     shape["card-section"]={"radius":12,"ground":surface(.11),"bar":surface(.13),"text":colours["text"]}
-    shape["row"]={"radius":9,"inset":[4,1]}
+    shape["row"]={"radius":5,"inset":[4,1]}
     shape["header"]={"radius":10,"ground":surface(.09)}
     manifest={
         "theme_api":1,"id":"com.fastcord.aurora."+id,"name":"FastCord · "+name,
@@ -160,7 +160,7 @@ for id,name,a,b in themes:
                         "header":{"image":"atmosphere.png","fit":"cover","dim":0 if id in LIGHT_THEMES else .55},
                         "call":{"image":"atmosphere.png","fit":"cover","dim":0 if id in LIGHT_THEMES else .5}},
             "glass":{"surfaces":["rail","sidebar","chat","members","account","menu","card","picker"],
-                     "blur":0,"opacity":.35,"gap":7,"radius":16,
+                     "blur":0,"opacity":.16,"gap":0,"radius":0,
                      "highlight":accent,"rim":{"colour":edge,"width":1}}
         },
         "chrome":{"topbar":{"height":36,"size":12,"centre":"{channel}","right":"{time}","workspaces":0,"ground":surface(.04)}}
