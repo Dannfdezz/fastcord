@@ -173,3 +173,46 @@ mod update_tests {
         assert_eq!(body,json!({"collectibles_sku_ids":["9"]}));
     }
 }
+
+/// Verify Discord's fresh profile after a global edit, including other items
+/// sent through the replacement profile collection.
+pub fn confirm_global_change(profile: &Value, own_user_id: &str, kind: Kind, selected: Option<u64>, body: &Value) -> bool {
+    if profile.pointer("/user/id").and_then(Value::as_str) != Some(own_user_id) { return false; }
+    let sku = |value: Option<&Value>| value.and_then(Value::as_str).and_then(|id| id.parse::<u64>().ok());
+    match kind {
+        Kind::Avatar => sku(profile.pointer("/user/avatar_decoration_data/sku_id")) == selected,
+        Kind::Nameplate => sku(profile.pointer("/user/collectibles/nameplate/sku_id")) == selected,
+        Kind::Effect | Kind::Frame => {
+            let Some(expected) = body.get("collectibles_sku_ids").and_then(Value::as_array) else { return false };
+            let Some(metadata) = profile.get("user_profile").and_then(Value::as_object) else { return false };
+            let Some(actual) = metadata.get("collectibles") else { return false };
+            let mut ids = Vec::new();
+            match actual {
+                Value::Null => {},
+                Value::Array(items) if items.len() <= 16 => for item in items {
+                    let Some(id) = sku(item.get("sku_id")) else { return false };
+                    ids.push(id);
+                },
+                _ => return false,
+            }
+            if let Some(id) = sku(metadata.get("profile_effect").and_then(|effect| effect.get("id"))) && !ids.contains(&id) { ids.push(id); }
+            let Some(mut wanted) = expected.iter().map(|value| sku(Some(value))).collect::<Option<Vec<_>>>() else { return false };
+            ids.sort_unstable(); wanted.sort_unstable();
+            ids == wanted
+        }
+    }
+}
+
+#[cfg(test)]
+mod readback_tests {
+    use super::*;
+    use serde_json::json;
+    #[test]
+    fn checks_server_readback_including_other_profile_items() {
+        let requested = json!({"collectibles_sku_ids":["7","8"]});
+        let saved = json!({"user":{"id":"1"},"user_profile":{"collectibles":[{"type":1,"sku_id":"8"},{"type":91,"sku_id":"7"}]}});
+        assert!(confirm_global_change(&saved,"1",Kind::Effect,Some(8),&requested));
+        assert!(!confirm_global_change(&saved,"2",Kind::Effect,Some(8),&requested));
+        assert!(!confirm_global_change(&saved,"1",Kind::Effect,Some(8),&json!({"collectibles_sku_ids":["8"]})));
+    }
+}
