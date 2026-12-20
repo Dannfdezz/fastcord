@@ -32,7 +32,7 @@ edit(core, '''    let mut theme = json!({
             format!("#{:02X}{:02X}{:02X}", ch(0), ch(1), ch(2))
         }).collect();
         let gradient = format!("linear({}deg, {})", spec.gradient_angle % 360, stops.join(", "));
-        for token in ["rail", "sidebar", "panel", "chat", "stage", "members", "account", "composer"] {
+        for token in ["rail", "sidebar", "panel", "chat", "raised"] {
             colours.insert(token.to_owned(), Value::String(gradient.clone()));
         }
     }
