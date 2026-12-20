@@ -106,7 +106,6 @@ def splash(a,b):
     d.polygon(pts([(137,50),(137,86),(147,110),(151,82)]),fill=(244,250,255,255))
     d.polygon(pts([(113,141),(128,117),(148,117),(160,141),(137,133)]),fill=(*b,255))
     d.line(pts([(88,151),(137,50),(187,151)]),fill=(237,247,255,255),width=sc)
-    d.ellipse((192*sc,90*sc,198*sc,96*sc),fill=(244,252,255,255))
     d.text((W*sc//2,195*sc),"FastCord Aurora",font=font("DejaVuSans-Bold.ttf",23*sc),fill=(244,246,255,255),anchor="mm")
     d.text((W*sc//2,223*sc),"E V O L U T I O N",font=font("DejaVuSans.ttf",10*sc),fill=(178,196,230,255),anchor="mm")
     d.text((36*sc,29*sc),"V4",font=font("DejaVuSans.ttf",11*sc),fill=(172,190,224,255),anchor="mm")

@@ -20,9 +20,9 @@ jobs:
     runs-on: ubuntu-26.04
     timeout-minutes: 180
     steps:
-      - name: FastCord Aurora 4.0.11
+      - name: FastCord Aurora 4.0.12
         shell: bash
-        run: echo "FASTCORD_VERSION=4.0.11" >> "$GITHUB_ENV"
+        run: echo "FASTCORD_VERSION=4.0.12" >> "$GITHUB_ENV"
       - name: Free disk space
         run: sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL
       - name: Check out this patch
@@ -114,6 +114,7 @@ jobs:
           python3 ../fastcord/css_assets.py
           python3 ../fastcord/liquid.py
           /usr/bin/python3 ../fastcord/aurora.py
+          python3 ../fastcord/profile_media.py
           git add -f src/aurora.rs src/aurora_assets.rs src/aurora_assets
           git add -f assets/translations/*/LC_MESSAGES/yapfast-ui.po
           git add crates/yapfast-core/src/themes/css_import.rs
@@ -335,9 +336,9 @@ jobs:
     runs-on: windows-2025
     timeout-minutes: 15
     steps:
-      - name: FastCord Aurora 4.0.11
+      - name: FastCord Aurora 4.0.12
         shell: bash
-        run: echo "FASTCORD_VERSION=4.0.11" >> "$GITHUB_ENV"
+        run: echo "FASTCORD_VERSION=4.0.12" >> "$GITHUB_ENV"
       - uses: actions/download-artifact@v8
         with:
           name: FastCord-Windows-x64
@@ -400,9 +401,9 @@ jobs:
     permissions:
       contents: write
     steps:
-      - name: FastCord Aurora 4.0.11
+      - name: FastCord Aurora 4.0.12
         shell: bash
-        run: echo "FASTCORD_VERSION=4.0.11" >> "$GITHUB_ENV"
+        run: echo "FASTCORD_VERSION=4.0.12" >> "$GITHUB_ENV"
       - uses: actions/download-artifact@v8
         with:
           name: FastCord-Setup
@@ -436,7 +437,7 @@ jobs:
         run: |
           set -euo pipefail
           tag="v${FASTCORD_VERSION}"
-          gh release create "$tag" release/* --target "$GITHUB_SHA" --draft --title "FastCord Aurora $tag" --notes "FastCord Aurora 4.0.11 para Windows x64. Centra la tarjeta al arrastrar a alguien entre canales de voz. Actualiza la lista del canal al cambiar permisos de acceso. Fusión con fila inferior, Cristal en mosaico, Cine con columna lateral y Compacto con tarjetas pequeñas."
+          gh release create "$tag" release/* --target "$GITHUB_SHA" --draft --title "FastCord Aurora $tag" --notes "FastCord Aurora 4.0.12 para Windows x64. Elige GIFs de KLIPY para avatar y banner, con búsqueda, categorías y vista previa. Se muestran hasta seis avatares guardados en esta sesión. Se elimina el punto del logo de inicio."
           gh api -X PUT "repos/$GH_REPO/contents/updates/keys/$tag.pub" -f branch=main -f message="Record update key for $tag [skip ci]" -f content="$(base64 -w0 "$RUNNER_TEMP/update.pub")" --silent
           gh release edit "$tag" --draft=false --latest
       - name: Verify the stable launcher feed and published files
