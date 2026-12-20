@@ -2,7 +2,9 @@ pub mod media {
     use super::*;
     use crate::media::Shot;
     use yapfast_core::application::{GifPicture, GifView};
-    use iced::widget::{scrollable, text_input};
+    // `column!` comes in through `use super::*` as well, and the prelude has
+    // another one named the same: import it explicitly to pick this one.
+    use iced::widget::{column, scrollable, text_input};
     use std::{io::Write, time::Duration};
 
     #[derive(Debug,Clone)]
