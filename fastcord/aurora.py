@@ -140,7 +140,7 @@ for id,name,a,b in themes:
         colours.update({"text":"#101318","secondary":"#242933","muted":"#303641",
                         "row-selected-text":"#101318","on-accent":"#FFFFFF",
                         "accent-text":"#293650","link":"#245AAB"})
-    shape={k:{"radius":v,"border":1,"border_colour":edge} for k,v in [
+    shape={k:{"radius":v,"border":0,"border_colour":edge} for k,v in [
         ("composer",8),("card",8),("menu",8),("dialog",10),("call",12),
         ("picker",8),("popout",8),("field",8),("button",8),("rail-icon",12),("stream",10)
     ]}
@@ -161,9 +161,8 @@ for id,name,a,b in themes:
                         "call":{"image":"atmosphere.png","fit":"cover","dim":0 if id in LIGHT_THEMES else .5}},
             "glass":{"surfaces":["rail","sidebar","chat","members","account","menu","card","picker"],
                      "blur":0,"opacity":.16,"gap":0,"radius":0,
-                     "highlight":accent,"rim":{"colour":edge,"width":1}}
+                     "highlight":accent}
         },
-        "chrome":{"topbar":{"height":36,"size":12,"centre":"{channel}","right":"{time}","workspaces":0,"ground":surface(.04)}}
     }
     (ASSETS/f"{id}.json").write_text(json.dumps(manifest,ensure_ascii=False))
     gradient(id,a,b).save(ASSETS/f"{id}.png",optimize=True)
@@ -728,3 +727,4 @@ edit(UI/"settings/theme_creator.rs", "\"Choose another picture\"", "\"Cambiar im
 edit(UI/"settings/theme_creator.rs", "\"Choose a picture\"", "\"Elegir imagen de fondo\"")
 edit(UI/"settings/theme_creator.rs", "\"The picture goes behind FastCord, and its colours become the theme's.\"", "\"La imagen se aplica detrás de FastCord. Ajusta la transparencia, el brillo y el desenfoque y guarda tu tema.\"")
 edit(UI/"settings/theme_creator.rs", "\"Save theme\"", "\"Guardar tema\"")
+
