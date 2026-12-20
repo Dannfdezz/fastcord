@@ -1,0 +1,123 @@
+--- a/crates/yapfast-iced-kit/src/widgets/colour.rs
++++ b/crates/yapfast-iced-kit/src/widgets/colour.rs
+@@ -56,6 +56,7 @@
+ pub struct ColourPad<'a, M> {
+     hsv: Hsv,
+     chosen: Box<dyn Fn(Hsv) -> M + 'a>,
++    released: Option<Box<dyn Fn() -> M + 'a>>,
+ }
+ 
+ /// The square's height, the gap and the strip's.
+@@ -68,7 +69,14 @@
+         Self {
+             hsv,
+             chosen: Box::new(chosen),
+-        }
++            released: None,
++        }
++    }
++
++    /// Called once when the pointer leaves a held colour gesture.
++    pub fn on_release(mut self, released: impl Fn() -> M + 'a) -> Self {
++        self.released = Some(Box::new(released));
++        self
+     }
+ 
+     fn parts(bounds: Rectangle) -> (Rectangle, Rectangle) {
+@@ -175,7 +183,15 @@
+                 }
+             }
+             iced::Event::Mouse(mouse::Event::ButtonReleased(mouse::Button::Left)) => {
+-                state.held = None;
++                if state.held.take().is_some() && let Some(released) = &self.released {
++                    shell.publish(released());
++                    shell.capture_event();
++                }
++            }
++            iced::Event::Window(iced::window::Event::Unfocused) => {
++                if state.held.take().is_some() && let Some(released) = &self.released {
++                    shell.publish(released());
++                }
+             }
+             _ => {}
+         }
+--- a/crates/yapfast-iced/src/settings/theme_creator.rs
++++ b/crates/yapfast-iced/src/settings/theme_creator.rs
+@@ -116,6 +116,7 @@
+     history: Vec<Snapshot>,
+     active_drag: Option<DragControl>,
+     picker: Option<usize>,
++    colour_drag: bool,
+     hsv: Hsv,
+ }
+ 
+@@ -214,6 +215,7 @@
+             history: Vec::new(),
+     active_drag: None,
+             picker: None,
++            colour_drag: false,
+             hsv: Hsv::default(),
+         };
+         creator.fill();
+@@ -231,6 +233,7 @@
+ 
+     fn remember(&mut self) {
+         self.active_drag = None;
++        self.colour_drag = false;
+         if self.history.len() == HISTORY {
+             self.history.remove(0);
+         }
+@@ -240,6 +243,7 @@
+ 
+     fn restore(&mut self, snapshot: Snapshot) {
+         self.active_drag = None;
++        self.colour_drag = false;
+         self.spec = snapshot.spec;
+         self.theme = snapshot.theme;
+         self.base = snapshot.base;
+@@ -324,6 +328,7 @@
+     AdvancedColour(usize, String),
+     Picker(Option<usize>),
+     Hsv(Hsv),
++    ColourReleased(u64),
+     Undo,
+     StartOver,
+     Save,
+@@ -762,7 +767,26 @@
+                 let Some(alpha) = creator.theme.colour(index).map(Colour::alpha) else { return Task::none(); };
+                 creator.hsv = hsv;
+                 let colour = Colour::from_argb((u32::from(alpha) << 24) | hsv_rgb(hsv));
+-                self.creator_colour(index, palette::hex(colour), cx);
++                if creator.theme.colour(index) != Some(colour) {
++                    if !creator.colour_drag {
++                        creator.remember();
++                        creator.colour_drag = true;
++                    }
++                    if let Some(slot) = creator.theme.colour_mut(index) {
++                        *slot = colour;
++                    }
++                    if let Some(field) = creator.fields.get_mut(index) {
++                        (field.1, field.2) = (palette::hex(colour), false);
++                    }
++                }
++            }
++            Event::ColourReleased(generation) => {
++                if let Some(creator) = self.creator.as_mut()
++                    && creator.generation == generation
++                    && std::mem::take(&mut creator.colour_drag)
++                {
++                    self.show_creator(cx);
++                }
+             }
+             Event::Undo => {
+                 let restored = self
+@@ -3101,7 +3125,8 @@
+                     }
+                     form::colour_card(
+                         theme,
+-                        ColourPad::new(creator.hsv, |hsv| message(Event::Hsv(hsv))),
++                        ColourPad::new(creator.hsv, |hsv| message(Event::Hsv(hsv)))
++                            .on_release(move || message(Event::ColourReleased(creator.generation))),
+                         code,
+                     )
+                 });
