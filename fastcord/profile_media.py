@@ -130,3 +130,57 @@ fn moving_picture(data: &[u8]) -> Option<Vec<u8>> {
     (frames > 1 && gif.len() <= MAX_BYTES).then_some(gif)
 }
 ''')
+
+# Discord asks for an animated avatar as WebP with `animated=true`: a GIF is
+# not there for every animated upload, and the ones that are can come without
+# their frames. Avatars and their large view ask for the WebP; icons and
+# banners keep their GIF.
+iced = base/'yapfast-iced/src'
+looks = iced/'looks.rs'
+edit(looks, '''/// The address of a Nitro avatar's GIF: Discord serves an avatar whose hash
+/// starts with `a_` as a GIF beside its PNG, a person's own or one they set
+/// for a server. None for any other picture, a still avatar's included.
+pub fn moving_avatar(url: &str) -> Option<String> {
+    url.contains("/avatars/")
+        .then(|| yapfast_core::chat::moving_banner(url))
+        .flatten()
+}''','''/// The address of a Nitro avatar's animated picture: Discord serves an avatar
+/// whose hash starts with `a_` as an animated WebP beside its PNG, a person's
+/// own or one they set for a server, and asks for it with `animated=true`
+/// because a GIF isn't there for every one of them. None for any other
+/// picture, a still avatar's included.
+pub fn moving_avatar(url: &str) -> Option<String> {
+    if !url.contains("/avatars/") {
+        return None;
+    }
+    let (path, suffix) = url.split_at(url.find('?').unwrap_or(url.len()));
+    let (start, extension) = path.rsplit_once('.')?;
+    let hash = start.rsplit('/').next()?;
+    if !hash.starts_with("a_") {
+        return None;
+    }
+    if !matches!(
+        extension.to_ascii_lowercase().as_str(),
+        "png" | "jpg" | "jpeg" | "webp" | "gif"
+    ) {
+        return None;
+    }
+    let mut animated = format!("{start}.webp{suffix}");
+    animated.push(if suffix.is_empty() { '?' } else { '&' });
+    animated.push_str("animated=true");
+    Some(animated)
+}''')
+edit(looks, '''    /// A Nitro avatar's GIF is at its PNG's address, for a person's own
+    /// avatar or a server's; a still avatar, a banner or a server icon has
+    /// none.''','''    /// A Nitro avatar's animated WebP sits beside its PNG, asked for with
+    /// `animated=true`, for a person's own avatar or a server's; a still
+    /// avatar, a banner or a server icon has none.''')
+edit(looks, '            Some(format!("{cdn}/avatars/5/a_abc.gif?size=128"))',
+          '            Some(format!("{cdn}/avatars/5/a_abc.webp?size=128&animated=true"))')
+edit(looks, '            Some(format!("{cdn}/guilds/1/users/5/avatars/a_abc.gif?size=128"))',
+          '            Some(format!(\n                "{cdn}/guilds/1/users/5/avatars/a_abc.webp?size=128&animated=true"\n            ))')
+viewer = iced/'image_viewer.rs'
+edit(viewer, '    let image = chat::moving_banner(&large).unwrap_or(large);','''    let image = match crate::looks::moving_avatar(&large) {
+        Some(animated) => animated,
+        None => chat::moving_banner(&large).unwrap_or(large),
+    };''')
