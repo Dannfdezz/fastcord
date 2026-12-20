@@ -71,30 +71,24 @@ mod.write_text(mod.read_text().rstrip()+'\n\n'+Path(__file__).with_name('profile
 # Discord keeps an avatar or a banner moving only as a GIF: an animated WebP
 # it stores as its first frame. Turn one into a GIF so the motion survives.
 own = core/'discord_text/own_profile.rs'
-edit(own,'''    if format == ImageFormat::Gif {
-        return Ok(PickedPicture {
-            mime: "image/gif",
-            data: data.into(),
-            preview,
-        });
-    }''','''    if format == ImageFormat::Gif {
-        return Ok(PickedPicture {
-            mime: "image/gif",
-            data: data.into(),
-            preview,
-        });
-    }
+edit(own,'''    }
+    drop(data);
+    // A picture with transparency stays a PNG; a photo goes as a JPEG,''','''    }
     // As Discord's client does, an animated WebP goes as a GIF: sent as a
     // WebP it would keep only its first frame.
     if format == ImageFormat::WebP
         && let Some(moving) = moving_picture(&data)
     {
+        let preview = crate::chat::decode_picture(&moving, preview.width, preview.height)
+            .map(Arc::new).unwrap_or(preview);
         return Ok(PickedPicture {
             mime: "image/gif",
             data: moving.into(),
             preview,
         });
-    }''')
+    }
+    drop(data);
+    // A picture with transparency stays a PNG; a photo goes as a JPEG,''')
 own.write_text(own.read_text().rstrip()+'\n\n'+r'''/// `data` as an animated GIF when it's an animated WebP: Discord keeps an
 /// avatar or a banner moving only as a GIF, and stores an animated WebP as
 /// its first frame. `None` when it's still, too long or too large.
