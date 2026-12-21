@@ -1,7 +1,7 @@
 name: Probar lectura de cosméticos
 on:
   push:
-    branches: [feature/cosmeticos-propios, fix/cosmeticos-derechos]
+    branches: [feature/cosmeticos-propios, fix/cosmeticos-derechos, fix/vista-previa-cosmeticos]
     paths:
       - 'fastcord/owned_cosmetics.rs'
       - 'fastcord/owned_cosmetics_patch.py'
