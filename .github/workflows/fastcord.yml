@@ -350,9 +350,9 @@ jobs:
     runs-on: windows-2025
     timeout-minutes: 15
     steps:
-      - name: FastCord Aurora 4.0.30
+      - name: FastCord Aurora 4.0.32
         shell: bash
-        run: echo "FASTCORD_VERSION=4.0.30" >> "$GITHUB_ENV"
+        run: echo "FASTCORD_VERSION=4.0.32" >> "$GITHUB_ENV"
       - uses: actions/download-artifact@v8
         with:
           name: FastCord-Windows-x64
@@ -415,9 +415,9 @@ jobs:
     permissions:
       contents: write
     steps:
-      - name: FastCord Aurora 4.0.30
+      - name: FastCord Aurora 4.0.32
         shell: bash
-        run: echo "FASTCORD_VERSION=4.0.30" >> "$GITHUB_ENV"
+        run: echo "FASTCORD_VERSION=4.0.32" >> "$GITHUB_ENV"
       - uses: actions/download-artifact@v8
         with:
           name: FastCord-Setup
