@@ -133,7 +133,7 @@ p.write_text(p.read_text()+'''
 fn owned_cosmetics_view<'a>(ctx: crate::ctx::Ctx<'a>, core: &'a ProfileEditor, kind: u8) -> Element<'a, Message> {
     let theme = ctx.look.theme;
     let title = match kind { 0 => "Cambiar decoración de avatar", 1 => "Cambiar efecto de perfil", 2 => "Cambiar placa de nombre", _ => "Cambiar marco de perfil" };
-    let mut list = column![text("Tus artículos").size(14).font(SEMIBOLD).color(theme.text)].spacing(8);
+    let mut list = column![text("Tus artículos").size(14).font(SEMIBOLD).color(theme.text), text("Selecciona un artículo para ver su aspecto antes de aplicarlo.").size(11).color(theme.muted)].spacing(10);
     let selected = core.cosmetic_selection == Some(None);
     let none = button(text(if selected { "✓  Ninguno" } else { "Ninguno" }).size(14).color(theme.text))
         .padding(10).width(Length::Fill).on_press_maybe((!core.cosmetic_saving).then(|| message(Event::CosmeticSelect(None))))
@@ -146,10 +146,10 @@ fn owned_cosmetics_view<'a>(ctx: crate::ctx::Ctx<'a>, core: &'a ProfileEditor, k
         for item in items.iter().filter(|item| item.kind == kind) {
             count += 1;
             let selected = core.cosmetic_selection == Some(Some(item.sku));
-            let icon = ctx.avatar(Some(item.picture.as_str()), &item.name, 44.0, 7.0, 1.0);
+            let icon = ctx.avatar(Some(item.picture.as_str()), &item.name, 68.0, 12.0, 1.0);
             let label = if item.available { item.name.clone() } else { format!("{} · no disponible", item.name) };
-            let choice = button(row![icon, text(label).size(12).color(theme.text).width(Length::Fill), text(if selected { "✓" } else { "" }).color(theme.text)].spacing(8).align_y(Alignment::Center))
-                .padding(6).width(Length::Fill).on_press_maybe((item.available && !core.cosmetic_saving).then(|| message(Event::CosmeticSelect(Some(item.sku)))))
+            let choice = button(row![icon, text(label).size(14).font(SEMIBOLD).color(theme.text).width(Length::Fill), text(if selected { "✓ Seleccionado" } else { "Ver" }).size(11).color(theme.muted)].spacing(12).align_y(Alignment::Center))
+                .padding(12).width(Length::Fill).on_press_maybe((item.available && !core.cosmetic_saving).then(|| message(Event::CosmeticSelect(Some(item.sku)))))
                 .style(move |_, _| button::Style { background: Some((if selected { theme.active } else { theme.raised }).into()), ..Default::default() });
             list = list.push(choice);
         }
@@ -158,7 +158,6 @@ fn owned_cosmetics_view<'a>(ctx: crate::ctx::Ctx<'a>, core: &'a ProfileEditor, k
     let cancel = button(text("Atrás").color(theme.text)).padding(9).on_press_maybe((!core.cosmetic_saving).then(|| message(Event::CosmeticClose)));
     let apply = button(text(if core.cosmetic_saving { "Aplicando…" } else { "Aplicar" }).color(theme.text)).padding(9)
         .on_press_maybe((!core.cosmetic_saving && core.cosmetic_selection.is_some()).then(|| message(Event::CosmeticApply)));
-    container(column![text(title).size(16).font(BOLD).color(theme.text), scroll_view(list).height(Length::Fill), row![cancel, Space::new().width(Length::Fill), apply].spacing(8)]
-        .spacing(12).padding(14).height(Length::Fill)).width(SIDE).height(Length::Fill).into()
+    container(column![row![column![text(title).size(18).font(BOLD).color(theme.text), text("Vista previa y selección de cosméticos").size(11).color(theme.muted)].spacing(3), Space::new().width(Length::Fill), button(text("✕").size(16).color(theme.text)).padding(8).on_press_maybe((!core.cosmetic_saving).then(|| message(Event::CosmeticClose)))].align_y(Alignment::Center), scroll_view(list).height(Length::Fill), row![cancel, Space::new().width(Length::Fill), apply].spacing(8)].spacing(14).padding(18).height(Length::Fill)).width(Length::Fill).height(Length::Fill).into()
 }
 ''')
