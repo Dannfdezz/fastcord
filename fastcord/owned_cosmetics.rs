@@ -41,7 +41,7 @@ pub fn parse_inventory(value: &Value) -> Result<Vec<OwnedCosmetic>, &'static str
         let Some(items) = product.get("items").and_then(Value::as_array) else { continue };
         if items.len() > MAX_ITEMS_PER_PRODUCT { return Err("Un producto tiene demasiados elementos"); }
         let requires_nitro = match product.get("purchase_type").and_then(Value::as_u64) {
-            Some(1) => false,
+            Some(1 | 5 | 6 | 10) => false,
             Some(7) => true,
             _ => continue,
         };
@@ -86,6 +86,11 @@ mod tests {
         assert!(!items[2].available(false, 0));
         assert!(items[2].available(true, 0));
         assert!(!items[2].available(true, 2_000_000_000));
+    }
+    #[test]
+    fn includes_gifts_promotions_and_quest_items() {
+        let data = json!([5,6,10].map(|purchase_type| json!({"name":"Premio", "purchase_type":purchase_type,"items":[{"type":0,"sku_id":purchase_type.to_string()}]})));
+        assert_eq!(parse_inventory(&data).unwrap().len(), 3);
     }
     #[test]
     fn rejects_unexpected_response_and_deduplicates() {
