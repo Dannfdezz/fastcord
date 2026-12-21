@@ -8,12 +8,12 @@ pub struct OwnedProfileCosmetic { pub kind: u8, pub sku: u64, pub name: String, 
 
 /// Commands only the linked Discord account carries out.''')
 edit(chat,'    OwnProfile {\n        server: Option<String>,\n    },','''    OwnProfile { server: Option<String> },
-    ReadOwnedCosmetics,
+    ReadOwnedCosmetics { kind: u8 },
     ApplyOwnedCosmetic { kind: u8, sku: Option<u64> },''')
 edit(chat,'    OwnProfile {\n        server: Option<String>,\n        result: Result<OwnProfile, String>,\n    },','''    OwnProfile { server: Option<String>, result: Result<OwnProfile, String> },
     OwnedCosmetics { user: String, result: Result<Vec<OwnedProfileCosmetic>, String> },
     OwnedCosmeticApplied { user: String, result: Result<(), String> },''')
-edit(worker,'        DiscordCommand::OwnProfile { server } => {','''        DiscordCommand::ReadOwnedCosmetics => {
+edit(worker,'        DiscordCommand::OwnProfile { server } => {','''        DiscordCommand::ReadOwnedCosmetics { kind: requested_kind } => {
             let Ok(discord) = discord else {
                 let _ = events.send(Event::OwnedCosmetics { user: String::new(), result: Err("Discord no está conectado".into()) }); return None;
             };
@@ -24,10 +24,29 @@ edit(worker,'        DiscordCommand::OwnProfile { server } => {','''        Disc
                 let user = snapshot.borrow().user_id.clone().unwrap_or_default();
                 let nitro = snapshot.borrow().account.as_ref().is_some_and(|account| account.premium_type == 2);
                 let now = std::time::SystemTime::now().duration_since(std::time::UNIX_EPOCH).map_or(0, |time| time.as_secs() as i64);
-                let result = discord.owned_cosmetics().await.map(|items| items.into_iter().map(|item| {
-                    let kind = match item.kind { Kind::Avatar=>0, Kind::Effect=>1, Kind::Nameplate=>2, Kind::Frame=>3 };
-                    crate::chat::OwnedProfileCosmetic { kind, sku: item.sku, name: item.name.clone(), picture: yapfast_discord::collectibles::picture(item.sku), available: item.available(nitro, now) }
-                }).collect()).map_err(|error| format!("Discord no ha enviado tu colección: {error}"));
+                use futures_util::{stream, StreamExt};
+                let result = match discord.owned_cosmetics().await {
+                    Ok(items) => Ok(stream::iter(items).map(|item| {
+                        let discord = discord.clone();
+                        async move {
+                            let kind = match item.kind { Kind::Avatar=>0, Kind::Effect=>1, Kind::Nameplate=>2, Kind::Frame=>3 };
+                            let mut picture = yapfast_discord::collectibles::picture(item.sku);
+                            if kind == requested_kind && kind == 1 {
+                                if let Ok(Ok(Some(effect))) = tokio::time::timeout(std::time::Duration::from_secs(3), discord.profile_effect(&item.sku.to_string())).await {
+                                    if let Some(src) = effect.still.clone().or_else(|| effect.layers.first().map(|layer| layer.src.clone())) { picture = src; }
+                                }
+                            }
+                            if kind == requested_kind && kind == 3 {
+                                if let Ok(Ok(Some(layers))) = tokio::time::timeout(std::time::Duration::from_secs(3), discord.profile_frame(&item.sku.to_string())).await {
+                                    if let Some(layer) = layers.first() { picture = layer.src.clone(); }
+                                }
+                            }
+                            let available = item.available(nitro, now);
+                            crate::chat::OwnedProfileCosmetic { kind, sku: item.sku, name: item.name, picture, available }
+                        }
+                    }).buffered(6).collect::<Vec<_>>().await),
+                    Err(error) => Err(format!("Discord no ha enviado tu colección: {error}")),
+                };
                 let _ = events.send(Event::OwnedCosmetics { user, result });
             });
         }
@@ -65,7 +84,7 @@ edit(profile,"    /// Opens Discord's Nitro page, from the editor's offer.",''' 
         if kind > 3 || self.state.discord_user.is_none() { return vec![]; }
         let Some(editor) = self.state.edited_profile().filter(|editor| editor.main()) else { return vec![]; };
         editor.cosmetic_kind = Some(kind); editor.cosmetic_items = None; editor.cosmetic_selection = None; editor.cosmetic_error = None;
-        vec![Effect::Backend(Command::Discord(DiscordCommand::ReadOwnedCosmetics))]
+        vec![Effect::Backend(Command::Discord(DiscordCommand::ReadOwnedCosmetics { kind }))]
     }
     pub(super) fn owned_cosmetics_loaded(&mut self, user: String, result: Result<Vec<crate::chat::OwnedProfileCosmetic>, String>) {
         if !user.is_empty() && self.state.discord_user.as_deref() != Some(user.as_str()) { return; }
@@ -104,9 +123,7 @@ edit(ui,'    // The effect\'s still, on its tile.','''    if let Some(core) = ct
         if let Some(items) = &core.cosmetic_items { urls.extend(items.iter().map(|item| item.picture.clone())); }
     }
     // The effect's still, on its tile.''')
-edit(styles,'    let theme = ctx.look.theme;\n    let shown = &editor.shown;','''    let theme = ctx.look.theme;
-    if let Some(kind) = core.cosmetic_kind { return owned_cosmetics_view(ctx, core, kind); }
-    let shown = &editor.shown;''')
+
 edit(styles,'    let nameplate = cell(ctx, nameplate_face, 42.0, None, shop());','    let nameplate = cell(ctx, nameplate_face, 42.0, None, ready.then(|| message(Event::CosmeticOpen(2))));')
 edit(styles,'''        100.0,
         None,
@@ -126,39 +143,55 @@ edit(styles,'''        100.0,
         ready.then(|| message(Event::CosmeticOpen(1))),
     );
     let frame = cell(ctx, plus(), 100.0, None, ready.then(|| message(Event::CosmeticOpen(3))));''')
+edit(ui, '    Some(opaque(layers))\n}', '''    if let Some(kind) = core.cosmetic_kind {
+        layers = layers.push(crate::controls::dimmed(message(Event::CosmeticClose), crate::controls::DIM));
+        layers = layers.push(container(styles::owned_cosmetics_view(ctx, editor, core, kind)).center(Length::Fill));
+    }
+    Some(opaque(layers))
+}''')
 p=Path(styles)
 p.write_text(p.read_text()+'''
 
-/// The account's owned cosmetics, with a staged choice and explicit apply.
-fn owned_cosmetics_view<'a>(ctx: crate::ctx::Ctx<'a>, core: &'a ProfileEditor, kind: u8) -> Element<'a, Message> {
+pub(super) fn owned_cosmetics_view<'a>(ctx: crate::ctx::Ctx<'a>, editor: &'a Editor, core: &'a ProfileEditor, kind: u8) -> Element<'a, Message> {
     let theme = ctx.look.theme;
     let title = match kind { 0 => "Cambiar decoración de avatar", 1 => "Cambiar efecto de perfil", 2 => "Cambiar placa de nombre", _ => "Cambiar marco de perfil" };
-    let mut list = column![text("Tus artículos").size(14).font(SEMIBOLD).color(theme.text)].spacing(8);
     let selected = core.cosmetic_selection == Some(None);
-    let none = button(text(if selected { "✓  Ninguno" } else { "Ninguno" }).size(14).color(theme.text))
-        .padding(10).width(Length::Fill).on_press_maybe((!core.cosmetic_saving).then(|| message(Event::CosmeticSelect(None))))
+    let tile = button(container(text("⊘\nNinguno").size(14).color(theme.text)).center(Length::Fill))
+        .width(78).height(78).on_press_maybe((!core.cosmetic_saving).then(|| message(Event::CosmeticSelect(None))))
         .style(move |_, _| button::Style { background: Some((if selected { theme.active } else { theme.raised }).into()), ..Default::default() });
-    list = list.push(none);
-    if let Some(error) = &core.cosmetic_error {
-        list = list.push(text(error.as_str()).size(12).color(theme.danger_text));
-    } else if let Some(items) = &core.cosmetic_items {
-        let mut count = 0;
+    let mut grid = column![].spacing(8);
+    let mut current = row![tile].spacing(8);
+    let mut count = 1;
+    if let Some(items) = &core.cosmetic_items {
         for item in items.iter().filter(|item| item.kind == kind) {
-            count += 1;
+            if count % 3 == 0 { grid = grid.push(current); current = row![].spacing(8); }
             let selected = core.cosmetic_selection == Some(Some(item.sku));
-            let icon = ctx.avatar(Some(item.picture.as_str()), &item.name, 44.0, 7.0, 1.0);
-            let label = if item.available { item.name.clone() } else { format!("{} · no disponible", item.name) };
-            let choice = button(row![icon, text(label).size(12).color(theme.text).width(Length::Fill), text(if selected { "✓" } else { "" }).color(theme.text)].spacing(8).align_y(Alignment::Center))
-                .padding(6).width(Length::Fill).on_press_maybe((item.available && !core.cosmetic_saving).then(|| message(Event::CosmeticSelect(Some(item.sku)))))
+            let still = crate::profile::profile_picture(ctx, &editor.shown, &item.picture, 78, 78, true);
+            let face: Element<'a, Message> = match still { Some(still) => Pic::new(still, Size::new(72.0,72.0)).radius(6.0).into(), None => text(item.name.as_str()).size(12).color(theme.text).into() };
+            let choice = button(container(face).center(Length::Fill)).width(78).height(78)
+                .on_press_maybe((item.available && !core.cosmetic_saving).then(|| message(Event::CosmeticSelect(Some(item.sku)))))
                 .style(move |_, _| button::Style { background: Some((if selected { theme.active } else { theme.raised }).into()), ..Default::default() });
-            list = list.push(choice);
+            current = current.push(choice); count += 1;
         }
-        if count == 0 { list = list.push(text("No hay artículos de este tipo en tu colección.").size(12).color(theme.muted)); }
-    } else { list = list.push(text("Cargando tu colección…").size(12).color(theme.muted)); }
-    let cancel = button(text("Atrás").color(theme.text)).padding(9).on_press_maybe((!core.cosmetic_saving).then(|| message(Event::CosmeticClose)));
-    let apply = button(text(if core.cosmetic_saving { "Aplicando…" } else { "Aplicar" }).color(theme.text)).padding(9)
-        .on_press_maybe((!core.cosmetic_saving && core.cosmetic_selection.is_some()).then(|| message(Event::CosmeticApply)));
-    container(column![text(title).size(16).font(BOLD).color(theme.text), scroll_view(list).height(Length::Fill), row![cancel, Space::new().width(Length::Fill), apply].spacing(8)]
-        .spacing(12).padding(14).height(Length::Fill)).width(SIDE).height(Length::Fill).into()
+    }
+    grid = grid.push(current);
+    if let Some(error) = &core.cosmetic_error { grid = grid.push(text(error.as_str()).size(12).color(theme.danger_text)); }
+    else if core.cosmetic_items.is_none() { grid = grid.push(text("Cargando tu colección…").size(12).color(theme.muted)); }
+    let selected_item = core.cosmetic_selection.flatten().and_then(|sku| core.cosmetic_items.as_ref()?.iter().find(|item| item.sku == sku && item.kind == kind));
+    let selected_name = selected_item.map(|item| item.name.as_str()).unwrap_or("Ninguno");
+    let inks = crate::profile::inks(ctx, &editor.shown.look, Mode::Side);
+    let preview = crate::profile::editor::card::editor_middle(ctx, editor, core, &inks);
+    let mut preview = stack![container(preview).width(300).height(390).clip(true)];
+    if let Some(item) = selected_item {
+        if let Some(still) = crate::profile::profile_picture(ctx, &editor.shown, &item.picture, 300, 300, true) {
+            preview = preview.push(container(Pic::new(still, Size::new(300.0, 300.0))).width(300));
+        }
+    }
+    let cancel = button(text("Cancelar").color(theme.text)).padding(10).on_press_maybe((!core.cosmetic_saving).then(|| message(Event::CosmeticClose)));
+    let apply = button(text(if core.cosmetic_saving { "Aplicando…" } else { "Aplicar" }).color(theme.text)).padding(10).on_press_maybe((!core.cosmetic_saving && core.cosmetic_selection.is_some()).then(|| message(Event::CosmeticApply)));
+    let left = column![text("Tus artículos").font(SEMIBOLD).color(theme.text), scroll_view(grid).height(Length::Fill)].spacing(10).width(255);
+    let right = column![preview, text(selected_name).font(SEMIBOLD).color(theme.text)].spacing(10).width(300);
+    container(column![text(title).size(20).font(BOLD).color(theme.text), row![left, right].spacing(22).height(Length::Fill), row![Space::new().width(Length::Fill), cancel, apply].spacing(8)].spacing(16).padding(20))
+        .width(625).height(560).style(move |_| rounded(theme.panel, 12)).into()
 }
 ''')
