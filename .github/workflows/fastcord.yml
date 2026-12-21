@@ -451,8 +451,19 @@ jobs:
         run: |
           set -euo pipefail
           tag="v${FASTCORD_VERSION}"
+          # Reuse the draft created by an interrupted publish; otherwise create it.
+          if gh release view "$tag" >/dev/null 2>&1; then
+            gh release delete "$tag" --yes
+          fi
           gh release create "$tag" release/* --target "$GITHUB_SHA" --draft --title "FastCord Aurora $tag" --notes "FastCord Aurora 4.0.30 para Windows x64. Cosméticos comprados, regalados y obtenidos en misiones."
-          gh api -X PUT "repos/$GH_REPO/contents/updates/keys/$tag.pub" -f branch=main -f message="Record update key for $tag [skip ci]" -f content="$(base64 -w0 "$RUNNER_TEMP/update.pub")" --silent
+          # Replace the versioned public key safely when the file already exists.
+          key_path="updates/keys/$tag.pub"
+          key_sha="$(gh api "repos/$GH_REPO/contents/$key_path?ref=main" --jq .sha 2>/dev/null || true)"
+          if [ -n "$key_sha" ]; then
+            gh api -X PUT "repos/$GH_REPO/contents/$key_path" -f branch=main -f message="Record update key for $tag [skip ci]" -f sha="$key_sha" -f content="$(base64 -w0 "$RUNNER_TEMP/update.pub")" --silent
+          else
+            gh api -X PUT "repos/$GH_REPO/contents/$key_path" -f branch=main -f message="Record update key for $tag [skip ci]" -f content="$(base64 -w0 "$RUNNER_TEMP/update.pub")" --silent
+          fi
           gh release edit "$tag" --draft=false --latest
       - name: Verify the stable launcher feed and published files
         env:
