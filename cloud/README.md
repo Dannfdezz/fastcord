@@ -1,34 +1,46 @@
-# FastCord Cloud (backend foundation)
+# FastCord Cloud
 
-FastCord Cloud is a separate, self-hostable storage API intended to let FastCord users share files up to **1 GiB** through ordinary chat links. It does not change Discord's own attachment limits and it does not upload the file to Discord: recipients open the FastCord Cloud link.
+FastCord Cloud is a self-hostable storage API for sharing files up to **1 GiB** through FastCord chat links. It does not change Discord's native attachment limits: recipients open a FastCord Cloud link rather than a Discord-hosted attachment.
 
-## Status
+## Current implementation status
 
-This is the first backend foundation, **not a live service and not yet wired into the FastCord desktop client**. A public HTTPS deployment and an S3-compatible bucket are required before uploads work for users.
+This branch contains the first backend foundation:
+- Discord session validation through Discord's `/users/@me` endpoint.
+- Short-lived S3-compatible presigned form uploads.
+- A storage policy that caps the actual uploaded object at 1 GiB.
+- Random share IDs and short-lived signed download redirects.
+- Docker packaging.
 
-## Deploy
+It is **not yet a live public service and is not yet integrated into the FastCord desktop client**. Do not deploy this prototype for public use until rate limits, abuse reporting/takedown, retention/deletion policy, monitoring, and security review are in place. Add malware scanning or quarantine for untrusted files before broad public release.
 
-1. Create an S3-compatible bucket (Cloudflare R2, AWS S3, or MinIO).
-2. Set the environment variables from `.env.example` in your container host.
-3. Build and run this directory with Docker.
-4. Put the API behind HTTPS and set `PUBLIC_BASE_URL` to its public origin.
-5. Keep the bucket private. Never publish storage credentials in the client or repository.
+## Requirements
 
-Example local build:
+- Public HTTPS endpoint for this API.
+- Private S3-compatible bucket (Cloudflare R2, AWS S3, or MinIO).
+- Storage credentials configured only as server environment variables.
+- A deployment with persistent operational monitoring and backups appropriate to the chosen storage provider.
+
+## Configure and run
+
+Copy `.env.example` to your deployment's environment configuration and fill in the values. Never commit real credentials.
 
 ```sh
 docker build -t fastcord-cloud ./cloud
 docker run --env-file cloud/.env -p 8080:8080 fastcord-cloud
 ```
 
-## Upload protocol
+Set `PUBLIC_BASE_URL` to the public HTTPS origin of the API. Keep the bucket private.
 
-1. The client calls `POST /v1/uploads` with `filename`, `content_type`, and `size`, and supplies its current Discord session in the Authorization header.
-2. The API validates that session with Discord and returns a short-lived signed PUT URL.
-3. The client uploads directly to object storage, then posts the returned `download_url` into the chat.
+## API flow
 
-The API enforces a 1 GiB declared-size ceiling and uses short-lived storage URLs. A production rollout still needs server-side object-size verification, rate limiting, abuse reporting/takedown, retention policy, and a durable mapping between share IDs and storage keys. Do not expose this prototype to the public until those controls and the download-key mapping are completed.
+1. FastCord calls `POST /v1/uploads` with `filename`, `content_type`, and `size`, and the current Discord session in the Authorization header.
+2. The API validates the session against Discord and returns a short-lived presigned HTML form POST.
+3. FastCord submits the file directly to object storage using every returned `fields` entry. The signed storage policy enforces the 1 GiB maximum.
+4. FastCord posts the returned `download_url` into the chat.
+5. The download endpoint checks that the object exists and redirects to a short-lived signed download URL.
 
-## Important
+The API does not intentionally persist the Discord session token. Client integration must avoid logging or storing it in FastCord Cloud request logs. Discord may change unofficial client authentication behavior, so validate the session format against the current FastCord implementation before release.
 
-Discord authentication is used only to identify the uploader; the API does not receive or store the user's Discord token. The client must never log or persist that token in FastCord Cloud logs. Discord can change its unofficial client authentication behavior, so validate this flow against the current FastCord session implementation before release.
+## Public service safeguards still required
+
+Before opening this service to all users, implement per-user/IP rate limits, abuse reporting and takedown, retention and deletion controls, operational quotas/cost alerts, malware scanning/quarantine, and automated tests. A 1 GiB per-file ceiling is not a promise of unlimited storage or unlimited total uploads.
