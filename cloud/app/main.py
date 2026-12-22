@@ -6,8 +6,9 @@ from urllib.parse import quote
 import boto3
 import httpx
 from botocore.config import Config
-from fastapi import FastAPI, Header, HTTPException, Response
+from fastapi import FastAPI, Header, HTTPException
 from fastapi.middleware.cors import CORSMiddleware
+from fastapi.responses import RedirectResponse
 from pydantic import BaseModel, Field
 
 MAX_FILE_SIZE = int(os.getenv("MAX_FILE_SIZE", str(1024**3)))
@@ -26,9 +27,7 @@ s3 = boto3.client(
 app = FastAPI(title="FastCord Cloud API", version="0.1.0")
 origins = [x.strip() for x in os.getenv("CORS_ORIGINS", "*").split(",") if x.strip()]
 app.add_middleware(
-    CORSMiddleware,
-    allow_origins=origins,
-    allow_credentials=False,
+    CORSMiddleware, allow_origins=origins, allow_credentials=False,
     allow_methods=["GET", "POST", "OPTIONS"],
     allow_headers=["Authorization", "Content-Type"],
 )
@@ -60,7 +59,7 @@ async def discord_user_id(token: str) -> str:
 
 def require_config():
     if not BASE_URL.startswith("https://"):
-        raise HTTPException(503, "FastCord Cloud is not configured with a public HTTPS URL")
+        raise HTTPException(503, "FastCord Cloud requires a public HTTPS URL")
 
 @app.get("/health")
 def health():
@@ -72,22 +71,27 @@ async def create_upload(body: UploadRequest, authorization: str | None = Header(
     user_id = await discord_user_id(authorization or "")
     file_id = uuid.uuid4().hex
     filename = clean_filename(body.filename)
-    key = f"users/{user_id}/{file_id}"
+    key = f"shared/{file_id}"
     try:
-        upload_url = s3.generate_presigned_url(
-            "put_object",
-            Params={"Bucket": BUCKET, "Key": key, "ContentType": body.content_type},
+        post = s3.generate_presigned_post(
+            Bucket=BUCKET,
+            Key=key,
+            Fields={"Content-Type": body.content_type, "x-amz-meta-owner-id": user_id},
+            Conditions=[
+                {"Content-Type": body.content_type},
+                {"x-amz-meta-owner-id": user_id},
+                ["content-length-range", 1, MAX_FILE_SIZE],
+            ],
             ExpiresIn=900,
         )
-        download_url = f"{BASE_URL}/v1/files/{file_id}?name={quote(filename)}"
     except Exception:
         raise HTTPException(503, "Could not prepare upload")
     return {
         "id": file_id,
-        "upload_url": upload_url,
-        "method": "PUT",
-        "headers": {"Content-Type": body.content_type},
-        "download_url": download_url,
+        "upload_url": post["url"],
+        "method": "POST",
+        "fields": post["fields"],
+        "download_url": f"{BASE_URL}/v1/files/{file_id}?name={quote(filename)}",
         "expires_in": 900,
         "max_file_size": MAX_FILE_SIZE,
     }
@@ -97,14 +101,9 @@ def download_file(file_id: str, name: str = "download"):
     if not re.fullmatch(r"[a-f0-9]{32}", file_id):
         raise HTTPException(404, "File not found")
     filename = clean_filename(name)
-    key_prefix = "users/"
-    # Object keys are private; locate the UUID without exposing user IDs.
-    # S3-compatible ListObjectsV2 is deliberately avoided: the ID is indexed
-    # in the key suffix by a small bounded scan only if the deployment uses
-    # the documented user-prefix layout. See README for the required public
-    # object-key layout used by v0.1.
     key = f"shared/{file_id}"
     try:
+        s3.head_object(Bucket=BUCKET, Key=key)
         url = s3.generate_presigned_url(
             "get_object",
             Params={
@@ -116,4 +115,4 @@ def download_file(file_id: str, name: str = "download"):
         )
     except Exception:
         raise HTTPException(404, "File not found")
-    return Response(status_code=302, headers={"Location": url})
+    return RedirectResponse(url, status_code=302)
