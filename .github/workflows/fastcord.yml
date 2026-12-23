@@ -50,6 +50,8 @@ jobs:
           git apply ../fastcord/colour-performance.patch
           git apply --check ../fastcord/sharp-wallpaper.patch
           git apply ../fastcord/sharp-wallpaper.patch
+          git apply --check ../fastcord/voice-move-order.patch
+          git apply ../fastcord/voice-move-order.patch
           git diff --check
           scripts/set-version "${FASTCORD_VERSION}"
           grep -q '^export YAPFAST_RELEASE=1$' scripts/build-windows
