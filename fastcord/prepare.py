@@ -163,3 +163,12 @@ const DISCOVERY_WAITS: [Duration; 8] = [
 edit(voice, """DISCOVERY_WAITS.iter().sum::<Duration>(),
             Duration::from_secs(5)""", """DISCOVERY_WAITS.iter().sum::<Duration>(),
             Duration::from_secs(15)""")
+
+
+# Windows renames the upstream executable to FastCord.exe when packaging.
+# Recognise the branded executable so protocol refresh and restoration keep
+# working after an update, without overwriting the user's previous handler.
+edit("src/protocol.rs", 'command.contains("yapfast.exe") && command.contains("%1")',
+     '(command.contains("yapfast.exe") || command.contains("fastcord.exe")) && command.contains("%1")')
+edit("src/protocol.rs", '            assert!(is_ours(r#""C:\\Apps\\Yapfast\\yapfast.exe" "%1""#));',
+     '            assert!(is_ours(r#""C:\\Apps\\Yapfast\\yapfast.exe" "%1""#));\n            assert!(is_ours(r#""C:\\Apps\\FastCord\\FastCord.exe" --open-link "%1""#));')

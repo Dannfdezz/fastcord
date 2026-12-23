@@ -20,9 +20,9 @@ jobs:
     runs-on: ubuntu-26.04
     timeout-minutes: 180
     steps:
-      - name: FastCord Aurora 4.0.33
+      - name: FastCord Aurora 4.0.34
         shell: bash
-        run: echo "FASTCORD_VERSION=4.0.33" >> "$GITHUB_ENV"
+        run: echo "FASTCORD_VERSION=4.0.34" >> "$GITHUB_ENV"
       - name: Free disk space
         run: sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL
       - name: Check out this patch
@@ -353,9 +353,9 @@ jobs:
     runs-on: windows-2025
     timeout-minutes: 15
     steps:
-      - name: FastCord Aurora 4.0.33
+      - name: FastCord Aurora 4.0.34
         shell: bash
-        run: echo "FASTCORD_VERSION=4.0.33" >> "$GITHUB_ENV"
+        run: echo "FASTCORD_VERSION=4.0.34" >> "$GITHUB_ENV"
       - uses: actions/download-artifact@v8
         with:
           name: FastCord-Windows-x64
@@ -418,9 +418,9 @@ jobs:
     permissions:
       contents: write
     steps:
-      - name: FastCord Aurora 4.0.33
+      - name: FastCord Aurora 4.0.34
         shell: bash
-        run: echo "FASTCORD_VERSION=4.0.33" >> "$GITHUB_ENV"
+        run: echo "FASTCORD_VERSION=4.0.34" >> "$GITHUB_ENV"
       - uses: actions/download-artifact@v8
         with:
           name: FastCord-Setup
@@ -458,7 +458,7 @@ jobs:
           if gh release view "$tag" >/dev/null 2>&1; then
             gh release delete "$tag" --yes
           fi
-          gh release create "$tag" release/* --target "$GITHUB_SHA" --draft --title "FastCord Aurora $tag" --notes "FastCord Aurora 4.0.33 para Windows x64. Rediseño adaptable del selector de cosméticos del perfil."
+          gh release create "$tag" release/* --target "$GITHUB_SHA" --draft --title "FastCord Aurora $tag" --notes "FastCord Aurora 4.0.34 para Windows x64. Rediseño adaptable del selector de cosméticos del perfil."
           # Replace the versioned public key safely when the file already exists.
           key_path="updates/keys/$tag.pub"
           key_sha="$(gh api "repos/$GH_REPO/contents/$key_path?ref=main" --jq .sha 2>/dev/null || true)"
