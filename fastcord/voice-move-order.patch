@@ -1,20 +1,21 @@
 diff --git a/crates/yapfast-discord/src/service.rs b/crates/yapfast-discord/src/service.rs
 --- a/crates/yapfast-discord/src/service.rs
 +++ b/crates/yapfast-discord/src/service.rs
-@@ -1031,6 +1031,8 @@ pub struct Discord {
+@@ -1024,4 +1024,6 @@ pub struct Discord {
      shared_music: watch::Receiver<Option<Arc<Value>>>,
      folder_writes: Arc<tokio::sync::Mutex<()>>,
      favorite_writes: Arc<tokio::sync::Mutex<()>>,
 +    /// Voice moves for the same member must reach Discord one at a time.
 +    voice_move_locks: Arc<tokio::sync::Mutex<HashMap<(String, String), Arc<tokio::sync::Mutex<()>>>>>,
  }
-@@ -1218,6 +1220,7 @@ impl Discord {
+@@ -1234,5 +1234,6 @@ impl Discord {
+             spotify_control,
              shared_music,
              folder_writes: Arc::default(),
              favorite_writes: Arc::default(),
 +            voice_move_locks: Arc::default(),
          })
-@@ -3848,7 +3851,18 @@ impl Discord {
+@@ -3846,7 +3847,18 @@ impl Discord {
      /// Moves a member to another voice channel of the server, or with none
      /// disconnects them from voice.
      pub async fn move_member(&self, guild: &str, user: &str, channel: Option<&str>) -> Result<()> {
