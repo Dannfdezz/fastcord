@@ -1,0 +1,34 @@
+diff --git a/crates/yapfast-discord/src/service.rs b/crates/yapfast-discord/src/service.rs
+--- a/crates/yapfast-discord/src/service.rs
++++ b/crates/yapfast-discord/src/service.rs
+@@ -1031,6 +1031,8 @@ pub struct Discord {
+     shared_music: watch::Receiver<Option<Arc<Value>>>,
+     folder_writes: Arc<tokio::sync::Mutex<()>>,
+     favorite_writes: Arc<tokio::sync::Mutex<()>>,
++    /// Voice moves for the same member must reach Discord one at a time.
++    voice_move_locks: Arc<tokio::sync::Mutex<HashMap<(String, String), Arc<tokio::sync::Mutex<()>>>>>,
+ }
+@@ -1218,6 +1220,7 @@ impl Discord {
+             shared_music,
+             folder_writes: Arc::default(),
+             favorite_writes: Arc::default(),
++            voice_move_locks: Arc::default(),
+         })
+@@ -3848,7 +3851,18 @@ impl Discord {
+     /// Moves a member to another voice channel of the server, or with none
+     /// disconnects them from voice.
+     pub async fn move_member(&self, guild: &str, user: &str, channel: Option<&str>) -> Result<()> {
++        // A fast sequence such as A -> B -> A must not leave two PATCH
++        // requests in flight for the same member. Share this lock across
++        // cloned Discord handles, including plugin requests.
++        let lock = {
++            let mut locks = self.voice_move_locks.lock().await;
++            locks
++                .entry((guild.to_owned(), user.to_owned()))
++                .or_insert_with(|| Arc::new(tokio::sync::Mutex::new(())))
++                .clone()
++        };
++        let _guard = lock.lock().await;
+         let body = serde_json::json!({ "channel_id": channel });
+         self.api.modify_member_voice(guild, user, &body).await
+     }
