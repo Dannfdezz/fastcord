@@ -170,5 +170,7 @@ edit(voice, """DISCOVERY_WAITS.iter().sum::<Duration>(),
 # working after an update, without overwriting the user's previous handler.
 edit("src/protocol.rs", 'command.contains("yapfast.exe") && command.contains("%1")',
      '(command.contains("yapfast.exe") || command.contains("fastcord.exe")) && command.contains("%1")')
-edit("src/protocol.rs", '            assert!(is_ours(r#""C:\\Apps\\Yapfast\\yapfast.exe" "%1""#));',
-     '            assert!(is_ours(r#""C:\\Apps\\Yapfast\\yapfast.exe" "%1""#));\n            assert!(is_ours(r#""C:\\Apps\\FastCord\\FastCord.exe" --open-link "%1""#));')
+# The branding pass renames Yapfast in these test lines to FastCord but keeps
+# the lower-case program name, so match that after it has run.
+edit("src/protocol.rs", '            assert!(is_ours(r#""C:\\Apps\\FastCord\\yapfast.exe" "%1""#));',
+     '            assert!(is_ours(r#""C:\\Apps\\FastCord\\yapfast.exe" "%1""#));\n            assert!(is_ours(r#""C:\\Apps\\FastCord\\FastCord.exe" --open-link "%1""#));')
